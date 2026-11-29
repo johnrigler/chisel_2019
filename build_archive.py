@@ -77,3 +77,30 @@ worker.write_text(worker.read_text().replace("chisel-shell-", "chisel-archive-" 
 (out / "data-bundled").mkdir()
 (out / "data-bundled/portal-first-page.js").write_text("window.CHISEL_PORTAL_FIRST_PAGE = {transactions: []};\n")
 print("Static archive assembled:", out)
+
+
+# Archive-only browser isolation. Preserve core signing/identity storage,
+# but prevent a remembered live account feed from taking over this archive.
+portal = out / "chisel.portal.js"
+s = portal.read_text()
+prefix = "const ARCHIVE_LOW = " + str(int(low)) + "; const ARCHIVE_HIGH = " + str(int(high)) + "; const ARCHIVE_NAMESPACE = " + json.dumps("chisel.archive." + name) + ";\n"
+needle = '  "use strict";'
+if s.count(needle) != 1:
+    raise SystemExit("Upstream portal bootstrap changed.")
+s = s.replace(needle, needle + "\n" + prefix, 1)
+replacements = [["function portalRowIsVisible(row) {","function portalRowIsVisible(row) {\n    const s = row.summary || {};\n    const t = Number(s.blockTime || row.blockTime || extractBlockTime(row.raw) || 0);\n    if (s.blockTimeEstimated || !(t > 0 && t >= ARCHIVE_LOW && t < ARCHIVE_HIGH)) return false;"],["const activeAccount = window.CHISEL_ACTIVE_ACCOUNT;","const activeAccount = null;"],["state.personalAccount = loadPersonalAccount();","state.personalAccount = null;"],["function restoreRecentPolygon() {","function restoreRecentPolygon() {\n    return; // Archive does not restore the live wallet feed."],["async function receiveIdentityAccounts(event) {","async function receiveIdentityAccounts(event) {\n    return; // Archive does not automatically import identity history."],["function receiveMainThunderwordAccount(event) {","function receiveMainThunderwordAccount(event) {\n    return; // Archive does not automatically import account history."],["const PORTAL_PERSONAL_ACCOUNT_STORAGE_KEY = \"chisel.portal.personalAccount.v1\";","const PORTAL_PERSONAL_ACCOUNT_STORAGE_KEY = ARCHIVE_NAMESPACE + \".personalAccount.v1\";"],["const RECENT_POLYGON_KEY = \"chisel.portal.recentPolygonHash.v1\";","const RECENT_POLYGON_KEY = ARCHIVE_NAMESPACE + \".recentPolygonHash.v1\";"]]
+for old, new in replacements:
+    if s.count(old) != 1:
+        raise SystemExit("Upstream archive isolation patch no longer matches: " + old)
+    s = s.replace(old, new, 1)
+portal.write_text(s)
+# Clear the global default input even before asynchronous config has loaded.
+page = out / "index.html"
+html = page.read_text()
+label = "Chisel " + (m.group(1) if m else "Legacy" if name.lower() == "chisel_legacy" else "Archive")
+html = html.replace("<h1>Chisel</h1>", "<h1>" + label + "</h1>", 1)
+html = html.replace('value="https://rigler.org/chisel_data/"', 'value=""', 1)
+html = re.sub(r'(<script src="chisel\.portal\.js\?rev=)[^"]+', r'\g<1>archive-isolation-v1', html)
+page.write_text(html)
+worker = out / "service-worker.js"
+worker.write_text(worker.read_text().replace("-shell-v71", "-shell-v71-isolation1"))
