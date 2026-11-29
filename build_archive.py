@@ -104,3 +104,29 @@ html = re.sub(r'(<script src="chisel\.portal\.js\?rev=)[^"]+', r'\g<1>archive-is
 page.write_text(html)
 worker = out / "service-worker.js"
 worker.write_text(worker.read_text().replace("-shell-v71", "-shell-v71-isolation1"))
+
+# Keep browser tabs short and archive-specific, including after app startup.
+tab_title = m.group(1) if m else "Legacy" if name.lower() == "chisel_legacy" else "Template"
+page = out / "index.html"
+html, count = re.subn(r"<title>[^<]*</title>", "<title>" + tab_title + "</title>", page.read_text())
+if count != 1:
+    raise SystemExit("Upstream HTML title changed.")
+app = out / "app.js"
+js = app.read_text()
+old_title = 'document.title = "Chisel " + APP_VERSION;'
+if js.count(old_title) != 1:
+    raise SystemExit("Upstream application title changed.")
+app.write_text(js.replace(old_title, "document.title = " + json.dumps(tab_title) + ";", 1))
+# Update both the HTML and service-worker asset revision to avoid stale app.js.
+worker = out / "service-worker.js"
+sw = worker.read_text()
+asset = r"(app\.js\?rev=)([A-Za-z0-9_-]+)"
+html, html_count = re.subn(asset, r"\g<1>\g<2>-archive-tab-v1", html)
+sw, sw_count = re.subn(asset, r"\g<1>\g<2>-archive-tab-v1", sw)
+if html_count != 1 or sw_count != 1:
+    raise SystemExit("Upstream app asset revision changed.")
+sw, count = re.subn(r"(const CACHE = '[^']+)(';)", r"\g<1>-tab-v1\g<2>", sw)
+if count != 1:
+    raise SystemExit("Upstream cache declaration changed.")
+page.write_text(html)
+worker.write_text(sw)
