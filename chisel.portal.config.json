@@ -1,0 +1,32 @@
+{
+  "staticDataSources": [],
+  "staticManifestPaths": [
+    "data/manifest.json"
+  ],
+  "staticManifestMirrors": [],
+  "staticDiscoveryManifestPaths": [],
+  "autoLoadStaticDataset": true,
+  "autoSearchLedgersAfterStatic": false,
+  "autoLoadLocalTransactions": false,
+  "autoHydrateLocalTransactions": false,
+  "autoLoadTransactionNotes": false,
+  "autoSaveFetchedTransactions": false,
+  "cacheFetchedTransactionsWithFileProxy": false,
+  "autoLoadMainThunderwordFromUrl": false,
+  "persistMainThunderwords": false,
+  "autoLoadConversationStreams": false,
+  "autoTrackRecognizedAddresses": false,
+  "liveLedgerRefresh": false,
+  "liveLedgerRefreshOnFocus": false,
+  "autoLoadEvmCatalog": false,
+  "autoSyncEvmContracts": false,
+  "includeEvmGomez": false,
+  "includeEvmJethro": false,
+  "includeEvmChisel": false,
+  "includeEvmPolygonThunderword": false,
+  "autoFetchRabbitTrails": false,
+  "rabbitTrailSenders": false,
+  "autoFetchVisibleTransactionDates": false,
+  "saveDiscoveredLinks": false,
+  "portalPageSize": 50
+}

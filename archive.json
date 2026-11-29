@@ -1,0 +1,19 @@
+{
+  "schema": "chisel-archive-v1",
+  "scope": "repository-name",
+  "timeField": "blockTime",
+  "timezone": "UTC",
+  "legacyBefore": "2019-01-01T00:00:00Z",
+  "unknownBlockTime": "exclude",
+  "core": {
+    "repository": "johnrigler/chisel",
+    "ref": "f2bcbb568f44461a48776feaefdb70d632fd9c50",
+    "version": "2.9.40"
+  },
+  "catalog": {
+    "manifest": "data/manifest.json",
+    "index": "data/index/portal.index.json",
+    "transactions": "data/transactions/",
+    "assets": "data/assets/"
+  }
+}
