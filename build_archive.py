@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Assemble a static archive from a pinned Chisel checkout (build time only)."""
 import datetime as dt
+import hashlib
 import json
 import re
 import shutil
@@ -150,7 +151,16 @@ worker = out / "service-worker.js"
 worker.write_text(worker.read_text().replace("chisel-shell-", "chisel-archive-" + name + "-shell-"))
 # The upstream boot code requests this script unconditionally.
 (out / "data-bundled").mkdir()
-(out / "data-bundled/portal-first-page.js").write_text("window.CHISEL_PORTAL_FIRST_PAGE = {transactions: []};\n")
+catalog_json = json.dumps(default_index, separators=(",", ":"), ensure_ascii=True)
+catalog_rev = hashlib.sha256(catalog_json.encode()).hexdigest()[:16]
+(out / "data-bundled/portal-first-page.js").write_text(
+    "window.CHISEL_PORTAL_FIRST_PAGE = " + catalog_json + ";\n")
+# Export a content-addressed copy for other Chisel instances and fresh HTTP loads.
+catalog_path = "index/portal." + catalog_rev + ".json"
+(out / "data" / catalog_path).write_text(catalog_json + "\n")
+manifest["defaultIndex"] = catalog_path
+(out / "data/manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+print("Published catalog:", catalog_path, manifest["records"], "records")
 print("Static archive assembled:", out)
 
 
@@ -169,6 +179,22 @@ for old, new in replacements:
         raise SystemExit("Upstream archive isolation patch no longer matches: " + old)
     s = s.replace(old, new, 1)
 s = s.replace('"chisel.portal.pageSize.v1"', 'ARCHIVE_NAMESPACE + ".pageSize.v2"')
+# Never restore an outdated archive display cache ahead of the local catalog.
+if s.count("function restoreRecentFeed() {") != 1:
+    raise SystemExit("Upstream archive startup changed.")
+s = s.replace("function restoreRecentFeed() {", "function restoreRecentFeed() {\n    return; // Archive startup always uses its published catalog.", 1)
+# The full local catalog is already available as a compact static script.
+if s.count("function ensureStarterDataset() {") != 1:
+    raise SystemExit("Upstream starter changed.")
+s = s.replace("function ensureStarterDataset() {", "function ensureStarterDataset() {\n    return Promise.resolve(null); // No global starter in archive.", 1)
+if s.count('baseUrl:"./data-bundled/",sourceLabel:"bundled first page"') != 1:
+    raise SystemExit("Upstream first page changed.")
+s = s.replace('baseUrl:"./data-bundled/",sourceLabel:"bundled first page"',
+              'baseUrl:new URL("./data/",window.location.href).href,sourceLabel:"archive catalog"', 1)
+s = re.sub(r"(data-bundled/portal-first-page\.js\?rev=)[A-Za-z0-9_-]+",
+           lambda match: match.group(1) + catalog_rev, s)
+s = s.replace('loadConfiguredStaticDatasets({ quiet: true })',
+              'loadConfiguredStaticDatasets({ quiet: true, refresh: true })')
 portal.write_text(s)
 # Clear the global default input even before asynchronous config has loaded.
 page = out / "index.html"
@@ -219,5 +245,11 @@ if release.exists():
         html = re.sub(asset_pattern, revision, html)
         sw = re.sub(asset_pattern, revision, sw)
     sw = re.sub(r"(const CACHE = '[^']+)(';)", lambda match: match.group(1) + "-" + cfg["core"]["ref"][:12] + match.group(2), sw)
+# Keep modified portal and startup catalog cache keys consistent.
+html = re.sub(r"(chisel\.portal\.js\?rev=)[A-Za-z0-9_-]+",
+              lambda match: match.group(1) + catalog_rev, html)
+sw = re.sub(r"((?:chisel\.portal\.js|data-bundled/portal-first-page\.js)\?rev=)[A-Za-z0-9_-]+",
+            lambda match: match.group(1) + catalog_rev, sw)
+sw = re.sub(r"(const CACHE = '[^']+)(';)", lambda match: match.group(1) + "-" + catalog_rev + "-archive3" + match.group(2), sw)
 page.write_text(html)
 worker.write_text(sw)
