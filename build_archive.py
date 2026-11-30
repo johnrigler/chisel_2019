@@ -30,7 +30,68 @@ elif name.lower() == "chisel_legacy":
 else:
     low, high = 0, 0  # Unassigned template can only publish an empty index.
 manifest = json.loads((ROOT / "data/manifest.json").read_text())
+# The promoted BSV files are the curated front page, not the full shard tree.
+# Preserve the hand-selected historical records and their richer metadata.
+def curated_index(index):
+    if not m or year != 2019:
+        return index
+    root = ROOT / "data/transactions/bsv"
+    original = {row["txid"]: row for row in index["transactions"]}
+    def locate(txid):
+        direct = root / (txid + ".json")
+        shard = root / txid[:2] / direct.name
+        return direct if direct.is_file() else shard
+    candidates = sorted(
+        (p for p in root.glob("*.json")
+         if p.is_file() and re.fullmatch(r"[0-9a-f]{64}", p.stem)),
+        key=lambda p: (-p.stat().st_size, p.name))
+    selected = {}
+    for path in candidates:
+        if len(selected) == 100:
+            break
+        tx = json.loads(path.read_text(encoding="utf-8"))
+        txid = path.stem
+        if tx.get("txid") != txid:
+            raise SystemExit("Promoted TXID mismatch: " + txid)
+        t = tx.get("blocktime") or tx.get("blockTime") or tx.get("time")
+        if not isinstance(t, (int, float)) or isinstance(t, bool) or not low <= t < high:
+            print("Skipping out-of-year or undated promoted record:", txid)
+            continue
+        if txid in original:
+            row = dict(original[txid])
+        else:
+            outputs = tx.get("vout") or []
+            data_outputs = sum(
+                1 for v in outputs
+                if (v.get("scriptPubKey") or {}).get("hex", "").lower().startswith(("6a", "006a")))
+            summary = {
+                "txid": txid, "coin": "bsv", "ticker": "BSV",
+                "title": "BSV data output" if data_outputs else "BSV transaction",
+                "blockTime": t, "blockHeight": tx.get("blockheight") or tx.get("blockHeight"),
+                "transactionBytes": tx.get("size"), "dataOutputs": data_outputs,
+                "explorerUrl": "https://whatsonchain.com/tx/" + txid,
+            }
+            row = {"txid": txid, "coin": "bsv", "ticker": "BSV", "sourceId": "bsv",
+                   "summary": summary, "streamLabel": "BSV curated history",
+                   "discoverySource": "curated"}
+        row["rawPath"] = path.relative_to(ROOT / "data").as_posix()
+        selected[txid] = row
+    promoted_count = len(selected)
+    for txid, old in original.items():
+        if txid in selected:
+            continue
+        row = dict(old)
+        path = locate(txid)
+        if path.is_file():
+            row["rawPath"] = path.relative_to(ROOT / "data").as_posix()
+        else:
+            print("Historical raw transaction missing:", txid)
+        selected[txid] = row
+    print(f"Archive index: {promoted_count} promoted + {len(selected)-promoted_count} original = {len(selected)} unique records")
+    return {"version": index.get("version", 1), "transactions": list(selected.values())}
+
 paths = {manifest["defaultIndex"]} | {p["path"] for p in manifest.get("pages", [])}
+archive_indexes = {}
 if manifest.get("remoteBaseUrls") or manifest.get("baseUrl") not in (None, "./", ""):
     raise SystemExit("Archive manifests must resolve locally.")
 for relative in paths:
@@ -38,6 +99,9 @@ for relative in paths:
     if not path.is_relative_to(ROOT / "data"):
         raise SystemExit("Index path escapes local data.")
     index = json.loads(path.read_text())
+    if relative == manifest["defaultIndex"]:
+        index = curated_index(index)
+    archive_indexes[relative] = index
     rows = index if isinstance(index, list) else index["transactions"]
     for row in rows:
         summary = row.get("summary") or {}
@@ -54,8 +118,19 @@ for directory in ("vendor", "fixtures/etch", "THIRD_PARTY_LICENSES"):
     if src.exists():
         shutil.copytree(src, out / directory)
 shutil.copytree(ROOT / "data", out / "data")
+for relative, index in archive_indexes.items():
+    (out / "data" / relative).write_text(json.dumps(index, separators=(",", ":")) + "\n")
+default_index = archive_indexes[manifest["defaultIndex"]]
+manifest["records"] = len(default_index if isinstance(default_index, list) else default_index["transactions"])
+(out / "data/manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
 for file in ("archive.json", "chisel.portal.config.json"):
     shutil.copy2(ROOT / file, out / file)
+if m and year == 2019:
+    config_path = out / "chisel.portal.config.json"
+    config = json.loads(config_path.read_text())
+    config["portalPageSize"] = 100
+    config["backgroundHydrateTransactions"] = False
+    config_path.write_text(json.dumps(config, indent=2) + "\n")
 # Remove the upstream inline global-feed preview, including its origin-wide cache read.
 page = out / "index.html"
 html = page.read_text()
@@ -93,6 +168,7 @@ for old, new in replacements:
     if s.count(old) != 1:
         raise SystemExit("Upstream archive isolation patch no longer matches: " + old)
     s = s.replace(old, new, 1)
+s = s.replace('"chisel.portal.pageSize.v1"', 'ARCHIVE_NAMESPACE + ".pageSize.v2"')
 portal.write_text(s)
 # Clear the global default input even before asynchronous config has loaded.
 page = out / "index.html"
@@ -100,7 +176,7 @@ html = page.read_text()
 label = "Chisel " + (m.group(1) if m else "Legacy" if name.lower() == "chisel_legacy" else "Archive")
 html = html.replace("<h1>Chisel</h1>", "<h1>" + label + "</h1>", 1)
 html = html.replace('value="https://rigler.org/chisel_data/"', 'value=""', 1)
-html = re.sub(r'(<script src="chisel\.portal\.js\?rev=)[^"]+', r'\g<1>archive-isolation-v1', html)
+html = re.sub(r'(<script src="chisel\.portal\.js\?rev=)[^"]+', r'\g<1>archive-isolation-v2-curated', html)
 page.write_text(html)
 worker = out / "service-worker.js"
 worker.write_text(worker.read_text().replace("-shell-v71", "-shell-v71-isolation1"))
@@ -121,11 +197,11 @@ app.write_text(js.replace(old_title, "document.title = " + json.dumps(tab_title)
 worker = out / "service-worker.js"
 sw = worker.read_text()
 asset = r"(app\.js\?rev=)([A-Za-z0-9_-]+)"
-html, html_count = re.subn(asset, r"\g<1>\g<2>-archive-tab-v1", html)
-sw, sw_count = re.subn(asset, r"\g<1>\g<2>-archive-tab-v1", sw)
+html, html_count = re.subn(asset, r"\g<1>\g<2>-archive-tab-v2", html)
+sw, sw_count = re.subn(asset, r"\g<1>\g<2>-archive-tab-v2", sw)
 if html_count != 1 or sw_count != 1:
     raise SystemExit("Upstream app asset revision changed.")
-sw, count = re.subn(r"(const CACHE = '[^']+)(';)", r"\g<1>-tab-v1\g<2>", sw)
+sw, count = re.subn(r"(const CACHE = '[^']+)(';)", r"\g<1>-tab-v2-curated\g<2>", sw)
 if count != 1:
     raise SystemExit("Upstream cache declaration changed.")
 page.write_text(html)
