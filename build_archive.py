@@ -135,7 +135,7 @@ if m and year == 2019:
 page = out / "index.html"
 html = page.read_text()
 html, count = re.subn(r"<script>\s*\(function\(\)\{\s*if\(document\.body\.dataset\.mode!==\"portal\"\)return;\s*const list=document\.getElementById\(\"portalTransactionList\"\);.*?</script>", "", html, flags=re.S)
-if count != 1:
+if count > 1 or (count == 0 and "data-portal-boot-preview" in html):
     raise SystemExit("Upstream boot preview changed; review archive build.")
 page.write_text(html)
 # Namespace the recent-feed cache so archive previews do not inherit the main feed.
@@ -204,5 +204,20 @@ if html_count != 1 or sw_count != 1:
 sw, count = re.subn(r"(const CACHE = '[^']+)(';)", r"\g<1>-tab-v2-curated\g<2>", sw)
 if count != 1:
     raise SystemExit("Upstream cache declaration changed.")
+# The current core initializes the badge and title before app.js.
+release = out / "chisel.version.js"
+if release.exists():
+    js = release.read_text()
+    old = "document.title = 'Chisel ' + version;"
+    if js.count(old) != 1:
+        raise SystemExit("Upstream release title changed.")
+    release.write_text(js.replace(old, "document.title = " + json.dumps(tab_title) + ";", 1))
+    # The pinned core commit is the cache revision; never invent an archive release.
+    for asset_name in ("chisel.version.js", "app.js", "chisel.portal.js", "chisel.portal.store.js"):
+        asset_pattern = r"(" + re.escape(asset_name) + r"\?rev=)[A-Za-z0-9_-]+"
+        revision = lambda match: match.group(1) + cfg["core"]["ref"][:12]
+        html = re.sub(asset_pattern, revision, html)
+        sw = re.sub(asset_pattern, revision, sw)
+    sw = re.sub(r"(const CACHE = '[^']+)(';)", lambda match: match.group(1) + "-" + cfg["core"]["ref"][:12] + match.group(2), sw)
 page.write_text(html)
 worker.write_text(sw)
