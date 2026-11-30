@@ -13,7 +13,7 @@ def main():
                    help="maximum number of ranked records (default: 100)")
     p.add_argument("--min-bytes", type=int, default=0,
                    help="minimum JSON file size in bytes")
-    p.add_argument("--apply", action="store_true", help="actually move files")
+    p.add_argument("--apply", action="store_true", help="actually move files and remove sharded duplicates")
     args = p.parse_args()
     if args.top < 1 or args.min_bytes < 0:
         p.error("--top must be positive and --min-bytes nonnegative")
@@ -22,6 +22,7 @@ def main():
 
     records = []
     seen = set()
+    duplicates = []
     for path in ROOT.glob("*.json"):
         if TX.fullmatch(path.name) and path.is_file() and not path.is_symlink():
             records.append((path.stat().st_size, path))
@@ -33,9 +34,16 @@ def main():
             if not TX.fullmatch(path.name) or path.name[:2] != shard.name or not path.is_file() or path.is_symlink():
                 continue
             if path.name in seen:
-                p.error(f"duplicate transaction: {path.name}")
+                duplicates.append(path)
+                continue
             seen.add(path.name)
             records.append((path.stat().st_size, path))
+
+    for path in duplicates:
+        print(f"{'Removing' if args.apply else 'Would remove'} duplicate: {path.relative_to(ROOT)}")
+        if args.apply:
+            path.unlink()
+    print(f"Found {len(duplicates):,} duplicate transactions.")
 
     records.sort(key=lambda item: (-item[0], item[1].name))
     selected = [(size, path) for size, path in records if size >= args.min_bytes][:args.top]
