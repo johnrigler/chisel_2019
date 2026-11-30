@@ -4,7 +4,7 @@ import argparse
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent / "transactions" / "bsv"
+ROOT = Path(__file__).resolve().parent / "data" / "transactions" / "bsv"
 TX = re.compile(r"[0-9a-f]{64}\.json")
 
 def main():
