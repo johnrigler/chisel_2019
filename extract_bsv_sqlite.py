@@ -94,8 +94,11 @@ def main():
         save(root / "data/metadata/bsv/sqlite" / txid[:2] / (txid+".json"),jsonbytes(meta))
         if raw:
             base = root / "data/transactions/bsv"
-            if not (base / (txid+".json")).exists():
-                save(base / txid[:2] / (txid+".json"),jsonbytes(raw))
+            target = base / txid[:2] / (txid+".json")
+            if (base / (txid+".json")).exists() or target.exists():
+                counts["existing"] += 1
+            else:
+                save(target,jsonbytes(raw))
     db.close()
     print(json.dumps(dict(year=year,apply=a.apply,**counts),indent=2))
 
