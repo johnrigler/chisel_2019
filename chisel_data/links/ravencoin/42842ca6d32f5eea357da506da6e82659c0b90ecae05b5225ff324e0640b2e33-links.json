@@ -1,0 +1,27 @@
+{
+  "txid": "42842ca6d32f5eea357da506da6e82659c0b90ecae05b5225ff324e0640b2e33",
+  "coin": "ravencoin",
+  "generatedAt": "2026-06-13T23:04:15.228Z",
+  "displayTitle": "Deadbeefcafe",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "RM5u7Qbe4sLdUnrgKQLBKvreCMRDb5FySU",
+      "coin": "RVN",
+      "marker": "RM5",
+      "decoded": "u7Qbe4sLdUnrgKQLBK.reCMRD",
+      "rawDecoded": "u7Qbe4sLdUnrgKQLBK.reCMRD"
+    },
+    {
+      "kind": "subject",
+      "address": "RCxDEADBEEFCAFEzzzzzzzzzzzzzUdoaY8",
+      "coin": "RVN",
+      "marker": "RCx",
+      "decoded": "Deadbeefcafe",
+      "rawDecoded": "DEADBEEFCAFE"
+    }
+  ]
+}

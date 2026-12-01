@@ -1,0 +1,35 @@
+{
+  "txid": "8e60f213a6b72f9b26f62d45ae9a2b2e3a1c0794bc2a7b37094870126a5ef960",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-11T20:56:58.855Z",
+  "urls": [
+    "https://www.youtube.com/watch?v=7kdzA1sY0mI"
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "person",
+      "address": "DAxBARATSxANDxBERETAzzzzzzzzXFKUa8",
+      "marker": "DAx",
+      "decoded": "BARATS AND BERETA"
+    },
+    {
+      "kind": "address",
+      "address": "D9aPAu5raR9VUvDs5PFPx7uYPRCJoYddxH",
+      "marker": "D9a",
+      "decoded": "PAu5raR9VU.Ds5PFP 7uYPRCJ"
+    },
+    {
+      "kind": "transport",
+      "address": "DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU",
+      "marker": "DBx",
+      "decoded": "YOUTUBE.COM"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxAPoCALYPSExNEWSCASTzzzzzzWJRZfT",
+      "marker": "DCx",
+      "decoded": "APOCALYPSE NEWSCAST"
+    }
+  ]
+}

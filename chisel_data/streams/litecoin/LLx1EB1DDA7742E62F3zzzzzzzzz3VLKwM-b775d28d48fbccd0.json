@@ -1,0 +1,31 @@
+{
+  "kind": "chisel-main-thunderword",
+  "version": 1,
+  "streamKey": "litecoin:LLx1EB1DDA7742E62F3zzzzzzzzz3VLKwM",
+  "coin": "litecoin",
+  "ticker": "LTC",
+  "address": "LLx1EB1DDA7742E62F3zzzzzzzzz3VLKwM",
+  "label": "Sticker 1EB1DDA7742E62F3",
+  "source": "recognized-artifact-index",
+  "sourceTxid": "754ba5bde5bf8a1c15da34eb1c4ecbcbde4d6f6ab0ef70ffbbf6d107605ec28f",
+  "createdAt": 1790741827,
+  "updatedAt": 1791609321,
+  "lastFetchedAt": 1791609321,
+  "transactions": [
+    {
+      "txid": "0fb27d8e75fa62a6a3679f977a35f935a57f20c15cfe236a444ed095ef6d1cd9",
+      "discoveredAt": 1790742207,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "ff3b02f21c56bab05390a773538636c5a3cb4408f02e7cfe70a414ec46744969",
+      "discoveredAt": 1790742197,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "754ba5bde5bf8a1c15da34eb1c4ecbcbde4d6f6ab0ef70ffbbf6d107605ec28f",
+      "discoveredAt": 1790741831,
+      "source": "recognized-artifact-index"
+    }
+  ]
+}

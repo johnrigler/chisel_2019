@@ -1,0 +1,36 @@
+{
+  "txid": "172aa34542e4ed3684f49cc3e853009a596fdc5013d742d0d8c5771407d96bd6",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-27T18:05:36.295Z",
+  "displayTitle": "https://youtube.com/shorts/S0QTXzJ_gm8",
+  "urls": [
+    "https://youtube.com/shorts/S0QTXzJ_gm8"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtube.com/shorts/S0QTXzJ_gm8",
+      "label": "https://youtube.com/shorts/S0QTXzJ_gm8",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LKxWALMARTxFAMiLYxWELFAREzzzU3XRtK",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "Walmart Family Welfare",
+      "rawDecoded": "WALMART FAMILY WELFARE"
+    }
+  ]
+}

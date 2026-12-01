@@ -1,0 +1,271 @@
+{
+  "kind": "chisel-main-thunderword",
+  "version": 1,
+  "streamKey": "digibyte:DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+  "coin": "digibyte",
+  "ticker": "DGB",
+  "address": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+  "label": "Ddddddddddddddddddddddddd",
+  "source": "recognized-op-return-free-verse",
+  "sourceTxid": "2f6d25cbc28ff0c3acbcb0c804a0b3010204bd4fda3c9aece68bbf031349a829",
+  "createdAt": 1790705508,
+  "updatedAt": 1792897424,
+  "lastFetchedAt": 1792897424,
+  "transactions": [
+    {
+      "txid": "3ad1aca93a48b66add1e89f78271272ccb5a65966e35f1fce78639373e859ae4",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "3e4053acfb3f22693e013b815d646018d0929eb0fd233143e18779ee06963805",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "6bd855aabeebd91719f3a9eb5e4d6abb982aade9b0ac542dd16e4f33fd070059",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "81f4bc6162e927f56d54f0ece137f3a155bdbd9b3fdd9b6d745346744b890d29",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "84989779d1639e01e13539fb9668a592ce6beb32ca31491e94e3f27b1f827257",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "8de0a926251fa6cdddff9179eb2f8b6bf81d09d9a836ccdbd550b2d8ef52ca4c",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "a3349258e17e807b7e0074bc17d89cb675be7656e4a0f5946515a872549c0f63",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "df10098e17459c549de1f6f0fab03d11f3f0dca621c27596a1dcf9e0f68907a7",
+      "discoveredAt": 1790705632,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "0a9395681e9cf5b1cde6cad6431a98a0d4dade0a8dc079291185456b5ed1eba1",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "31afb3e76c7118ad30dba12efe184a90e00a798a7afe59a0fdac7274e4953f3a",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "6d93a32d252ae10bf5e2c387f730ad7f946e22311664b053ffbc5cad5c677b25",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "87a91992cec68bf9374d970873b6e81fe63d2e3055619e6851717a9cc76bebf0",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "8fff5beb13926355b8b53fef26bf947f96a58b584a835623f59a0cdf4677f1ed",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "9ea600c04697fd3ab1acbdb1af820d167ffdd057ef6986b34babedd5d957ff15",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "a20a76589f77033284965883af8565eb16b80181e368244c6c1ea30b7450a6cf",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "ae1dcb1851b173abfcfb5925636b6a1efb11111d7fb5f899f943349eb75fc82d",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "b13b087cf6ec0e51c33164d26e902c2fe9e4df14f1d2fce4c121d3456ef8f491",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "fc94cb1aed1a6f668bc3d7b14480e82bcd9ca3e2de25d1c0f437f638a3496340",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "fe63fb10d1d6cb5f7410b36878ad79385bf7c055a8da0ac05a2b628141708690",
+      "discoveredAt": 1790705631,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "2f0f0f64c91cacbc921eff53b9f2088a120446a12bd5a7022998893222f1c620",
+      "discoveredAt": 1790705623,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "27b6cd90c4ae4e6a2feba68248cc379d41cf5876e836e7d25f1608da5f116343",
+      "discoveredAt": 1790705618,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "e4761162bf7c00df17d4b682e52c959ba0960a3d185e6ce28261d0966baa385e",
+      "discoveredAt": 1790705610,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "27c61aadefac11c00e9584084ff134b2da88bf4d2ee0e51906ecab3ee5fedd65",
+      "discoveredAt": 1790705605,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "e81717c2371786621df8b5607beae6feec31d100451d2432bf6db7f25e19fca6",
+      "discoveredAt": 1790705596,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "160660d9c8b36b79002e7031aa2da062b90295349052b105d7e4d1c0706dc0d9",
+      "discoveredAt": 1790705592,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "dbd95206259f654ee9ad037c2d25a95c6e6091caba30b4fbfd26932ef9477cd7",
+      "discoveredAt": 1790705583,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "3df3ea3302bc32e8f283686d22caa5131fb60b03339ad121a8e96fa9ac4d2eb9",
+      "discoveredAt": 1790705579,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "12275671a18b5006db2cb9b157c2d5f4d8ccd8b819b4093fa36ee37f2ca1c48a",
+      "discoveredAt": 1790705572,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "cbb994b0f7aef9dc86fd6d1a9860d4dae7214509f0a643a12609a3c4c26adf2b",
+      "discoveredAt": 1790705568,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "61566c82944e0d69cd2de567ac6d2d72e0ef62ba38ccb73706de26eb2723aa65",
+      "discoveredAt": 1790705560,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "002fe8f9ea68fd2c23dd2c5709214587a6f14db331fd5b8049812c6d91fd7731",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "11c6cb1998c665f2a9bd79fd0547994ae132a7ac6ef98aeff57069b60269b9d3",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "18d73c25e80aac45665ba58b22c1c3ebf8b9181ddc8b1e31c69a9ab01d1dcddb",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "18debee381faf241c3fd594781fb46933e7c73bddc4a8588a9b61881e8f2a7a2",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "1fc9623550695930106b07a093e355569e87864d6e427ab8c6b3d3ef025cc464",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "2f6d25cbc28ff0c3acbcb0c804a0b3010204bd4fda3c9aece68bbf031349a829",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "3470f110fbd144a43f658729ad3ac0c621fc05fe76381aad4d6c5d3dd94d4caf",
+      "discoveredAt": 1790705517,
+      "source": "fetched-tx"
+    },
+    {
+      "txid": "525c8b44bf89abc0d908d835fa696ab36cb8d3009a272f9ae2cca42f72e1d772",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "52c693838ff69b8551c327a0b50a1c2f6979563dc32f51867cb5160d4a56df7e",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "5aab642f344200ca6f453d18fb3765f0cf5769a9325b4cc52d182f42fc2fe885",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "65caa2acadeee0b67bede80be5776c1d7b0badf69c3b9034b15bfeebc0f11e9d",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "6dfbd34dd6fd8337a0b6d8a8099a3477871de442aec05c6f81f2100f04d92e2c",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "7439d91546d6c1d4d336b829a64a13e9550a06225798d8d5d91afcd3cbcde339",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "7daaf27102a473d9d3a512bc917651ce4a15b1475fce7f81aec1a92ac1dc8720",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "90ee0149130b1f8df694e0cfc2c26eec6ab6c5e0e54e3668e59a7a1049d2c8c7",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "a156144ef614c3a713974f2563cb1474c54c01ef395205753b0aa3f964f1d8c5",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "ae64a5dfc9aea971e280a74d96ea4669d63b060cffbb939eca9e3313b258acd5",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "b24b618b91c436ccedad04ace279d9021f1df3cc155887ac3f82ea12323f9605",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "d8eef1586bb88d192d3284726407c307f0c54b1c023b7ef343e401eb89ea098d",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "e68b04defca32c679bc2d6cc1ed52764ec748c49ce8aaf159fd83a528b0ba0ef",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    },
+    {
+      "txid": "f74b6628d5a0e64b57e6ed5d041253e285f773e89f379e7bcf6ffeaa3d4db749",
+      "discoveredAt": 1790705517,
+      "source": "manual"
+    }
+  ]
+}

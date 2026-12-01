@@ -1,0 +1,44 @@
+{
+  "txid": "5aab642f344200ca6f453d18fb3765f0cf5769a9325b4cc52d182f42fc2fe885",
+  "coin": "digibyte",
+  "generatedAt": "2026-07-27T21:11:07.763Z",
+  "displayTitle": "https://wordsworth-editions.com/the-pleasures-of-james-joyce/",
+  "urls": [
+    "https://wordsworth-editions.com/the-pleasures-of-james-joyce/"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://wordsworth-editions.com/the-pleasures-of-james-joyce/",
+      "label": "https://wordsworth-editions.com/the-pleasures-of-james-joyce/",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "free-verse",
+      "address": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+      "coin": "DGB",
+      "marker": "DDD",
+      "decoded": "Ddddddddddddddddddddddddd",
+      "rawDecoded": "DDDDDDDDDDDDDDDDDDDDDDDDD"
+    },
+    {
+      "kind": "person",
+      "address": "DAxJAMESxJoYCEzzzzzzzzzzzzzz4FVrw2",
+      "coin": "DGB",
+      "marker": "DAx",
+      "decoded": "James Joyce",
+      "rawDecoded": "JAMES JOYCE"
+    },
+    {
+      "kind": "address",
+      "address": "DHooQkHNjos8X15qczAsA3s5cJEMGksdvj",
+      "coin": "DGB",
+      "marker": "DHo",
+      "decoded": "OQkHNjOs8X15q0 AsA3s50JEM",
+      "rawDecoded": "OQkHNjOs8X15q0 AsA3s50JEM"
+    }
+  ]
+}

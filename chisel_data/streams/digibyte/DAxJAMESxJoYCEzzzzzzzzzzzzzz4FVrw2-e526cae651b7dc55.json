@@ -1,0 +1,21 @@
+{
+  "kind": "chisel-main-thunderword",
+  "version": 1,
+  "streamKey": "digibyte:DAxJAMESxJoYCEzzzzzzzzzzzzzz4FVrw2",
+  "coin": "digibyte",
+  "ticker": "DGB",
+  "address": "DAxJAMESxJoYCEzzzzzzzzzzzzzz4FVrw2",
+  "label": "James Joyce",
+  "source": "recognized-person",
+  "sourceTxid": "5aab642f344200ca6f453d18fb3765f0cf5769a9325b4cc52d182f42fc2fe885",
+  "createdAt": 1790741822,
+  "updatedAt": 1792897424,
+  "lastFetchedAt": 1792897424,
+  "transactions": [
+    {
+      "txid": "5aab642f344200ca6f453d18fb3765f0cf5769a9325b4cc52d182f42fc2fe885",
+      "discoveredAt": 1790741981,
+      "source": "recognized-person"
+    }
+  ]
+}

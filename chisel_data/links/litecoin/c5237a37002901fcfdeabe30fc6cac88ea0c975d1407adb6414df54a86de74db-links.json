@@ -1,0 +1,36 @@
+{
+  "txid": "c5237a37002901fcfdeabe30fc6cac88ea0c975d1407adb6414df54a86de74db",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-15T18:06:30.424Z",
+  "displayTitle": "https://youtube.com/shorts/8QZFc6pEEiE?si=t3A0Wlvp_gPbc2r5",
+  "urls": [
+    "https://youtube.com/shorts/8QZFc6pEEiE?si=t3A0Wlvp_gPbc2r5"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtube.com/shorts/8QZFc6pEEiE?si=t3A0Wlvp_gPbc2r5",
+      "label": "https://youtube.com/shorts/8QZFc6pEEiE?si=t3A0Wlvp_gPbc2r5",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LKxFLoCKxCAMERAzzzzzzzzzzzzzUQcqsj",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "Flock Camera",
+      "rawDecoded": "FLOCK CAMERA"
+    }
+  ]
+}

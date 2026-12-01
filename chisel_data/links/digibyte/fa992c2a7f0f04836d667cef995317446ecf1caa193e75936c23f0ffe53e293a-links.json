@@ -1,0 +1,60 @@
+{
+  "txid": "fa992c2a7f0f04836d667cef995317446ecf1caa193e75936c23f0ffe53e293a",
+  "coin": "digibyte",
+  "generatedAt": "2026-07-06T21:44:18.291Z",
+  "displayTitle": "Nancy Fraser - Polyani",
+  "urls": [
+    "https://www.youtube.com/watch?v=IuZDZ0RjFTs"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://www.youtube.com/watch?v=IuZDZ0RjFTs",
+      "label": "Nancy Fraser - Polyani",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "person",
+      "address": "DAxYoRKxUNiVERSiTYzzzzzzzzzzXfj3kH",
+      "coin": "DGB",
+      "marker": "DAx",
+      "decoded": "York University",
+      "rawDecoded": "YORK UNIVERSITY"
+    },
+    {
+      "kind": "address",
+      "address": "DNaawKTp39ffZTUimzjnasvQ7jHCPgv2cG",
+      "coin": "DGB",
+      "marker": "DNa",
+      "decoded": "a:KTp39ffZTUIm jnas.Q7jHC",
+      "rawDecoded": "a:KTp39ffZTUIm jnas.Q7jHC"
+    },
+    {
+      "kind": "transport",
+      "address": "DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU",
+      "coin": "DGB",
+      "marker": "DBx",
+      "decoded": "YouTube.com",
+      "rawDecoded": "YOUTUBE.COM"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxNANCYxFRASERxyxPoLYANizzzWRWcck",
+      "coin": "DGB",
+      "marker": "DCx",
+      "decoded": "Nancy Fraser - Polyani",
+      "rawDecoded": "NANCY FRASER - POLYANI"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxNANCYsFRASERzzzzzzzzzzzzzVgWfG5",
+      "coin": "DGB",
+      "marker": "DCx",
+      "decoded": "NANCYsFRASER",
+      "rawDecoded": "NANCYsFRASER"
+    }
+  ]
+}

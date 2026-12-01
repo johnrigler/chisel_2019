@@ -1,0 +1,27 @@
+{
+  "txid": "6dfbd34dd6fd8337a0b6d8a8099a3477871de442aec05c6f81f2100f04d92e2c",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-19T22:44:47.316Z",
+  "displayTitle": "🐕 Leah 🐕",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "free-verse",
+      "address": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+      "coin": "DGB",
+      "marker": "DDD",
+      "decoded": "Ddddddddddddddddddddddddd",
+      "rawDecoded": "DDDDDDDDDDDDDDDDDDDDDDDDD"
+    },
+    {
+      "kind": "address",
+      "address": "DHooQkHNjos8X15qczAsA3s5cJEMGksdvj",
+      "coin": "DGB",
+      "marker": "DHo",
+      "decoded": "OQkHNjOs8X15q0 AsA3s50JEM",
+      "rawDecoded": "OQkHNjOs8X15q0 AsA3s50JEM"
+    }
+  ]
+}

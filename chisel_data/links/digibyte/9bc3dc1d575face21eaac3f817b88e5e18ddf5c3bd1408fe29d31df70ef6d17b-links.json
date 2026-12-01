@@ -1,0 +1,52 @@
+{
+  "txid": "9bc3dc1d575face21eaac3f817b88e5e18ddf5c3bd1408fe29d31df70ef6d17b",
+  "coin": "digibyte",
+  "generatedAt": "2026-07-06T21:50:43.356Z",
+  "displayTitle": "Message to Elon Musk",
+  "urls": [
+    "https://m.youtube.com/watch?v=UG07x3aN3b0"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://m.youtube.com/watch?v=UG07x3aN3b0",
+      "label": "Message to Elon Musk",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "person",
+      "address": "DAxANoNYMoUSzzzzzzzzzzzzzzzzYBaXes",
+      "coin": "DGB",
+      "marker": "DAx",
+      "decoded": "Anonymous",
+      "rawDecoded": "ANONYMOUS"
+    },
+    {
+      "kind": "transport",
+      "address": "DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU",
+      "coin": "DGB",
+      "marker": "DBx",
+      "decoded": "YouTube.com",
+      "rawDecoded": "YOUTUBE.COM"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxMESSAGExToxELoNxMUSKzzzzzXqXPnr",
+      "coin": "DGB",
+      "marker": "DCx",
+      "decoded": "Message to Elon Musk",
+      "rawDecoded": "MESSAGE TO ELON MUSK"
+    },
+    {
+      "kind": "address",
+      "address": "D7nv8fexZbXmR5gRQc64VJqbY5zhR2zmAg",
+      "coin": "DGB",
+      "marker": "D7n",
+      "decoded": ".8fe ZbXmR5gRQ064VJqbY5 h",
+      "rawDecoded": ".8fe ZbXmR5gRQ064VJqbY5 h"
+    }
+  ]
+}

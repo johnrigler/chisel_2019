@@ -1,0 +1,105 @@
+CREATE TABLE meta (
+            key TEXT PRIMARY KEY,
+            value TEXT NOT NULL
+        );
+CREATE TABLE blocks (
+            chain TEXT NOT NULL,
+            height INTEGER NOT NULL,
+            hash TEXT NOT NULL,
+            time INTEGER,
+            tx_count INTEGER,
+            scanned_at INTEGER NOT NULL,
+            PRIMARY KEY (chain, height)
+        );
+CREATE TABLE txs (
+            chain TEXT NOT NULL,
+            txid TEXT NOT NULL,
+            block_height INTEGER,
+            block_hash TEXT,
+            time INTEGER,
+            vin_count INTEGER,
+            vout_count INTEGER,
+            source TEXT,
+            created_at INTEGER NOT NULL,
+            PRIMARY KEY (chain, txid)
+        );
+CREATE TABLE outputs (
+            chain TEXT NOT NULL,
+            txid TEXT NOT NULL,
+            n INTEGER NOT NULL,
+            block_height INTEGER,
+            address TEXT,
+            amount_units TEXT,
+            amount_coin TEXT,
+            script_type TEXT,
+            script_hex TEXT,
+            op_return_hex TEXT,
+            op_return_ascii TEXT,
+            flags TEXT,
+            score INTEGER NOT NULL DEFAULT 0,
+            satoshi_code TEXT,
+            created_at INTEGER NOT NULL,
+            PRIMARY KEY (chain, txid, n)
+        );
+CREATE TABLE candidates (
+            chain TEXT NOT NULL,
+            txid TEXT NOT NULL,
+            n INTEGER NOT NULL,
+            block_height INTEGER,
+            address TEXT,
+            amount_units TEXT,
+            amount_coin TEXT,
+            script_type TEXT,
+            op_return_ascii TEXT,
+            flags TEXT,
+            score INTEGER NOT NULL,
+            satoshi_code TEXT,
+            created_at INTEGER NOT NULL,
+            PRIMARY KEY (chain, txid, n)
+        );
+CREATE INDEX idx_blocks_chain_height ON blocks(chain, height);
+CREATE INDEX idx_txs_chain_height ON txs(chain, block_height);
+CREATE INDEX idx_outputs_address ON outputs(address);
+CREATE INDEX idx_outputs_score ON outputs(score);
+CREATE INDEX idx_outputs_satoshi ON outputs(satoshi_code);
+CREATE INDEX idx_candidates_score ON candidates(score DESC);
+CREATE INDEX idx_candidates_height ON candidates(block_height);
+CREATE INDEX idx_candidates_flags ON candidates(flags);
+CREATE INDEX idx_candidates_address ON candidates(address);
+CREATE TABLE vins (
+            chain TEXT NOT NULL,
+            txid TEXT NOT NULL,
+            vin_index INTEGER NOT NULL,
+            block_height INTEGER,
+            prev_txid TEXT,
+            prev_vout INTEGER,
+            prev_address TEXT,
+            prev_value_units TEXT,
+            prev_value_coin TEXT,
+            coinbase INTEGER NOT NULL DEFAULT 0,
+            script_sig_hex TEXT,
+            sequence TEXT,
+            source TEXT,
+            created_at INTEGER NOT NULL,
+            PRIMARY KEY (chain, txid, vin_index)
+        );
+CREATE TABLE origin_events (
+            chain TEXT NOT NULL,
+            address TEXT NOT NULL,
+            txid TEXT NOT NULL,
+            n INTEGER NOT NULL DEFAULT 0,
+            block_height INTEGER,
+            amount_units TEXT,
+            amount_coin TEXT,
+            event_type TEXT NOT NULL,
+            label TEXT,
+            notes TEXT,
+            source TEXT,
+            created_at INTEGER NOT NULL,
+            PRIMARY KEY (chain, address, txid, n, event_type)
+        );
+CREATE INDEX idx_vins_prev_address ON vins(prev_address);
+CREATE INDEX idx_vins_prevout ON vins(prev_txid, prev_vout);
+CREATE INDEX idx_vins_txid ON vins(txid);
+CREATE INDEX idx_origin_events_address ON origin_events(address);
+CREATE INDEX idx_origin_events_height ON origin_events(block_height);

@@ -1,0 +1,60 @@
+{
+  "txid": "ae64a5dfc9aea971e280a74d96ea4669d63b060cffbb939eca9e3313b258acd5",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-20T00:06:27.021Z",
+  "displayTitle": "🌿 Link to an IPFS Wiki in DDx and DEx unspendable addresses",
+  "urls": [],
+  "targets": [
+    {
+      "type": "ipfs",
+      "cid": "QmdDbLyNKCwtBVFhEVQfdBTCnEWmWRJGnm93qa3kzBjVym",
+      "url": "https://ipfs.io/ipfs/QmdDbLyNKCwtBVFhEVQfdBTCnEWmWRJGnm93qa3kzBjVym",
+      "local": "http://127.0.0.1:8080/ipfs/QmdDbLyNKCwtBVFhEVQfdBTCnEWmWRJGnm93qa3kzBjVym",
+      "label": "🌿 Link to an IPFS Wiki in DDx and DEx unspendable addresses",
+      "valid": true
+    }
+  ],
+  "ipfs": [
+    {
+      "cid": "QmdDbLyNKCwtBVFhEVQfdBTCnEWmWRJGnm93qa3kzBjVym",
+      "valid": true,
+      "gateway": "https://ipfs.io/ipfs/QmdDbLyNKCwtBVFhEVQfdBTCnEWmWRJGnm93qa3kzBjVym",
+      "local": "http://127.0.0.1:8080/ipfs/QmdDbLyNKCwtBVFhEVQfdBTCnEWmWRJGnm93qa3kzBjVym",
+      "label": "🌿 Link to an IPFS Wiki in DDx and DEx unspendable addresses"
+    }
+  ],
+  "addresses": [
+    {
+      "kind": "ipfs-v0-first-half",
+      "address": "DDxQmdDbLyNKCwtBVFhEVQfdBTzzUWs7AC",
+      "coin": "DGB",
+      "marker": "DDx",
+      "decoded": "QmdDbL-NKC:tBVFhEVQfdBT",
+      "rawDecoded": "QmdDbL-NKC:tBVFhEVQfdBT"
+    },
+    {
+      "kind": "ipfs-v0-second-half",
+      "address": "DExCnEWmWRJGnm93qa3kzBjVymzzZ9HMCY",
+      "coin": "DGB",
+      "marker": "DEx",
+      "decoded": "CnEWmWRJGnm93qa3k BjV-m",
+      "rawDecoded": "CnEWmWRJGnm93qa3k BjV-m"
+    },
+    {
+      "kind": "free-verse",
+      "address": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+      "coin": "DGB",
+      "marker": "DDD",
+      "decoded": "Ddddddddddddddddddddddddd",
+      "rawDecoded": "DDDDDDDDDDDDDDDDDDDDDDDDD"
+    },
+    {
+      "kind": "address",
+      "address": "DHooQkHNjos8X15qczAsA3s5cJEMGksdvj",
+      "coin": "DGB",
+      "marker": "DHo",
+      "decoded": "OQkHNjOs8X15q0 AsA3s50JEM",
+      "rawDecoded": "OQkHNjOs8X15q0 AsA3s50JEM"
+    }
+  ]
+}

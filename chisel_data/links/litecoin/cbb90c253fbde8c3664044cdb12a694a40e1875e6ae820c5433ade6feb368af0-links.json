@@ -1,0 +1,43 @@
+{
+  "txid": "cbb90c253fbde8c3664044cdb12a694a40e1875e6ae820c5433ade6feb368af0",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-27T18:04:32.902Z",
+  "displayTitle": "A1 B1 A1 B2",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LaxDoNyTxMAKExMEzzzzzzzzzzzzSJcRa9",
+      "coin": "LTC",
+      "marker": "Lax",
+      "decoded": "Don't MAKE ME",
+      "rawDecoded": "DON-T MAKE ME"
+    },
+    {
+      "kind": "address",
+      "address": "LbxREACHxFoxMYxCHiCKxTRACTSzVu6fBD",
+      "coin": "LTC",
+      "marker": "Lbx",
+      "decoded": "Reach Fo My Chick Tracts",
+      "rawDecoded": "REACH FO MY CHICK TRACTS"
+    },
+    {
+      "kind": "address",
+      "address": "LbxTURNxTHiSxCHURCHxARoUNDzzWCtzKz",
+      "coin": "LTC",
+      "marker": "Lbx",
+      "decoded": "Turn This Church Around",
+      "rawDecoded": "TURN THIS CHURCH AROUND"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+jist.start () 
+{ 
+    JIST_DIR="~/daisy/2026/chisel-data/jist";
+    ls -l $JIST_SDIR | grep "sqlite3";
+    for t in "dgb" "doge" "rvn";
+    do
+        DB=$t".sqlite3";
+        - $DB;
+    done
+}

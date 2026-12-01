@@ -1,0 +1,21 @@
+{
+  "kind": "chisel-main-thunderword",
+  "version": 1,
+  "streamKey": "digibyte:DCxCiCADAx33c1zzzzzzzzzzzzzz54ALU7",
+  "coin": "digibyte",
+  "ticker": "DGB",
+  "address": "DCxCiCADAx33c1zzzzzzzzzzzzzz54ALU7",
+  "label": "Cicada 3301",
+  "source": "recognized-subject",
+  "sourceTxid": "e68b04defca32c679bc2d6cc1ed52764ec748c49ce8aaf159fd83a528b0ba0ef",
+  "createdAt": 1790741881,
+  "updatedAt": 1792897424,
+  "lastFetchedAt": 1792897424,
+  "transactions": [
+    {
+      "txid": "e68b04defca32c679bc2d6cc1ed52764ec748c49ce8aaf159fd83a528b0ba0ef",
+      "discoveredAt": 1790741981,
+      "source": "recognized-subject"
+    }
+  ]
+}

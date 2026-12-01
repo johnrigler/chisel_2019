@@ -1,0 +1,36 @@
+{
+  "txid": "8c0f7811dada746345f1fd03a3d6c99b3c02e8bb75a5d46b4c095f3563a6148b",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-15T18:06:57.379Z",
+  "displayTitle": "https://youtu.be/u04B1I50wYo?si=x_ochFWrYCDLZIw-",
+  "urls": [
+    "https://youtu.be/u04B1I50wYo?si=x_ochFWrYCDLZIw-"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/u04B1I50wYo?si=x_ochFWrYCDLZIw-",
+      "label": "https://youtu.be/u04B1I50wYo?si=x_ochFWrYCDLZIw-",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LKxMoRExTHANxTHiSzzzzzzzzzzzU6nL7L",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "More Than This",
+      "rawDecoded": "MORE THAN THIS"
+    }
+  ]
+}

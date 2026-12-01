@@ -1,0 +1,52 @@
+{
+  "txid": "a2a8a57156047e2a1b2399222317278c584d0c985401e538078814f44f6fe487",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-24T13:47:01.950Z",
+  "displayTitle": "IMMIGRANT SONG dLIVE 1972",
+  "urls": [
+    "https://youtu.be/RlNhD0oS5pk"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/RlNhD0oS5pk",
+      "label": "IMMIGRANT SONG dLIVE 1972",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "person",
+      "address": "DAxLEDxZEPPLiNzzzzzzzzzzzzzzU6UBTf",
+      "coin": "DGB",
+      "marker": "DAx",
+      "decoded": "Led Zepplin",
+      "rawDecoded": "LED ZEPPLIN"
+    },
+    {
+      "kind": "transport",
+      "address": "DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU",
+      "coin": "DGB",
+      "marker": "DBx",
+      "decoded": "YouTube.com",
+      "rawDecoded": "YOUTUBE.COM"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxiMMiGRANTxSoNGxdLiVEx1972cnYXQJ",
+      "coin": "DGB",
+      "marker": "DCx",
+      "decoded": "IMMIGRANT SONG dLIVE 1972",
+      "rawDecoded": "IMMIGRANT SONG dLIVE 1972"
+    },
+    {
+      "kind": "address",
+      "address": "D5PMkCeKhQyKVT2dXiUfKNyMa17Be5GzVA",
+      "coin": "DGB",
+      "marker": "D5P",
+      "decoded": "MkCeKhQ-KVT2dXIUfKN-Ma17B",
+      "rawDecoded": "MkCeKhQ-KVT2dXIUfKN-Ma17B"
+    }
+  ]
+}

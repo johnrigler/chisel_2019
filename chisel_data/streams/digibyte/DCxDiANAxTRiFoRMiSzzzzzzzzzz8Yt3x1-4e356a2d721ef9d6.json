@@ -1,0 +1,21 @@
+{
+  "kind": "chisel-main-thunderword",
+  "version": 1,
+  "streamKey": "digibyte:DCxDiANAxTRiFoRMiSzzzzzzzzzz8Yt3x1",
+  "coin": "digibyte",
+  "ticker": "DGB",
+  "address": "DCxDiANAxTRiFoRMiSzzzzzzzzzz8Yt3x1",
+  "label": "Diana Triformis",
+  "source": "recognized-subject",
+  "sourceTxid": "f74b6628d5a0e64b57e6ed5d041253e285f773e89f379e7bcf6ffeaa3d4db749",
+  "createdAt": 1790741812,
+  "updatedAt": 1792897424,
+  "lastFetchedAt": 1792897424,
+  "transactions": [
+    {
+      "txid": "f74b6628d5a0e64b57e6ed5d041253e285f773e89f379e7bcf6ffeaa3d4db749",
+      "discoveredAt": 1790741981,
+      "source": "recognized-subject"
+    }
+  ]
+}

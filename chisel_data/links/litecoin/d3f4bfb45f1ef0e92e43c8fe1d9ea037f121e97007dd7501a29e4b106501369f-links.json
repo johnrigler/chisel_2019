@@ -1,0 +1,27 @@
+{
+  "txid": "d3f4bfb45f1ef0e92e43c8fe1d9ea037f121e97007dd7501a29e4b106501369f",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-29T03:24:30.177Z",
+  "displayTitle": "transaction d3f4bfb45f…106501369f",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LaxHoLDxMYxBEERzzzzzzzzzzzzzXT2x3a",
+      "coin": "LTC",
+      "marker": "Lax",
+      "decoded": "Hold My Beer",
+      "rawDecoded": "HOLD MY BEER"
+    }
+  ]
+}

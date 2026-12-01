@@ -1,0 +1,36 @@
+{
+  "txid": "428829c7b9fc534e905a098c673da4e894bbb9646081c26dd5b93cd053e8f3ac",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-18T05:39:40.633Z",
+  "displayTitle": "https://www.youtube.com/watch?v=UtIR7HtFh8o",
+  "urls": [
+    "https://www.youtube.com/watch?v=UtIR7HtFh8o"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://www.youtube.com/watch?v=UtIR7HtFh8o",
+      "label": "https://www.youtube.com/watch?v=UtIR7HtFh8o",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LKxFiNNEGANSxWAKExANALYSiSzzVLuGDC",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "Finnegans Wake Analysis",
+      "rawDecoded": "FINNEGANS WAKE ANALYSIS"
+    }
+  ]
+}

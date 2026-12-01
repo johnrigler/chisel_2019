@@ -1,0 +1,27 @@
+{
+  "txid": "2f6d25cbc28ff0c3acbcb0c804a0b3010204bd4fda3c9aece68bbf031349a829",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-20T00:04:03.965Z",
+  "displayTitle": "⚡ DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi = Thunderword ⚡",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "DHooQkHNjos8X15qczAsA3s5cJEMGksdvj",
+      "coin": "DGB",
+      "marker": "DHo",
+      "decoded": "OQkHNjOs8X15q0 AsA3s50JEM",
+      "rawDecoded": "OQkHNjOs8X15q0 AsA3s50JEM"
+    },
+    {
+      "kind": "free-verse",
+      "address": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+      "coin": "DGB",
+      "marker": "DDD",
+      "decoded": "Ddddddddddddddddddddddddd",
+      "rawDecoded": "DDDDDDDDDDDDDDDDDDDDDDDDD"
+    }
+  ]
+}

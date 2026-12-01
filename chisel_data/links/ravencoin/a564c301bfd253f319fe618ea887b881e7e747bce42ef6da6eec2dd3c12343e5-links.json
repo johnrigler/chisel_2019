@@ -1,0 +1,43 @@
+{
+  "txid": "a564c301bfd253f319fe618ea887b881e7e747bce42ef6da6eec2dd3c12343e5",
+  "coin": "ravencoin",
+  "generatedAt": "2026-07-18T05:41:00.835Z",
+  "displayTitle": "Example Document",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "RM5u7Qbe4sLdUnrgKQLBKvreCMRDb5FySU",
+      "coin": "RVN",
+      "marker": "RM5",
+      "decoded": "u7Qbe4sLdUnrgKQLBK.reCMRD",
+      "rawDecoded": "u7Qbe4sLdUnrgKQLBK.reCMRD"
+    },
+    {
+      "kind": "person",
+      "address": "RAxoNEyPAGExEXPLAiNERzzzzzzzYQ6Hxy",
+      "coin": "RVN",
+      "marker": "RAx",
+      "decoded": "One-Page Explainer",
+      "rawDecoded": "ONE-PAGE EXPLAINER"
+    },
+    {
+      "kind": "transport",
+      "address": "RBxCERTLEDGERzzzzzzzzzzzzzzzZLjJnn",
+      "coin": "RVN",
+      "marker": "RBx",
+      "decoded": "Certledger",
+      "rawDecoded": "CERTLEDGER"
+    },
+    {
+      "kind": "subject",
+      "address": "RCxEXAMPLExDoCUMENTzzzzzzzzzVXUoUS",
+      "coin": "RVN",
+      "marker": "RCx",
+      "decoded": "Example Document",
+      "rawDecoded": "EXAMPLE DOCUMENT"
+    }
+  ]
+}

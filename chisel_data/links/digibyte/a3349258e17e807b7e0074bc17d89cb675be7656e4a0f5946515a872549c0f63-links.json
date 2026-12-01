@@ -1,0 +1,27 @@
+{
+  "txid": "a3349258e17e807b7e0074bc17d89cb675be7656e4a0f5946515a872549c0f63",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-13T23:04:55.059Z",
+  "displayTitle": "Stay Out Too Late",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "dgb1q8e3m4j8kvsuvwk53yjfzf4k6a794qcqqdv3u2n",
+      "coin": "DGB",
+      "marker": "dgb",
+      "decoded": "1q8e3m4j8k.su.:k53-jf f4k6a794q0qq",
+      "rawDecoded": "1q8e3m4j8k.su.:k53-jf f4k6a794q0qq"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxSTAYxoUTxTooxLATEzzzzzzzzm3sUGp",
+      "coin": "DGB",
+      "marker": "DCx",
+      "decoded": "Stay Out Too Late",
+      "rawDecoded": "STAY OUT TOO LATE"
+    }
+  ]
+}

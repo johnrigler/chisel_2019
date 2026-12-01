@@ -1,0 +1,3480 @@
+{
+  "version": "chisel-data-index-v1",
+  "generatedAt": "2026-07-22T23:01:23Z",
+  "records": 151,
+  "transactions": [
+    {
+      "txid": "336021338086a0949f81067c9253c637c6df3de034bba985572ec8f3ea02f265",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/4TYozRSjbvSpTgkmJmKDjcCCAnJimYDQmg3zX8c8i9fr-336021338086.json",
+      "summary": {
+        "txid": "336021338086a0949f81067c9253c637c6df3de034bba985572ec8f3ea02f265",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction 336021338086",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3118754,
+        "blockTime": 1780506664
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/4TYozRSjbvSpTgkmJmKDjcCCAnJimYDQmg3zX8c8i9fr-336021338086.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "336021338086a0949f81067c9253c637c6df3de034bba985572ec8f3ea02f265",
+      "coin": "litecoin",
+      "ticker": "LTC",
+      "path": "transactions/litecoin/4TYozRSjbvSpTgkmJmKDjcCCAnJimYDQmg3zX8c8i9fr-336021338086.json",
+      "summary": {
+        "txid": "336021338086a0949f81067c9253c637c6df3de034bba985572ec8f3ea02f265",
+        "coin": "litecoin",
+        "ticker": "LTC",
+        "title": "transaction 3360213380…f3ea02f265",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3118754,
+        "blockTime": 1780506664
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/litecoin/4TYozRSjbvSpTgkmJmKDjcCCAnJimYDQmg3zX8c8i9fr-336021338086.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "c1e634580c27e5bc56f13bd2b33c27a80959898176d6db26e894fbc9a755b4f9",
+      "coin": "litecoin",
+      "ticker": "LTC",
+      "path": "transactions/litecoin/E3uHDoMqgr5CwRnJoFtG8uE7xp3gwkRSpSRnNBtMoDur-c1e634580c27.json",
+      "summary": {
+        "txid": "c1e634580c27e5bc56f13bd2b33c27a80959898176d6db26e894fbc9a755b4f9",
+        "coin": "litecoin",
+        "ticker": "LTC",
+        "title": "JiNNsGuLTNv2VV9Hi1IY6+A734EYgVPNuVnmBMrBVcE=|Simple-Public-Ledger-Writing.pdf",
+        "primaryUrl": "",
+        "opReturnText": "JiNNsGuLTNv2VV9Hi1IY6+A734EYgVPNuVnmBMrBVcE=|Simple-Public-Ledger-Writing.pdf",
+        "blockHeight": 3118329,
+        "blockTime": 1780433808
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/litecoin/E3uHDoMqgr5CwRnJoFtG8uE7xp3gwkRSpSRnNBtMoDur-c1e634580c27.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "42842ca6d32f5eea357da506da6e82659c0b90ecae05b5225ff324e0640b2e33",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/5Ueocv65JesHdxjWJEQXNcZuywAwaSU71mUq1HDfqV4v-42842ca6d32f.json",
+      "summary": {
+        "txid": "42842ca6d32f5eea357da506da6e82659c0b90ecae05b5225ff324e0640b2e33",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "Deadbeefcafe",
+        "primaryUrl": "",
+        "opReturnText": "deadbeefcafe",
+        "blockHeight": 4390606,
+        "blockTime": 1780239183
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/5Ueocv65JesHdxjWJEQXNcZuywAwaSU71mUq1HDfqV4v-42842ca6d32f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "b930aa44eb9db4f313a71e3829fb7cc7d212ec682c8018c6dfaeb28838cad426",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/DTuTu63J9kb2W11tKDwNhykmcY2DXJfxC3NE8LWrEGeq-b930aa44eb9d.json",
+      "summary": {
+        "txid": "b930aa44eb9db4f313a71e3829fb7cc7d212ec682c8018c6dfaeb28838cad426",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://johnrigler.github.io/chisel",
+        "primaryUrl": "https://johnrigler.github.io/chisel",
+        "opReturnText": "https://johnrigler.github.io/chisel",
+        "blockHeight": 4389415,
+        "blockTime": 1780167424
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/DTuTu63J9kb2W11tKDwNhykmcY2DXJfxC3NE8LWrEGeq-b930aa44eb9d.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "f4fc91cf11b664f284e5d3ea3b8c882d184fa2302575feed7548447ca2e79e62",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/HVKrRKmwGDpGfXAskfGQsq5qhxvBRZUi4XWbrkUUsVX7-f4fc91cf11b6.json",
+      "summary": {
+        "txid": "f4fc91cf11b664f284e5d3ea3b8c882d184fa2302575feed7548447ca2e79e62",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "best test",
+        "primaryUrl": "",
+        "opReturnText": "best test",
+        "blockHeight": 4383578,
+        "blockTime": 1779814890
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/HVKrRKmwGDpGfXAskfGQsq5qhxvBRZUi4XWbrkUUsVX7-f4fc91cf11b6.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "e44a6f36d03306d0768e7c825d5fb91e3fc0c5faf9fdcce34768342a6f1f9cfe",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/GN9nYfx2mm82edVp64QeVCmS4E88NoYiNogp4whMu13j-e44a6f36d033.json",
+      "summary": {
+        "txid": "e44a6f36d03306d0768e7c825d5fb91e3fc0c5faf9fdcce34768342a6f1f9cfe",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction e44a6f36d033",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4383466,
+        "blockTime": 1779807491
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/GN9nYfx2mm82edVp64QeVCmS4E88NoYiNogp4whMu13j-e44a6f36d033.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "edb626f98984fe3497c04970b787f144a36529ce92a7eb3bd6521d44ae8d95df",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/GzvioZiMwBmmJmzCPUWxjtu9HqJ52wkJnDGPoZVnu9L2-edb626f98984.json",
+      "summary": {
+        "txid": "edb626f98984fe3497c04970b787f144a36529ce92a7eb3bd6521d44ae8d95df",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction edb626f98984",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4381126,
+        "blockTime": 1779666355
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/GzvioZiMwBmmJmzCPUWxjtu9HqJ52wkJnDGPoZVnu9L2-edb626f98984.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a564c301bfd253f319fe618ea887b881e7e747bce42ef6da6eec2dd3c12343e5",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/C8dPHtDSHS9rDYgfFWrngRDtARqkyjJ88FCMTux1nkeG-a564c301bfd2.json",
+      "summary": {
+        "txid": "a564c301bfd253f319fe618ea887b881e7e747bce42ef6da6eec2dd3c12343e5",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "Example Document",
+        "primaryUrl": "",
+        "opReturnText": "MJjnq5otAWuNIJQ1h+tOlF6doLN6Wl6jdbJIr/VwhIc=",
+        "blockHeight": 4379682,
+        "blockTime": 1779579680
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/C8dPHtDSHS9rDYgfFWrngRDtARqkyjJ88FCMTux1nkeG-a564c301bfd2.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "58f1f56e61ca15f129d7156dfaded5d217d2c92a9c9ebd3a215ba24f492c577e",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/6zCsHK2YMYuNZi7HVheQmBtGERNd6Zwjgwyqm6UV7UNZ-58f1f56e61ca.json",
+      "summary": {
+        "txid": "58f1f56e61ca15f129d7156dfaded5d217d2c92a9c9ebd3a215ba24f492c577e",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 58f1f56e61ca",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4375428,
+        "blockTime": 1779322097
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/6zCsHK2YMYuNZi7HVheQmBtGERNd6Zwjgwyqm6UV7UNZ-58f1f56e61ca.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "74d17cfb070bf1d1730811ce3bd31f4837234926f585307dbec66ba26227eaa8",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/8s1ZnugxZ759qzD4Vex4mMh1WgnTPEPNg1y5SMKXcUbH-74d17cfb070b.json",
+      "summary": {
+        "txid": "74d17cfb070bf1d1730811ce3bd31f4837234926f585307dbec66ba26227eaa8",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "+QRLSwHpfGToILyaqFe4cYFIsUkmt9IjDqRpPPE9U4g=",
+        "primaryUrl": "",
+        "opReturnText": "+QRLSwHpfGToILyaqFe4cYFIsUkmt9IjDqRpPPE9U4g=",
+        "blockHeight": 4375243,
+        "blockTime": 1779311713
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/8s1ZnugxZ759qzD4Vex4mMh1WgnTPEPNg1y5SMKXcUbH-74d17cfb070b.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "5294c1ab6d11a196cf890c03fb754715aa7515bfd134d815bb514ea2e556dc16",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/6ZMzYtezNC9zBF67mowhBCXe9mPDy9ts7eLY3ewqDnDj-5294c1ab6d11.json",
+      "summary": {
+        "txid": "5294c1ab6d11a196cf890c03fb754715aa7515bfd134d815bb514ea2e556dc16",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://vkvideo.ru/video25118448_456244442",
+        "primaryUrl": "https://vkvideo.ru/video25118448_456244442",
+        "opReturnText": "https://vkvideo.ru/video25118448_456244442",
+        "blockHeight": 4374291,
+        "blockTime": 1779254042
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/6ZMzYtezNC9zBF67mowhBCXe9mPDy9ts7eLY3ewqDnDj-5294c1ab6d11.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "5294c1ab6d11a196cf890c03fb754715aa7515bfd134d815bb514ea2e556dc16",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/6ZMzYtezNC9zBF67mowhBCXe9mPDy9ts7eLY3ewqDnDj-5294c1ab6d11.json",
+      "summary": {
+        "txid": "5294c1ab6d11a196cf890c03fb754715aa7515bfd134d815bb514ea2e556dc16",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://vkvideo.ru/video25118448_456244442",
+        "primaryUrl": "https://vkvideo.ru/video25118448_456244442",
+        "opReturnText": "https://vkvideo.ru/video25118448_456244442",
+        "blockHeight": 4374291,
+        "blockTime": 1779254042
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/6ZMzYtezNC9zBF67mowhBCXe9mPDy9ts7eLY3ewqDnDj-5294c1ab6d11.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1dedc4a1d6a2cf063d2b3289b1fc2dfa6a18a226eb1ad1fbd47641c48489f178",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/31q7BQr9sAjtfb93ZT9pqKXeH66EUbejUFWod8NkM5Kd-1dedc4a1d6a2.json",
+      "summary": {
+        "txid": "1dedc4a1d6a2cf063d2b3289b1fc2dfa6a18a226eb1ad1fbd47641c48489f178",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 1dedc4a1d6a2",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4374265,
+        "blockTime": 1779252080
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/31q7BQr9sAjtfb93ZT9pqKXeH66EUbejUFWod8NkM5Kd-1dedc4a1d6a2.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "8e29ae360a9f0e9dfbf8992ce05ba200d2714b0306cffccf87827f7a60bcc0cc",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/AZwkpdb9TAbT5LcoNYCyhVr4tLgyYM9ZqejNnsTWLvwM-8e29ae360a9f.json",
+      "summary": {
+        "txid": "8e29ae360a9f0e9dfbf8992ce05ba200d2714b0306cffccf87827f7a60bcc0cc",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 8e29ae360a9f",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4373438,
+        "blockTime": 1779201813
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/AZwkpdb9TAbT5LcoNYCyhVr4tLgyYM9ZqejNnsTWLvwM-8e29ae360a9f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "adbc31d02f7d84864ea02b5073ddc1139abd7274b38c5411c2698335a6f5cae0",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/ChByNfFVY2cRVQLfYDhZu9yxLrfoHGwFVPYbS84iMk15-adbc31d02f7d.json",
+      "summary": {
+        "txid": "adbc31d02f7d84864ea02b5073ddc1139abd7274b38c5411c2698335a6f5cae0",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction adbc31d02f7d",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4373426,
+        "blockTime": 1779201109
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/ChByNfFVY2cRVQLfYDhZu9yxLrfoHGwFVPYbS84iMk15-adbc31d02f7d.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "ff7d58dba2f025d45adcca0abf896b5e00a83805971240e7da9f9431b92ced7e",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/JCKpbJQ8mC4KbxrYDmHsUEdMiyTpVS4s5eXvN3dfQFEV-ff7d58dba2f0.json",
+      "summary": {
+        "txid": "ff7d58dba2f025d45adcca0abf896b5e00a83805971240e7da9f9431b92ced7e",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction ff7d58dba2f0",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4365318,
+        "blockTime": 1778713311
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/JCKpbJQ8mC4KbxrYDmHsUEdMiyTpVS4s5eXvN3dfQFEV-ff7d58dba2f0.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "55a0e568cb3ae598d52e21a18d9fd3c09bda0dd800b35562c357e6968ad6460f",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/6mFxCPsALeDU451nogkKTnphhcCwQnQtr5zXSzAoostA-55a0e568cb3a.json",
+      "summary": {
+        "txid": "55a0e568cb3ae598d52e21a18d9fd3c09bda0dd800b35562c357e6968ad6460f",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://www.youtube.com/watch?v=JJPitLiPsVw",
+        "primaryUrl": "https://www.youtube.com/watch?v=JJPitLiPsVw",
+        "opReturnText": "https://www.youtube.com/watch?v=JJPitLiPsVw",
+        "blockHeight": 4364252,
+        "blockTime": 1778648626
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/6mFxCPsALeDU451nogkKTnphhcCwQnQtr5zXSzAoostA-55a0e568cb3a.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "bd1c7d43478aa8b04bd0c610b761d1046df52eb1597984f5ee3eb9a8730eb410",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/DjDFZFKH8BKe7Z3fffy2jvPwQJBxKrm95gzHG2sfe47Z-bd1c7d43478a.json",
+      "summary": {
+        "txid": "bd1c7d43478aa8b04bd0c610b761d1046df52eb1597984f5ee3eb9a8730eb410",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "WHERE-S MY JUULk",
+        "primaryUrl": "https://open.spotify.com/track/0LDDneLNog3r1EkCwhXdsB",
+        "opReturnText": "spotify:track:0LDDneLNog3r1EkCwhXdsB",
+        "blockHeight": 4352988,
+        "blockTime": 1777966802
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/DjDFZFKH8BKe7Z3fffy2jvPwQJBxKrm95gzHG2sfe47Z-bd1c7d43478a.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "2520b512a81438662f88f567e2416e73ae4e5a571f5544921b2344653cdfdbee",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/3Vw1f8ErgLAqSY9jZAKF5KcpMF4SNpfA11N9HHU8F3mo-2520b512a814.json",
+      "summary": {
+        "txid": "2520b512a81438662f88f567e2416e73ae4e5a571f5544921b2344653cdfdbee",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 2520b512a814",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4352900,
+        "blockTime": 1777962320
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/3Vw1f8ErgLAqSY9jZAKF5KcpMF4SNpfA11N9HHU8F3mo-2520b512a814.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "53220dcbd9ba0cebfe5c199778c4d1711819d06d8a5f702745d097a7af56b486",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/6bWxUA786hTsBE7P1otetDztMweQiYMpCxTcof9JEVm7-53220dcbd9ba.json",
+      "summary": {
+        "txid": "53220dcbd9ba0cebfe5c199778c4d1711819d06d8a5f702745d097a7af56b486",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://ipfs.io/ipfs/QmeXM9zFvKN9EAebVWRRPxnRRvcYhsXXqHCjo2Sbo1HMkY",
+        "primaryUrl": "https://ipfs.io/ipfs/QmeXM9zFvKN9EAebVWRRPxnRRvcYhsXXqHCjo2Sbo1HMkY",
+        "opReturnText": "https://ipfs.io/ipfs/QmeXM9zFvKN9EAebVWRRPxnRRvcYhsXXqHCjo2Sbo1HMkY",
+        "blockHeight": 4352844,
+        "blockTime": 1777959314
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/6bWxUA786hTsBE7P1otetDztMweQiYMpCxTcof9JEVm7-53220dcbd9ba.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "e9b545e0a204241cb42c5e65bae415a345cbc2a043dc028d5b88829b1f0cf5e0",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/GjJK7atwYQNykRYssJvjmwc6a5uP6V197VaU6bpDXuWo-e9b545e0a204.json",
+      "summary": {
+        "txid": "e9b545e0a204241cb42c5e65bae415a345cbc2a043dc028d5b88829b1f0cf5e0",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://blockchair.com/litecoin/address/MBxMoGWAizzzzzzzzzzzzzzzzzzzXFvhoM",
+        "primaryUrl": "https://blockchair.com/litecoin/address/MBxMoGWAizzzzzzzzzzzzzzzzzzzXFvhoM",
+        "opReturnText": "https://blockchair.com/litecoin/address/MBxMoGWAizzzzzzzzzzzzzzzzzzzXFvhoM",
+        "blockHeight": 4352820,
+        "blockTime": 1777956989
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/GjJK7atwYQNykRYssJvjmwc6a5uP6V197VaU6bpDXuWo-e9b545e0a204.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a39f6a82341992c22e1b025fea9b77ac97a3ad09d39ca98ff94f7bb17b14bad0",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/C1iShaaTEyj7MmCVEahARvn2zmssqzAXarebjZzg3oqR-a39f6a823419.json",
+      "summary": {
+        "txid": "a39f6a82341992c22e1b025fea9b77ac97a3ad09d39ca98ff94f7bb17b14bad0",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://blockchair.com/litecoin/address/MBxMoGWAizzzzzzzzzzzzzzzzzzzXFvhoM",
+        "primaryUrl": "https://blockchair.com/litecoin/address/MBxMoGWAizzzzzzzzzzzzzzzzzzzXFvhoM",
+        "opReturnText": "https://blockchair.com/litecoin/address/MBxMoGWAizzzzzzzzzzzzzzzzzzzXFvhoM",
+        "blockHeight": 4352813,
+        "blockTime": 1777956623
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/C1iShaaTEyj7MmCVEahARvn2zmssqzAXarebjZzg3oqR-a39f6a823419.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "8d77c04eb3aa9e22e9b50b9e33e2eef8701ed6aaa9873ad126f1b5532a5bc9cd",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/AXEPrG3tFRJUSsEAJy5AsGQZNeDjwZqZ2C9eSwdiN17S-8d77c04eb3aa.json",
+      "summary": {
+        "txid": "8d77c04eb3aa9e22e9b50b9e33e2eef8701ed6aaa9873ad126f1b5532a5bc9cd",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://youtu.be/Z3J48S5IIBc",
+        "primaryUrl": "https://youtu.be/Z3J48S5IIBc",
+        "opReturnText": "https://youtu.be/Z3J48S5IIBc",
+        "blockHeight": 4346441,
+        "blockTime": 1777571002
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/AXEPrG3tFRJUSsEAJy5AsGQZNeDjwZqZ2C9eSwdiN17S-8d77c04eb3aa.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "3bb3a2d200b5d281cb1c23602d5deedcd761400977a9b8d4381dc48377a473d6",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/523vfH92J4QUW4A5D86y4VY3d7Kynp8UUFKxNWRB5vwf-3bb3a2d200b5.json",
+      "summary": {
+        "txid": "3bb3a2d200b5d281cb1c23602d5deedcd761400977a9b8d4381dc48377a473d6",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 3bb3a2d200b5",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4346383,
+        "blockTime": 1777567096
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/523vfH92J4QUW4A5D86y4VY3d7Kynp8UUFKxNWRB5vwf-3bb3a2d200b5.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "54c7e6f68c445eb80c3fb7c17691e4b45bbc0e08d34e4c6dcdf3f6d119ce932c",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/6hx3PN55TQtGikC6s5HbtaCWHuSD96YTk2bE5TdswK5m-54c7e6f68c44.json",
+      "summary": {
+        "txid": "54c7e6f68c445eb80c3fb7c17691e4b45bbc0e08d34e4c6dcdf3f6d119ce932c",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 54c7e6f68c44",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4346348,
+        "blockTime": 1777564718
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/6hx3PN55TQtGikC6s5HbtaCWHuSD96YTk2bE5TdswK5m-54c7e6f68c44.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a3a7870b05b0bbb6c8ff096357717e9acdc11966dc0599bea6b5acbb77e1b231",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/C1qcnJhKLSjLhxpUAfovhRuELGFx5ntrn6wd36dDtnQp-a3a7870b05b0.json",
+      "summary": {
+        "txid": "a3a7870b05b0bbb6c8ff096357717e9acdc11966dc0599bea6b5acbb77e1b231",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction a3a7870b05b0",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4346236,
+        "blockTime": 1777558429
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/C1qcnJhKLSjLhxpUAfovhRuELGFx5ntrn6wd36dDtnQp-a3a7870b05b0.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a91142eb2ae90cb82eba21529e8e1c131ca00d24d70cd7ee287e5de85c09a140",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/CNyAgmAHyCABgYNx7P79B6PQXvpXZjSz515qdLxtZ3jd-a91142eb2ae9.json",
+      "summary": {
+        "txid": "a91142eb2ae90cb82eba21529e8e1c131ca00d24d70cd7ee287e5de85c09a140",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction a91142eb2ae9",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4346232,
+        "blockTime": 1777557887
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/CNyAgmAHyCABgYNx7P79B6PQXvpXZjSz515qdLxtZ3jd-a91142eb2ae9.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "2d09b13fab3e06348e679accea681c3830711035af8c58de154d8d5b133a2f6c",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/42ovGTP19b51shx8tcbio5js8ABbj3qMJhT3AANYL5mV-2d09b13fab3e.json",
+      "summary": {
+        "txid": "2d09b13fab3e06348e679accea681c3830711035af8c58de154d8d5b133a2f6c",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://youtu.be/EMypuqgfCgU",
+        "primaryUrl": "https://youtu.be/EMypuqgfCgU",
+        "opReturnText": "https://youtu.be/EMypuqgfCgU",
+        "blockHeight": 4345642,
+        "blockTime": 1777522437
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/42ovGTP19b51shx8tcbio5js8ABbj3qMJhT3AANYL5mV-2d09b13fab3e.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "41b61850b594bcf961e7d79e3c15ff40e693df3ecf5b475a7b2179f2ee1f3b6a",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/5RWYg1cfcU4QAirF73YQrEq3CPqHz9D4xNN41iEKPsR3-41b61850b594.json",
+      "summary": {
+        "txid": "41b61850b594bcf961e7d79e3c15ff40e693df3ecf5b475a7b2179f2ee1f3b6a",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://ipfs.io/ipfs/QmRaUb4PCmvMRVaeaZKsDYT6rkLUQsf8so9HpAYuScwWME/",
+        "primaryUrl": "https://ipfs.io/ipfs/QmRaUb4PCmvMRVaeaZKsDYT6rkLUQsf8so9HpAYuScwWME/",
+        "opReturnText": "https://ipfs.io/ipfs/QmRaUb4PCmvMRVaeaZKsDYT6rkLUQsf8so9HpAYuScwWME/",
+        "blockHeight": 4343843,
+        "blockTime": 1777412660
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/5RWYg1cfcU4QAirF73YQrEq3CPqHz9D4xNN41iEKPsR3-41b61850b594.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1e09f5ed9990f9b14b7ad4a89dadc56d83dec42b884ec21b302b8a8d2d2d1dfe",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/32G3LCC2ptg18KfuZYt4tUYiigskJXbNEwM8R8QNidmX-1e09f5ed9990.json",
+      "summary": {
+        "txid": "1e09f5ed9990f9b14b7ad4a89dadc56d83dec42b884ec21b302b8a8d2d2d1dfe",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 1e09f5ed9990",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4342596,
+        "blockTime": 1777338268
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/32G3LCC2ptg18KfuZYt4tUYiigskJXbNEwM8R8QNidmX-1e09f5ed9990.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "013ebfefbd322bde5e42c31805d916d09705a71a4d243cc52b8b4a362152c004",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/5ruRi3GWsU1e3HcREa5JNbxVLjkJRqHMkpCRLvYGF4w-013ebfefbd32.json",
+      "summary": {
+        "txid": "013ebfefbd322bde5e42c31805d916d09705a71a4d243cc52b8b4a362152c004",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "! �",
+        "primaryUrl": "",
+        "opReturnText": " !\u0016\u0010�",
+        "blockHeight": 4335627,
+        "blockTime": 1776917707
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/5ruRi3GWsU1e3HcREa5JNbxVLjkJRqHMkpCRLvYGF4w-013ebfefbd32.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "22aeb902801518eaab19e6833d594a10443e0a15f24e488b84b4b208fc9c195b",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/3LPPU5h5oBd1Z8WR6yZDVQ7AC7Rz9X6kWHfgSqqB7xt2-22aeb9028015.json",
+      "summary": {
+        "txid": "22aeb902801518eaab19e6833d594a10443e0a15f24e488b84b4b208fc9c195b",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 22aeb90280…08fc9c195b",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335617,
+        "blockTime": 1776917049
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/3LPPU5h5oBd1Z8WR6yZDVQ7AC7Rz9X6kWHfgSqqB7xt2-22aeb9028015.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "0493c1892283d56d6b3ec9b58d1b242bd798a873e6f60dec2e680e1ed2cdd6f6",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/JsJoZjB7HxjRVGQeD7SMxAee2bC9NzrNGLgYqK9LHsj-0493c1892283.json",
+      "summary": {
+        "txid": "0493c1892283d56d6b3ec9b58d1b242bd798a873e6f60dec2e680e1ed2cdd6f6",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 0493c1892283",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335606,
+        "blockTime": 1776916020
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/JsJoZjB7HxjRVGQeD7SMxAee2bC9NzrNGLgYqK9LHsj-0493c1892283.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "61566c82944e0d69cd2de567ac6d2d72e0ef62ba38ccb73706de26eb2723aa65",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/7Yxys2jFFvqKjjmg9tvPdm8Uvfts7gKbCepifwwZXmnL-61566c82944e.json",
+      "summary": {
+        "txid": "61566c82944e0d69cd2de567ac6d2d72e0ef62ba38ccb73706de26eb2723aa65",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "-------------------------------------------------------------------------------",
+        "primaryUrl": "",
+        "opReturnText": "-------------------------------------------------------------------------------",
+        "blockHeight": 23366279,
+        "blockTime": 1776905657
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/7Yxys2jFFvqKjjmg9tvPdm8Uvfts7gKbCepifwwZXmnL-61566c82944e.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "3df3ea3302bc32e8f283686d22caa5131fb60b03339ad121a8e96fa9ac4d2eb9",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/5AqbAgbCw8DBkZeJ2vibf5u2EJ25F1mqntx9TEKNb6br-3df3ea3302bc.json",
+      "summary": {
+        "txid": "3df3ea3302bc32e8f283686d22caa5131fb60b03339ad121a8e96fa9ac4d2eb9",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "xxx",
+        "primaryUrl": "",
+        "opReturnText": "xxx",
+        "blockHeight": 23366226,
+        "blockTime": 1776904718
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/5AqbAgbCw8DBkZeJ2vibf5u2EJ25F1mqntx9TEKNb6br-3df3ea3302bc.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "efefff3048bb2bfc26061e95b317118563dccc115fb0247bb88849dfb137960a",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/H9chGDYvVCHhMyi1QXrB8RAtZhUDZwd6kQis2Zc9eqah-efefff3048bb.json",
+      "summary": {
+        "txid": "efefff3048bb2bfc26061e95b317118563dccc115fb0247bb88849dfb137960a",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction efefff3048bb",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335082,
+        "blockTime": 1776884031
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/H9chGDYvVCHhMyi1QXrB8RAtZhUDZwd6kQis2Zc9eqah-efefff3048bb.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "306f98917a855c7e305e9e1457c4c4fc9a2463120eeb1edfbb9002557d2198d3",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/4G5GQFsCFkxb8H5BKiUzQ8Ymng6ZqfBRpaZvEX96PXuL-306f98917a85.json",
+      "summary": {
+        "txid": "306f98917a855c7e305e9e1457c4c4fc9a2463120eeb1edfbb9002557d2198d3",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 306f98917a…557d2198d3",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335080,
+        "blockTime": 1776883882
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/4G5GQFsCFkxb8H5BKiUzQ8Ymng6ZqfBRpaZvEX96PXuL-306f98917a85.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "d15ca312c29cad5fc5c2c0422163f7fd2456fd42c66659f151994262f5f2aab5",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/F6G8ySqjYYnhH6HwUCBZM7p7aLxiYFqzJyJhVR32ph7J-d15ca312c29c.json",
+      "summary": {
+        "txid": "d15ca312c29cad5fc5c2c0422163f7fd2456fd42c66659f151994262f5f2aab5",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction d15ca312c29c",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335079,
+        "blockTime": 1776883850
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/F6G8ySqjYYnhH6HwUCBZM7p7aLxiYFqzJyJhVR32ph7J-d15ca312c29c.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "b2d9a83441039c07047f5c8072a78e674922c31667278d97c56ebc8cb982dd68",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/D3A4u43o6BTMtMGtotfVFBQykf5eSL8AnkAY8r9u7DSX-b2d9a8344103.json",
+      "summary": {
+        "txid": "b2d9a83441039c07047f5c8072a78e674922c31667278d97c56ebc8cb982dd68",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction b2d9a83441…8cb982dd68",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335077,
+        "blockTime": 1776883826
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/D3A4u43o6BTMtMGtotfVFBQykf5eSL8AnkAY8r9u7DSX-b2d9a8344103.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "b7052108015867de1fa32594765664f9b108b4f8adb6b75acfdaca1b3671b1b5",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/DKS9QCt6xZzR2111sHHQCEeo8yP6cHoaKVwnvWCM7mMn-b70521080158.json",
+      "summary": {
+        "txid": "b7052108015867de1fa32594765664f9b108b4f8adb6b75acfdaca1b3671b1b5",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction b70521080158",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335075,
+        "blockTime": 1776883555
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/DKS9QCt6xZzR2111sHHQCEeo8yP6cHoaKVwnvWCM7mMn-b70521080158.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "e0700443b1d78c87822c321459a3cdefa73666481dd1bb9c9139bb5bff588d1d",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/G77Pm2gpZgh6Dcg4e8ja5EkwRf7VtUGUYXZpcvLyNGCU-e0700443b1d7.json",
+      "summary": {
+        "txid": "e0700443b1d78c87822c321459a3cdefa73666481dd1bb9c9139bb5bff588d1d",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction e0700443b1d7",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335070,
+        "blockTime": 1776883421
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/G77Pm2gpZgh6Dcg4e8ja5EkwRf7VtUGUYXZpcvLyNGCU-e0700443b1d7.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "0628e5edd8e7ab2f9a8c18e709854dbb75fef536ff8461657c43c81b96bbc793",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/R3cmfrDjQQGzvoyyp16yUckANzQiHBsUA8o7nF3YTTG-0628e5edd8e7.json",
+      "summary": {
+        "txid": "0628e5edd8e7ab2f9a8c18e709854dbb75fef536ff8461657c43c81b96bbc793",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 0628e5edd8e7",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335067,
+        "blockTime": 1776883393
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/R3cmfrDjQQGzvoyyp16yUckANzQiHBsUA8o7nF3YTTG-0628e5edd8e7.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a5688867f1fb8158a0a405e0fc824688c8359c0e946d42a8977bd5005ecb7ccf",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/C8gijQENANmwbJ8P2k8R2hzyoeVfP4wD2PdVWMXN6XFL-a5688867f1fb.json",
+      "summary": {
+        "txid": "a5688867f1fb8158a0a405e0fc824688c8359c0e946d42a8977bd5005ecb7ccf",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction a5688867f1fb",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335065,
+        "blockTime": 1776883128
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/C8gijQENANmwbJ8P2k8R2hzyoeVfP4wD2PdVWMXN6XFL-a5688867f1fb.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "8a365bc45241f49a470844673d67d671be5d3617eb9ca2c046864b8ae3893cf0",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/AJXLZKJgtJWJpS5WJrAahAy9h3qckMY28psGeJSesBcT-8a365bc45241.json",
+      "summary": {
+        "txid": "8a365bc45241f49a470844673d67d671be5d3617eb9ca2c046864b8ae3893cf0",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 8a365bc45241",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335062,
+        "blockTime": 1776883011
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/AJXLZKJgtJWJpS5WJrAahAy9h3qckMY28psGeJSesBcT-8a365bc45241.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "7a2b7a314f25a9e8373a9fe09b199e86c61999714ba2b2efd78be370e96a3731",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/9DuC4TrBusJ4aZ7gw6bjhERkHBd4fSaZLHrKBBg5srwa-7a2b7a314f25.json",
+      "summary": {
+        "txid": "7a2b7a314f25a9e8373a9fe09b199e86c61999714ba2b2efd78be370e96a3731",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 7a2b7a314f25",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335055,
+        "blockTime": 1776882361
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/9DuC4TrBusJ4aZ7gw6bjhERkHBd4fSaZLHrKBBg5srwa-7a2b7a314f25.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "15cd22268d72ba6fa73fa6e789e1e75938a034666b82cd020b43cbcba0d1d244",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/2U6yziCfTVqkxQcsstSCBxi1isbNHeG3LRpGBrUAtT5D-15cd22268d72.json",
+      "summary": {
+        "txid": "15cd22268d72ba6fa73fa6e789e1e75938a034666b82cd020b43cbcba0d1d244",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 15cd22268d72",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335050,
+        "blockTime": 1776882048
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/2U6yziCfTVqkxQcsstSCBxi1isbNHeG3LRpGBrUAtT5D-15cd22268d72.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "3468e281daa5751cf5a6d9f57cd504f04a8ed16af210119c34c9dace4bf48bf1",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/4XaxjZPqYHd3cx89Ja3QLe345QYLqby96iKxxUYT1Y6t-3468e281daa5.json",
+      "summary": {
+        "txid": "3468e281daa5751cf5a6d9f57cd504f04a8ed16af210119c34c9dace4bf48bf1",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 3468e281daa5",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4335047,
+        "blockTime": 1776881848
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/4XaxjZPqYHd3cx89Ja3QLe345QYLqby96iKxxUYT1Y6t-3468e281daa5.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "9ea600c04697fd3ab1acbdb1af820d167ffdd057ef6986b34babedd5d957ff15",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/BgJELzsDKSp6PnsdiTREW3goTuFDboBj9NfTCdnYc4H2-9ea600c04697.json",
+      "summary": {
+        "txid": "9ea600c04697fd3ab1acbdb1af820d167ffdd057ef6986b34babedd5d957ff15",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Smoke your grass, your grass.",
+        "primaryUrl": "",
+        "opReturnText": "Smoke your grass, your grass.",
+        "blockHeight": 23363993,
+        "blockTime": 1776871337
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/BgJELzsDKSp6PnsdiTREW3goTuFDboBj9NfTCdnYc4H2-9ea600c04697.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "b325b1d185d794200d4e0d0f57672ccc3c12019d5206bdf55394eab6a7a21d97",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/D4KKHKpWX8PEgzQ5PyTPtsSziNRGk3fv8PyonJFHCkdk-b325b1d185d7.json",
+      "summary": {
+        "txid": "b325b1d185d794200d4e0d0f57672ccc3c12019d5206bdf55394eab6a7a21d97",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction b325b1d185d7",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4334845,
+        "blockTime": 1776870532
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/D4KKHKpWX8PEgzQ5PyTPtsSziNRGk3fv8PyonJFHCkdk-b325b1d185d7.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "ab72255ae2c64cbb1be92bcfe2f8dc31928d2406a243381cc28a613cbd6e2301",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/CYFfidBqp4zAhzUgfsjb3F6tL2aRiE9eajGn9BkgDDWG-ab72255ae2c6.json",
+      "summary": {
+        "txid": "ab72255ae2c64cbb1be92bcfe2f8dc31928d2406a243381cc28a613cbd6e2301",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction ab72255ae2c6",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4333914,
+        "blockTime": 1776813758
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/CYFfidBqp4zAhzUgfsjb3F6tL2aRiE9eajGn9BkgDDWG-ab72255ae2c6.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "651421146f78ca7d077008b7ec62efc34ba45a09dacb9503047941deac0c89d6",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/7oZyqEjv9WNTRGsQRcM1cNSN42D4UMW2L21NZ6qfhPJ5-651421146f78.json",
+      "summary": {
+        "txid": "651421146f78ca7d077008b7ec62efc34ba45a09dacb9503047941deac0c89d6",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 651421146f78",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4333912,
+        "blockTime": 1776813705
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/7oZyqEjv9WNTRGsQRcM1cNSN42D4UMW2L21NZ6qfhPJ5-651421146f78.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "9faebb8dd00979d40d1cc3bad31ca79f5624d4580fd280ab51c5f3477d2e2e99",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/BkLMnZK9jR5srhwaK75mwTiXuwdivnChB7xe6eusgqsE-9faebb8dd009.json",
+      "summary": {
+        "txid": "9faebb8dd00979d40d1cc3bad31ca79f5624d4580fd280ab51c5f3477d2e2e99",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 9faebb8dd009",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4333904,
+        "blockTime": 1776813331
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/BkLMnZK9jR5srhwaK75mwTiXuwdivnChB7xe6eusgqsE-9faebb8dd009.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "f5871a007309a7de225d880ae4a10ca5ac08777fd163949e0bb2e912058b685b",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/HXSNVF34m49ba5arkgm2jQFBmkMveMZszeEKKGxhR94n-f5871a007309.json",
+      "summary": {
+        "txid": "f5871a007309a7de225d880ae4a10ca5ac08777fd163949e0bb2e912058b685b",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction f5871a007309",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4332927,
+        "blockTime": 1776754051
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/HXSNVF34m49ba5arkgm2jQFBmkMveMZszeEKKGxhR94n-f5871a007309.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "80e6391f65dc46434fd65686f5d9d709e85396b18fa74b99044219f79cef5480",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/9gAoA9JzKavuqgJAbA3HctWHpFYFWs93w2FCWKMnhcmD-80e6391f65dc.json",
+      "summary": {
+        "txid": "80e6391f65dc46434fd65686f5d9d709e85396b18fa74b99044219f79cef5480",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 80e6391f65dc",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4332892,
+        "blockTime": 1776751745
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/9gAoA9JzKavuqgJAbA3HctWHpFYFWs93w2FCWKMnhcmD-80e6391f65dc.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "d0183a53f2f90a1cf2fc868896675f1b677376672f73c2304ff1947f2553fa44",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/F1KEFD9j2uizpiy3GbhmFTKBDriAMMwG4CWXVLeectLb-d0183a53f2f9.json",
+      "summary": {
+        "txid": "d0183a53f2f90a1cf2fc868896675f1b677376672f73c2304ff1947f2553fa44",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction d0183a53f2f9",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4326260,
+        "blockTime": 1776351237
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/F1KEFD9j2uizpiy3GbhmFTKBDriAMMwG4CWXVLeectLb-d0183a53f2f9.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "84c1284b0025294d0fc4f2bc5090982831704a53922f3c4ff29897732208a475",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/9wDeSQY92jQsEEoQCtwJ9AYG6WcvMWEJDGhEznDUqNvG-84c1284b0025.json",
+      "summary": {
+        "txid": "84c1284b0025294d0fc4f2bc5090982831704a53922f3c4ff29897732208a475",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 84c1284b0025",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4325614,
+        "blockTime": 1776312509
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/9wDeSQY92jQsEEoQCtwJ9AYG6WcvMWEJDGhEznDUqNvG-84c1284b0025.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "3f6a7a6a4c93f86a6eabc6bd90748e17510d2feba7f09c728a9c5f5638c60ea7",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/5GYraZjZBywWL4QRf4AZhEg1eKWfLcasRZkZY2AJqi9c-3f6a7a6a4c93.json",
+      "summary": {
+        "txid": "3f6a7a6a4c93f86a6eabc6bd90748e17510d2feba7f09c728a9c5f5638c60ea7",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "https://johnrigler.github.io/chisel/",
+        "primaryUrl": "https://johnrigler.github.io/chisel/",
+        "opReturnText": "https://johnrigler.github.io/chisel/",
+        "blockHeight": 4320750,
+        "blockTime": 1776018403
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/5GYraZjZBywWL4QRf4AZhEg1eKWfLcasRZkZY2AJqi9c-3f6a7a6a4c93.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "6601e6afb011ada585c33d453cdb4d8cce4ba46939afa413ac136f95ced494ab",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/7sCGTcG1KPzyWpfEsqdFBMxbrj6wCwKCF4qwZYJp1p8i-6601e6afb011.json",
+      "summary": {
+        "txid": "6601e6afb011ada585c33d453cdb4d8cce4ba46939afa413ac136f95ced494ab",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 6601e6afb011",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4320689,
+        "blockTime": 1776013915
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/7sCGTcG1KPzyWpfEsqdFBMxbrj6wCwKCF4qwZYJp1p8i-6601e6afb011.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "38f66b885da7309254a934a4768453ce07184ecfe113007ec33103311ded2bbb",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/4qMmSYs6jbesNmRZsVdowHUyXvpFo4FkurdYLJDrUsd4-38f66b885da7.json",
+      "summary": {
+        "txid": "38f66b885da7309254a934a4768453ce07184ecfe113007ec33103311ded2bbb",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 38f66b885da7",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4320687,
+        "blockTime": 1776013800
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/4qMmSYs6jbesNmRZsVdowHUyXvpFo4FkurdYLJDrUsd4-38f66b885da7.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "4fbfe894e6f9691183051256583ec114daef17b6a350b885613b4a0bbec20fa4",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/6NJw7b7ZjVeZ7SyMzocmQEauArcJjs8Gi8VjC7Vr7BD5-4fbfe894e6f9.json",
+      "summary": {
+        "txid": "4fbfe894e6f9691183051256583ec114daef17b6a350b885613b4a0bbec20fa4",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 4fbfe894e6f9",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4320670,
+        "blockTime": 1776012602
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/6NJw7b7ZjVeZ7SyMzocmQEauArcJjs8Gi8VjC7Vr7BD5-4fbfe894e6f9.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "4d4d47bed027d3c3207066820fc4987271a18f6c77acc2e3acfb059ea6a439fa",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/6CkjucQcdfrqJ5DsEub9fsaTzDyoBi7vUxJG6A6Rs3Lu-4d4d47bed027.json",
+      "summary": {
+        "txid": "4d4d47bed027d3c3207066820fc4987271a18f6c77acc2e3acfb059ea6a439fa",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction 4d4d47bed027",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4320654,
+        "blockTime": 1776011888
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/6CkjucQcdfrqJ5DsEub9fsaTzDyoBi7vUxJG6A6Rs3Lu-4d4d47bed027.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "e80fca670b55da43ffaf14d7220b67bd5d589f05ac711bb270617d1ec207cb26",
+      "coin": "ravencoin",
+      "ticker": "RVN",
+      "path": "transactions/ravencoin/GcsYyEN8GSZgtt9SDiK7PaqD5c2ayQpGFQkjnNfoXpBw-e80fca670b55.json",
+      "summary": {
+        "txid": "e80fca670b55da43ffaf14d7220b67bd5d589f05ac711bb270617d1ec207cb26",
+        "coin": "ravencoin",
+        "ticker": "RVN",
+        "title": "transaction e80fca670b55",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 4272596,
+        "blockTime": 1773109128
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/ravencoin/GcsYyEN8GSZgtt9SDiK7PaqD5c2ayQpGFQkjnNfoXpBw-e80fca670b55.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "52c693838ff69b8551c327a0b50a1c2f6979563dc32f51867cb5160d4a56df7e",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/6a845RGLnFZFX17NRnowCWMn7aiLoSaKQQYAKtRnkgfX-52c693838ff6.json",
+      "summary": {
+        "txid": "52c693838ff69b8551c327a0b50a1c2f6979563dc32f51867cb5160d4a56df7e",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Shake you ass, your ass.",
+        "primaryUrl": "",
+        "opReturnText": "Shake you ass, your ass.",
+        "blockHeight": 23003509,
+        "blockTime": 1771476804
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/6a845RGLnFZFX17NRnowCWMn7aiLoSaKQQYAKtRnkgfX-52c693838ff6.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "7daaf27102a473d9d3a512bc917651ce4a15b1475fce7f81aec1a92ac1dc8720",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/9TZ9d3eyWap4AxyWEbMt3vt2QmjSXHMEz2vxd79FGitP-7daaf27102a4.json",
+      "summary": {
+        "txid": "7daaf27102a473d9d3a512bc917651ce4a15b1475fce7f81aec1a92ac1dc8720",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "awesomebrowny.com",
+        "primaryUrl": "",
+        "opReturnText": "awesomebrowny.com",
+        "blockHeight": 22262132,
+        "blockTime": 1760382798
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/9TZ9d3eyWap4AxyWEbMt3vt2QmjSXHMEz2vxd79FGitP-7daaf27102a4.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "ae64a5dfc9aea971e280a74d96ea4669d63b060cffbb939eca9e3313b258acd5",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/CjkxGmjVNgspnodmas2t1tV14JooSw8PLh8p7LhNznM2-ae64a5dfc9ae.json",
+      "summary": {
+        "txid": "ae64a5dfc9aea971e280a74d96ea4669d63b060cffbb939eca9e3313b258acd5",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "🌿 Link to an IPFS Wiki in DDx and DEx unspendable addresses",
+        "primaryUrl": "",
+        "opReturnText": "🌿 Link to an IPFS Wiki in DDx and DEx unspendable addresses",
+        "blockHeight": 22258595,
+        "blockTime": 1760329895
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/CjkxGmjVNgspnodmas2t1tV14JooSw8PLh8p7LhNznM2-ae64a5dfc9ae.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "65caa2acadeee0b67bede80be5776c1d7b0badf69c3b9034b15bfeebc0f11e9d",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/7rMPaaJbqocgf6uWoRn1YubhEW4ha83CPiAJaBLbEi4c-65caa2acadee.json",
+      "summary": {
+        "txid": "65caa2acadeee0b67bede80be5776c1d7b0badf69c3b9034b15bfeebc0f11e9d",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://johnrigler.github.io/chisel/",
+        "primaryUrl": "https://johnrigler.github.io/chisel/",
+        "opReturnText": "https://johnrigler.github.io/chisel/",
+        "blockHeight": 22258308,
+        "blockTime": 1760325683
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/7rMPaaJbqocgf6uWoRn1YubhEW4ha83CPiAJaBLbEi4c-65caa2acadee.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "525c8b44bf89abc0d908d835fa696ab36cb8d3009a272f9ae2cca42f72e1d772",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/6YWH6tzcK45YLCmF6KBqgCQM3UdxbQqvJ3MfEkALWm3w-525c8b44bf89.json",
+      "summary": {
+        "txid": "525c8b44bf89abc0d908d835fa696ab36cb8d3009a272f9ae2cca42f72e1d772",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "⛑  Chisel is a general-purpose transaction engine.  ⛑",
+        "primaryUrl": "",
+        "opReturnText": "⛑  Chisel is a general-purpose transaction engine.  ⛑",
+        "blockHeight": 22258286,
+        "blockTime": 1760325185
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/6YWH6tzcK45YLCmF6KBqgCQM3UdxbQqvJ3MfEkALWm3w-525c8b44bf89.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "f74b6628d5a0e64b57e6ed5d041253e285f773e89f379e7bcf6ffeaa3d4db749",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/HeLPJzUeqgcMQEDJ4c8dkQ8KsZY4o46QDokRLchaVX2g-f74b6628d5a0.json",
+      "summary": {
+        "txid": "f74b6628d5a0e64b57e6ed5d041253e285f773e89f379e7bcf6ffeaa3d4db749",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://en.wikipedia.org/wiki/Diana_(mythology)",
+        "primaryUrl": "https://en.wikipedia.org/wiki/Diana_(mythology",
+        "opReturnText": "https://en.wikipedia.org/wiki/Diana_(mythology)",
+        "blockHeight": 22115497,
+        "blockTime": 1758188216
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/HeLPJzUeqgcMQEDJ4c8dkQ8KsZY4o46QDokRLchaVX2g-f74b6628d5a0.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "5aab642f344200ca6f453d18fb3765f0cf5769a9325b4cc52d182f42fc2fe885",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/76wGnbF4yKQXWu5i9yyTGYH3Sb7LJ8A9T4MZPkNipw1e-5aab642f3442.json",
+      "summary": {
+        "txid": "5aab642f344200ca6f453d18fb3765f0cf5769a9325b4cc52d182f42fc2fe885",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://wordsworth-editions.com/the-pleasures-of-james-joyce/",
+        "primaryUrl": "https://wordsworth-editions.com/the-pleasures-of-james-joyce/",
+        "opReturnText": "https://wordsworth-editions.com/the-pleasures-of-james-joyce/",
+        "blockHeight": 22115348,
+        "blockTime": 1758185963
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/76wGnbF4yKQXWu5i9yyTGYH3Sb7LJ8A9T4MZPkNipw1e-5aab642f3442.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1fc9623550695930106b07a093e355569e87864d6e427ab8c6b3d3ef025cc464",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/395k7ZfiYz26my6KiEuFApjyhWMsmtUySbK77im3DQ7D-1fc962355069.json",
+      "summary": {
+        "txid": "1fc9623550695930106b07a093e355569e87864d6e427ab8c6b3d3ef025cc464",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://sora.chatgpt.com/g/gen_01k5bq8kthftga18hkjqn0w2t3",
+        "primaryUrl": "https://sora.chatgpt.com/g/gen_01k5bq8kthftga18hkjqn0w2t3",
+        "opReturnText": "https://sora.chatgpt.com/g/gen_01k5bq8kthftga18hkjqn0w2t3",
+        "blockHeight": 22115058,
+        "blockTime": 1758181702
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/395k7ZfiYz26my6KiEuFApjyhWMsmtUySbK77im3DQ7D-1fc962355069.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a156144ef614c3a713974f2563cb1474c54c01ef395205753b0aa3f964f1d8c5",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/BrnmZgRofxR2Fj1hXLXtbpnJpYfGKusCu88RgXntybqE-a156144ef614.json",
+      "summary": {
+        "txid": "a156144ef614c3a713974f2563cb1474c54c01ef395205753b0aa3f964f1d8c5",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction a156144ef614",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 22106130,
+        "blockTime": 1758048325
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/BrnmZgRofxR2Fj1hXLXtbpnJpYfGKusCu88RgXntybqE-a156144ef614.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "b24b618b91c436ccedad04ace279d9021f1df3cc155887ac3f82ea12323f9605",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/CzzEnC7HGypuP8gFsZTk1rp7rTgbPhxYDnueFpnJ3moi-b24b618b91c4.json",
+      "summary": {
+        "txid": "b24b618b91c436ccedad04ace279d9021f1df3cc155887ac3f82ea12323f9605",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "😈 魔鬼 Móguǐ 😈",
+        "primaryUrl": "",
+        "opReturnText": "😈 魔鬼 Móguǐ 😈",
+        "blockHeight": 22077230,
+        "blockTime": 1757616430
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/CzzEnC7HGypuP8gFsZTk1rp7rTgbPhxYDnueFpnJ3moi-b24b618b91c4.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "6dfbd34dd6fd8337a0b6d8a8099a3477871de442aec05c6f81f2100f04d92e2c",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/8QL9yV8kR5SwFUTR1UJ6YtyFG13PWGASmaHtdtZt4Shq-6dfbd34dd6fd.json",
+      "summary": {
+        "txid": "6dfbd34dd6fd8337a0b6d8a8099a3477871de442aec05c6f81f2100f04d92e2c",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "🐕 Leah 🐕",
+        "primaryUrl": "",
+        "opReturnText": "🐕  Leah 🐕",
+        "blockHeight": 22076585,
+        "blockTime": 1757606218
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/8QL9yV8kR5SwFUTR1UJ6YtyFG13PWGASmaHtdtZt4Shq-6dfbd34dd6fd.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "e68b04defca32c679bc2d6cc1ed52764ec748c49ce8aaf159fd83a528b0ba0ef",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/GWwijo4U3J65PotrdY2dqR87ntPFZxuXXhi4rb551Auc-e68b04defca3.json",
+      "summary": {
+        "txid": "e68b04defca32c679bc2d6cc1ed52764ec748c49ce8aaf159fd83a528b0ba0ef",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Cicada 3301",
+        "primaryUrl": "",
+        "opReturnText": "🦆  Cicada 3301  🦆",
+        "blockHeight": 22075140,
+        "blockTime": 1757584833
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/GWwijo4U3J65PotrdY2dqR87ntPFZxuXXhi4rb551Auc-e68b04defca3.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "2f6d25cbc28ff0c3acbcb0c804a0b3010204bd4fda3c9aece68bbf031349a829",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/4C8hAeCsUnd5UT3F4BR146PbqMgZEQEpC6D4RArKA65e-2f6d25cbc28f.json",
+      "summary": {
+        "txid": "2f6d25cbc28ff0c3acbcb0c804a0b3010204bd4fda3c9aece68bbf031349a829",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "⚡ DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi = Thunderword ⚡",
+        "primaryUrl": "",
+        "opReturnText": "⚡ DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi = Thunderword ⚡",
+        "blockHeight": 22074892,
+        "blockTime": 1757580777
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/4C8hAeCsUnd5UT3F4BR146PbqMgZEQEpC6D4RArKA65e-2f6d25cbc28f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "002fe8f9ea68fd2c23dd2c5709214587a6f14db331fd5b8049812c6d91fd7731",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/1jNa5jJDAJS36VrfzktPwmx94YB7UckBu7a7TD4YezC-002fe8f9ea68.json",
+      "summary": {
+        "txid": "002fe8f9ea68fd2c23dd2c5709214587a6f14db331fd5b8049812c6d91fd7731",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction 002fe8f9ea68",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 22067798,
+        "blockTime": 1757474735
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/1jNa5jJDAJS36VrfzktPwmx94YB7UckBu7a7TD4YezC-002fe8f9ea68.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "18debee381faf241c3fd594781fb46933e7c73bddc4a8588a9b61881e8f2a7a2",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/2g5nN7AvFAoVA5eTL2AxJuiYJgzg5BsqNTrhZFtm3E73-18debee381fa.json",
+      "summary": {
+        "txid": "18debee381faf241c3fd594781fb46933e7c73bddc4a8588a9b61881e8f2a7a2",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction 18debee381fa",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 21815461,
+        "blockTime": 1753700610
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/2g5nN7AvFAoVA5eTL2AxJuiYJgzg5BsqNTrhZFtm3E73-18debee381fa.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "11c6cb1998c665f2a9bd79fd0547994ae132a7ac6ef98aeff57069b60269b9d3",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/2CPkCEARSD9g5iNdBg2KXLBuXwfrvo6KC7k1okeqDpR8-11c6cb1998c6.json",
+      "summary": {
+        "txid": "11c6cb1998c665f2a9bd79fd0547994ae132a7ac6ef98aeff57069b60269b9d3",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Web3 must be hacked into POW ledgers.",
+        "primaryUrl": "",
+        "opReturnText": "Web3 must be hacked into POW ledgers.",
+        "blockHeight": 21785617,
+        "blockTime": 1753254343
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/2CPkCEARSD9g5iNdBg2KXLBuXwfrvo6KC7k1okeqDpR8-11c6cb1998c6.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "d8eef1586bb88d192d3284726407c307f0c54b1c023b7ef343e401eb89ea098d",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/FbpPKojWS6p2UDqi1xE2S7cW7TjYGA2DpZfuzvG5DGdA-d8eef1586bb8.json",
+      "summary": {
+        "txid": "d8eef1586bb88d192d3284726407c307f0c54b1c023b7ef343e401eb89ea098d",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction d8eef1586b…eb89ea098d",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 21778721,
+        "blockTime": 1753151235
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/FbpPKojWS6p2UDqi1xE2S7cW7TjYGA2DpZfuzvG5DGdA-d8eef1586bb8.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "3470f110fbd144a43f658729ad3ac0c621fc05fe76381aad4d6c5d3dd94d4caf",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/4Xi61sMvqW5gpmEtHNhahf68g9J1xBce6CEqF2QuY4CE-3470f110fbd1.json",
+      "summary": {
+        "txid": "3470f110fbd144a43f658729ad3ac0c621fc05fe76381aad4d6c5d3dd94d4caf",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction 3470f110fbd1",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 21777266,
+        "blockTime": 1753129104
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/4Xi61sMvqW5gpmEtHNhahf68g9J1xBce6CEqF2QuY4CE-3470f110fbd1.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "18d73c25e80aac45665ba58b22c1c3ebf8b9181ddc8b1e31c69a9ab01d1dcddb",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/2fy96iXG3rx7g837ApHyyYxgw2J2iyoPJAA32usA88Li-18d73c25e80a.json",
+      "summary": {
+        "txid": "18d73c25e80aac45665ba58b22c1c3ebf8b9181ddc8b1e31c69a9ab01d1dcddb",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction 18d73c25e80a",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 21776827,
+        "blockTime": 1753122547
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/2fy96iXG3rx7g837ApHyyYxgw2J2iyoPJAA32usA88Li-18d73c25e80a.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "90ee0149130b1f8df694e0cfc2c26eec6ab6c5e0e54e3668e59a7a1049d2c8c7",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/AkkCgFvGiXQxLEkgd1HEfJr8L87g8S9qjgWKCsHHcQ1L-90ee0149130b.json",
+      "summary": {
+        "txid": "90ee0149130b1f8df694e0cfc2c26eec6ab6c5e0e54e3668e59a7a1049d2c8c7",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction 90ee0149130b",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 21776617,
+        "blockTime": 1753119288
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/AkkCgFvGiXQxLEkgd1HEfJr8L87g8S9qjgWKCsHHcQ1L-90ee0149130b.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "7439d91546d6c1d4d336b829a64a13e9550a06225798d8d5d91afcd3cbcde339",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/8phTLDUwYDhwdKR7tLbq9EjmCRqD9BXZbzM71w9BPqkk-7439d91546d6.json",
+      "summary": {
+        "txid": "7439d91546d6c1d4d336b829a64a13e9550a06225798d8d5d91afcd3cbcde339",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "transaction 7439d91546d6",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 21776514,
+        "blockTime": 1753117777
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/8phTLDUwYDhwdKR7tLbq9EjmCRqD9BXZbzM71w9BPqkk-7439d91546d6.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a3349258e17e807b7e0074bc17d89cb675be7656e4a0f5946515a872549c0f63",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/Bz5x4jV5cm6hmJ2QHd8fNdP9pyt4jgBfaSCA9L9By6aN-a3349258e17e.json",
+      "summary": {
+        "txid": "a3349258e17e807b7e0074bc17d89cb675be7656e4a0f5946515a872549c0f63",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Stay Out Too Late",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 21650582,
+        "blockTime": 1751234112
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/Bz5x4jV5cm6hmJ2QHd8fNdP9pyt4jgBfaSCA9L9By6aN-a3349258e17e.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "64bc7d61067395b01ff82d7e6c521fecf1ed2563e1bdebc2b5c3347d80188fbe",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/7nEUKhmD7FnF1ACXMG9YRkYFAtU3hPyPJ7Gi3dEMAWJ9-64bc7d610673.json",
+      "summary": {
+        "txid": "64bc7d61067395b01ff82d7e6c521fecf1ed2563e1bdebc2b5c3347d80188fbe",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Zamboni",
+        "primaryUrl": "https://youtu.be/mvkitiLHF9g",
+        "opReturnText": "<a href=\"https://youtu.be/mvkitiLHF9g\">Stream</a>",
+        "blockHeight": 21510144,
+        "blockTime": 1749134229
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/7nEUKhmD7FnF1ACXMG9YRkYFAtU3hPyPJ7Gi3dEMAWJ9-64bc7d610673.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "efb9bded7f70d7635a75a007c1c23b925f4984653a6416103b7f18ef1bb47df0",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/H8niEHscDUAURvF2TQ3Zi3eMF4rz5ZAu4gfq1dcd7f7m-efb9bded7f70.json",
+      "summary": {
+        "txid": "efb9bded7f70d7635a75a007c1c23b925f4984653a6416103b7f18ef1bb47df0",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "OPR https://rigler.org",
+        "primaryUrl": "https://rigler.org",
+        "opReturnText": "OPR https://rigler.org",
+        "blockHeight": 18896297,
+        "blockTime": 1710036857
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/H8niEHscDUAURvF2TQ3Zi3eMF4rz5ZAu4gfq1dcd7f7m-efb9bded7f70.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "5c0e9dddfb6a7e3135469be19a9e106c57059b48b31b5c8c39771eb26f9a4751",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/7CMSFBSNmncHaYnyB79iqLJbUoRdEYh1TK2zf4ZytKep-5c0e9dddfb6a.json",
+      "summary": {
+        "txid": "5c0e9dddfb6a7e3135469be19a9e106c57059b48b31b5c8c39771eb26f9a4751",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=kuSJ0djewQU",
+        "primaryUrl": "https://www.youtube.com/watch?v=kuSJ0djewQU",
+        "opReturnText": "https://www.youtube.com/watch?v=kuSJ0djewQU",
+        "blockHeight": 18893879,
+        "blockTime": 1710000414
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/7CMSFBSNmncHaYnyB79iqLJbUoRdEYh1TK2zf4ZytKep-5c0e9dddfb6a.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "f75806bf5eb0d1863034ed69bada9565e5f8bd903271cd1745f859d872aa9751",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/HeXZ2x7vpifrkW5TivKLM1vEDKgiQJoztA3TFtQkpaj2-f75806bf5eb0.json",
+      "summary": {
+        "txid": "f75806bf5eb0d1863034ed69bada9565e5f8bd903271cd1745f859d872aa9751",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=cHTDkJ-bQqM&list=RDcHTDkJ-bQqM&start_radio=1",
+        "primaryUrl": "https://www.youtube.com/watch?v=cHTDkJ-bQqM&list=RDcHTDkJ-bQqM&start_radio=1",
+        "opReturnText": "https://www.youtube.com/watch?v=cHTDkJ-bQqM&list=RDcHTDkJ-bQqM&start_radio=1",
+        "blockHeight": 17438425,
+        "blockTime": 1688233491
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/HeXZ2x7vpifrkW5TivKLM1vEDKgiQJoztA3TFtQkpaj2-f75806bf5eb0.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1f4211c8971d894140e07192d5c5f108bfe1d2309a0fa64ab324c256bc3e74c1",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/37257BMLaaSj6aro6FxxqsQXVdHHNdMtkkGi7KkFofE8-1f4211c8971d.json",
+      "summary": {
+        "txid": "1f4211c8971d894140e07192d5c5f108bfe1d2309a0fa64ab324c256bc3e74c1",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://youtu.be/gz6JUCAXtXc",
+        "primaryUrl": "https://youtu.be/gz6JUCAXtXc",
+        "opReturnText": "https://youtu.be/gz6JUCAXtXc",
+        "blockHeight": 15595066,
+        "blockTime": 1660666832
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/37257BMLaaSj6aro6FxxqsQXVdHHNdMtkkGi7KkFofE8-1f4211c8971d.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1fd82b5ca8cbc6fdd2185efa0c9564dd2b742136f39538fed5be28b2c583e158",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/39JpZEspkhCcYGYw5otqfKzUAWLTXaatYRxi4NyUenNB-1fd82b5ca8cb.json",
+      "summary": {
+        "txid": "1fd82b5ca8cbc6fdd2185efa0c9564dd2b742136f39538fed5be28b2c583e158",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://youtu.be/auLBLk4ibAk",
+        "primaryUrl": "https://youtu.be/auLBLk4ibAk",
+        "opReturnText": "https://youtu.be/auLBLk4ibAk",
+        "blockHeight": 15595020,
+        "blockTime": 1660665958
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/39JpZEspkhCcYGYw5otqfKzUAWLTXaatYRxi4NyUenNB-1fd82b5ca8cb.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "7821e4b99152fb84908d60a0d98f5d50f2f85805a1f712becf55a3011f34a6ff",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/95wuAAZjjfrdb8tJ1K91scoLfJx1sy7JwzmsPkP53NzJ-7821e4b99152.json",
+      "summary": {
+        "txid": "7821e4b99152fb84908d60a0d98f5d50f2f85805a1f712becf55a3011f34a6ff",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://youtu.be/QnUtQKSD1yw",
+        "primaryUrl": "https://youtu.be/QnUtQKSD1yw",
+        "opReturnText": "https://youtu.be/QnUtQKSD1yw",
+        "blockHeight": 15592745,
+        "blockTime": 1660631873
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/95wuAAZjjfrdb8tJ1K91scoLfJx1sy7JwzmsPkP53NzJ-7821e4b99152.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "b672a0531f346d54ad2b3fda17052fcd450fae646e23338029791f03a56a0656",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/DHCaUBUQMyGX1PsHQT4xMEnRQV89zTwjD4Zwr79BLi5K-b672a0531f34.json",
+      "summary": {
+        "txid": "b672a0531f346d54ad2b3fda17052fcd450fae646e23338029791f03a56a0656",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=XqGHE5GqZ44",
+        "primaryUrl": "https://www.youtube.com/watch?v=XqGHE5GqZ44",
+        "opReturnText": "https://www.youtube.com/watch?v=XqGHE5GqZ44",
+        "blockHeight": 15592728,
+        "blockTime": 1660631544
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/DHCaUBUQMyGX1PsHQT4xMEnRQV89zTwjD4Zwr79BLi5K-b672a0531f34.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "7efe8eb32032c0a0d663bdd8aa8ca814c05180c55da89cec3d5abd6004994647",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/9YjW72VuGnrFJG9FNS3S3BHh2Hc28SRH9G2ho8fFCPvN-7efe8eb32032.json",
+      "summary": {
+        "txid": "7efe8eb32032c0a0d663bdd8aa8ca814c05180c55da89cec3d5abd6004994647",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://youtu.be/hP1MNdpw0rE",
+        "primaryUrl": "https://youtu.be/hP1MNdpw0rE",
+        "opReturnText": "https://youtu.be/hP1MNdpw0rE",
+        "blockHeight": 15592714,
+        "blockTime": 1660631298
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/9YjW72VuGnrFJG9FNS3S3BHh2Hc28SRH9G2ho8fFCPvN-7efe8eb32032.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "d6d6d5437de09fadd4449cb7e6bb4a5c6cf3a44cb026a326d71305c5bc27bc75",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/FTeFK8dkBt8jNqRkVVwTNBRANqozfTFvQEmP3g6sa4kc-d6d6d5437de0.json",
+      "summary": {
+        "txid": "d6d6d5437de09fadd4449cb7e6bb4a5c6cf3a44cb026a326d71305c5bc27bc75",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=F_HoMkkRHv8",
+        "primaryUrl": "https://www.youtube.com/watch?v=F_HoMkkRHv8",
+        "opReturnText": "https://www.youtube.com/watch?v=F_HoMkkRHv8",
+        "blockHeight": 15592675,
+        "blockTime": 1660630825
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/FTeFK8dkBt8jNqRkVVwTNBRANqozfTFvQEmP3g6sa4kc-d6d6d5437de0.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "da9772bb1aadea3687a8b6c9d609c1111b77ca65dcbbf79c2ecf90337cec751a",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/FiHpYGQj6dYs9oy5h4PqZkRYrmAZSrYidXHwhvFpdJU9-da9772bb1aad.json",
+      "summary": {
+        "txid": "da9772bb1aadea3687a8b6c9d609c1111b77ca65dcbbf79c2ecf90337cec751a",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=y0wsO9dr8tA",
+        "primaryUrl": "https://www.youtube.com/watch?v=y0wsO9dr8tA",
+        "opReturnText": "https://www.youtube.com/watch?v=y0wsO9dr8tA",
+        "blockHeight": 15592650,
+        "blockTime": 1660630586
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/FiHpYGQj6dYs9oy5h4PqZkRYrmAZSrYidXHwhvFpdJU9-da9772bb1aad.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "555cbe13066c892deeb2746c96cdefbae84e4d684344d6b1f8f6d24f2ffe3549",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/6kDgDq3d1c7YyRxBYnnB2ePRdXPPkQfUUCnMrZdaDkde-555cbe13066c.json",
+      "summary": {
+        "txid": "555cbe13066c892deeb2746c96cdefbae84e4d684344d6b1f8f6d24f2ffe3549",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=hMsJlJdWof8",
+        "primaryUrl": "https://www.youtube.com/watch?v=hMsJlJdWof8",
+        "opReturnText": "https://www.youtube.com/watch?v=hMsJlJdWof8",
+        "blockHeight": 15592626,
+        "blockTime": 1660630164
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/6kDgDq3d1c7YyRxBYnnB2ePRdXPPkQfUUCnMrZdaDkde-555cbe13066c.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a2a8a57156047e2a1b2399222317278c584d0c985401e538078814f44f6fe487",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/BwxCXF41TancQAihwuiL9TDAibU67G5sruiek1s2r2Ni-a2a8a5715604.json",
+      "summary": {
+        "txid": "a2a8a57156047e2a1b2399222317278c584d0c985401e538078814f44f6fe487",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "IMMIGRANT SONG dLIVE 1972",
+        "primaryUrl": "https://youtu.be/RlNhD0oS5pk",
+        "opReturnText": "https://youtu.be/RlNhD0oS5pk",
+        "blockHeight": 15592588,
+        "blockTime": 1660629545
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/BwxCXF41TancQAihwuiL9TDAibU67G5sruiek1s2r2Ni-a2a8a5715604.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "c94741e78bf13c9668a7333bd12eb95fcdef2dd661f26d1e478b23f4280932a1",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/EYhy8K448AgUEfF6r3a7i8mPZxbuPHrALabw6D3VQbtt-c94741e78bf1.json",
+      "summary": {
+        "txid": "c94741e78bf13c9668a7333bd12eb95fcdef2dd661f26d1e478b23f4280932a1",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://youtu.be/UmPgMc3R8zg",
+        "primaryUrl": "https://youtu.be/UmPgMc3R8zg",
+        "opReturnText": "https://youtu.be/UmPgMc3R8zg",
+        "blockHeight": 15592555,
+        "blockTime": 1660629242
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/EYhy8K448AgUEfF6r3a7i8mPZxbuPHrALabw6D3VQbtt-c94741e78bf1.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "45a3c9c7c21c2a033e0283b2d066a82d01da1f77836d2c92b56464e500d00bf9",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/5gqzCntZTv6DLvjou4God6bo81HqLiXBhzFh7p85j2uW-45a3c9c7c21c.json",
+      "summary": {
+        "txid": "45a3c9c7c21c2a033e0283b2d066a82d01da1f77836d2c92b56464e500d00bf9",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=nMW4sRmRwqI",
+        "primaryUrl": "https://www.youtube.com/watch?v=nMW4sRmRwqI",
+        "opReturnText": "https://www.youtube.com/watch?v=nMW4sRmRwqI",
+        "blockHeight": 15592522,
+        "blockTime": 1660628398
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/5gqzCntZTv6DLvjou4God6bo81HqLiXBhzFh7p85j2uW-45a3c9c7c21c.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "18e2e97489dc646258ac08b1013911403cc4bd93f5fbeee64175b8d013f18bbb",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/2g9U5MWiHGKxtscNji5FtUqjakKej6yPBTtQcs9ccsvA-18e2e97489dc.json",
+      "summary": {
+        "txid": "18e2e97489dc646258ac08b1013911403cc4bd93f5fbeee64175b8d013f18bbb",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=5IsSpAOD6K8",
+        "primaryUrl": "https://www.youtube.com/watch?v=5IsSpAOD6K8",
+        "opReturnText": "https://www.youtube.com/watch?v=5IsSpAOD6K8",
+        "blockHeight": 15592499,
+        "blockTime": 1660628179
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/2g9U5MWiHGKxtscNji5FtUqjakKej6yPBTtQcs9ccsvA-18e2e97489dc.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "ac80211849713542968de84569d374a7678fa3e6fa332f8a7ef32521d43129c0",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/CcNSeYvXRiFFjL8qsjhBdNmCfLhxPF3G29MjdnAXxDSF-ac8021184971.json",
+      "summary": {
+        "txid": "ac80211849713542968de84569d374a7678fa3e6fa332f8a7ef32521d43129c0",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=AjPau5QYtYs",
+        "primaryUrl": "https://www.youtube.com/watch?v=AjPau5QYtYs",
+        "opReturnText": "https://www.youtube.com/watch?v=AjPau5QYtYs",
+        "blockHeight": 15592362,
+        "blockTime": 1660626312
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/CcNSeYvXRiFFjL8qsjhBdNmCfLhxPF3G29MjdnAXxDSF-ac8021184971.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/69daSWDZUHr4DzaWZp6HijdPxj2SmP8kF6KMv2PVo3mP-4c807036e796.json",
+      "summary": {
+        "txid": "4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Digibyte Tunnel",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3763785,
+        "blockTime": 1627690388
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/69daSWDZUHr4DzaWZp6HijdPxj2SmP8kF6KMv2PVo3mP-4c807036e796.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1288a0016c4e93d67561a66946e6aeb5a4aa92907239f435f8ec55ef16e51076",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/2FMAtJHM2ncsmpftsRr9T6swzu2tmcJ71fPt5CQemmNu-1288a0016c4e.json",
+      "summary": {
+        "txid": "1288a0016c4e93d67561a66946e6aeb5a4aa92907239f435f8ec55ef16e51076",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://youtu.be/bcG3hLnDB1Q",
+        "primaryUrl": "https://youtu.be/bcG3hLnDB1Q",
+        "opReturnText": "https://youtu.be/bcG3hLnDB1Q",
+        "blockHeight": 13144174,
+        "blockTime": 1624039790
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/2FMAtJHM2ncsmpftsRr9T6swzu2tmcJ71fPt5CQemmNu-1288a0016c4e.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "da174a388421ff803b7f4a37c5d87e0a516685afd67d7c4ba401b760d3671364",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/FgLUbj1bmAWypb1RHaTDYapGayNrK56wbTkZLPbcb1oy-da174a388421.json",
+      "summary": {
+        "txid": "da174a388421ff803b7f4a37c5d87e0a516685afd67d7c4ba401b760d3671364",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=Pzl1B7nB9Kc",
+        "primaryUrl": "https://www.youtube.com/watch?v=Pzl1B7nB9Kc",
+        "opReturnText": "https://www.youtube.com/watch?v=Pzl1B7nB9Kc",
+        "blockHeight": 13117289,
+        "blockTime": 1623636785
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/FgLUbj1bmAWypb1RHaTDYapGayNrK56wbTkZLPbcb1oy-da174a388421.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "47a08b32dfc9dbfd1298748ed70792d7a6e48e06cd4efcb1e4193ed03365174e",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/5pbw54oHJ4x5wrMVEMny3uPojuGWE6EtSUvmGFqkqGJh-47a08b32dfc9.json",
+      "summary": {
+        "txid": "47a08b32dfc9dbfd1298748ed70792d7a6e48e06cd4efcb1e4193ed03365174e",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://app.dragonglass.me/hedera/transactions/00429551622056478438000000",
+        "primaryUrl": "https://app.dragonglass.me/hedera/transactions/00429551622056478438000000",
+        "opReturnText": "https://app.dragonglass.me/hedera/transactions/00429551622056478438000000",
+        "blockHeight": 13095185,
+        "blockTime": 1623306503
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/5pbw54oHJ4x5wrMVEMny3uPojuGWE6EtSUvmGFqkqGJh-47a08b32dfc9.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1b0fddccccb4b495213b53749d164a74403c0228c5f4dfcd62a2986a81552c00",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/2pe3L8auArUr2tX1dDNZ6YgricUiHbBcVKMk7xPMBYwR-1b0fddccccb4.json",
+      "summary": {
+        "txid": "1b0fddccccb4b495213b53749d164a74403c0228c5f4dfcd62a2986a81552c00",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://youtu.be/VbD_kBJc_gI",
+        "primaryUrl": "https://youtu.be/VbD_kBJc_gI",
+        "opReturnText": "https://youtu.be/VbD_kBJc_gI",
+        "blockHeight": 13094105,
+        "blockTime": 1623290406
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/2pe3L8auArUr2tX1dDNZ6YgricUiHbBcVKMk7xPMBYwR-1b0fddccccb4.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "9bc3dc1d575face21eaac3f817b88e5e18ddf5c3bd1408fe29d31df70ef6d17b",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/BV3QvtxhvZgCppGP4NfsCCeFcWeyrTz1o7rJsXqEWPVt-9bc3dc1d575f.json",
+      "summary": {
+        "txid": "9bc3dc1d575face21eaac3f817b88e5e18ddf5c3bd1408fe29d31df70ef6d17b",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Message to Elon Musk",
+        "primaryUrl": "https://m.youtube.com/watch?v=UG07x3aN3b0",
+        "opReturnText": "https://m.youtube.com/watch?v=UG07x3aN3b0",
+        "blockHeight": 13077099,
+        "blockTime": 1623036413
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/BV3QvtxhvZgCppGP4NfsCCeFcWeyrTz1o7rJsXqEWPVt-9bc3dc1d575f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "fa992c2a7f0f04836d667cef995317446ecf1caa193e75936c23f0ffe53e293a",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/HsEPgK7iX61x1LHjg8niZh7nPKnm2cRNR4BJ9ortzcch-fa992c2a7f0f.json",
+      "summary": {
+        "txid": "fa992c2a7f0f04836d667cef995317446ecf1caa193e75936c23f0ffe53e293a",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "Nancy Fraser - Polyani",
+        "primaryUrl": "https://www.youtube.com/watch?v=IuZDZ0RjFTs",
+        "opReturnText": "https://www.youtube.com/watch?v=IuZDZ0RjFTs",
+        "blockHeight": 13076016,
+        "blockTime": 1623020334
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/HsEPgK7iX61x1LHjg8niZh7nPKnm2cRNR4BJ9ortzcch-fa992c2a7f0f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "f89f25d31533528a6ca38c745ff6da753a97fd0f7942bafb2814c7bfee97172c",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/HjWrtTRdw5AfnKECGoVcessp5kJKJyHC2ydxubtcJ9uD-f89f25d31533.json",
+      "summary": {
+        "txid": "f89f25d31533528a6ca38c745ff6da753a97fd0f7942bafb2814c7bfee97172c",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=-fWw7FE9tTo",
+        "primaryUrl": "https://www.youtube.com/watch?v=-fWw7FE9tTo",
+        "opReturnText": "https://www.youtube.com/watch?v=-fWw7FE9tTo",
+        "blockHeight": 13063231,
+        "blockTime": 1622829200
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/HjWrtTRdw5AfnKECGoVcessp5kJKJyHC2ydxubtcJ9uD-f89f25d31533.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "8e60f213a6b72f9b26f62d45ae9a2b2e3a1c0794bc2a7b37094870126a5ef960",
+      "coin": "digibyte",
+      "ticker": "DGB",
+      "path": "transactions/digibyte/Aandfy5CkR2TLvQfMdjiUrsMPjiWmFz6ErA2NWEkAmdH-8e60f213a6b7.json",
+      "summary": {
+        "txid": "8e60f213a6b72f9b26f62d45ae9a2b2e3a1c0794bc2a7b37094870126a5ef960",
+        "coin": "digibyte",
+        "ticker": "DGB",
+        "title": "https://www.youtube.com/watch?v=7kdzA1sY0mI",
+        "primaryUrl": "https://www.youtube.com/watch?v=7kdzA1sY0mI",
+        "opReturnText": "https://www.youtube.com/watch?v=7kdzA1sY0mI",
+        "blockHeight": 13062957,
+        "blockTime": 1622825136
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/digibyte/Aandfy5CkR2TLvQfMdjiUrsMPjiWmFz6ErA2NWEkAmdH-8e60f213a6b7.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "e6b4e42e98ad7582d36975e907822591b298954f06b89ad17823d4290c640dc3",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/GXakbidA1sKtwvPnowAtYXruSs6o4uBe8kZf8BNWy7FG-e6b4e42e98ad.json",
+      "summary": {
+        "txid": "e6b4e42e98ad7582d36975e907822591b298954f06b89ad17823d4290c640dc3",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "One Eye Gone Black",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3419679,
+        "blockTime": 1605710067
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/GXakbidA1sKtwvPnowAtYXruSs6o4uBe8kZf8BNWy7FG-e6b4e42e98ad.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "40d29b992262f693f6a8c5c3b95d43a750082c9acb6ec0f6fadf9d0ee0769b96",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/5N3Mc7wosWoTAzL4ybZnkymyQdB57RCXQwGGiKa7rkgD-40d29b992262.json",
+      "summary": {
+        "txid": "40d29b992262f693f6a8c5c3b95d43a750082c9acb6ec0f6fadf9d0ee0769b96",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "It Is Happening Again",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3412231,
+        "blockTime": 1605234314
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/5N3Mc7wosWoTAzL4ybZnkymyQdB57RCXQwGGiKa7rkgD-40d29b992262.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "dad815b2c83bae264427700d75391d6e5baf796cea4f827a912207a46569f5e3",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/FjGz767uLrasv3WBmvJ6S3JX7NXx9Kzic3H1hh2PVHKp-dad815b2c83b.json",
+      "summary": {
+        "txid": "dad815b2c83bae264427700d75391d6e5baf796cea4f827a912207a46569f5e3",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Echoland Broadcast",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3409107,
+        "blockTime": 1605034764
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/FjGz767uLrasv3WBmvJ6S3JX7NXx9Kzic3H1hh2PVHKp-dad815b2c83b.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "efd71d2d5a864af5cbdff42186ae08484db5f8a43a6832ef4bab167ac66bd0b5",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/H9EgtGS5gUKg19rdTtq5sLK6pPhsganWcfBhPnvPC6j6-efd71d2d5a86.json",
+      "summary": {
+        "txid": "efd71d2d5a864af5cbdff42186ae08484db5f8a43a6832ef4bab167ac66bd0b5",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "I Am Root",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3398269,
+        "blockTime": 1604342469
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/H9EgtGS5gUKg19rdTtq5sLK6pPhsganWcfBhPnvPC6j6-efd71d2d5a86.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "afb6b4b74a1d85a512e73de89c0a5cd2d3e8509bbce46843d953dbdad27f543f",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/Cpuw885qNSBT9mX3QrPQXM6QM436QqNbVtW3reGsUzk6-afb6b4b74a1d.json",
+      "summary": {
+        "txid": "afb6b4b74a1d85a512e73de89c0a5cd2d3e8509bbce46843d953dbdad27f543f",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Dogsteregghunt",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3380029,
+        "blockTime": 1603177360
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/Cpuw885qNSBT9mX3QrPQXM6QM436QqNbVtW3reGsUzk6-afb6b4b74a1d.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/3FMniKB1Vt5gYhu9nh9aB8QxbFHVFMUUSoBGvSM2x1nX-216502aa1a76.json",
+      "summary": {
+        "txid": "216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "It Is Happening Again",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3364800,
+        "blockTime": 1602204583
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/3FMniKB1Vt5gYhu9nh9aB8QxbFHVFMUUSoBGvSM2x1nX-216502aa1a76.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "81de27c0cf2a92e79902d85bc93d0290c4ae5c3b28d92fcec56af4afc42711a9",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/9jx4xfiPi3tmGDBYABEqFr8iW1gbRMLfs4oi8HuiJ31i-81de27c0cf2a.json",
+      "summary": {
+        "txid": "81de27c0cf2a92e79902d85bc93d0290c4ae5c3b28d92fcec56af4afc42711a9",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Dimecashdiner",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3352592,
+        "blockTime": 1601424778
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/9jx4xfiPi3tmGDBYABEqFr8iW1gbRMLfs4oi8HuiJ31i-81de27c0cf2a.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/Bu3m9Dqm6H1x7bg3rkYYtdHzA18Gs9bFbmJ4p9CRqnaJ-a1ea317adf91.json",
+      "summary": {
+        "txid": "a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Dimecashdiner",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3284470,
+        "blockTime": 1597073376
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/Bu3m9Dqm6H1x7bg3rkYYtdHzA18Gs9bFbmJ4p9CRqnaJ-a1ea317adf91.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "ad856c718513405c69bf40608951b10e615ba771f95793c94a03b229203d6f72",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/CgMXsQvcw1ViQCv5g9bCARkeLJYnUgRm9yrAqUJ59k7j-ad856c718513.json",
+      "summary": {
+        "txid": "ad856c718513405c69bf40608951b10e615ba771f95793c94a03b229203d6f72",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Doge to Digibyte",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3282942,
+        "blockTime": 1596975772
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/CgMXsQvcw1ViQCv5g9bCARkeLJYnUgRm9yrAqUJ59k7j-ad856c718513.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "2d661575733555be18fb9b059a1f2ca59f1e0dc6ce32afaa15a2051b45c32e3b",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/44DdXpKv1LoTxKp3x64kyqUDj47Kx8tfqMt23b6sj3ai-2d6615757335.json",
+      "summary": {
+        "txid": "2d661575733555be18fb9b059a1f2ca59f1e0dc6ce32afaa15a2051b45c32e3b",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Free Speech",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3273847,
+        "blockTime": 1596394815
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/44DdXpKv1LoTxKp3x64kyqUDj47Kx8tfqMt23b6sj3ai-2d6615757335.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "01064494e91aca1255a8336134ffeac15c5c73ab0bd8c1457d52c4ee116802a9",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/4zxAMnxV4nCn52jQRmtkEDrJwAT1ZHtDQd14RrVZgBA-01064494e91a.json",
+      "summary": {
+        "txid": "01064494e91aca1255a8336134ffeac15c5c73ab0bd8c1457d52c4ee116802a9",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Free Speech",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3273842,
+        "blockTime": 1596394495
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/4zxAMnxV4nCn52jQRmtkEDrJwAT1ZHtDQd14RrVZgBA-01064494e91a.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/91zVjm6NNLd43zpSqyAtesU8cdjDWJn9m4zaPdx8TgoJ-771e81788d16.json",
+      "summary": {
+        "txid": "771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "His Is Only a Test",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3194069,
+        "blockTime": 1591298867
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/91zVjm6NNLd43zpSqyAtesU8cdjDWJn9m4zaPdx8TgoJ-771e81788d16.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "091aed854be8b111a450ce7fd6f0f8da296fa9767cb431be7fe2cd79f450f0d3",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/cYV6SbNmtwBuxaGz1MgnbzVQeduY6Yp3Ke2HMh6c4Gz-091aed854be8.json",
+      "summary": {
+        "txid": "091aed854be8b111a450ce7fd6f0f8da296fa9767cb431be7fe2cd79f450f0d3",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "SECREThBEACHhSOLhLLC db",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3192367,
+        "blockTime": 1591190149
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/cYV6SbNmtwBuxaGz1MgnbzVQeduY6Yp3Ke2HMh6c4Gz-091aed854be8.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/8RZsP9jDL9g1iNuCKS1WYLuPZGsLdUoa283mRW1LPZyL-6e4ce9a0a1c5.json",
+      "summary": {
+        "txid": "6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "SECREThBEACHhSOLhLLC db",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3192286,
+        "blockTime": 1591184975
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/8RZsP9jDL9g1iNuCKS1WYLuPZGsLdUoa283mRW1LPZyL-6e4ce9a0a1c5.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/A4ysFrgL5tLmx4GqToFKpUSuZ9YfJXrsu8Yd7kf9XFyt-86be3951cadf.json",
+      "summary": {
+        "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "DEARhSTEVENhKING",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3162963,
+        "blockTime": 1589311922
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/A4ysFrgL5tLmx4GqToFKpUSuZ9YfJXrsu8Yd7kf9XFyt-86be3951cadf.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/VxdeM63K73g8anitEuBduR3o2HKX9Uw1Vf1SL7FKih7-076b2a6cb445.json",
+      "summary": {
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Ed",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3020510,
+        "blockTime": 1580212509
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/VxdeM63K73g8anitEuBduR3o2HKX9Uw1Vf1SL7FKih7-076b2a6cb445.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "844ed689c160ab910b624ee050532b9a26b08243353e130446cc16eb601073d5",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/9uUYNUVt519ss5MNmwYtjRMFfD7z42vn4LkeTBwcEy3A-844ed689c160.json",
+      "summary": {
+        "txid": "844ed689c160ab910b624ee050532b9a26b08243353e130446cc16eb601073d5",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "transaction 844ed689c1…eb601073d5",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 3019352,
+        "blockTime": 1580138539
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/9uUYNUVt519ss5MNmwYtjRMFfD7z42vn4LkeTBwcEy3A-844ed689c160.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/7qNmaQyupXqUUhwWvYqgVccFfgYWwUbx6Gi3fPmMhWC9-658a9d3a9a56.json",
+      "summary": {
+        "txid": "658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Better Communicate",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2959758,
+        "blockTime": 1576146515
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/7qNmaQyupXqUUhwWvYqgVccFfgYWwUbx6Gi3fPmMhWC9-658a9d3a9a56.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/2t5Awf4Jeien1DzX4YovH1fYAAmqLm4iDWSq19BpbhPb-1bf1065b2a39.json",
+      "summary": {
+        "txid": "1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Compound Message Can",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2959757,
+        "blockTime": 1576146446
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/2t5Awf4Jeien1DzX4YovH1fYAAmqLm4iDWSq19BpbhPb-1bf1065b2a39.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "f809c64fbeda5d09897fe91ef5b547e5d763e528380e267c3580a4914762325a",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/HhEkinA632e91PoXCtJmKfA5d6t864LiusgHZ7hePYHX-f809c64fbeda.json",
+      "summary": {
+        "txid": "f809c64fbeda5d09897fe91ef5b547e5d763e528380e267c3580a4914762325a",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Line Messages. a Large",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2959756,
+        "blockTime": 1576146378
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/HhEkinA632e91PoXCtJmKfA5d6t864LiusgHZ7hePYHX-f809c64fbeda.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/DGpEP2xC2WykeiaCRELWgsKbJPjkYTWCZ7uZWKFxVdtC-b6595bf1fe25.json",
+      "summary": {
+        "txid": "b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Eterthielishariseldon",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2941061,
+        "blockTime": 1574866092
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/DGpEP2xC2WykeiaCRELWgsKbJPjkYTWCZ7uZWKFxVdtC-b6595bf1fe25.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "9f2d2e06ec8019f6585da4f07268f8515117d438daad808b90503c35d72c62fc",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/BiMnJu1VAsoqGdJGiwbuLYDDxSsTubRbhkpaY3wVrb1D-9f2d2e06ec80.json",
+      "summary": {
+        "txid": "9f2d2e06ec8019f6585da4f07268f8515117d438daad808b90503c35d72c62fc",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Flying Spaghetti Monster",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2928639,
+        "blockTime": 1574015398
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/BiMnJu1VAsoqGdJGiwbuLYDDxSsTubRbhkpaY3wVrb1D-9f2d2e06ec80.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "8dbb16bd9d8f2172b5415ec1e5263140c292f6be71a801ba5d30200ca40bbe87",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/AYFwy3cXmrtNVv9y3DcB49L1M1ooupCzYngyzXi9XSn2-8dbb16bd9d8f.json",
+      "summary": {
+        "txid": "8dbb16bd9d8f2172b5415ec1e5263140c292f6be71a801ba5d30200ca40bbe87",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "C Ip Addr 1o4 248 156 22-",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2921956,
+        "blockTime": 1573557728
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/AYFwy3cXmrtNVv9y3DcB49L1M1ooupCzYngyzXi9XSn2-8dbb16bd9d8f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/7irFXBFp2oif9ysMsBAqE2qfzbeeUHDgWy9WsGdoibiV-63de9f4da106.json",
+      "summary": {
+        "txid": "63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "ONTACT JOHNrRIGLER1ORG",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2904169,
+        "blockTime": 1572339624
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/7irFXBFp2oif9ysMsBAqE2qfzbeeUHDgWy9WsGdoibiV-63de9f4da106.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "f54449b85ec09dd8c1553b8f682db6499e2eb597b3508dd01ea6868ec6c25200",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/HWRHFX5LdWyc1moG48HvZ4xCcGfvsowF7xT4gGmbZMdh-f54449b85ec0.json",
+      "summary": {
+        "txid": "f54449b85ec09dd8c1553b8f682db6499e2eb597b3508dd01ea6868ec6c25200",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "ONTACT JOHNrRIGLER1ORG",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2904024,
+        "blockTime": 1572329694
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/HWRHFX5LdWyc1moG48HvZ4xCcGfvsowF7xT4gGmbZMdh-f54449b85ec0.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "c56473b886c839793a59cb795f375e3c0ad98f67559379e319cc6154667061be",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/EHYA6JJYfdWimAzyQ5SpMfBYtkA7BPHeSLozyaxJe7LZ-c56473b886c8.json",
+      "summary": {
+        "txid": "c56473b886c839793a59cb795f375e3c0ad98f67559379e319cc6154667061be",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "His Is an Example of A",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2891311,
+        "blockTime": 1571459072
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/EHYA6JJYfdWimAzyQ5SpMfBYtkA7BPHeSLozyaxJe7LZ-c56473b886c8.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/2tNGHD4ZPNv5MrqxiVvrGLCQjkeXuYGPdiwfPuYoKPA5-1c0459d063bd.json",
+      "summary": {
+        "txid": "1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Otta Light Gotta Light",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2890338,
+        "blockTime": 1571392439
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/2tNGHD4ZPNv5MrqxiVvrGLCQjkeXuYGPdiwfPuYoKPA5-1c0459d063bd.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/8jm5SRgKQopgpBwzoy9baVty7Gg6VQJSBv6MVh6kZGpT-72f60a3a25e2.json",
+      "summary": {
+        "txid": "72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "While Breakerz Wake D",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2863688,
+        "blockTime": 1569567372
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/8jm5SRgKQopgpBwzoy9baVty7Gg6VQJSBv6MVh6kZGpT-72f60a3a25e2.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "642d35082905aa32c1b72f6bcfd39a989f28acb3f989cb6c52ac073c0d122312",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/7k3ka5qbcAhRWwFdXK29NrpRMQ2hrvi9tLkKYdeZaDjP-642d35082905.json",
+      "summary": {
+        "txid": "642d35082905aa32c1b72f6bcfd39a989f28acb3f989cb6c52ac073c0d122312",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "LIhLjD8JHk5EC BY bQh28-Pb",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2840215,
+        "blockTime": 1567959875
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/7k3ka5qbcAhRWwFdXK29NrpRMQ2hrvi9tLkKYdeZaDjP-642d35082905.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "7c61b1ef1b1f6d00aa26e4d110efcb64e4ab9df48e781ef5322dce6355026165",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/9NXxUkKUSJZ5DWjH7rB7zv1sQaKsW4mSdWLKudPk4Hw2-7c61b1ef1b1f.json",
+      "summary": {
+        "txid": "7c61b1ef1b1f6d00aa26e4d110efcb64e4ab9df48e781ef5322dce6355026165",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2818416,
+        "blockTime": 1566467019
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/9NXxUkKUSJZ5DWjH7rB7zv1sQaKsW4mSdWLKudPk4Hw2-7c61b1ef1b1f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "8861b8877484816b104ad732fbfd7c70ddc4a79fbf95c94b9afe10738527fcd8",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/ABNsZLVfcXJHDT7HHCKe6qHbVGVHMt143gWZGJfBDHCT-8861b8877484.json",
+      "summary": {
+        "txid": "8861b8877484816b104ad732fbfd7c70ddc4a79fbf95c94b9afe10738527fcd8",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2814264,
+        "blockTime": 1566182678
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/ABNsZLVfcXJHDT7HHCKe6qHbVGVHMt143gWZGJfBDHCT-8861b8877484.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/ETB1kXc953Y5xAzTJ2L4MjMBxYkdBEMEJg5BCLpoQhWr-c7dc5a4d7ff1.json",
+      "summary": {
+        "txid": "c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2800146,
+        "blockTime": 1565215838
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/ETB1kXc953Y5xAzTJ2L4MjMBxYkdBEMEJg5BCLpoQhWr-c7dc5a4d7ff1.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/3JRd6ex7DXMT9RGwqbmYY9cBhXrxr2oNcjGdNP1jZqhg-222e1694eefc.json",
+      "summary": {
+        "txid": "222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "TCPNa1B8p3L.rsVH6X p5: E",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2794716,
+        "blockTime": 1564843976
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/3JRd6ex7DXMT9RGwqbmYY9cBhXrxr2oNcjGdNP1jZqhg-222e1694eefc.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "9d8bd0c12b180ed6baf61c8bb69be449ccc90ed627d8311f4ceee164b812ab50",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/BbzfQ6mZ48SdvRhsNFa1DMJk2TWG6zVsi3zocKiGYW4f-9d8bd0c12b18.json",
+      "summary": {
+        "txid": "9d8bd0c12b180ed6baf61c8bb69be449ccc90ed627d8311f4ceee164b812ab50",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Such Mcafee 2o2o Winner",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2786683,
+        "blockTime": 1564293854
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/BbzfQ6mZ48SdvRhsNFa1DMJk2TWG6zVsi3zocKiGYW4f-9d8bd0c12b18.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "9bf78a832124a208902cbd1d5c3341d6964df4019a851488404189b191297ba5",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/BVq7wkeq7y1rThSo8V4mhGbfbatiQSpVWr6NW1upLBiC-9bf78a832124.json",
+      "summary": {
+        "txid": "9bf78a832124a208902cbd1d5c3341d6964df4019a851488404189b191297ba5",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2785222,
+        "blockTime": 1564193801
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/BVq7wkeq7y1rThSo8V4mhGbfbatiQSpVWr6NW1upLBiC-9bf78a832124.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/7x4u2XnNQz628NayTKnkPAr929QknPSbeA25V2fJsjpc-674178f04f2c.json",
+      "summary": {
+        "txid": "674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Gnu John Dearheart D",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2782809,
+        "blockTime": 1564028552
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/7x4u2XnNQz628NayTKnkPAr929QknPSbeA25V2fJsjpc-674178f04f2c.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/3FeHyMfMSaiWQYdfeqBTLNmDKKm8ZcSd3XSiYznKeG5H-2177ac0d0689.json",
+      "summary": {
+        "txid": "2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Waffle Way D",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2772606,
+        "blockTime": 1563329822
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/3FeHyMfMSaiWQYdfeqBTLNmDKKm8ZcSd3XSiYznKeG5H-2177ac0d0689.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/B1v7fG2hc1MeKhEWpR9BpCR8Twr5U2aoV49SYcfeL1gM-94d0ed27787d.json",
+      "summary": {
+        "txid": "94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Finnegans Wake",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2764925,
+        "blockTime": 1562803805
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/B1v7fG2hc1MeKhEWpR9BpCR8Twr5U2aoV49SYcfeL1gM-94d0ed27787d.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/FJfx6b4UrNX64jeK1YmoBGFBAPwJF8vUAhS2xAja9fyv-d48a8814204e.json",
+      "summary": {
+        "txid": "d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "Branifunboy D",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2764388,
+        "blockTime": 1562767030
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/FJfx6b4UrNX64jeK1YmoBGFBAPwJF8vUAhS2xAja9fyv-d48a8814204e.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    },
+    {
+      "txid": "d7589330977f13c5fc48804b56909a37088cd2d20f960ed6a6e471a2a79fad37",
+      "coin": "dogecoin",
+      "ticker": "DOGE",
+      "path": "transactions/dogecoin/FVczVGhN7Prt48bh6TT6qMMpRxgHt2Nu2JxjBAdxQZgS-d7589330977f.json",
+      "summary": {
+        "txid": "d7589330977f13c5fc48804b56909a37088cd2d20f960ed6a6e471a2a79fad37",
+        "coin": "dogecoin",
+        "ticker": "DOGE",
+        "title": "transaction d758933097…a2a79fad37",
+        "primaryUrl": "",
+        "opReturnText": "",
+        "blockHeight": 2546136,
+        "blockTime": 1547820522
+      },
+      "discoverySource": "local-static",
+      "provenance": {
+        "kind": "filesystem-json",
+        "path": "transactions/dogecoin/FVczVGhN7Prt48bh6TT6qMMpRxgHt2Nu2JxjBAdxQZgS-d7589330977f.json"
+      },
+      "contractName": "",
+      "contractAddress": ""
+    }
+  ]
+}

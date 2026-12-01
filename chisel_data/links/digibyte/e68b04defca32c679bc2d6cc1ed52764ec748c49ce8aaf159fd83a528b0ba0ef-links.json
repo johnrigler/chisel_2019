@@ -1,0 +1,35 @@
+{
+  "txid": "e68b04defca32c679bc2d6cc1ed52764ec748c49ce8aaf159fd83a528b0ba0ef",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-21T11:27:20.246Z",
+  "displayTitle": "Cicada 3301",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "free-verse",
+      "address": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+      "coin": "DGB",
+      "marker": "DDD",
+      "decoded": "Ddddddddddddddddddddddddd",
+      "rawDecoded": "DDDDDDDDDDDDDDDDDDDDDDDDD"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxCiCADAx33c1zzzzzzzzzzzzzz54ALU7",
+      "coin": "DGB",
+      "marker": "DCx",
+      "decoded": "Cicada 3301",
+      "rawDecoded": "CICADA 3301"
+    },
+    {
+      "kind": "address",
+      "address": "DHooQkHNjos8X15qczAsA3s5cJEMGksdvj",
+      "coin": "DGB",
+      "marker": "DHo",
+      "decoded": "OQkHNjOs8X15q0 AsA3s50JEM",
+      "rawDecoded": "OQkHNjOs8X15q0 AsA3s50JEM"
+    }
+  ]
+}

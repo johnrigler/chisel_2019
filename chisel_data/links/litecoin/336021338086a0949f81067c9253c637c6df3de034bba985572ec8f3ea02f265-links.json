@@ -1,0 +1,27 @@
+{
+  "txid": "336021338086a0949f81067c9253c637c6df3de034bba985572ec8f3ea02f265",
+  "coin": "litecoin",
+  "generatedAt": "2026-10-10T04:31:34.085Z",
+  "displayTitle": "transaction 3360213380…f3ea02f265",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "thunderword-index",
+      "address": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLXgkk2V",
+      "coin": "LTC",
+      "marker": "LLL",
+      "decoded": "Lllllllllllllllllllllllll",
+      "rawDecoded": "LLLLLLLLLLLLLLLLLLLLLLLLL"
+    }
+  ]
+}

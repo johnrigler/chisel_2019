@@ -1,0 +1,65 @@
+{
+  "schema": "chisel.data-manifest/v1",
+  "version": 1,
+  "title": "Chisel local datastore",
+  "generatedAt": "2026-07-22T23:01:23Z",
+  "generatedBy": "tools/chisel_index/indexer.py",
+  "baseUrl": "./data/",
+  "defaultIndex": "index/portal.index.json",
+  "records": 151,
+  "hashes": {
+    "index/portal.index.json": "sha256-7fb5b0526b93cd4dfb2815899d41819824345c461ad303f2eeb1fab13b826438"
+  },
+  "indexes": {
+    "portableJson": "index/portal.index.json",
+    "fileProxyJson": "index/transactions.index.json",
+    "sqlite": "index/chisel.sqlite3",
+    "sqliteSchemaVersion": "1",
+    "sourceOfTruth": "filesystem"
+  },
+  "rabbitTrails": {
+    "path": "rabbit-trails/",
+    "schema": "chisel.rabbit-trail/v1",
+    "records": 0,
+    "acceptedImportFormats": [
+      "json",
+      "yaml",
+      "daisy-text",
+      "plain-text"
+    ]
+  },
+  "search": {
+    "crossChain": true,
+    "fields": [
+      "txid",
+      "address",
+      "partial-address",
+      "title",
+      "op-return",
+      "url",
+      "satoshi-code",
+      "amount",
+      "rabbit-trail"
+    ]
+  },
+  "authoring": {
+    "autoSaveFetchedTransactions": true,
+    "cacheFetchedTransactionsWithFileProxy": true,
+    "autoHydrateLocalTransactions": true,
+    "saveDiscoveredLinks": true,
+    "autoFetchRabbitTrails": true,
+    "saveDiscoveredRabbitTrails": true,
+    "saveRabbitTrailTransactions": true,
+    "autoIndexWrites": true
+  },
+  "runtimeRequires": [
+    "browser"
+  ],
+  "runtimeDoesNotRequire": [
+    "sqlite",
+    "fileProxy",
+    "node",
+    "bun",
+    "deno"
+  ]
+}

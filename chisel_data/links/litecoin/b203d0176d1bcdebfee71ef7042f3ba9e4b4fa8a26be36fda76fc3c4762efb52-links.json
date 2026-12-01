@@ -1,0 +1,68 @@
+{
+  "txid": "b203d0176d1bcdebfee71ef7042f3ba9e4b4fa8a26be36fda76fc3c4762efb52",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-28T01:07:39.240Z",
+  "displayTitle": "https://youtu.be/gGjJFRPtdDI",
+  "urls": [
+    "https://youtu.be/gGjJFRPtdDI"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/gGjJFRPtdDI",
+      "label": "https://youtu.be/gGjJFRPtdDI",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LKxDAViDxLYNCHzzzzzzzzzzzzzzUdPtfz",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "David Lynch",
+      "rawDecoded": "DAVID LYNCH"
+    },
+    {
+      "kind": "address",
+      "address": "LKxDEANxHURLEYzzzzzzzzzzzzzzViJH8k",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "Dean Hurley",
+      "rawDecoded": "DEAN HURLEY"
+    },
+    {
+      "kind": "address",
+      "address": "LKxCHRYSTAxBELLzzzzzzzzzzzzzZQk7y8",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "Chrysta Bell",
+      "rawDecoded": "CHRYSTA BELL"
+    },
+    {
+      "kind": "address",
+      "address": "LLxSoNGzzzzzzzzzzzzzzzzzzzzzY4Yw2J",
+      "coin": "LTC",
+      "marker": "LLx",
+      "decoded": "Song",
+      "rawDecoded": "SONG"
+    },
+    {
+      "kind": "address",
+      "address": "LMxBiRDxoFxFLAMESzzzzzzzzzzzVUVVds",
+      "coin": "LTC",
+      "marker": "LMx",
+      "decoded": "Bird of Flames",
+      "rawDecoded": "BIRD OF FLAMES"
+    }
+  ]
+}

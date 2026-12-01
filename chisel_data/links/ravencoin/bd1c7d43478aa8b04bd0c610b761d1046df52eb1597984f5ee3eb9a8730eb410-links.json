@@ -1,0 +1,52 @@
+{
+  "txid": "bd1c7d43478aa8b04bd0c610b761d1046df52eb1597984f5ee3eb9a8730eb410",
+  "coin": "ravencoin",
+  "generatedAt": "2026-06-15T00:45:49.432Z",
+  "displayTitle": "WHERE-S MY JUULk",
+  "urls": [
+    "https://open.spotify.com/track/0LDDneLNog3r1EkCwhXdsB"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://open.spotify.com/track/0LDDneLNog3r1EkCwhXdsB",
+      "label": "WHERE-S MY JUULk",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "RM5u7Qbe4sLdUnrgKQLBKvreCMRDb5FySU",
+      "coin": "RVN",
+      "marker": "RM5",
+      "decoded": "u7Qbe4sLdUnrgKQLBK.reCMRD",
+      "rawDecoded": "u7Qbe4sLdUnrgKQLBK.reCMRD"
+    },
+    {
+      "kind": "transport",
+      "address": "RBxMoGWAizzzzzzzzzzzzzzzzzzzbSviVJ",
+      "coin": "RVN",
+      "marker": "RBx",
+      "decoded": "Mogwai",
+      "rawDecoded": "MOGWAI"
+    },
+    {
+      "kind": "thunderword-index",
+      "address": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRTvmrjL",
+      "coin": "RVN",
+      "marker": "RRR",
+      "decoded": "Rrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rawDecoded": "RRRRRRRRRRRRRRRRRRRRRRRRR"
+    },
+    {
+      "kind": "subject",
+      "address": "RCxWHEREySxMYxJUULkzzzzzzzzzVu88EE",
+      "coin": "RVN",
+      "marker": "RCx",
+      "decoded": "WHERE-S MY JUULk",
+      "rawDecoded": "WHERE-S MY JUULk"
+    }
+  ]
+}

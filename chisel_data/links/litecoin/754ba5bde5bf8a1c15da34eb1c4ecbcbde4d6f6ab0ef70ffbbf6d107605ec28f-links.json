@@ -1,0 +1,27 @@
+{
+  "txid": "754ba5bde5bf8a1c15da34eb1c4ecbcbde4d6f6ab0ef70ffbbf6d107605ec28f",
+  "coin": "litecoin",
+  "generatedAt": "2026-10-25T02:12:16.049Z",
+  "displayTitle": "Sticker 1EB1DDA7742E62F3",
+  "urls": [],
+  "targets": [],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LdLTDwRkG4SAyD75ZqBz5gA3Wsw9Uca9Zf",
+      "coin": "LTC",
+      "marker": "LdL",
+      "decoded": "TD:RkG4SA-D75ZqB 5gA3Ws:9",
+      "rawDecoded": "TD:RkG4SA-D75ZqB 5gA3Ws:9"
+    },
+    {
+      "kind": "artifact-index",
+      "address": "LLx1EB1DDA7742E62F3zzzzzzzzz3VLKwM",
+      "coin": "LTC",
+      "marker": "LLx",
+      "decoded": "Sticker 1EB1DDA7742E62F3",
+      "rawDecoded": "1EB1DDA7742E62F3"
+    }
+  ]
+}

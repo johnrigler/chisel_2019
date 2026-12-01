@@ -1,0 +1,28 @@
+{
+  "txid": "2d09b13fab3e06348e679accea681c3830711035af8c58de154d8d5b133a2f6c",
+  "coin": "ravencoin",
+  "generatedAt": "2026-07-27T04:48:36.380Z",
+  "displayTitle": "https://youtu.be/EMypuqgfCgU",
+  "urls": [
+    "https://youtu.be/EMypuqgfCgU"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/EMypuqgfCgU",
+      "label": "https://youtu.be/EMypuqgfCgU",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "RM5u7Qbe4sLdUnrgKQLBKvreCMRDb5FySU",
+      "coin": "RVN",
+      "marker": "RM5",
+      "decoded": "u7Qbe4sLdUnrgKQLBK.reCMRD",
+      "rawDecoded": "u7Qbe4sLdUnrgKQLBK.reCMRD"
+    }
+  ]
+}

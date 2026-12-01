@@ -1,0 +1,52 @@
+{
+  "txid": "9d27ec02e56afe73110e2ac4a903b990278020535cead7fa303903fd08a7fd26",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-18T05:40:10.575Z",
+  "displayTitle": "https://youtu.be/2WqW7mxm7Tg?si=Lz-dc9g-G39w77Wl",
+  "urls": [
+    "https://youtu.be/2WqW7mxm7Tg?si=Lz-dc9g-G39w77Wl"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/2WqW7mxm7Tg?si=Lz-dc9g-G39w77Wl",
+      "label": "https://youtu.be/2WqW7mxm7Tg?si=Lz-dc9g-G39w77Wl",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LKxJENNiFERxEWBANKzzzzzzzzzzTvh6Fb",
+      "coin": "LTC",
+      "marker": "LKx",
+      "decoded": "Jennifer Ewbank",
+      "rawDecoded": "JENNIFER EWBANK"
+    },
+    {
+      "kind": "address",
+      "address": "LLxTHExCiPHERxBRiEFzzzzzzzzzYoPto5",
+      "coin": "LTC",
+      "marker": "LLx",
+      "decoded": "The Cipher Brief",
+      "rawDecoded": "THE CIPHER BRIEF"
+    },
+    {
+      "kind": "address",
+      "address": "LMxCoGNiTiVExWARFAREzzzzzzzzYvvDkH",
+      "coin": "LTC",
+      "marker": "LMx",
+      "decoded": "Cognitive Warfare",
+      "rawDecoded": "COGNITIVE WARFARE"
+    }
+  ]
+}

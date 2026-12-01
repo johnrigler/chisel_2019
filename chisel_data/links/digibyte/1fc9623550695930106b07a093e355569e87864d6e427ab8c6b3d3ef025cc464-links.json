@@ -1,0 +1,36 @@
+{
+  "txid": "1fc9623550695930106b07a093e355569e87864d6e427ab8c6b3d3ef025cc464",
+  "coin": "digibyte",
+  "generatedAt": "2026-07-27T21:10:24.050Z",
+  "displayTitle": "https://sora.chatgpt.com/g/gen_01k5bq8kthftga18hkjqn0w2t3",
+  "urls": [
+    "https://sora.chatgpt.com/g/gen_01k5bq8kthftga18hkjqn0w2t3"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://sora.chatgpt.com/g/gen_01k5bq8kthftga18hkjqn0w2t3",
+      "label": "https://sora.chatgpt.com/g/gen_01k5bq8kthftga18hkjqn0w2t3",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "free-verse",
+      "address": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD5SVJPi",
+      "coin": "DGB",
+      "marker": "DDD",
+      "decoded": "Ddddddddddddddddddddddddd",
+      "rawDecoded": "DDDDDDDDDDDDDDDDDDDDDDDDD"
+    },
+    {
+      "kind": "address",
+      "address": "DHooQkHNjos8X15qczAsA3s5cJEMGksdvj",
+      "coin": "DGB",
+      "marker": "DHo",
+      "decoded": "OQkHNjOs8X15q0 AsA3s50JEM",
+      "rawDecoded": "OQkHNjOs8X15q0 AsA3s50JEM"
+    }
+  ]
+}

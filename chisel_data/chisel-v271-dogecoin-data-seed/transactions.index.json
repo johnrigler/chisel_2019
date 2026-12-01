@@ -1,0 +1,1502 @@
+{
+  "ok": true,
+  "generated": 1782273212,
+  "source": "chisel-v271 bundled Dogecoin jist import",
+  "transactions": [
+    {
+      "txid": "4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/69daSWDZUHr4DzaWZp6HijdPxj2SmP8kF6KMv2PVo3mP-4c807036e796.json",
+      "modified": 1782273212,
+      "file_slug": "69daSWDZUHr4DzaWZp6HijdPxj2SmP8kF6KMv2PVo3mP-4c807036e796",
+      "size": 2270,
+      "summary": {
+        "txid": "4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+        "title": "DIGIBYTE TUNNEL",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3763785,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DBx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "DIGIBYTE TUNNEL"
+        ]
+      }
+    },
+    {
+      "txid": "e6b4e42e98ad7582d36975e907822591b298954f06b89ad17823d4290c640dc3",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/GXakbidA1sKtwvPnowAtYXruSs6o4uBe8kZf8BNWy7FG-e6b4e42e98ad.json",
+      "modified": 1782273212,
+      "file_slug": "GXakbidA1sKtwvPnowAtYXruSs6o4uBe8kZf8BNWy7FG-e6b4e42e98ad",
+      "size": 2280,
+      "summary": {
+        "txid": "e6b4e42e98ad7582d36975e907822591b298954f06b89ad17823d4290c640dc3",
+        "title": "ONE EYE GONE BLACK",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3419679,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/e6b4e42e98ad7582d36975e907822591b298954f06b89ad17823d4290c640dc3",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "ONE EYE GONE BLACK"
+        ]
+      }
+    },
+    {
+      "txid": "40d29b992262f693f6a8c5c3b95d43a750082c9acb6ec0f6fadf9d0ee0769b96",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/5N3Mc7wosWoTAzL4ybZnkymyQdB57RCXQwGGiKa7rkgD-40d29b992262.json",
+      "modified": 1782273212,
+      "file_slug": "5N3Mc7wosWoTAzL4ybZnkymyQdB57RCXQwGGiKa7rkgD-40d29b992262",
+      "size": 2286,
+      "summary": {
+        "txid": "40d29b992262f693f6a8c5c3b95d43a750082c9acb6ec0f6fadf9d0ee0769b96",
+        "title": "IT IS HAPPENING AGAIN",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3412231,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/40d29b992262f693f6a8c5c3b95d43a750082c9acb6ec0f6fadf9d0ee0769b96",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "IT IS HAPPENING AGAIN"
+        ]
+      }
+    },
+    {
+      "txid": "dad815b2c83bae264427700d75391d6e5baf796cea4f827a912207a46569f5e3",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/FjGz767uLrasv3WBmvJ6S3JX7NXx9Kzic3H1hh2PVHKp-dad815b2c83b.json",
+      "modified": 1782273212,
+      "file_slug": "FjGz767uLrasv3WBmvJ6S3JX7NXx9Kzic3H1hh2PVHKp-dad815b2c83b",
+      "size": 2280,
+      "summary": {
+        "txid": "dad815b2c83bae264427700d75391d6e5baf796cea4f827a912207a46569f5e3",
+        "title": "ECHOLAND BROADCAST",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3409107,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/dad815b2c83bae264427700d75391d6e5baf796cea4f827a912207a46569f5e3",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "ECHOLAND BROADCAST"
+        ]
+      }
+    },
+    {
+      "txid": "efd71d2d5a864af5cbdff42186ae08484db5f8a43a6832ef4bab167ac66bd0b5",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/H9EgtGS5gUKg19rdTtq5sLK6pPhsganWcfBhPnvPC6j6-efd71d2d5a86.json",
+      "modified": 1782273212,
+      "file_slug": "H9EgtGS5gUKg19rdTtq5sLK6pPhsganWcfBhPnvPC6j6-efd71d2d5a86",
+      "size": 2262,
+      "summary": {
+        "txid": "efd71d2d5a864af5cbdff42186ae08484db5f8a43a6832ef4bab167ac66bd0b5",
+        "title": "I AM ROOT",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3398269,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/efd71d2d5a864af5cbdff42186ae08484db5f8a43a6832ef4bab167ac66bd0b5",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "I AM ROOT"
+        ]
+      }
+    },
+    {
+      "txid": "afb6b4b74a1d85a512e73de89c0a5cd2d3e8509bbce46843d953dbdad27f543f",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/Cpuw885qNSBT9mX3QrPQXM6QM436QqNbVtW3reGsUzk6-afb6b4b74a1d.json",
+      "modified": 1782273212,
+      "file_slug": "Cpuw885qNSBT9mX3QrPQXM6QM436QqNbVtW3reGsUzk6-afb6b4b74a1d",
+      "size": 2272,
+      "summary": {
+        "txid": "afb6b4b74a1d85a512e73de89c0a5cd2d3e8509bbce46843d953dbdad27f543f",
+        "title": "DOGSTEREGGHUNT",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3380029,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/afb6b4b74a1d85a512e73de89c0a5cd2d3e8509bbce46843d953dbdad27f543f",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "DOGSTEREGGHUNT"
+        ]
+      }
+    },
+    {
+      "txid": "216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/3FMniKB1Vt5gYhu9nh9aB8QxbFHVFMUUSoBGvSM2x1nX-216502aa1a76.json",
+      "modified": 1782273212,
+      "file_slug": "3FMniKB1Vt5gYhu9nh9aB8QxbFHVFMUUSoBGvSM2x1nX-216502aa1a76",
+      "size": 2286,
+      "summary": {
+        "txid": "216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+        "title": "IT IS HAPPENING AGAIN",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3364800,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "IT IS HAPPENING AGAIN"
+        ]
+      }
+    },
+    {
+      "txid": "81de27c0cf2a92e79902d85bc93d0290c4ae5c3b28d92fcec56af4afc42711a9",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/9jx4xfiPi3tmGDBYABEqFr8iW1gbRMLfs4oi8HuiJ31i-81de27c0cf2a.json",
+      "modified": 1782273212,
+      "file_slug": "9jx4xfiPi3tmGDBYABEqFr8iW1gbRMLfs4oi8HuiJ31i-81de27c0cf2a",
+      "size": 2270,
+      "summary": {
+        "txid": "81de27c0cf2a92e79902d85bc93d0290c4ae5c3b28d92fcec56af4afc42711a9",
+        "title": "DIMECASHDINER",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3352592,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/81de27c0cf2a92e79902d85bc93d0290c4ae5c3b28d92fcec56af4afc42711a9",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "DIMECASHDINER"
+        ]
+      }
+    },
+    {
+      "txid": "a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/Bu3m9Dqm6H1x7bg3rkYYtdHzA18Gs9bFbmJ4p9CRqnaJ-a1ea317adf91.json",
+      "modified": 1782273212,
+      "file_slug": "Bu3m9Dqm6H1x7bg3rkYYtdHzA18Gs9bFbmJ4p9CRqnaJ-a1ea317adf91",
+      "size": 2270,
+      "summary": {
+        "txid": "a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+        "title": "DIMECASHDINER",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3284470,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "DIMECASHDINER"
+        ]
+      }
+    },
+    {
+      "txid": "ad856c718513405c69bf40608951b10e615ba771f95793c94a03b229203d6f72",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/CgMXsQvcw1ViQCv5g9bCARkeLJYnUgRm9yrAqUJ59k7j-ad856c718513.json",
+      "modified": 1782273212,
+      "file_slug": "CgMXsQvcw1ViQCv5g9bCARkeLJYnUgRm9yrAqUJ59k7j-ad856c718513",
+      "size": 2276,
+      "summary": {
+        "txid": "ad856c718513405c69bf40608951b10e615ba771f95793c94a03b229203d6f72",
+        "title": "DOGE TO DIGIBYTE",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3282942,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/ad856c718513405c69bf40608951b10e615ba771f95793c94a03b229203d6f72",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DBx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "DOGE TO DIGIBYTE"
+        ]
+      }
+    },
+    {
+      "txid": "2d661575733555be18fb9b059a1f2ca59f1e0dc6ce32afaa15a2051b45c32e3b",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/44DdXpKv1LoTxKp3x64kyqUDj47Kx8tfqMt23b6sj3ai-2d6615757335.json",
+      "modified": 1782273212,
+      "file_slug": "44DdXpKv1LoTxKp3x64kyqUDj47Kx8tfqMt23b6sj3ai-2d6615757335",
+      "size": 2266,
+      "summary": {
+        "txid": "2d661575733555be18fb9b059a1f2ca59f1e0dc6ce32afaa15a2051b45c32e3b",
+        "title": "FREE SPEECH",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3273847,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/2d661575733555be18fb9b059a1f2ca59f1e0dc6ce32afaa15a2051b45c32e3b",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "FREE SPEECH"
+        ]
+      }
+    },
+    {
+      "txid": "01064494e91aca1255a8336134ffeac15c5c73ab0bd8c1457d52c4ee116802a9",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/4zxAMnxV4nCn52jQRmtkEDrJwAT1ZHtDQd14RrVZgBA-01064494e91a.json",
+      "modified": 1782273212,
+      "file_slug": "4zxAMnxV4nCn52jQRmtkEDrJwAT1ZHtDQd14RrVZgBA-01064494e91a",
+      "size": 2266,
+      "summary": {
+        "txid": "01064494e91aca1255a8336134ffeac15c5c73ab0bd8c1457d52c4ee116802a9",
+        "title": "FREE SPEECH",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3273842,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/01064494e91aca1255a8336134ffeac15c5c73ab0bd8c1457d52c4ee116802a9",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "FREE SPEECH"
+        ]
+      }
+    },
+    {
+      "txid": "771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/91zVjm6NNLd43zpSqyAtesU8cdjDWJn9m4zaPdx8TgoJ-771e81788d16.json",
+      "modified": 1782273212,
+      "file_slug": "91zVjm6NNLd43zpSqyAtesU8cdjDWJn9m4zaPdx8TgoJ-771e81788d16",
+      "size": 2352,
+      "summary": {
+        "txid": "771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+        "title": "HIS IS ONLY A TEST",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3194069,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "HIS IS ONLY A TEST"
+        ]
+      }
+    },
+    {
+      "txid": "091aed854be8b111a450ce7fd6f0f8da296fa9767cb431be7fe2cd79f450f0d3",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/cYV6SbNmtwBuxaGz1MgnbzVQeduY6Yp3Ke2HMh6c4Gz-091aed854be8.json",
+      "modified": 1782273212,
+      "file_slug": "cYV6SbNmtwBuxaGz1MgnbzVQeduY6Yp3Ke2HMh6c4Gz-091aed854be8",
+      "size": 2286,
+      "summary": {
+        "txid": "091aed854be8b111a450ce7fd6f0f8da296fa9767cb431be7fe2cd79f450f0d3",
+        "title": "SECREThBEACHhSOLhLLC db",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3192367,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/091aed854be8b111a450ce7fd6f0f8da296fa9767cb431be7fe2cd79f450f0d3",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "SECREThBEACHhSOLhLLC db"
+        ]
+      }
+    },
+    {
+      "txid": "6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/8RZsP9jDL9g1iNuCKS1WYLuPZGsLdUoa283mRW1LPZyL-6e4ce9a0a1c5.json",
+      "modified": 1782273212,
+      "file_slug": "8RZsP9jDL9g1iNuCKS1WYLuPZGsLdUoa283mRW1LPZyL-6e4ce9a0a1c5",
+      "size": 2286,
+      "summary": {
+        "txid": "6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+        "title": "SECREThBEACHhSOLhLLC db",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3192286,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "SECREThBEACHhSOLhLLC db"
+        ]
+      }
+    },
+    {
+      "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/A4ysFrgL5tLmx4GqToFKpUSuZ9YfJXrsu8Yd7kf9XFyt-86be3951cadf.json",
+      "modified": 1782273212,
+      "file_slug": "A4ysFrgL5tLmx4GqToFKpUSuZ9YfJXrsu8Yd7kf9XFyt-86be3951cadf",
+      "size": 3472,
+      "summary": {
+        "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+        "title": "DEARhSTEVENhKING",
+        "lines": 2,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3162963,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+        "source": "bun-jist-jsonl",
+        "voutCount": 2,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "DEARhSTEVENhKING",
+          "HE END"
+        ]
+      }
+    },
+    {
+      "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/VxdeM63K73g8anitEuBduR3o2HKX9Uw1Vf1SL7FKih7-076b2a6cb445.json",
+      "modified": 1782273212,
+      "file_slug": "VxdeM63K73g8anitEuBduR3o2HKX9Uw1Vf1SL7FKih7-076b2a6cb445",
+      "size": 11336,
+      "summary": {
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "title": "ED",
+        "lines": 9,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3020510,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "source": "bun-jist-jsonl",
+        "voutCount": 9,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9t",
+          "addr_pre_checksum_z",
+          "addr_prefix_9T",
+          "addr_prefix_9t",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "ED",
+          "LUE",
+          "REEN",
+          "ELLOW",
+          "RANGE",
+          "ROWN",
+          "URPLE",
+          "LACK",
+          "HITE"
+        ]
+      }
+    },
+    {
+      "txid": "844ed689c160ab910b624ee050532b9a26b08243353e130446cc16eb601073d5",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/9uUYNUVt519ss5MNmwYtjRMFfD7z42vn4LkeTBwcEy3A-844ed689c160.json",
+      "modified": 1782273211,
+      "file_slug": "9uUYNUVt519ss5MNmwYtjRMFfD7z42vn4LkeTBwcEy3A-844ed689c160",
+      "size": 2360,
+      "summary": {
+        "txid": "844ed689c160ab910b624ee050532b9a26b08243353e130446cc16eb601073d5",
+        "title": "OTTA LIGHT GOTTA LIGHT",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 3019352,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/844ed689c160ab910b624ee050532b9a26b08243353e130446cc16eb601073d5",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "OTTA LIGHT GOTTA LIGHT"
+        ]
+      }
+    },
+    {
+      "txid": "658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/7qNmaQyupXqUUhwWvYqgVccFfgYWwUbx6Gi3fPmMhWC9-658a9d3a9a56.json",
+      "modified": 1782273211,
+      "file_slug": "7qNmaQyupXqUUhwWvYqgVccFfgYWwUbx6Gi3fPmMhWC9-658a9d3a9a56",
+      "size": 2280,
+      "summary": {
+        "txid": "658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+        "title": "BETTER COMMUNICATE",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2959758,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "BETTER COMMUNICATE"
+        ]
+      }
+    },
+    {
+      "txid": "1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/2t5Awf4Jeien1DzX4YovH1fYAAmqLm4iDWSq19BpbhPb-1bf1065b2a39.json",
+      "modified": 1782273211,
+      "file_slug": "2t5Awf4Jeien1DzX4YovH1fYAAmqLm4iDWSq19BpbhPb-1bf1065b2a39",
+      "size": 2284,
+      "summary": {
+        "txid": "1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+        "title": "COMPOUND MESSAGE CAN",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2959757,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "COMPOUND MESSAGE CAN"
+        ]
+      }
+    },
+    {
+      "txid": "f809c64fbeda5d09897fe91ef5b547e5d763e528380e267c3580a4914762325a",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/HhEkinA632e91PoXCtJmKfA5d6t864LiusgHZ7hePYHX-f809c64fbeda.json",
+      "modified": 1782273211,
+      "file_slug": "HhEkinA632e91PoXCtJmKfA5d6t864LiusgHZ7hePYHX-f809c64fbeda",
+      "size": 2288,
+      "summary": {
+        "txid": "f809c64fbeda5d09897fe91ef5b547e5d763e528380e267c3580a4914762325a",
+        "title": "LINE MESSAGES. A LARGE",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2959756,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/f809c64fbeda5d09897fe91ef5b547e5d763e528380e267c3580a4914762325a",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "LINE MESSAGES. A LARGE"
+        ]
+      }
+    },
+    {
+      "txid": "b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/DGpEP2xC2WykeiaCRELWgsKbJPjkYTWCZ7uZWKFxVdtC-b6595bf1fe25.json",
+      "modified": 1782273211,
+      "file_slug": "DGpEP2xC2WykeiaCRELWgsKbJPjkYTWCZ7uZWKFxVdtC-b6595bf1fe25",
+      "size": 2362,
+      "summary": {
+        "txid": "b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+        "title": "ETERTHIELISHARISELDON",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2941061,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "ETERTHIELISHARISELDON"
+        ]
+      }
+    },
+    {
+      "txid": "9f2d2e06ec8019f6585da4f07268f8515117d438daad808b90503c35d72c62fc",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/BiMnJu1VAsoqGdJGiwbuLYDDxSsTubRbhkpaY3wVrb1D-9f2d2e06ec80.json",
+      "modified": 1782273211,
+      "file_slug": "BiMnJu1VAsoqGdJGiwbuLYDDxSsTubRbhkpaY3wVrb1D-9f2d2e06ec80",
+      "size": 2292,
+      "summary": {
+        "txid": "9f2d2e06ec8019f6585da4f07268f8515117d438daad808b90503c35d72c62fc",
+        "title": "FLYING SPAGHETTI MONSTER",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2928639,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/9f2d2e06ec8019f6585da4f07268f8515117d438daad808b90503c35d72c62fc",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "FLYING SPAGHETTI MONSTER"
+        ]
+      }
+    },
+    {
+      "txid": "8dbb16bd9d8f2172b5415ec1e5263140c292f6be71a801ba5d30200ca40bbe87",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/AYFwy3cXmrtNVv9y3DcB49L1M1ooupCzYngyzXi9XSn2-8dbb16bd9d8f.json",
+      "modified": 1782273211,
+      "file_slug": "AYFwy3cXmrtNVv9y3DcB49L1M1ooupCzYngyzXi9XSn2-8dbb16bd9d8f",
+      "size": 2321,
+      "summary": {
+        "txid": "8dbb16bd9d8f2172b5415ec1e5263140c292f6be71a801ba5d30200ca40bbe87",
+        "title": "C IP ADDR 1O4 248 156 22-",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2921956,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/8dbb16bd9d8f2172b5415ec1e5263140c292f6be71a801ba5d30200ca40bbe87",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "C IP ADDR 1O4 248 156 22-"
+        ]
+      }
+    },
+    {
+      "txid": "63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/7irFXBFp2oif9ysMsBAqE2qfzbeeUHDgWy9WsGdoibiV-63de9f4da106.json",
+      "modified": 1782273211,
+      "file_slug": "7irFXBFp2oif9ysMsBAqE2qfzbeeUHDgWy9WsGdoibiV-63de9f4da106",
+      "size": 2362,
+      "summary": {
+        "txid": "63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+        "title": "ONTACT JOHNrRIGLER1ORG",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2904169,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "ONTACT JOHNrRIGLER1ORG"
+        ]
+      }
+    },
+    {
+      "txid": "f54449b85ec09dd8c1553b8f682db6499e2eb597b3508dd01ea6868ec6c25200",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/HWRHFX5LdWyc1moG48HvZ4xCcGfvsowF7xT4gGmbZMdh-f54449b85ec0.json",
+      "modified": 1782273211,
+      "file_slug": "HWRHFX5LdWyc1moG48HvZ4xCcGfvsowF7xT4gGmbZMdh-f54449b85ec0",
+      "size": 2362,
+      "summary": {
+        "txid": "f54449b85ec09dd8c1553b8f682db6499e2eb597b3508dd01ea6868ec6c25200",
+        "title": "ONTACT JOHNrRIGLER1ORG",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2904024,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/f54449b85ec09dd8c1553b8f682db6499e2eb597b3508dd01ea6868ec6c25200",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "ONTACT JOHNrRIGLER1ORG"
+        ]
+      }
+    },
+    {
+      "txid": "c56473b886c839793a59cb795f375e3c0ad98f67559379e319cc6154667061be",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/EHYA6JJYfdWimAzyQ5SpMfBYtkA7BPHeSLozyaxJe7LZ-c56473b886c8.json",
+      "modified": 1782273211,
+      "file_slug": "EHYA6JJYfdWimAzyQ5SpMfBYtkA7BPHeSLozyaxJe7LZ-c56473b886c8",
+      "size": 2364,
+      "summary": {
+        "txid": "c56473b886c839793a59cb795f375e3c0ad98f67559379e319cc6154667061be",
+        "title": "HIS IS AN EXAMPLE OF A",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2891311,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/c56473b886c839793a59cb795f375e3c0ad98f67559379e319cc6154667061be",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "HIS IS AN EXAMPLE OF A"
+        ]
+      }
+    },
+    {
+      "txid": "1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/2tNGHD4ZPNv5MrqxiVvrGLCQjkeXuYGPdiwfPuYoKPA5-1c0459d063bd.json",
+      "modified": 1782273211,
+      "file_slug": "2tNGHD4ZPNv5MrqxiVvrGLCQjkeXuYGPdiwfPuYoKPA5-1c0459d063bd",
+      "size": 2360,
+      "summary": {
+        "txid": "1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+        "title": "OTTA LIGHT GOTTA LIGHT",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2890338,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 540,
+        "flags": [
+          "addr_macdougall_9s",
+          "addr_pre_checksum_z",
+          "addr_prefix_9S",
+          "addr_prefix_9s",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "OTTA LIGHT GOTTA LIGHT"
+        ]
+      }
+    },
+    {
+      "txid": "72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/8jm5SRgKQopgpBwzoy9baVty7Gg6VQJSBv6MVh6kZGpT-72f60a3a25e2.json",
+      "modified": 1782273211,
+      "file_slug": "8jm5SRgKQopgpBwzoy9baVty7Gg6VQJSBv6MVh6kZGpT-72f60a3a25e2",
+      "size": 2237,
+      "summary": {
+        "txid": "72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+        "title": "WHILE BREAKERZ WAKE D",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2863688,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "WHILE BREAKERZ WAKE D"
+        ]
+      }
+    },
+    {
+      "txid": "642d35082905aa32c1b72f6bcfd39a989f28acb3f989cb6c52ac073c0d122312",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/7k3ka5qbcAhRWwFdXK29NrpRMQ2hrvi9tLkKYdeZaDjP-642d35082905.json",
+      "modified": 1782273211,
+      "file_slug": "7k3ka5qbcAhRWwFdXK29NrpRMQ2hrvi9tLkKYdeZaDjP-642d35082905",
+      "size": 2245,
+      "summary": {
+        "txid": "642d35082905aa32c1b72f6bcfd39a989f28acb3f989cb6c52ac073c0d122312",
+        "title": "LIhLjD8JHk5EC BY bQh28-Pb",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2840215,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/642d35082905aa32c1b72f6bcfd39a989f28acb3f989cb6c52ac073c0d122312",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "LIhLjD8JHk5EC BY bQh28-Pb"
+        ]
+      }
+    },
+    {
+      "txid": "7c61b1ef1b1f6d00aa26e4d110efcb64e4ab9df48e781ef5322dce6355026165",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/9NXxUkKUSJZ5DWjH7rB7zv1sQaKsW4mSdWLKudPk4Hw2-7c61b1ef1b1f.json",
+      "modified": 1782273211,
+      "file_slug": "9NXxUkKUSJZ5DWjH7rB7zv1sQaKsW4mSdWLKudPk4Hw2-7c61b1ef1b1f",
+      "size": 2257,
+      "summary": {
+        "txid": "7c61b1ef1b1f6d00aa26e4d110efcb64e4ab9df48e781ef5322dce6355026165",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2818416,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/7c61b1ef1b1f6d00aa26e4d110efcb64e4ab9df48e781ef5322dce6355026165",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "PV1r-Z3pR5NM fZ9L39AePbPa"
+        ]
+      }
+    },
+    {
+      "txid": "8861b8877484816b104ad732fbfd7c70ddc4a79fbf95c94b9afe10738527fcd8",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/ABNsZLVfcXJHDT7HHCKe6qHbVGVHMt143gWZGJfBDHCT-8861b8877484.json",
+      "modified": 1782273211,
+      "file_slug": "ABNsZLVfcXJHDT7HHCKe6qHbVGVHMt143gWZGJfBDHCT-8861b8877484",
+      "size": 2245,
+      "summary": {
+        "txid": "8861b8877484816b104ad732fbfd7c70ddc4a79fbf95c94b9afe10738527fcd8",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2814264,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/8861b8877484816b104ad732fbfd7c70ddc4a79fbf95c94b9afe10738527fcd8",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "PV1r-Z3pR5NM fZ9L39AePbPa"
+        ]
+      }
+    },
+    {
+      "txid": "c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/ETB1kXc953Y5xAzTJ2L4MjMBxYkdBEMEJg5BCLpoQhWr-c7dc5a4d7ff1.json",
+      "modified": 1782273211,
+      "file_slug": "ETB1kXc953Y5xAzTJ2L4MjMBxYkdBEMEJg5BCLpoQhWr-c7dc5a4d7ff1",
+      "size": 2248,
+      "summary": {
+        "txid": "c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2800146,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "PV1r-Z3pR5NM fZ9L39AePbPa"
+        ]
+      }
+    },
+    {
+      "txid": "222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/3JRd6ex7DXMT9RGwqbmYY9cBhXrxr2oNcjGdNP1jZqhg-222e1694eefc.json",
+      "modified": 1782273211,
+      "file_slug": "3JRd6ex7DXMT9RGwqbmYY9cBhXrxr2oNcjGdNP1jZqhg-222e1694eefc",
+      "size": 2239,
+      "summary": {
+        "txid": "222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+        "title": "TCPNa1B8p3L.rsVH6X p5: E",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2794716,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "TCPNa1B8p3L.rsVH6X p5: E"
+        ]
+      }
+    },
+    {
+      "txid": "9d8bd0c12b180ed6baf61c8bb69be449ccc90ed627d8311f4ceee164b812ab50",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/BbzfQ6mZ48SdvRhsNFa1DMJk2TWG6zVsi3zocKiGYW4f-9d8bd0c12b18.json",
+      "modified": 1782273211,
+      "file_slug": "BbzfQ6mZ48SdvRhsNFa1DMJk2TWG6zVsi3zocKiGYW4f-9d8bd0c12b18",
+      "size": 2241,
+      "summary": {
+        "txid": "9d8bd0c12b180ed6baf61c8bb69be449ccc90ed627d8311f4ceee164b812ab50",
+        "title": "SUCH MCAFEE 2O2O WINNER",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2786683,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/9d8bd0c12b180ed6baf61c8bb69be449ccc90ed627d8311f4ceee164b812ab50",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 480,
+        "flags": [
+          "addr_macdougall_DCx",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "SUCH MCAFEE 2O2O WINNER"
+        ]
+      }
+    },
+    {
+      "txid": "9bf78a832124a208902cbd1d5c3341d6964df4019a851488404189b191297ba5",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/BVq7wkeq7y1rThSo8V4mhGbfbatiQSpVWr6NW1upLBiC-9bf78a832124.json",
+      "modified": 1782273211,
+      "file_slug": "BVq7wkeq7y1rThSo8V4mhGbfbatiQSpVWr6NW1upLBiC-9bf78a832124",
+      "size": 2251,
+      "summary": {
+        "txid": "9bf78a832124a208902cbd1d5c3341d6964df4019a851488404189b191297ba5",
+        "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2785222,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/9bf78a832124a208902cbd1d5c3341d6964df4019a851488404189b191297ba5",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "PV1r-Z3pR5NM fZ9L39AePbPa"
+        ]
+      }
+    },
+    {
+      "txid": "674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/7x4u2XnNQz628NayTKnkPAr929QknPSbeA25V2fJsjpc-674178f04f2c.json",
+      "modified": 1782273211,
+      "file_slug": "7x4u2XnNQz628NayTKnkPAr929QknPSbeA25V2fJsjpc-674178f04f2c",
+      "size": 2235,
+      "summary": {
+        "txid": "674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+        "title": "GNU JOHN DEARHEART D",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2782809,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 480,
+        "flags": [
+          "addr_macdougall_DCx",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "GNU JOHN DEARHEART D"
+        ]
+      }
+    },
+    {
+      "txid": "2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/3FeHyMfMSaiWQYdfeqBTLNmDKKm8ZcSd3XSiYznKeG5H-2177ac0d0689.json",
+      "modified": 1782273211,
+      "file_slug": "3FeHyMfMSaiWQYdfeqBTLNmDKKm8ZcSd3XSiYznKeG5H-2177ac0d0689",
+      "size": 2268,
+      "summary": {
+        "txid": "2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+        "title": "WAFFLE WAY D",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2772606,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "WAFFLE WAY D"
+        ]
+      }
+    },
+    {
+      "txid": "94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/B1v7fG2hc1MeKhEWpR9BpCR8Twr5U2aoV49SYcfeL1gM-94d0ed27787d.json",
+      "modified": 1782273211,
+      "file_slug": "B1v7fG2hc1MeKhEWpR9BpCR8Twr5U2aoV49SYcfeL1gM-94d0ed27787d",
+      "size": 2272,
+      "summary": {
+        "txid": "94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+        "title": "FINNEGANS WAKE",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2764925,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "FINNEGANS WAKE"
+        ]
+      }
+    },
+    {
+      "txid": "d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/FJfx6b4UrNX64jeK1YmoBGFBAPwJF8vUAhS2xAja9fyv-d48a8814204e.json",
+      "modified": 1782273211,
+      "file_slug": "FJfx6b4UrNX64jeK1YmoBGFBAPwJF8vUAhS2xAja9fyv-d48a8814204e",
+      "size": 2270,
+      "summary": {
+        "txid": "d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+        "title": "BRANIFUNBOY D",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2764388,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 510,
+        "flags": [
+          "addr_macdougall_DCx",
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "BRANIFUNBOY D"
+        ]
+      }
+    },
+    {
+      "txid": "d7589330977f13c5fc48804b56909a37088cd2d20f960ed6a6e471a2a79fad37",
+      "coin": "dogecoin",
+      "path": "data-bundled/transactions/dogecoin/FVczVGhN7Prt48bh6TT6qMMpRxgHt2Nu2JxjBAdxQZgS-d7589330977f.json",
+      "modified": 1782273211,
+      "file_slug": "FVczVGhN7Prt48bh6TT6qMMpRxgHt2Nu2JxjBAdxQZgS-d7589330977f",
+      "size": 2241,
+      "summary": {
+        "txid": "d7589330977f13c5fc48804b56909a37088cd2d20f960ed6a6e471a2a79fad37",
+        "title": "LIhLjD8JHk5EC BY bQh28-Pb",
+        "lines": 1,
+        "imageLines": 0,
+        "imageChordLines": [],
+        "ipfsCount": 0,
+        "opReturnText": "",
+        "opReturnUrls": [],
+        "blockHeight": 2546136,
+        "blockTime": 0,
+        "explorerUrl": "https://blockchair.com/dogecoin/transaction/d7589330977f13c5fc48804b56909a37088cd2d20f960ed6a6e471a2a79fad37",
+        "source": "bun-jist-jsonl",
+        "voutCount": 1,
+        "scoreMax": 390,
+        "flags": [
+          "addr_pre_checksum_z",
+          "amount_000nnnn",
+          "amount_000nnnnn",
+          "amount_shoctal_000nnnn",
+          "amount_shoctal_000nnnnn",
+          "strong_candidate"
+        ],
+        "words": [
+          "LIhLjD8JHk5EC BY bQh28-Pb"
+        ]
+      }
+    }
+  ]
+}

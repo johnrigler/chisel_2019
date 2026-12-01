@@ -1,0 +1,23 @@
+{
+  "assetId": "137_30028161_96",
+  "chainId": "137",
+  "contractName": "gomez",
+  "contractAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2",
+  "blockNumber": 30028161,
+  "transactionIndex": 96,
+  "hash": "0x806e976e4464ff56ab03d7b56dda61b9aa505a8a9c4a63f29b3a60b6b77c9554",
+  "mime": "image/png",
+  "extension": "png",
+  "bytes": 63584,
+  "sha256": "b4222c451e03586188d12dd23fce651fcf13ee1b066b2ab67bcd149b0469428c",
+  "width": 300,
+  "height": 175,
+  "path": "data-root:assets/evm/137/gomez-0x5a2220d56f56/images/137_30028161_96.png",
+  "metadataPath": "data-root:assets/evm/137/gomez-0x5a2220d56f56/images/137_30028161_96.json",
+  "txPath": "data-root:transactions/evm/137/gomez-0x5a2220d56f56/9eLzbX6zy8eCFbrKMzxszwCSM5gJDS1DNHQ6ZUDmoU6w-806e976e4464.json",
+  "source": {
+    "kind": "legacy-decoded-file",
+    "sourcePath": "/home/john/daisy/2026/easyBase/server/137_30028161_96"
+  },
+  "imported": 1781404167
+}

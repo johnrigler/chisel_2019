@@ -1,0 +1,28 @@
+{
+  "txid": "ff4d68af2c24620d915b5949268aecd41a8698233b719a135b5375ab24f9308d",
+  "coin": "litecoin",
+  "generatedAt": "2026-10-25T02:12:34.978Z",
+  "displayTitle": "https://www.netflix.com/watch/81716298",
+  "urls": [
+    "https://www.netflix.com/watch/81716298"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://www.netflix.com/watch/81716298",
+      "label": "https://www.netflix.com/watch/81716298",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    }
+  ]
+}

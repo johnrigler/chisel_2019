@@ -1,0 +1,60 @@
+{
+  "txid": "64bc7d61067395b01ff82d7e6c521fecf1ed2563e1bdebc2b5c3347d80188fbe",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-10T04:01:25.492Z",
+  "displayTitle": "Zamboni",
+  "urls": [
+    "https://youtu.be/mvkitiLHF9g"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/mvkitiLHF9g",
+      "label": "Zamboni",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "person",
+      "address": "DAxTURTLExBoYzzzzzzzzzzzzzzzWGCnSz",
+      "coin": "DGB",
+      "marker": "DAx",
+      "decoded": "Turtle Boy",
+      "rawDecoded": "TURTLE BOY"
+    },
+    {
+      "kind": "person",
+      "address": "DAxDoCToRxTURTLExBoYzzzzzzzzSq9Wbw",
+      "coin": "DGB",
+      "marker": "DAx",
+      "decoded": "Doctor Turtle Boy",
+      "rawDecoded": "DOCTOR TURTLE BOY"
+    },
+    {
+      "kind": "transport",
+      "address": "DBxKARENxREEDxTRiALzzzzzzzzzYXMKLU",
+      "coin": "DGB",
+      "marker": "DBx",
+      "decoded": "Karen Reed Trial",
+      "rawDecoded": "KAREN REED TRIAL"
+    },
+    {
+      "kind": "transport",
+      "address": "DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU",
+      "coin": "DGB",
+      "marker": "DBx",
+      "decoded": "YouTube.com",
+      "rawDecoded": "YOUTUBE.COM"
+    },
+    {
+      "kind": "subject",
+      "address": "DCxZAMBoNizzzzzzzzzzzzzzzzzzWSC2xA",
+      "coin": "DGB",
+      "marker": "DCx",
+      "decoded": "Zamboni",
+      "rawDecoded": "ZAMBONI"
+    }
+  ]
+}

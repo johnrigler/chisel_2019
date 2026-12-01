@@ -1,0 +1,28 @@
+{
+  "txid": "31afb3e76c7118ad30dba12efe184a90e00a798a7afe59a0fdac7274e4953f3a",
+  "coin": "digibyte",
+  "generatedAt": "2026-07-15T18:15:27.879Z",
+  "displayTitle": "https://youtu.be/9REJJ7KJS10",
+  "urls": [
+    "https://youtu.be/9REJJ7KJS10"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/9REJJ7KJS10",
+      "label": "https://youtu.be/9REJJ7KJS10",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "DHooQkHNjos8X15qczAsA3s5cJEMGksdvj",
+      "coin": "DGB",
+      "marker": "DHo",
+      "decoded": "OQkHNjOs8X15q0 AsA3s50JEM",
+      "rawDecoded": "OQkHNjOs8X15q0 AsA3s50JEM"
+    }
+  ]
+}

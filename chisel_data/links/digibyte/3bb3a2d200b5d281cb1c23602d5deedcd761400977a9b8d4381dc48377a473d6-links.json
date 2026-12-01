@@ -1,0 +1,41 @@
+{
+  "txid": "3bb3a2d200b5d281cb1c23602d5deedcd761400977a9b8d4381dc48377a473d6",
+  "coin": "digibyte",
+  "generatedAt": "2026-06-10T02:28:57.533Z",
+  "urls": [
+    "https://youtu.be/Z3J48S5IIBc"
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "RM5u7Qbe4sLdUnrgKQLBKvreCMRDb5FySU",
+      "marker": "RM5",
+      "decoded": "u7Qbe4sLdUnrgKQLBK.reCMRD"
+    },
+    {
+      "kind": "thunderword-index",
+      "address": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRTvmrjL",
+      "marker": "RRR",
+      "decoded": "RRRRRRRRRRRRRRRRRRRRRRRRR"
+    },
+    {
+      "kind": "person",
+      "address": "RAxYANiSxVARAoFAKiSzzzzzzzzzVzxiKg",
+      "marker": "RAx",
+      "decoded": "YANIS VARAOFAKIS"
+    },
+    {
+      "kind": "person",
+      "address": "RAxWoLFGANGxMUNCHAUzzzzzzzzzc8SiAb",
+      "marker": "RAx",
+      "decoded": "WOLFGANG MUNCHAU"
+    },
+    {
+      "kind": "subject",
+      "address": "RCxUSAxBAiLiNGxiTSELFxoUTzzzXmvj4N",
+      "marker": "RCx",
+      "decoded": "USA BAILING ITSELF OUT"
+    }
+  ]
+}

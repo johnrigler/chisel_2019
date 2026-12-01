@@ -1,0 +1,11 @@
+bun.doge () 
+{ 
+    : ~/daisy/2026/chisel-data/jist;
+    function bun.doge.address () 
+    { 
+        CMD="tools/chisel.dogecoin.jist.js";
+        DB="dogecoin.sqlite3";
+        bun $CMD analyze-tx --provider sochain --txid;
+        - "5a6389f45ab931ee159b905c162207293d6cfaf70116f7acc14af8501ded86dd"
+    }
+}

@@ -1,0 +1,36 @@
+{
+  "txid": "55a0e568cb3ae598d52e21a18d9fd3c09bda0dd800b35562c357e6968ad6460f",
+  "coin": "ravencoin",
+  "generatedAt": "2026-06-15T00:46:11.529Z",
+  "displayTitle": "https://www.youtube.com/watch?v=JJPitLiPsVw",
+  "urls": [
+    "https://www.youtube.com/watch?v=JJPitLiPsVw"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://www.youtube.com/watch?v=JJPitLiPsVw",
+      "label": "https://www.youtube.com/watch?v=JJPitLiPsVw",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "RM5u7Qbe4sLdUnrgKQLBKvreCMRDb5FySU",
+      "coin": "RVN",
+      "marker": "RM5",
+      "decoded": "u7Qbe4sLdUnrgKQLBK.reCMRD",
+      "rawDecoded": "u7Qbe4sLdUnrgKQLBK.reCMRD"
+    },
+    {
+      "kind": "thunderword-index",
+      "address": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRTvmrjL",
+      "coin": "RVN",
+      "marker": "RRR",
+      "decoded": "Rrrrrrrrrrrrrrrrrrrrrrrrr",
+      "rawDecoded": "RRRRRRRRRRRRRRRRRRRRRRRRR"
+    }
+  ]
+}

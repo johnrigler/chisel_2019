@@ -1,0 +1,28 @@
+{
+  "txid": "dcd864da8bb31a3c8263a246c97843dabc7e2811b5c823773240d108188de3a5",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-28T02:41:13.798Z",
+  "displayTitle": "https://www.tiktok.com/t/ZTADJB6MN/",
+  "urls": [
+    "https://www.tiktok.com/t/ZTADJB6MN/"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://www.tiktok.com/t/ZTADJB6MN/",
+      "label": "https://www.tiktok.com/t/ZTADJB6MN/",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "txid": "2a3d719e5739ee0f54e84b8c6b83ba2191799b766a11cc1504043660ebddcc90",
+  "coin": "litecoin",
+  "generatedAt": "2026-07-18T05:39:10.436Z",
+  "displayTitle": "https://youtu.be/c8pTIa0JQtM",
+  "urls": [
+    "https://youtu.be/c8pTIa0JQtM"
+  ],
+  "targets": [
+    {
+      "type": "url",
+      "url": "https://youtu.be/c8pTIa0JQtM",
+      "label": "https://youtu.be/c8pTIa0JQtM",
+      "source": "op_return"
+    }
+  ],
+  "ipfs": [],
+  "addresses": [
+    {
+      "kind": "address",
+      "address": "LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb",
+      "coin": "LTC",
+      "marker": "Lcu",
+      "decoded": "dkPQ Luuqsn HSmJ7ILREaHSt",
+      "rawDecoded": "dkPQ Luuqsn HSmJ7ILREaHSt"
+    },
+    {
+      "kind": "address",
+      "address": "LbxYoUTUBEvCoMzzzzzzzzzzzzzzY9syve",
+      "coin": "LTC",
+      "marker": "Lbx",
+      "decoded": "YouTube.com",
+      "rawDecoded": "YOUTUBE.COM"
+    },
+    {
+      "kind": "address",
+      "address": "LcxixAMxGRooTxyxBoMBxSCENEzzbt6o4t",
+      "coin": "LTC",
+      "marker": "Lcx",
+      "decoded": "I Am Groot - Bomb Scene",
+      "rawDecoded": "I AM GROOT - BOMB SCENE"
+    }
+  ]
+}
