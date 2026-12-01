@@ -39,3 +39,21 @@ SHA-256 metadata in data/assets/bsv/<txid>/ and records recoveredMedia in the
 catalog. Images are checked for file markers, not fully decoded. Existing
 curated/ assets are untouched; recoverable copies can be regenerated in the
 published location. Truncated records may require complete raw transactions.
+
+## Partition historical BSV portal snapshots by year
+
+```sh
+python3 partition_portal.py
+python3 partition_portal.py --apply
+git add metadata/bsv/portal/2019
+git commit -m "Partition historical BSV metadata for 2019"
+git push
+```
+
+The script filters records by UTC block timestamp, retains original metadata
+and snapshot hashes, and adds localRawPath where the raw transaction exists.
+It reports unique IDs, missing raw files, undated rows and counts by year.
+It leaves the staging snapshots intact because they may contain other years.
+Filtered snapshots are archival metadata outside the Pages data root, not
+the small curated browser catalog. The same script can be copied to the
+next annual checkout and will infer its year from the directory name.
