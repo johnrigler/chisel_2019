@@ -1,0 +1,124 @@
+<img src='https://i.imgur.com/hRbJgzD.png' height='230'>
+<head>
+
+<!-- Upload chat  thru bitdb -->
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+
+<script>
+var username = 'Default-username'
+  username = localStorage.getItem('username')
+// The query we constructed from step 2.
+var query = {
+  "v": 3,
+  "q": {
+    "find": {
+            "$text": { "$search": "123chat" }
+    }
+  },
+  "r": {
+    "f": "[ .[] | {msg: .out[0].s3} ]"
+  }
+}
+
+
+// Turn the query into base64 encoded string.
+// This is required for accessing a public bitdb node
+var b64 = btoa(JSON.stringify(query));
+var url = "https://genesis.bitdb.network/q/1FnauZ9aUH2Bex6JzdcV4eNX7oLSSEbxtN/" + b64;
+
+// Attach API KEY as header
+var header = {
+  headers: { key: ['1K5w2AjkHLi32et2RUbwdbkLQmUvJZP3zy'] }
+};
+
+// Make an HTTP request to bitdb.network public endpoint
+fetch(url, header).then(function(r) {
+  return r.json()
+}).then(function(r) {
+  // "r.c" stands for confirmed transactions response array
+  // Parse the response and render the results on the screen
+
+  r.c.forEach(function(output) {
+    var div = document.createElement("div");
+    div.innerHTML = output.msg.substr(7);
+    document.body.appendChild(div)
+  })
+
+  r.u.forEach(function(output) {
+    var div = document.createElement("div");
+    div.innerHTML = output.msg.substr(7);
+    document.body.appendChild(div)
+  })
+})
+</script>
+
+<script>
+  function myfunction(){
+    var variable = document.getElementById('input_id').value;
+    document.getElementById('alert').innerHTML = username + ': '+ variable ;
+
+  const div = document.getElementById('some-div')
+  moneyButton.render(div, {
+    amount: "0.00038",
+    to: "18awEuWTvvzXksGpWhfGnZVU16GvWm4dkv",
+    currency: "USD",
+    label: "swipe",
+    buttonId: "234325",
+    buttonData: "{}",
+    type: "tip",
+    opReturn: '123chat '+ username+ ": "+variable,
+    onPayment: function (arg) { console.log('onPayment', arg) },
+    onError: function (arg) { console.log('onError', arg) }
+  })
+  }
+</script>
+
+</head>
+
+<body>
+<h1>Bee SV | Bitcoin SV Chat</h1>
+
+
+<!-- chat input -->
+  <form>
+    <input type="text" id="input_id" value="Enter Chat Here" onfocus="this.value=''">
+    <div id="alert" style="color: red"></div>
+  </form>
+
+
+    <div id='some-div'></div>
+    <button onclick='myfunction()'>render money button to chat</button>
+
+    <br> 577 satoshi (1/3rd of a cent) send fee to chat
+
+    <!-- username input -->
+    <form>
+      <input type="text" id="input_id2" value="Enter Username Here" onfocus="this.value=''">
+      <div id="alert" style="color: red"></div>
+    </form>
+    <button onclick='save()'>save username</button>
+        <br><br><br><br>
+
+        <button onclick='reload()'>reload</button><br>
+<a href='https://bitlinks.org'>links to more SV stuff</a><br>
+<a href='https://bitchat.bitdb.network/'>Bitchat on BITDB</a><br>
+<a href='https://sv.memo.cash'>SV Memo Cash</a><br>
+<a href='https://reddit.com/r/bitcoincashsv'>/r/bitcoincashSV SV</a><br>
+<a href='https://reddit.com/r/btc'>/r/BTC/ Bitcoin Cash</a><br>
+<a href='https://oyo.cash'>SV search engine</a><br>
+<a href='https://metanet.party'>Metanet.party</a><br>
+<a href='https://poster.cash/'>Poster.cash</a><br>
+<a href='https://www.pagereturn.com/2e5ecb68d05c7079ccd75d10f9483108fbd75f6f7c7ef59b44e70e055968d5a1'>Clockchain</a><br><br><br><br>
+</body>
+
+<script>
+function save() {
+  username = document.getElementById('input_id2').value;
+  localStorage.setItem('username', username)
+}
+
+function reload() {
+location.reload();
+}
+
+  </script>

@@ -1,0 +1,53 @@
+<html>
+<head>
+<script src='https://unpkg.com/bsv@0.21.1/bsv.min.js'></script>
+</head>
+<body>
+  <iframe id="page" width="100%" height="100%" frameborder=”no” border=”0″ marginwidth=”0″ marginheight=”0″ scrolling=”no” allowtransparency=”yes”></iframe>
+  <script>
+  var sitePubkey = '0349355367a5d0d7cdbf1fd7e0adaafaf80d5409cb39e1846a042df16053178a11'
+  //arr.filter((entry)=>verifySig(entry.url,entry.sig))
+  var verifySig = function(url,sig){
+    try{
+      var signature = bsv.crypto.Signature.fromCompact(bsv.deps.Buffer.from(sig, 'base64'))
+      var urlbuf = bsv.deps.Buffer.from(url)
+      var urlhash = bsv.crypto.Hash.sha256sha256(urlbuf)
+      return bsv.crypto.ECDSA.verify(urlhash,signature,bsv.PublicKey(sitePubkey))
+    }catch(err){
+    }
+    return false
+  }
+  var query = {
+    "v": 3,
+    "q": {
+      "find": { "out.s1": sitePubkey ,"out.s2":"WISHE"}
+    },
+    "r": {
+      "f": "[ .[] | {url: .out[0].s3, sig: .out[0].s4, blk:.blk.i} ]"
+    }
+  }
+
+  // Turn the query into base64 encoded string.
+  // This is required for accessing a public bitdb node
+  var b64 = btoa(JSON.stringify(query));
+  var url = "https://genesis.bitdb.network/q/1FnauZ9aUH2Bex6JzdcV4eNX7oLSSEbxtN/" + b64;
+
+  // Attach API KEY as header
+  var header = {
+    headers: { key: ['159bcdKY4spcahzfTZhBbFBXrTWpoh4rd3'] }
+  };
+
+  // Make an HTTP request to bitdb.network public endpoint
+  fetch(url, header).then(function(r) {
+    return r.json()
+  }).then(function(r) {
+    // "r.c" stands for confirmed transactions response array
+    // Parse the response and render the results on the screen
+    console.log(r)
+    var trustedURLs=r.c.sort((a,b)=>b.blk-a.blk).filter((entry)=>verifySig(entry.url,entry.sig))
+    document.getElementById("page").src="./"+trustedURLs[0].url
+    console.log(trustedURLs)
+  })
+  </script>
+</body>
+</html>

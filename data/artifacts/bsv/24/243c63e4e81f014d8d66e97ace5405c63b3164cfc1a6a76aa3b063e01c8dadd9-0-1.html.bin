@@ -1,0 +1,33 @@
+<html>
+<head>
+<style>
+a:link, a:visited {
+  background-color: #36b7f4;
+  color: White;
+  padding: 10px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: Blue;
+}
+</style>
+</head>
+<body>
+
+<h1>Bitlinks.Org</h1>
+
+<h2>A Bitcoin SV link directory - Stored in a single Bitcoin SV transaction</h2>
+
+<h3>Uses bitcoinfiles.org to upload and display webpages</h3>
+
+<a href="www.bitlinks.org">www.bitlinks.org</a>
+<p></p>
+<a href="https://static.bitcoinfiles.org/c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950">Celcius to Fahrenheit</a> 
+<p></p>
+<a href="https://static.bitcoinfiles.org/2e5ecb68d05c7079ccd75d10f9483108fbd75f6f7c7ef59b44e70e055968d5a1">Clock</a> 
+
+</body>
+</html>

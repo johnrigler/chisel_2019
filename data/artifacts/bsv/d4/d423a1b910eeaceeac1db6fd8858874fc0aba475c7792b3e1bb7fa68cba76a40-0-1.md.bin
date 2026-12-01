@@ -1,0 +1,14 @@
+#Writing in Markdown Syntax
+ 
+[Markdown, created by John Gruber](http://daringfireball.net/projects/markdown/), is a plain-text syntax and a software tool that converts plain text to HTML. Of course, it's also simple for other tools to convert text in Markdown's syntax to other formats such as _Microsoft Word_ or _Adobe PDF_.
+ 
+>Markdown is intended to be as easy-to-read and easy-to-write as is feasible. 
+-[John Gruber](http://daringfireball.net/projects/markdown/syntax)
+ 
+Basic characters denote format such as surrounding text with asterisks for emphasis or pound signs (#) leading a header. The symbols often look like what one would expect, or similar in usage within email, making them easy to remember and the syntax easy to read.
+ 
+I've been writing my blog posts in Markdown syntax, but I've also begun writing short stories and novels in Markdown as well using a **distraction-free editor**. This allows me to focus on writing and later let software help me prepare for proper formatted output.
+ 
+###Multiple output targets
+ 
+The stories I write may end up in a variety of formats including printed page, epub, or HTML. Copy-pasting a story from Word to Wordpress often works well, but occasionally turns up ugly. Smashwords is rigid about formatting to ensure best results. The text within a word processor document comes with meta-data and hidden junk the author may not be aware of.

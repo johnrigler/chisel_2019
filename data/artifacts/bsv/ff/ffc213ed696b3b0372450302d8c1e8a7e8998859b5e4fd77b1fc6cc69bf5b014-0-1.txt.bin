@@ -1,0 +1,84 @@
+ <html>
+<head><title>Solution to the problem of inmates with one cell and a light</title></head>
+<body><h4>
+Light is turned off.<br>
+There are 25 inmates.<br>
+warders are transporting them to the cell with the light at random.<br>
+inmate_A is the one that turns the light on.<br>
+inmates B, C, D, ... , are only turning the light off, but only the first time they come to the cell.</h4><br><br><hr>
+
+<?php
+
+$time_start = microtime(true);
+$i = 0;
+$luc = 0;
+$stevec_prizigov = 0;
+
+$Inmatei = array (1=> "inmate_A", "inmate_B", "inmate_C", "inmate_X", "inmate_D", "inmate_E",
+             "inmate_F", "inmate_G", "inmate_H", "inmate_I", "inmate_J", "inmate_K", "inmate_L", 
+             "inmate_M", "inmate_N", "inmate_O", "inmate_P", "inmate_R", "inmate_S", "inmate_Y", 
+             "inmate_T", "inmate_U", "inmate_V", "inmate_Z", "inmate_W");
+
+$Kolikokrat = array (1=> 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+$Obiski = array (1=> 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+
+
+while ($stevec_prizigov < 25) { 
+	
+	$order = rand(1, 25);
+	
+	if ($order === 1) {
+  	   echo "Inmate_A is in the cell<br>";
+	   $Obiski[$order] ++; 
+	      if ($luc === 0) { 
+ 	        $luc = 1;
+	        $stevec_prizigov ++;
+                echo " <b>Inmate_A turned the light on. Light has been turned on for total of $stevec_prizigov now!</b><br>";
+	      } else {
+	        echo "Inmate_A did not turn the light down, although it was turned on.<br>";
+	      }
+
+	} else {
+	   echo "In the cell is $Inmatei[$order]<br>";
+		$Obiski[$order] ++;
+
+		switch($luc) {
+           case 0:
+			echo "Light is turned down, $Inmatei[$order] doesn/t do anything.<br>";
+			break;
+		   case 1:
+			if ($Kolikokrat[$order] === 0) {
+			   $luc = 0;
+			   $Kolikokrat[$order] ++;
+			   echo " <b>$Inmatei[$order] turned the light off for his first time. He will never tuch the switch again!</b><br>";
+			} else {
+			   echo "$Inmatei[$order] got to the cell with light up, but he is not turning it down because he already did so once before.<br>";                       
+			   break;
+			}
+		}
+ 	}
+	$i ++;
+}
+$time_end = microtime(true);
+$work_time = $time_end - $time_start;
+ 
+echo "<hr><br><h3>All inmates was in the cell at least for once.<br></h3>";
+
+echo "<table border=\'1\' align=\'center\'>";
+echo "<tr><th>Inmate</th>";
+echo "<th>Cell visit</th></tr>";
+
+for ($counter = 1; $counter < 26; $counter ++) {
+   echo "<tr><td>";
+   echo $Inmatei[$counter];
+   echo "</td><td>";
+   echo $Obiski[$counter];
+   echo "</td></tr>";
+}
+
+echo "</table>"; 
+echo "<br><b>avg inmate was in the cell " . $i/25 . " times</b>";
+?>
+<br><br><br><h6>Benson Izvirni - 1999</h6>
+</body>
+</html> 

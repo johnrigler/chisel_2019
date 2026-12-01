@@ -1,0 +1,16 @@
+Bitcoin SV is Bitcoin
+=====================
+
+There are two forks of Bitcoin that have a stable protocol: Bitcoin Core (BTC) and Bitcoin SV (BSV). Although superficially similar, the nature of the stability of each fork is diametrically opposed. Bitcoin Core has a stable consensus protocol. Bitcoin SV has a stable economic protocol.
+
+In order to stabilize the consensus protocol, the economic protocol must constantly change. Bitcoin Core has wildly variable and increasingly expensive fees and decreasing room for growth, which eliminate every potential business use-case for the blockchain except holding for a small niche audience.
+
+Although net negative, this does have an upside: Bitcoin Core node software does not need to be constantly rewritten. The downside, unfortunately, is enormous: business applications need to be constantly rewritten, and at some point the cost of rewriting them becomes so large that businesses simply can’t afford to use the blockchain anymore. Most businesses learn not to try to begin with.
+
+In order to stabilize the economic protocol, the consensus protocol must constantly change. Bitcoin SV has constantly improving node software that relentlessly removes scaling limitations in order to remain competitive. Node software needs to be constantly rewritten, but business applications are stable.
+
+Every business use-case that can be done today continues to function unmodified forever on Bitcoin SV. Every business use-case that can’t be done on Bitcoin SV today can eventually be done on Bitcoin SV at some point in the future as the network scales. It is the opposite of Bitcoin Core. Instead of constantly removing use-cases, Bitcoin SV constantly adds new ones.
+
+The whitepaper, original writings and original code define Bitcoin as an economic protocol, not a consensus protocol. The goal is not to preserve the arbitrary DOS attack prevention limits like the maximum block size. The goal is to preserve the ability for anyone to participate in the world’s most pure free market and achieve economic freedom for themselves, even as the network grows exponentially. In order to achieve that goal, we need a stable economic protocol that businesses can rely on for centuries.
+
+Although exchanges and the economy at large regard Bitcoin Core as Bitcoin, this is a historical anomaly. Bitcoin SV is the only blockchain with the stable economic protocol that defines Bitcoin: Sound money for the entire world. Bitcoin SV is Bitcoin.

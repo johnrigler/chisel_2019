@@ -1,0 +1,11 @@
+{{mustache=B://}}
+{{intro=B://9b2542900e789935e2810e04838de81ade72b883d66ab68a1ead91fad66ec9fb}}
+{{foobar=B://9c2619fae7b5cbe8b510c1a771606a55cdf6a352e8febc936ed7de78fee4fba5}}
+
+<h3>{{intro}}</h3>
+
+<ul>
+{{#foobar.products}}
+<li>{{name}} - price: {{price}}
+{{/foobar.products}}
+</ul>

@@ -1,0 +1,137 @@
+<html>
+<head>
+
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+
+<style>
+    a:link, a:visited {
+        background-color: #22B14C;
+        color: White;
+        padding: 9px 24px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+    }
+    a:hover, a:active {
+        background-color: Green;
+    }
+    body{
+        text-align: center;
+    }
+    header {
+        background-color: #22B14C;
+        padding: 30px;
+    }   
+    section {
+        display: -webkit-flex;
+        display: flex;
+    }
+    nav {
+        -webkit-flex: 1;
+        -ms-flex: 1;
+        flex: 1;
+        background: #ccc;
+        padding: 20px;
+    }          
+    article {
+        -webkit-flex: 3;
+        -ms-flex: 3;
+        flex: 3;
+        background-color: #f1f1f1;
+        padding: 10px;
+    }
+    footer {
+        background-color: #22B14C;
+        padding: 10px;
+        text-align: center;
+        color: white;
+    }
+    @media (max-width: 600px) {
+        section {
+        -webkit-flex-direction: column;
+        flex-direction: column;
+        }   
+    }        
+</style>
+</head>
+<body style="font-family:calibri;">
+<header>
+    <img src="https://bico.media/d7afbd08ac0c1268742e6de3b474f0ecb2b6a5f8f09dfd7e21a73434f4fc1b00">
+</header>
+<section>
+    <nav>
+        <h1>Welcome to the Bitlinks.Org</h1>
+        <h1>Explore Transactions & Stay Connected</h1>
+        <h1>Version .006</h1>  
+        <p>Transactions change with each version</p>
+        <p>Previous versions are preserved on-chain</p>
+        <p>Always use caution and verify transactions</p> 
+        <p>Reputation through Proof of Work</p>
+    </nav>
+    <article>
+        <h1><u>About This Transaction</u></h1>
+        <p>This is a Bitcoin SV transaction. An immortal bookmark that links to other interesting transactions.</p>
+        <p>Every link is immutable. Every link is open-source. Every link is an opportunity to learn.</p>
+        <p>Bitlinks.Org will continue to evolve. Each evolution is a new transaction. Stay tuned for updates.</p>
+        <h1><u>Games</u></h1>
+        <p><a href="https://bico.media/d7bac8a0e3adb2d3c2e55cb1c84a177d0269457aa7172a80297daaf5e9488cc5">Flappy Pikachu </a></p>
+        <p><a href="https://bico.media/7a304727ff7fc11916d281118a270e7faea5f48a03713f250ea416109a082593">Machine Learning Game</a></p>
+        <p><a href="https://bico.media/f830cad9c888f1715b7af7350aeff24676a5c00295928da631a71fb965fb58e8">Cellular Automata</a></p>
+        <p><a href="https://bico.media/a679419a0f650ee62a95884611e34e6a28ffd8960b443ce89e58c86adb526cc2">Recursive Money Button</a></p>
+        <p><a href="https://bico.media/de372321d049ef6ca0fdb1e80f37b57f8473bdf5a90fee3451a68221915b72a0.html">Hot Snakes</a></p>
+        <h1><u>Tools</u></h1>
+        <p><a href="https://bico.media/c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950">Celcius to Fahrenheit</a></p>
+        <p><a href="https://bico.media/4edd8db1dffc827248cd800164d30e00b37d984061d862627f734f6070132b52">Calculator</a></p>
+        <p><a href="https://bico.media/0a68bb439a78ab5a721f0a139abedcbe0259f7f050fbba2ebed6006bb953bd5e">Piano</a></p>
+        <h1><u>Media</u></h1>
+        <p><a href="https://bico.media/e701a8d3e70f0542ace1503b1a660aa0a685dfad9151f5fecc82d9a919bf5603">Bee SV | Bitcoin SV Chat</a></p>
+        <p><a href="https://bico.media/047df3e724ca92004e4d1f324d02e3b6f86bb5de46a6f33c210d2aefd94182d5">What do you wish in 2019?</a></p>
+        <audio controls><source src="https://bico.media/5ec3aa4453d29a270ebef1a7390e36082833ff00fcd3fbff1188f618a5fa4037" type="audio/mpeg"></audio>
+        <p>Thank you for viewing. On-chain comments or suggestions below. </p>
+        <img src="https://bico.media/904421add6574b6a370bf882b727e9a1e8d20820a5c16ec8dcb0c5b91197e905" width="419" height="419" > 
+        <p></p>
+    </article>
+</section>
+<footer>
+    <h2>Handcash $Bitlinks</h2>
+    <script type="text/javascript">
+        function myfunction(){
+            var variable = document.getElementById('input_id').value;
+            document.getElementById('alert').innerHTML = variable ;
+        
+        const div = document.getElementById('suggestions')
+        let resultDiv = document.getElementById('access')
+        moneyButton.render(div, {
+            amount: "0.00038",
+            to: "1JJHwCbGkUsCoZiNHFFrqUYmJPGuatVpjX",
+            currency: "USD",
+            label: "swipe",
+            buttonId: "bitlinkorgsuggestions",
+            buttonData: "{}",
+            type: "tip",
+            opReturn: '54x2sug: '+variable,
+            onPayment: function (arg) {
+                resultDiv.innerHTML = 
+                    `<a href="https://bico.media/8410de6b51740c0cc426f63fb3f8c06c4493b64cd95389f8cfedac27c1f6e2e9">
+                    <p>Thank you! View Suggestions Here</P></a>`
+            },
+            onError: function (arg) { console.log('onError', arg) }
+        })
+        }
+    </script>
+    <button onclick='myfunction()'>Suggestions/Feedback Here</button>   
+    <form>
+        <input type="text" id="input_id" value="Add suggestions here and submit on-chain with Money Button" onfocus="this.value=''" style="width: 600px;">
+        <div id="alert" style="color: Green"></div>
+    </form>
+    <div id='suggestions'></div>
+    <p></p>
+    <div id="access"></div>
+
+    <p>Transactions uploaded via https://www.bitcoinfiles.com</p>
+    <p>Transactions viewed via https://bico.media</p>
+    <p>Learn more by visiting https://bitdb.network/ & by following @_unwriter</p>
+
+</footer>
+</body>
+</html>

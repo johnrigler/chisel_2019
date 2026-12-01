@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>BitKaraoke</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+      user-select: none;
+    }
+
+    body {
+      text-align: center;
+      box-sizing: border-box;
+      padding: 64px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      border: 1px solid black;
+      display: inline-block;
+    }
+
+    li {
+      display: inline-block;
+      padding: 16px;
+      background: white;
+      color: black;
+      cursor: pointer;
+      transition: all .2s ease-in-out;
+      border-right: 1px solid black;
+    }
+
+    ul li:last-child {
+      border-right: none;
+    }
+
+    li:hover,
+    li.selected {
+      background: black;
+      color: white;
+    }
+
+    table {
+      margin: 32px 0;
+      width: 100%;
+    }
+
+    #picture {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      overflow: hidden;
+      opacity: 0;
+      transition: all .2s ease-in-out;
+    }
+
+    #picture.visible {
+      opacity: 1;
+    }
+
+    th,
+    td {
+      border: 1px solid black;
+    }
+
+    #title,
+    #artist {
+      padding: 32px 0;
+      font-size: 26px;
+    }
+
+    #lyrics_row,
+    #lyrics_row>* {
+      height: 500px;
+    }
+
+    #lyrics_row>td:last-child {
+      width: 70%;
+    }
+
+    #lyrics {
+      display: block;
+    }
+
+    #lyrics div {
+      font-size: 0.01px;
+      transition: all .2s ease-in-out;
+    }
+
+    #lyrics div.visible,
+    #lyrics div.current {
+      font-size: 26px;
+    }
+
+    #lyrics div.current {
+      color: red;
+      font-size: 34px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>BitKaraoke</h1>
+  <ul>
+    <li>Baroque Pop</li><li>Techno Pop</li><li>Trance</li><li>Hip-Hop</li>
+  </ul>
+
+  <br>
+
+  <table>
+    <tr>
+      <th>Title</th>
+      <td id="title"></td>
+    </tr>
+    <tr>
+      <th>Artist</th>
+      <td id="artist"></td>
+    </tr>
+    <tr id="lyrics_row">
+      <td>
+        <img id="picture">
+      </td>
+      <td>
+        <pre style="font-size: 20px" id="lyrics">
+
+        </pre>
+      </td>
+    </tr>
+    </div>
+
+    <iframe style="display: none;" width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="">
+    </iframe>
+
+    <script>
+      const soundcloudUrl = "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK&color=%23ff5500&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false&visual=true";
+      const soundcloudUrlAutoplay = "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/TRACK&color=%23ff5500&auto_play=true&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false&visual=true&autoplay=1";
+      const data = [{
+        picture: '9d035ad469237b812b91f4d8400d28f5a61de6e03d52faf68ae8d68e259aaae0',
+        track: 31094334,
+        lyrics: '63f72971b30d71460d9a88b3aa34c18fdb30607a3c21e5086bfae52e27fb7102',
+        title: 'Bitcoin, Bitcoin, Bitcoin',
+        artist: 'ABBA',
+        duration: 187000
+      }, {
+        picture: 'dcd903d630a27c923902392633e58a52903cfc15dfadd4eafe4c5d26006240d9',
+        track: 50079757,
+        lyrics: 'e8146b3a50d3099af523448abd9a95e70e6557cacfc4d5538a4f529fcc8eefe4',
+        title: 'Take on me',
+        artist: 'a-ha',
+        duration: 238000
+      }, {
+        picture: 'a106b42760fbea07ad018183f1b656772134d2c27902ed3b1e8f78a566c07c4c',
+        track: 2605805,
+        lyrics: 'ce430b09db6bd1c59fee5e69eaf1efc1430b3578b402e8947cd771a76bc5a331',
+        title: 'Sandstorm',
+        artist: 'Darude',
+        duration: 227000
+      }, {
+        picture: '9f94310e97d3b4abc669afb4664049b7bd8d2cf69c70775a8826b94848af2b85',
+        track: 58144994,
+        lyrics: '48184cc02d3e2305d5368684e08e01c20c1915ba8250d3659288455ea6705e5d',
+        title: 'Still D.R.E.',
+        artist: 'Dr. Dre ft. Snoop Dogg',
+        duration: 271000
+      }];
+
+      let timeouts = [];
+
+      const soundcloudElem = document.querySelector("iframe")
+        , titleElem = document.querySelector("#title")
+        , artistElem = document.querySelector("#artist")
+        , pictureElem = document.querySelector('#picture')
+        , lyricsElem = document.querySelector('#lyrics');
+
+      const clickHandler = (i) => () => {
+        if (i >= data.length) {
+          return alert("Song not found");
+        }
+
+        // clearing timeouts of previous played song
+        for (const timeout of timeouts) {
+          clearTimeout(timeout);
+        }
+        timeouts.length = 0;
+        // clearing lyrics of previous song
+        clearLyrics();
+
+        const item = data[i];
+
+        // pre-loading song from souncloud
+        soundcloudElem.src = soundcloudUrl.replace("TRACK", item.track);
+
+        // printing song information
+        titleElem.textContent = item.title;
+        artistElem.textContent = item.artist;
+
+        // pre-loading picture
+        pictureElem.classList.remove('visible');
+        pictureElem.src = "https://bico.media/" + item.picture;
+
+        // load lyrics
+        loadLyrics()
+          .then((lyrics) => {
+            // successfully received lyrics
+
+            setActiveLyricsItem(0);
+
+            // Set lyrics cursors
+            let i = 1;
+            for (const line of lyrics) {
+              const id = setTimeout(setActiveLyricsItem, line[0], i++);
+              timeouts.push(id);
+            }
+            // when song is finished -> reset
+            timeouts.push(setTimeout(() => {
+              titleElem.textContent = '';
+              artistElem.textContent = '';
+              pictureElem.classList.remove('visible');
+              soundcloudElem.src = '';
+              clearLyrics();
+            }, item.duration));
+
+            // make picture visible
+            pictureElem.classList.add('visible');
+
+            // play song
+            soundcloudElem.src = soundcloudUrlAutoplay.replace("TRACK", item.track);
+          })
+          .catch(err => {
+            // error receiving lyrics
+            console.error(err);
+            alert(err);
+          });
+
+        function loadLyrics() {
+          return fetch('https://bico.media/' + item.lyrics)
+            .then(r => r.text())
+            .then(txt => {
+              const lyrics = txt.trim().split('\n').map(line => {
+                line = line.trim();
+                const time = line.substr(1, 8);
+                const text = line.substr(10);
+                const msecs = parseInt(time.substr(0, 2)) * 60000 + parseInt(time.substr(3, 2)) * 1000 + parseInt(time.substr(6, 2)) * 10;
+
+                return [msecs, text];
+              });
+
+              insertLyricsLine('');
+              insertLyricsLine('');
+              for (const line of lyrics) {
+                insertLyricsLine(line[1]);
+              }
+              insertLyricsLine('');
+
+              return lyrics;
+            });
+        }
+      };
+
+      function setActiveLyricsItem(index) {
+        document.querySelectorAll('#lyrics div').forEach((elem, i) => {
+          elem.classList.remove('current', 'visible');
+        });
+        const prev = document.querySelector('#lyrics div:nth-of-type(INDEX)'.replace('INDEX', index + 1));
+        const cur = document.querySelector('#lyrics div:nth-of-type(INDEX)'.replace('INDEX', index + 2));
+        const next = document.querySelector('#lyrics div:nth-of-type(INDEX)'.replace('INDEX', index + 3));
+
+        prev.classList.add('visible');
+        next.classList.add('visible');
+        cur.classList.add('current');
+      }
+
+      function insertLyricsLine(line) {
+        const div = document.createElement('div');
+        const span = document.createElement('span');
+        span.textContent = line;
+        div.appendChild(span);
+        lyricsElem.appendChild(div);
+      }
+
+      function clearLyrics() {
+        lyricsElem.innerHTML = '';
+      }
+
+      const listItems = document.querySelector('ul').children;
+      for (let i = 0; i < listItems.length; i++) {
+        listItems[i].addEventListener('click', clickHandler(i));
+      }
+    </script>
+</body>
+
+</html>

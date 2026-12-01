@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<script>
+    function play_pause() {
+        var myAudio = document.getElementById("myAudio");
+        if (myAudio.paused) {
+            myAudio.play();
+        } else {
+            myAudio.pause();
+        }
+    }
+</script>
+
+<body>
+
+    <button type="button" onclick="play_pause()">Play/Pause</button>
+
+    <audio id="myAudio" preload loop>
+      <source src="b://261222f297180b81877b795361ac21b740cb45591cd03bc07b12e8d6fe30cac2.mp3" type="audio/mpeg">
+      Your browser does not support this audio format.
+    </audio>

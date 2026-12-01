@@ -1,0 +1,30 @@
+[[学习笔记] 比特币钱包](https://aaron67.cc/2019/01/22/bitcoin-wallet/)节选
+
+# 总结
+
+使用“钱包”软件，能方便的收发比特币
+
+早期的钱包都是离散私钥钱包，包含在全节点软件中
+
+- 离散钱包中的私钥之间彼此毫无关联，备份和使用时有诸多不便
+- 全节点软件会同步所有的区块数据，这是一个十分耗时的操作，对钱包来说，也并不需要全部的区块数据
+
+确定性钱包从一个种子衍生出钱包内的所有私钥，分层确定性钱包主要由[BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)、[BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)和[BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)共同定义
+
+- [BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)，为了避免管理一堆私钥的麻烦，定义钱包内密钥的树形结构及分层衍生方案
+- [BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)，定义助记词，让备份种子更方便
+- [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)，对BIP-32的衍生路径提出规范建议
+
+HD钱包的幕后细节涉及到很多内容，希望这篇文章能帮你理解它们
+
+- 助记词（Mnemonic）
+- 从随机序列（熵）创建助记词
+- 种子（Seed）
+- 主密钥（Master Key）
+- 从助记词创建种子（PBKDF2），从种子衍生主密钥（HMAC-SHA512），子密钥的衍生方法（CKD）
+- 扩展密钥（Extended Key）
+- 常规衍生（Normal Derivation）和硬化衍生（Hardened Derivation）
+- 衍生路径（Derivation Path）
+- HD钱包的备份
+
+![](B://59a4f006f90c75bd0738c4ae4f247149afc1624891037a0f0523896a9ce69f13)

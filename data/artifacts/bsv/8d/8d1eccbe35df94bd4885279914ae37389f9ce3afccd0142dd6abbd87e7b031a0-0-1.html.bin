@@ -1,0 +1,116 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+a:link, a:visited {
+  background-color: #36b7f4;
+  color: White;
+  padding: 10px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: Blue;
+}
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #f1f1f1;
+}
+.header {
+  padding: 30px;
+  font-size: 40px;
+  text-align: center;
+  background: white;
+}
+.leftcolumn {   
+  float: left;
+  text-align: center;
+  width: 75%;
+}
+.rightcolumn {
+  float: left;
+  width: 25%;
+  text-align: center;
+  padding-left: 20px;
+}
+.card {
+   background-color: white;
+   padding: 20px;
+   margin-top: 20px;
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {
+    width: 100%;
+    padding: 0;
+  }
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+  margin-top: 20px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h2>Bitlinks.Org</h2>
+</div>
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card">
+      <h2>A Bitcoin SV Bookmark</h2>
+      <h5>A system of transactions interlinked within transactions interlinked within transactions interlinked within one stem</h5>
+      <img src="https://static.bitcoinfiles.org/6f8aedc5f414952aa384b2be588185005a2a9d4cd873bd5dfc9a4de9523cf7b5">
+      <p>This is a BitcoinSV transaction that contains links to other useful or interesting BitcoinSV transactions</p>
+      <p>The most up-to-date version can always be accessed at www.bitlinks.org</p>
+      <p>This transaction utilizes www.bitcoinfiles.org for upload and display</p>
+    </div>
+    <div class="card">
+      <h2>New Links</h2>
+	<p>c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950:</p>
+	<a href="https://static.bitcoinfiles.org/c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950">Celcius to Fahrenheit</a>
+    <p>2e5ecb68d05c7079ccd75d10f9483108fbd75f6f7c7ef59b44e70e055968d5a1:</p>
+	<a href="https://static.bitcoinfiles.org/2e5ecb68d05c7079ccd75d10f9483108fbd75f6f7c7ef59b44e70e055968d5a1">Clock</a> 
+      <p>d7bac8a0e3adb2d3c2e55cb1c84a177d0269457aa7172a80297daaf5e9488cc5:</p>
+	<a href="https://static.bitcoinfiles.org/d7bac8a0e3adb2d3c2e55cb1c84a177d0269457aa7172a80297daaf5e9488cc5">Flappy Pikachu</a> 
+	<p>f830cad9c888f1715b7af7350aeff24676a5c00295928da631a71fb965fb58e8:</p>
+	<a href="https://static.bitcoinfiles.org/f830cad9c888f1715b7af7350aeff24676a5c00295928da631a71fb965fb58e8">Cellular Automata</a> 
+  	<p>7a304727ff7fc11916d281118a270e7faea5f48a03713f250ea416109a082593:</p>
+	<a href="https://static.bitcoinfiles.org/7a304727ff7fc11916d281118a270e7faea5f48a03713f250ea416109a082593">Machine Learning Game</a> 
+    <p>4edd8db1dffc827248cd800164d30e00b37d984061d862627f734f6070132b52:</p>
+	<a href="https://static.bitcoinfiles.org/4edd8db1dffc827248cd800164d30e00b37d984061d862627f734f6070132b52">Calculator</a> 
+	<p>0a68bb439a78ab5a721f0a139abedcbe0259f7f050fbba2ebed6006bb953bd5e:</p>
+	<a href="https://static.bitcoinfiles.org/0a68bb439a78ab5a721f0a139abedcbe0259f7f050fbba2ebed6006bb953bd5e">Piano</a> 
+    </div>
+    <div class="card">
+    <p>V 00.00.11</p> 
+	<a href="https://static.bitcoinfiles.org/52cc1a7568b7500a4f007f07b7603b08927a3dd7774666a5cf0ba51f37502208">A Historical Reference</a> 
+      <p>Previous versions are archived and linked on the Bitcoin SV Network</p>
+      <p>Review Op_Return data on explorers for transaction details</p>
+      </div>
+  </div>
+</div>
+
+<div class="footer">
+      <h3>Follow Me @OnBigIsland</h3>
+      <p>Start Building Today</p>
+      <img src="https://static.bitcoinfiles.org/904421add6574b6a370bf882b727e9a1e8d20820a5c16ec8dcb0c5b91197e905" width="500" height="500" >
+</div>
+
+</body>
+</html>	

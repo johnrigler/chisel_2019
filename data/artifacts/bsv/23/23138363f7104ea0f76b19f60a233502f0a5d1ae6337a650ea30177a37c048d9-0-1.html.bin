@@ -1,0 +1,58 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+  <title>MetaNet Start Page</title>
+</head>
+<body>
+  <nav class="navbar navbar-inverse">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#">MetaNet Start Page</a>
+      </div>
+      <div id="navbar" class="navbar-collapse collapse" aria-expanded="false" style="height: 1px;">
+        <ul class="nav navbar-nav">
+          <li class="active"><a href="#">Home</a></li>
+          <li><a href="https://github.com/monkeylord/awesome-bitcoin-sv">Awesome-BSV</a></li>
+        </ul>
+      </div><!--/.nav-collapse -->
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Your Start Page on MetaNet</h1>
+    <div class="container">
+      <h2>MetaNet Introduction</h2>
+    </div>
+    <div class="container">
+      <h2>On-chain Game</h2>
+    </div>
+    <div class="container">
+      <h2>MetaNet Resource</h2>
+    </div>
+    <div class="container">
+      <h2>Still building. Donation is appreciated.</h2>
+      <!-- This line should go where you want to put your button -->
+    <div class="money-button"
+      data-to="1738"
+      data-amount="0.01"
+      data-currency="BSV"
+      data-label="Donation"
+      data-client-identifier="8628f951336df6f4254647916d5ef64f"
+      data-button-id="1549181616231"
+      data-button-data="{}"
+      data-type="tip"
+    ></div>
+    <!-- This line can go anywhere -->
+    <script src="https://www.moneybutton.com/moneybutton.js"></script>
+    </div>
+  <div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Fiesta</title>
+
+    <style>
+      html, body {
+        background: url(https://media.giphy.com/media/l4pTfx2qLszoacZRS/giphy.gif) !important;
+      }
+
+      div.header, #container {
+        display: none;
+      }
+    </style>
+  </head>
+</html>

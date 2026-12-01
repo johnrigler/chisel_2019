@@ -1,0 +1,2 @@
+<p><a href="javascript:alert('xss')">test1</a></p>
+<script>console.log('xss2')</script>

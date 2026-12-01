@@ -1,0 +1,26 @@
+<html>
+
+
+<script>
+soundManager.onready(function() {
+   soundManager.createSound({id:'mySound1',url:'https://bico.media/dec1aa767e223bc7767b5a85c281c9a5f5c1dacf2130f63678147611dec2e818.mp3'});
+"
+});
+</script>
+
+<button id="play" onclick="soundManager.play('mySound1');return false">Play Button</button>
+<button id="pause" onclick="soundManager.pause('mySound1');return false">Pause Button</button>
+
+<!-- This line should go where you want to put your button -->
+<div class="money-button"
+  data-to="1774"
+  data-amount="0.001"
+  data-currency="BSV"
+  data-label=""
+  data-client-identifier="33d9de32db7e3abee7dc55b322aebf14"
+  data-button-id="1548921272389"
+  data-button-data="{}"
+  data-type="tip"
+></div>
+<!-- This line can go anywhere -->
+<script src="https://www.moneybutton.com/moneybutton.js"></script>

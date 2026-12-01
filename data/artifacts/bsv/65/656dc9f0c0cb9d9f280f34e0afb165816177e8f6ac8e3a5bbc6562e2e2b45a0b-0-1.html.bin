@@ -1,0 +1,44 @@
+<html>
+    <head>
+	<script src="https://www.moneybutton.com/moneybutton.js"></script>
+		<style>
+			a:link, a:visited {
+  				background-color: #22B14C;
+  				color: White;
+  				padding: 10px 25px;
+  				text-align: center;
+  				text-decoration: none;
+  				display: inline-block;
+			}
+			a:hover, a:active {
+  				background-color: Green;
+			}
+			body {
+ 				text-align: center;
+			}
+		</style>
+	</head>
+	<body>
+		<img src="https://bico.media/3e61720c526f3422ef86ded7db104688ad30092e1568ffa643b8625fe29bad85">
+		<p></p>
+		<a href="https://bico.media/c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950">Celcius to Fahrenheit</a> 
+		<p></p>
+		<a href="https://bico.media/d7bac8a0e3adb2d3c2e55cb1c84a177d0269457aa7172a80297daaf5e9488cc5">Flappy Pikachu</a> 
+		<a href="https://bico.media/f830cad9c888f1715b7af7350aeff24676a5c00295928da631a71fb965fb58e8">Cellular Automata</a> 
+		<p></p>
+		<a href="https://bico.media/7a304727ff7fc11916d281118a270e7faea5f48a03713f250ea416109a082593">Machine Learning Game</a> 
+		<a href="https://bico.media/4edd8db1dffc827248cd800164d30e00b37d984061d862627f734f6070132b52">Calculator</a> 
+		<p></p>
+		<a href="https://bico.media/5ec3aa4453d29a270ebef1a7390e36082833ff00fcd3fbff1188f618a5fa4037">Groovy Jam</a> 
+		<a href="https://bico.media/0a68bb439a78ab5a721f0a139abedcbe0259f7f050fbba2ebed6006bb953bd5e">Piano</a> 
+		<p></p>
+		<div class="money-button"
+ 			data-to="1583"
+  			data-amount="0.25"
+  			data-currency="USD"
+  			data-label="$Donate Here"
+ 		></div>
+ 		<p></p>
+		<img src="https://bico.media/904421add6574b6a370bf882b727e9a1e8d20820a5c16ec8dcb0c5b91197e905" width="500" height="500" >
+	</body>
+</html>	

@@ -1,0 +1,21 @@
+<header>
+  <button id="play-pause" data-playing="false"><i class="fa fa-play"></i></button>
+  <label>This is a javascript experiment created by <a href="http://www.sebastianinman.com" target="new">Sebastian Inman</a> and edited by @bripasen</label>
+</header>
+<link rel="stylesheet" href="https://bico.media/23f4491aa9196e516973436efe2a9603615c6638f59b2d6312edfda7df4702fd.css">
+   <body>
+      <script type = "text/javascript" src = "b://f6adc766e09b0f9f8edd53948af83f1a303498630cbabc978906fbb169377372.js" ></script>
+   </body>
+<div class="container player"></div>
+<!---KICK--->
+<audio id="1" src="https://bico.media/17a59ecd38a14ea9b389237b1536755badb434dce22c047e3751b28f581117c1.wav"></audio>
+<!---SNARE--->
+<audio id="2" src="https://bico.media36/e7f8f6ed683b4ca49a2f01468fd2c5056f773d69e0b0eef44090018251006e.wav"></audio>
+<!---HATCLOSED--->
+<audio id="3" src="https://bico.media/12aafa910cb95e407d3121b7957c744ab437dd84f0d3e5baf5057614856f7286.wav"></audio>
+<!---HATOPEN--->
+<audio id="4" src="https://bico.media/cd0052e89daffae8e18c5644bf6964b10f14a4cb48d88510baabcb476193055c.wav"></audio>
+<!---TOMHI--->
+<audio id="5" src="https://bico.media/ed39811d7382580a19afc1e86a5d56d15e9931bf60fd7165ca54a8e31f48b926.wav"></audio>
+<!---TOMLOW--->
+<audio id="6" src="https://bico.media/1cc4746e563519df230ac97fa8d47ed5329175c580ba8bd5b676fafcd8e9b54c.wav"></audio>

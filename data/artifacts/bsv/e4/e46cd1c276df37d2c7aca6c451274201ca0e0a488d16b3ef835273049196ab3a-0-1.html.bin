@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <base target="_blank">
+    <style>body{font-family:helvetica,"droid sans",verdana;font-size:1.2em;padding:10% 20%;color:#222;background:#fff;background:-moz-linear-gradient(top, #fff 0%, #e5e5e5 100%);background:-webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffffff), color-stop(100%,#e5e5e5));background:-webkit-linear-gradient(top, #fff 0%,#e5e5e5 100%);background:-o-linear-gradient(top, #fff 0%,#e5e5e5 100%);background:-ms-linear-gradient(top, #fff 0%,#e5e5e5 100%);background:linear-gradient(top, #fff 0%,#e5e5e5 100%);filter:progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#e5e5e5',GradientType=0 )}a{color:#2669c19c}.look{font-size:2em}.xs{font-size: 0.75em}</style>
+  </head>
+  <body>
+
+  	<h1>Using B:// as a content creator</h1>
+
+  	<p><i><b>tl;dr</b>: Add .html to your Bico.Media link to get B:// urls working</i>
+
+  	<p>The idea behind the <a href="https://b.bitdb.network/">B:// protocol</a> is that you reference material as any other url and the browser will fetch the data for you from the blockchain.
+
+  	<p>If you don't want to wait until we have full browser support, you can still use it - today - by asking <a href="https://bico.media">Bico.Media</a> to provide some TLC to your data. Example: 
+
+	<pre><script src="B://d35bef43196674781721a0221632ee6d6d25ed04b8b07c60a7df44d401b8f2ad"></script></pre>
+
+	<p>If the previous line contains information about when to use <tt>B://</tt> you know its working. The line was written by a script referenced to (in the data stored on the blockchain) as: <tt class="xs"><nobr>&lt;script src="B://d35bef43196674781721a0221632ee6d6d25ed04b8b07c60a7df44d401b8f2ad "&gt;&lt;/script&gt;</nobr></tt>
+
+	<p>The original data only contains the <tt>B://</tt> url and will - in the future - be displayed correctly on any platform when all browsers are up to speed with Satoshis vision for bitcoin. 
+
+	<h3>How does it work?</h3>
+
+	When you open <tt>https://bico.media/[tx]</tt> you will always get the original data - but if you add <tt>.html</tt> to the url you are indicating that your data needs some <a href="https://dictionary.cambridge.org/dictionary/english/tlc">TLC</a>.
+
+	<h3>Ok - so how do I do it?</h3>
+
+	<ol>
+		<li>Upload the files you want to refer to using <a href="https://b.bitdb.network/">b.bitdb.network</a>
+		<li>Remember the transaction ID (tx). Its 64 characters long
+		<li>In your document you refer to your material using <tt>B://[tx]</tt> as the url
+		<li>Make sure that any url using the <tt>B://[tx]</tt> notation is directly within quotes or double quotes
+		<li>Upload your html document on <a href="https://b.bitdb.network/">b.bitdb.network</a> and remember the tx
+		<li>Share your content with the link <tt>https://bico.media/[tx].html</tt> 
+		<li>Enjoy
+	</ol>
+
+	<h3>Example</h3>
+
+	<ul>
+		<li>The raw version of <a href="B://3703530bf71b63ba76206b3bc5f5a1b4e701eba6b764120c3d37543b0dfd9f54">this markdown document</a> refers to an image using a <tt>B://</tt> url
+		
+		<li>In the TLC <a href="https://bico.media/3703530bf71b63ba76206b3bc5f5a1b4e701eba6b764120c3d37543b0dfd9f54.html">html version</a> the image appears as expected. 
+
+		<li>In the TLC <a href="https://bico.media/3703530bf71b63ba76206b3bc5f5a1b4e701eba6b764120c3d37543b0dfd9f54.md">markdown version</a> the url has not been modified from the raw version. This is because the url is not directly within quotes or double quotes.
+	</ul>
+
+	<p>Any TLC treated content on <a href="http://bico.media">Bico.Media</a> supports <tt>B://</tt> urls, as long as they are directly within quotes or double quotes.
+
+<hr>
+
+	<p><i>2019-02-01 MWulff 
+
+  </body>
+</html>

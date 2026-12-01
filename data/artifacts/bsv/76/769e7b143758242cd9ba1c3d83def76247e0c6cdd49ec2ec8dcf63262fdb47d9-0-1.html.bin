@@ -1,0 +1,120 @@
+<html>
+<head>
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+    <style>
+        a:link, a:visited {
+            background-color: #22B14C;
+            color: White;
+            padding: 9px 24px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+        }
+        a:hover, a:active {
+            background-color: Green;
+        }
+        body{
+            text-align: center;
+        }
+        header {
+            background-color: #22B14C;
+            padding: 30px;
+        }   
+        section {
+            display: -webkit-flex;
+            display: flex;
+        }
+        nav {
+            -webkit-flex: 1;
+            -ms-flex: 1;
+            flex: 1;
+            background: #ccc;
+            padding: 20px;
+        }          
+        article {
+            -webkit-flex: 3;
+            -ms-flex: 3;
+            flex: 3;
+            background-color: #f1f1f1;
+            padding: 10px;
+        }
+        footer {
+            background-color: #22B14C;
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+        @media (max-width: 600px) {
+            section {
+            -webkit-flex-direction: column;
+            flex-direction: column;
+  }
+}
+    </style>
+</head>
+<body style="font-family:calibri;">
+<header>
+    <img src="https://bico.media/27201ec0d045276c98bf41fdaa9a328d497c0eb1191d53dfd79b9875270f5bb9">
+</header>
+<section>
+    <nav>
+        <h1>Spawn the Bitlinks Collection using Money Button</h1>
+        <p></p>
+        <div id="money-button"></div>
+
+        <p></p>
+        <div id="access"></div>
+        <p></p>        
+        <h1>Version .001 (Test Version)</h1>
+        <p>This version is a test release to an old trial version</p>
+        <p>Updates coming very soon</p>        
+        <p>Free access by reviewing the source code in this transaction </p>
+        <p>Verify transactions at www.whatsonchain.com</p>
+        <p>Bitlinks.Org transactions change with each version</p>
+        <p>Previous versions are preserved on-chain and do not expire</p>
+        <script type="text/javascript">
+            let buttonDiv = document.getElementById('money-button')
+            let resultDiv = document.getElementById('access')
+            moneyButton.render(buttonDiv, {
+                outputs: [{
+                    type: "USER",
+                    userId: "1583",
+                    amount: "0.01",
+                    currency: "USD"
+                }],
+                label: "Spawn Bitlinks",
+                buttonId: "bitlinksaccess",
+                buttonData: "",
+                type: "tip",
+                successMessage: "Interlinked",
+                onPayment: function (arg) {
+                    resultDiv.innerHTML = 
+                        `<a href="https://bico.media/656dc9f0c0cb9d9f280f34e0afb165816177e8f6ac8e3a5bbc6562e2e2b45a0b">
+                        <p>656dc9f0c0cb9d9f280f34e0afb165816177e8f6ac8e3a5bbc6562e2e2b45a0b</P>
+                        </a>`
+                },
+                onError: function (arg) {
+                    resultDiv.innerHTML = `Error: ${arg}`
+                }
+            })
+        </script>
+    </nav>
+    <article>
+        <h1>Bitlinks.Org is a link to this Bitcoin transaction. This transaction is linked to a larger collection of Bitcoin transactions.</h1>
+        <p>An immortal bookmark that links to new and interesting ways that people are using Bitcoin transactions.</p>
+        <p>Each linked transaction contains open-source code that is viewable on block explorers.</p>
+        <p>This site will continue to collect and evolve the strongest links as Bitcoin scales.</p>
+        <p><strong>Check back weekly for new updates. Explore the transactions and stay connected.</strong></p>
+        <img src="https://bico.media/904421add6574b6a370bf882b727e9a1e8d20820a5c16ec8dcb0c5b91197e905" width="420" height="420" > 
+        <p></p>
+    </article>
+</section>
+<footer>
+    <h2>Follow @OnBigIsland for Bitlinks Updates</h2>
+    <h2>Handcash $Bitlinks</h2>
+    <p>Transactions uploaded via https://www.bitcoinfiles.com</p>
+    <p>Transactions viewed via https://bico.media</p>
+    <p>Learn more by visiting https://bitdb.network/ & by following @_unwriter</p>
+</footer>
+</body>
+</html>	

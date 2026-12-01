@@ -1,0 +1,4 @@
+<script type="text/javascript">
+var d=new Date();
+document.write('Today is ' + d + ' <br> ');
+</script>

@@ -1,0 +1,116 @@
+<html>
+  <div id='asd'></div>
+  <button onclick='myfunction()'>get hex data from blockchain</button>
+    <body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.7.3/p5.js"></script>
+<script>
+
+var rand =0;
+var stream;
+var symbolSize = 20
+var string = []
+
+function setup() {
+  createCanvas(800,600);
+	stream = new Stream();
+	stream.generateSymbols();
+	textSize(30)
+}
+
+function draw() {
+  background(0);
+	stream.render();
+}
+
+function Symbol(x,y, speed){
+	this.x=x;
+	this.y=y;
+	this.value;
+	this.speed = speed;
+	this.switchInterval = round(random(10,200));
+
+	this.setToHash = function(){
+	  rand = round(random (0,1190));
+	  if(frameCount%this.switchInterval ==0){
+	    this.value = string[rand]
+	  }
+	}
+
+	this.rain = function(){
+	  if (this.y >= height) {
+	    this.y=0;
+
+	  }
+	  else {}
+	  this.y+= this.speed
+	}
+
+}
+
+function Stream() {
+  this.symbols = [];
+  this.totalSymbols = round(random(5,30));
+  this.speed = random(0,3);
+
+  this.generateSymbols = function() {
+    var y = 0;
+    var x = width/2;
+
+    for(var i =0; i<= this.totalSymbols;i++){
+      symbol = new Symbol(x,y,this.speed);
+      symbol.setToHash();
+      this.symbols.push(symbol);
+      y -= symbolSize;
+    }
+  }
+  this.render = function(){
+    this.symbols.forEach(function(symbol){
+		fill(0,255,70);
+		text(symbol.value,symbol.x,symbol.y);
+		symbol.rain();
+		symbol.setToHash();
+    });
+  }
+}
+</script>
+
+<script>
+function myfunction(){
+var query = {
+  "v": 3,
+  "q": {
+    "find": {},
+    "limit": 1000
+  },
+  "r": {
+    "f": "[ .[] | {msg: .tx.h} ]"
+  }
+}
+
+var b64 = btoa(JSON.stringify(query));
+var url = "https://genesis.bitdb.network/q/1FnauZ9aUH2Bex6JzdcV4eNX7oLSSEbxtN/" + b64;
+
+var header = {
+  headers: { key: [['1L4XX9iXMPVf1x7rYW9L1oDUaTqbDkkJ8']] }
+};
+var i =0;
+fetch(url, header).then(function(r) {
+  return r.json()
+}).then(function(r) {
+  r.c.forEach(function(output) {
+    i++;
+    console.log(i)
+    var div = document.createElement("div");
+    div.setAttribute('id',i.toString())
+div.innerHTML = output.msg;
+document.body.appendChild(div)
+string.push(output.msg)
+  })
+})
+}
+</script>
+
+
+hello
+    </body>
+</html>

@@ -1,0 +1,878 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <script language="javascript" type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.0/p5.min.js"></script>
+  <script language="javascript" type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.0/addons/p5.dom.min.js"></script>
+  <style>
+  body {
+    padding: 50px;
+    font-family: arial;
+    font-size: 12px;
+  }
+
+  </style>
+
+  </head>
+
+  <body>
+    <div id="canvascontainer"></div>
+    <p>
+      speed: <input id="speedSlider" type="range" min="1" max="10" value="1"> <span id="speed">1</span>
+      <br/> high score: <span id="hs">0</span>
+      <br/> all time high score: <span id="ahs">0</span>
+    </p>
+    <p>
+      <button id="best">run best so far</button>
+    </p>
+
+    <form>
+      <input type="text" id="input_id" value="Enter Username Here" onfocus="this.value=''">
+      <div id="alert" style="color: red"></div>
+    </form>
+
+
+    <div id='some-div'></div>
+    <button onclick='myfunction()'>render money button></button>
+    <br><br><br><br>
+</body>
+
+
+<!-- Upload Hi Score thru bitdb -->
+<script>
+
+// The query we constructed from step 2.
+var query = {
+  "v": 3,
+  "q": {
+    "find": {
+            "$text": { "$search": "123flappy" }
+    },
+    "limit": 1000
+  },
+  "r": {
+    "f": "[ .[] | {msg: .out[0].s3} ]"
+  }
+}
+
+
+// Turn the query into base64 encoded string.
+// This is required for accessing a public bitdb node
+var b64 = btoa(JSON.stringify(query));
+var url = "https://genesis.bitdb.network/q/1FnauZ9aUH2Bex6JzdcV4eNX7oLSSEbxtN/" + b64;
+
+// Attach API KEY as header
+var header = {
+  headers: { key: ['1K5w2AjkHLi32et2RUbwdbkLQmUvJZP3zy'] }
+};
+
+// Make an HTTP request to bitdb.network public endpoint
+fetch(url, header).then(function(r) {
+  return r.json()
+}).then(function(r) {
+  // "r.c" stands for confirmed transactions response array
+  // Parse the response and render the results on the screen
+  r.c.forEach(function(output) {
+    var div = document.createElement("div");
+    div.innerHTML = output.msg.substr(3);
+    document.body.appendChild(div)
+  })
+})
+</script>
+
+<!-- Money Button script-->
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+
+
+<script>
+  function myfunction(){
+    var variable = document.getElementById('input_id').value;
+    document.getElementById('alert').innerHTML = 'Your user name is: ' + variable + " and your hi score is: " +  highScore.toString()+ " :)";
+
+  const div = document.getElementById('some-div')
+  moneyButton.render(div, {
+    amount: "0.001",
+    to: "12cRRk9wn2LofWKE2wwxb7mw5qNeMaW7zH",
+    currency: "USD",
+    label: "Share Hi Score",
+    buttonId: "234325",
+    buttonData: "{}",
+    type: "tip",
+    opReturn: '123flappy '+variable+ '\'s Hiscore: ' + highScore.toString(),
+    onPayment: function (arg) { console.log('onPayment', arg) },
+    onError: function (arg) { console.log('onError', arg) }
+  })
+  }
+</script>
+
+
+  <script>
+  //Bird
+  // Daniel Shiffman
+  // Nature of Code: Intelligence and Learning
+  // https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
+
+  // This flappy bird implementation is adapted from:
+  // https://youtu.be/cXgA1d_E-jY&
+
+  // Mutation function to be passed into bird.brain
+  function mutate(x) {
+    if (random(1) < 0.1) {
+      let offset = randomGaussian() * 0.5;
+      let newx = x + offset;
+      return newx;
+    } else {
+      return x;
+    }
+  }
+
+  class Bird {
+    constructor(brain) {
+      // position and size of bird
+      this.x = 64;
+      this.y = height / 2;
+      this.r = 12;
+
+      // Gravity, lift and velocity
+      this.gravity = 0.8;
+      this.lift = -12;
+      this.velocity = 0;
+
+      // Is this a copy of another Bird or a new one?
+      // The Neural Network is the bird's "brain"
+      if (brain instanceof NeuralNetwork) {
+        this.brain = brain.copy();
+        this.brain.mutate(mutate);
+      } else {
+        this.brain = new NeuralNetwork(5, 8, 2);
+      }
+
+      // Score is how many frames it's been alive
+      this.score = 0;
+      // Fitness is normalized version of score
+      this.fitness = 0;
+    }
+
+    // Create a copy of this bird
+    copy() {
+      return new Bird(this.brain);
+    }
+
+    // Display the bird
+    show() {
+      fill(255, 100);
+      stroke(255);
+      ellipse(this.x, this.y, this.r * 2, this.r * 2);
+    }
+
+    // This is the key function now that decides
+    // if it should jump or not jump!
+    think(pipes) {
+      // First find the closest pipe
+      let closest = null;
+      let record = Infinity;
+      for (let i = 0; i < pipes.length; i++) {
+        let diff = pipes[i].x - this.x;
+        if (diff > 0 && diff < record) {
+          record = diff;
+          closest = pipes[i];
+        }
+      }
+
+      if (closest != null) {
+        // Now create the inputs to the neural network
+        let inputs = [];
+        // x position of closest pipe
+        inputs[0] = map(closest.x, this.x, width, 0, 1);
+        // top of closest pipe opening
+        inputs[1] = map(closest.top, 0, height, 0, 1);
+        // bottom of closest pipe opening
+        inputs[2] = map(closest.bottom, 0, height, 0, 1);
+        // bird's y position
+        inputs[3] = map(this.y, 0, height, 0, 1);
+        // bird's y velocity
+        inputs[4] = map(this.velocity, -5, 5, 0, 1);
+
+        // Get the outputs from the network
+        let action = this.brain.predict(inputs);
+        // Decide to jump or not!
+        if (action[1] > action[0]) {
+          this.up();
+        }
+      }
+    }
+
+    // Jump up
+    up() {
+      this.velocity += this.lift;
+    }
+
+    bottomTop() {
+      // Bird dies when hits bottom?
+      return (this.y > height || this.y < 0);
+    }
+
+    // Update bird's position based on velocity, gravity, etc.
+    update() {
+      this.velocity += this.gravity;
+      // this.velocity *= 0.9;
+      this.y += this.velocity;
+
+      // Every frame it is alive increases the score
+      this.score++;
+    }
+  }
+//GA
+// Daniel Shiffman
+// Nature of Code: Intelligence and Learning
+// https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
+
+// This flappy bird implementation is adapted from:
+// https://youtu.be/cXgA1d_E-jY&
+
+
+// This file includes functions for creating a new generation
+// of birds.
+
+// Start the game over
+function resetGame() {
+  counter = 0;
+  // Resetting best bird score to 0
+  if (bestBird) {
+    bestBird.score = 0;
+  }
+  pipes = [];
+}
+
+// Create the next generation
+function nextGeneration() {
+  resetGame();
+  // Normalize the fitness values 0-1
+  normalizeFitness(allBirds);
+  // Generate a new set of birds
+  activeBirds = generate(allBirds);
+  // Copy those birds to another array
+  allBirds = activeBirds.slice();
+}
+
+// Generate a new population of birds
+function generate(oldBirds) {
+  let newBirds = [];
+  for (let i = 0; i < oldBirds.length; i++) {
+    // Select a bird based on fitness
+    let bird = poolSelection(oldBirds);
+    newBirds[i] = bird;
+  }
+  return newBirds;
+}
+
+// Normalize the fitness of all birds
+function normalizeFitness(birds) {
+  // Make score exponentially better?
+  for (let i = 0; i < birds.length; i++) {
+    birds[i].score = pow(birds[i].score, 2);
+  }
+
+  // Add up all the scores
+  let sum = 0;
+  for (let i = 0; i < birds.length; i++) {
+    sum += birds[i].score;
+  }
+  // Divide by the sum
+  for (let i = 0; i < birds.length; i++) {
+    birds[i].fitness = birds[i].score / sum;
+  }
+}
+
+
+// An algorithm for picking one bird from an array
+// based on fitness
+function poolSelection(birds) {
+  // Start at 0
+  let index = 0;
+
+  // Pick a random number between 0 and 1
+  let r = random(1);
+
+  // Keep subtracting probabilities until you get less than zero
+  // Higher probabilities will be more likely to be fixed since they will
+  // subtract a larger number towards zero
+  while (r > 0) {
+    r -= birds[index].fitness;
+    // And move on to the next
+    index += 1;
+  }
+
+  // Go back one
+  index -= 1;
+
+  // Make sure it's a copy!
+  // (this includes mutation)
+  return birds[index].copy();
+}
+//Pipe
+// Daniel Shiffman
+// Nature of Code: Intelligence and Learning
+// https://github.com/shiffman/NOC-S17-2-Intelligence-Learning
+
+// This flappy bird implementation is adapted from:
+// https://youtu.be/cXgA1d_E-jY&
+
+class Pipe {
+  constructor() {
+
+    // How big is the empty space
+    let spacing = 125;
+    // Where is th center of the empty space
+    let centery = random(spacing, height - spacing);
+
+    // Top and bottom of pipe
+    this.top = centery - spacing / 2;
+    this.bottom = height - (centery + spacing / 2);
+    // Starts at the edge
+    this.x = width;
+    // Width of pipe
+    this.w = 80;
+    // How fast
+    this.speed = 6;
+  }
+
+  // Did this pipe hit a bird?
+  hits(bird) {
+    if ((bird.y - bird.r) < this.top || (bird.y + bird.r) > (height - this.bottom)) {
+      if (bird.x > this.x && bird.x < this.x + this.w) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  // Draw the pipe
+  show() {
+    stroke(255);
+    fill(200);
+    rect(this.x, 0, this.w, this.top);
+    rect(this.x, height - this.bottom, this.w, this.bottom);
+  }
+
+  // Update the pipe
+  update() {
+    this.x -= this.speed;
+  }
+
+  // Has it moved offscreen?
+  offscreen() {
+    if (this.x < -this.w) {
+      return true;
+    } else {
+      return false;
+    }
+  }
+}
+//Sketch
+// Daniel Shiffman
+// Nature of Code: Intelligence and Learning
+// https://github.com/shiffman/NOC-S18
+
+// This flappy bird implementation is adapted from:
+// https://youtu.be/cXgA1d_E-jY&
+
+// How big is the population
+let totalPopulation = 500;
+// All active birds (not yet collided with pipe)
+let activeBirds = [];
+// All birds for any given population
+let allBirds = [];
+// Pipes
+let pipes = [];
+// A frame counter to determine when to add a pipe
+let counter = 0;
+
+// Interface elements
+let speedSlider;
+let speedSpan;
+let highScoreSpan;
+let allTimeHighScoreSpan;
+
+// All time high score
+let highScore = 0;
+
+// Training or just showing the current best
+let runBest = false;
+let runBestButton;
+
+function setup() {
+  let canvas = createCanvas(600, 400);
+  canvas.parent('canvascontainer');
+
+  // Access the interface elements
+  speedSlider = select('#speedSlider');
+  speedSpan = select('#speed');
+  highScoreSpan = select('#hs');
+  allTimeHighScoreSpan = select('#ahs');
+  runBestButton = select('#best');
+  runBestButton.mousePressed(toggleState);
+
+  // Create a population
+  for (let i = 0; i < totalPopulation; i++) {
+    let bird = new Bird();
+    activeBirds[i] = bird;
+    allBirds[i] = bird;
+  }
+}
+
+// Toggle the state of the simulation
+function toggleState() {
+  runBest = !runBest;
+  // Show the best bird
+  if (runBest) {
+    resetGame();
+    runBestButton.html('continue training');
+    // Go train some more
+  } else {
+    nextGeneration();
+    runBestButton.html('run best');
+  }
+}
+
+
+
+function draw() {
+  background(0);
+
+  // Should we speed up cycles per frame
+  let cycles = speedSlider.value();
+  speedSpan.html(cycles);
+
+
+  // How many times to advance the game
+  for (let n = 0; n < cycles; n++) {
+    // Show all the pipes
+    for (let i = pipes.length - 1; i >= 0; i--) {
+      pipes[i].update();
+      if (pipes[i].offscreen()) {
+        pipes.splice(i, 1);
+      }
+    }
+    // Are we just running the best bird
+    if (runBest) {
+      bestBird.think(pipes);
+      bestBird.update();
+      for (let j = 0; j < pipes.length; j++) {
+        // Start over, bird hit pipe
+        if (pipes[j].hits(bestBird)) {
+          resetGame();
+          break;
+        }
+      }
+
+      if (bestBird.bottomTop()) {
+        resetGame();
+      }
+      // Or are we running all the active birds
+    } else {
+      for (let i = activeBirds.length - 1; i >= 0; i--) {
+        let bird = activeBirds[i];
+        // Bird uses its brain!
+        bird.think(pipes);
+        bird.update();
+
+        // Check all the pipes
+        for (let j = 0; j < pipes.length; j++) {
+          // It's hit a pipe
+          if (pipes[j].hits(activeBirds[i])) {
+            // Remove this bird
+            activeBirds.splice(i, 1);
+            break;
+          }
+        }
+
+        if (bird.bottomTop()) {
+          activeBirds.splice(i, 1);
+        }
+
+      }
+    }
+
+    // Add a new pipe every so often
+    if (counter % 75 == 0) {
+      pipes.push(new Pipe());
+    }
+    counter++;
+  }
+
+  // What is highest score of the current population
+  let tempHighScore = 0;
+  // If we're training
+  if (!runBest) {
+    // Which is the best bird?
+    let tempBestBird = null;
+    for (let i = 0; i < activeBirds.length; i++) {
+      let s = activeBirds[i].score;
+      if (s > tempHighScore) {
+        tempHighScore = s;
+        tempBestBird = activeBirds[i];
+      }
+    }
+
+    // Is it the all time high scorer?
+    if (tempHighScore > highScore) {
+      highScore = tempHighScore;
+      bestBird = tempBestBird;
+    }
+  } else {
+    // Just one bird, the best one so far
+    tempHighScore = bestBird.score;
+    if (tempHighScore > highScore) {
+      highScore = tempHighScore;
+    }
+  }
+
+  // Update DOM Elements
+  highScoreSpan.html(tempHighScore);
+  allTimeHighScoreSpan.html(highScore);
+
+  // Draw everything!
+  for (let i = 0; i < pipes.length; i++) {
+    pipes[i].show();
+  }
+
+  if (runBest) {
+    bestBird.show();
+  } else {
+    for (let i = 0; i < activeBirds.length; i++) {
+      activeBirds[i].show();
+    }
+    // If we're out of birds go to the next generation
+    if (activeBirds.length == 0) {
+      nextGeneration();
+    }
+  }
+}
+
+  </script>
+
+
+<script>
+//NN
+// Other techniques for learning
+
+class ActivationFunction {
+  constructor(func, dfunc) {
+    this.func = func;
+    this.dfunc = dfunc;
+  }
+}
+
+let sigmoid = new ActivationFunction(
+  x => 1 / (1 + Math.exp(-x)),
+  y => y * (1 - y)
+);
+
+let tanh = new ActivationFunction(
+  x => Math.tanh(x),
+  y => 1 - (y * y)
+);
+
+
+class NeuralNetwork {
+  /*
+  * if first argument is a NeuralNetwork the constructor clones it
+  * USAGE: cloned_nn = new NeuralNetwork(to_clone_nn);
+  */
+  constructor(in_nodes, hid_nodes, out_nodes) {
+    if (in_nodes instanceof NeuralNetwork) {
+      let a = in_nodes;
+      this.input_nodes = a.input_nodes;
+      this.hidden_nodes = a.hidden_nodes;
+      this.output_nodes = a.output_nodes;
+
+      this.weights_ih = a.weights_ih.copy();
+      this.weights_ho = a.weights_ho.copy();
+
+      this.bias_h = a.bias_h.copy();
+      this.bias_o = a.bias_o.copy();
+    } else {
+      this.input_nodes = in_nodes;
+      this.hidden_nodes = hid_nodes;
+      this.output_nodes = out_nodes;
+
+      this.weights_ih = new Matrix(this.hidden_nodes, this.input_nodes);
+      this.weights_ho = new Matrix(this.output_nodes, this.hidden_nodes);
+      this.weights_ih.randomize();
+      this.weights_ho.randomize();
+
+      this.bias_h = new Matrix(this.hidden_nodes, 1);
+      this.bias_o = new Matrix(this.output_nodes, 1);
+      this.bias_h.randomize();
+      this.bias_o.randomize();
+    }
+
+    // TODO: copy these as well
+    this.setLearningRate();
+    this.setActivationFunction();
+
+
+  }
+
+  predict(input_array) {
+
+    // Generating the Hidden Outputs
+    let inputs = Matrix.fromArray(input_array);
+    let hidden = Matrix.multiply(this.weights_ih, inputs);
+    hidden.add(this.bias_h);
+    // activation function!
+    hidden.map(this.activation_function.func);
+
+    // Generating the output's output!
+    let output = Matrix.multiply(this.weights_ho, hidden);
+    output.add(this.bias_o);
+    output.map(this.activation_function.func);
+
+    // Sending back to the caller!
+    return output.toArray();
+  }
+
+  setLearningRate(learning_rate = 0.1) {
+    this.learning_rate = learning_rate;
+  }
+
+  setActivationFunction(func = sigmoid) {
+    this.activation_function = func;
+  }
+
+  train(input_array, target_array) {
+    // Generating the Hidden Outputs
+    let inputs = Matrix.fromArray(input_array);
+    let hidden = Matrix.multiply(this.weights_ih, inputs);
+    hidden.add(this.bias_h);
+    // activation function!
+    hidden.map(this.activation_function.func);
+
+    // Generating the output's output!
+    let outputs = Matrix.multiply(this.weights_ho, hidden);
+    outputs.add(this.bias_o);
+    outputs.map(this.activation_function.func);
+
+    // Convert array to matrix object
+    let targets = Matrix.fromArray(target_array);
+
+    // Calculate the error
+    // ERROR = TARGETS - OUTPUTS
+    let output_errors = Matrix.subtract(targets, outputs);
+
+    // let gradient = outputs * (1 - outputs);
+    // Calculate gradient
+    let gradients = Matrix.map(outputs, this.activation_function.dfunc);
+    gradients.multiply(output_errors);
+    gradients.multiply(this.learning_rate);
+
+
+    // Calculate deltas
+    let hidden_T = Matrix.transpose(hidden);
+    let weight_ho_deltas = Matrix.multiply(gradients, hidden_T);
+
+    // Adjust the weights by deltas
+    this.weights_ho.add(weight_ho_deltas);
+    // Adjust the bias by its deltas (which is just the gradients)
+    this.bias_o.add(gradients);
+
+    // Calculate the hidden layer errors
+    let who_t = Matrix.transpose(this.weights_ho);
+    let hidden_errors = Matrix.multiply(who_t, output_errors);
+
+    // Calculate hidden gradient
+    let hidden_gradient = Matrix.map(hidden, this.activation_function.dfunc);
+    hidden_gradient.multiply(hidden_errors);
+    hidden_gradient.multiply(this.learning_rate);
+
+    // Calcuate input->hidden deltas
+    let inputs_T = Matrix.transpose(inputs);
+    let weight_ih_deltas = Matrix.multiply(hidden_gradient, inputs_T);
+
+    this.weights_ih.add(weight_ih_deltas);
+    // Adjust the bias by its deltas (which is just the gradients)
+    this.bias_h.add(hidden_gradient);
+
+    // outputs.print();
+    // targets.print();
+    // error.print();
+  }
+
+  serialize() {
+    return JSON.stringify(this);
+  }
+
+  static deserialize(data) {
+    if (typeof data == 'string') {
+      data = JSON.parse(data);
+    }
+    let nn = new NeuralNetwork(data.input_nodes, data.hidden_nodes, data.output_nodes);
+    nn.weights_ih = Matrix.deserialize(data.weights_ih);
+    nn.weights_ho = Matrix.deserialize(data.weights_ho);
+    nn.bias_h = Matrix.deserialize(data.bias_h);
+    nn.bias_o = Matrix.deserialize(data.bias_o);
+    nn.learning_rate = data.learning_rate;
+    return nn;
+  }
+
+
+  // Adding function for neuro-evolution
+  copy() {
+    return new NeuralNetwork(this);
+  }
+
+  // Accept an arbitrary function for mutation
+  mutate(func) {
+    this.weights_ih.map(func);
+    this.weights_ho.map(func);
+    this.bias_h.map(func);
+    this.bias_o.map(func);
+  }
+
+
+
+}
+//matrix
+// let m = new Matrix(3,2);
+
+
+class Matrix {
+  constructor(rows, cols) {
+    this.rows = rows;
+    this.cols = cols;
+    this.data = Array(this.rows).fill().map(() => Array(this.cols).fill(0));
+  }
+
+  copy() {
+    let m = new Matrix(this.rows, this.cols);
+    for (let i = 0; i < this.rows; i++) {
+      for (let j = 0; j < this.cols; j++) {
+        m.data[i][j] = this.data[i][j];
+      }
+    }
+    return m;
+  }
+
+  static fromArray(arr) {
+    return new Matrix(arr.length, 1).map((e, i) => arr[i]);
+  }
+
+  static subtract(a, b) {
+    if (a.rows !== b.rows || a.cols !== b.cols) {
+      console.log('Columns and Rows of A must match Columns and Rows of B.');
+      return;
+    }
+
+    // Return a new Matrix a-b
+    return new Matrix(a.rows, a.cols)
+      .map((_, i, j) => a.data[i][j] - b.data[i][j]);
+  }
+
+  toArray() {
+    let arr = [];
+    for (let i = 0; i < this.rows; i++) {
+      for (let j = 0; j < this.cols; j++) {
+        arr.push(this.data[i][j]);
+      }
+    }
+    return arr;
+  }
+
+  randomize() {
+    return this.map(e => Math.random() * 2 - 1);
+  }
+
+  add(n) {
+    if (n instanceof Matrix) {
+      if (this.rows !== n.rows || this.cols !== n.cols) {
+        console.log('Columns and Rows of A must match Columns and Rows of B.');
+        return;
+      }
+      return this.map((e, i, j) => e + n.data[i][j]);
+    } else {
+      return this.map(e => e + n);
+    }
+  }
+
+  static transpose(matrix) {
+    return new Matrix(matrix.cols, matrix.rows)
+      .map((_, i, j) => matrix.data[j][i]);
+  }
+
+  static multiply(a, b) {
+    // Matrix product
+    if (a.cols !== b.rows) {
+      console.log('Columns of A must match rows of B.');
+      return;
+    }
+
+    return new Matrix(a.rows, b.cols)
+      .map((e, i, j) => {
+        // Dot product of values in col
+        let sum = 0;
+        for (let k = 0; k < a.cols; k++) {
+          sum += a.data[i][k] * b.data[k][j];
+        }
+        return sum;
+      });
+  }
+
+  multiply(n) {
+    if (n instanceof Matrix) {
+      if (this.rows !== n.rows || this.cols !== n.cols) {
+        console.log('Columns and Rows of A must match Columns and Rows of B.');
+        return;
+      }
+
+      // hadamard product
+      return this.map((e, i, j) => e * n.data[i][j]);
+    } else {
+      // Scalar product
+      return this.map(e => e * n);
+    }
+  }
+
+  map(func) {
+    // Apply a function to every element of matrix
+    for (let i = 0; i < this.rows; i++) {
+      for (let j = 0; j < this.cols; j++) {
+        let val = this.data[i][j];
+        this.data[i][j] = func(val, i, j);
+      }
+    }
+    return this;
+  }
+
+  static map(matrix, func) {
+    // Apply a function to every element of matrix
+    return new Matrix(matrix.rows, matrix.cols)
+      .map((e, i, j) => func(matrix.data[i][j], i, j));
+  }
+
+  print() {
+    console.table(this.data);
+    return this;
+  }
+
+  serialize() {
+    return JSON.stringify(this);
+  }
+
+  static deserialize(data) {
+    if (typeof data == 'string') {
+      data = JSON.parse(data);
+    }
+    let matrix = new Matrix(data.rows, data.cols);
+    matrix.data = data.data;
+    return matrix;
+  }
+}
+
+if (typeof module !== 'undefined') {
+  module.exports = Matrix;
+}
+
+</script>
+
+</html>

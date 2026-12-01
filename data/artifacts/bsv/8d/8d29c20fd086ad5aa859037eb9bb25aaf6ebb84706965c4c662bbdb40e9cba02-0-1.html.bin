@@ -1,0 +1,27 @@
+<head>
+  <link href="https://vjs.zencdn.net/7.1.0/video-js.css" rel="stylesheet" />
+  <script src="https://vjs.zencdn.net/7.1.0/video.min.js"></script>
+  <script src="https://vjs.zencdn.net/ie8/ie8-version/videojs-ie8.min.js"></script>
+</head>
+<body>
+  <div
+    style="display: block;background-color: #eee;margin-left: auto;margin-right: auto;"
+  >
+    <video
+      id="videojs-mux-player"
+      class="video-js"
+      controls
+      preload="auto"
+      width="640"
+      height="268"
+      data-setup="{}"
+    >
+      <source
+        src="https://bico.media/4ad7c76ef2836a868ac523642b31c6728b6112cfd1cf86dd2829309eed52fb96.m3u8"
+        type="application/x-mpegURL"
+      />
+    </video>
+  </div>
+  <h2>First ever cat-video on the blockchain.</h2>
+  <h4>Cats are always breaking the Internet, can they break the blockchain?</h4>
+</body>

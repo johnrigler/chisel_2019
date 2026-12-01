@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>Tip $pete</title>
+</head>
+<body>
+
+<div class="money-button"
+  data-to="1560"
+  data-amount="0.10"
+  data-currency="USD"
+  data-label="Donate to $pete"
+  data-client-identifier="85a55ac674fef14a9182ee4481e2ef9d"
+  data-button-id="1548830952246"
+  data-button-data="{}"
+  data-type="tip"
+></div>
+
+
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+</body>
+</html>

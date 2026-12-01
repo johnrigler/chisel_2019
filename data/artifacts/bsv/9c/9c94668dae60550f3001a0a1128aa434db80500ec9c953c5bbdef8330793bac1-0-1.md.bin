@@ -1,0 +1,64 @@
+Putting Domain Names and Email On the Blockchain
+================================================
+
+It would be cool if we could send money to a name instead of to a random-looking address. One way to do this is to invent a new protocol for names on the blockchain. Another way is to bootstrap DNS (domain names) on the blockchain. The latter is far superior due to the network effects of the existing DNS system.
+
+Domain names are a bit cumbersome for ordinary people to acquire, so a naming system for end-users is desirable. Such a system already exists in the form of email. Email addresses are built on top of DNS, so they go hand-in-hand.
+
+We start by putting domain names on-chain. Each domain name has a new TXT record for "txid" that contains a JSON file. The TXT record looks like this:
+
+txid=[txid]
+
+Where [txid] is the 64 character hexadecimal txid.
+
+This transaction contains JSON data. The JSON can either use the file format or the data format in the new [bitcoin-sv op_return repo](https://github.com/bitcoin-sv-specs/op_return/pull/8/files), or unwriter's file format.
+
+We could put a lot of cool information in this JSON blob, but we need to be conscious of security. DNS records can be MITM attacked. So it would be a good idea to put an HTTPS website address that contains a Bitcoin public key.
+
+In other words, inside the transaction we put:
+
+{pubkey: 'https://[domain name]/pubkey.txt'}
+
+Inside pubkey.txt is a 66 character hexadecimal public key in compressed format. Because the public key is hosted on HTTPS, we are not only bootstrapping DNS, we are bootstrapping the SSL certificate system. We rely on domain names to provide the names and SSL to provide security that this public key does in fact map to the owner of the domain name.
+
+Now that we have a public key, we can sign statements that are guaranteed to be from the owner of the domain name in a manner that uses the same cryptography as Bitcoin.
+
+We still need to authenticate that this transaction is actually from the domain name owner and has not been MITM attacked. We need to put a signature somewhere. We could either put the signature on the domain name or in the transaction. As a general rule of thumb, we always prefer on-chain solutions where possible. So in this case we put a signature on the JSON blob. The simplest way to do that is if one of the inputs to the transaction is from the public key.
+
+The transaction thus contains:
+- input from public key using SIGHASH_ALL so that the OP_RETURN is signed by the public key
+- an OP_RETURN output containing the JSON blob
+
+This allows anyone to validate that the contents of the JSON blob are indeed from the domain name owner.
+
+Now that you have a domain name on the blockchain, you can do all sorts of cool things like put entire websites on the internet. However, the goal of this document is to find a way to give names to normal people. So the next goal is to build something like this:
+
+[username]@[domain name]
+
+Reminiscent of email addresses. To keep things simple we use exactly the same format as email addresses. They will be compatible in most ways except that instead of using SMTP to send messages, we will be using the blockchain.
+
+The next step is to put some additional meta information into the JSON blob that specifies how to use a REST interface to send and get Bitcoin addresses for users. We need to add a new REST URL to the JSON blob.
+
+{pubkey: [...], names: "https://[domain name]/api/names"}
+
+The "names" parameter on the JSON blob is a REST API with an API similar to Handcash for names. You can GET and/or POST to get a user's Bitcoin address. For instance,
+
+Sending a POST message to:
+
+https://[domain name]/api/names/[username]
+
+Returns a new Bitcoin address for the user with username [username]. It should also return a public key, not just an address, because the public key can be used for encryption and other things.
+
+This REST API will need a full spec. It can be similar to, or perhaps exactly the same as, the Handcash API.
+
+It is probably possible to put the REST API on the blockchain instead of as a REST API. However, it seems much simpler to use a REST API and I haven't yet figured out how to put it on chain, and I'm not aware of any advantages to putting it on chain at this time.
+
+Now we have a Bitcoin address that relies on the trusted third party that owns domain name to act as an identity representative on behalf of the user. Exactly like email.
+
+Now we can send payments to users. And because we can embed data inside users, we can even do things like send email to users inside Bitcoin transactions. When sending a payment to the user's Bitcoin address, simply attach a file that consists of an email. In fact, using Steve Shadders' composable OP_RETURN data strategy, we can actually encrypt the email using ECIES.
+
+This turns the internet on its head: Instead of putting payments inside email, we put email inside payments.
+
+This completes the overview of how to put domain names and email on the blockchain. There is a bit of work left to flesh out the spec in detail and and create an implementation. We will do this on Money Button.
+
+Ryan X. Charles

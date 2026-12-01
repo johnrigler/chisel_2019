@@ -1,0 +1,137 @@
+<head><link rel='stylesheet' href='https://bootswatch.com/4/united/bootstrap.min.css'>
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+
+<!-- search script using BITDB babel -->
+  <script>
+    var username = 'Default-username'
+      username = localStorage.getItem('username')
+      var query = {
+        "v": 3,
+        "q": {
+          "find": {
+                  "$text": { "$search": username }
+          }
+        },
+        "r": {
+          "f": "[ .[] | {msg: .out[0].s3} ]"
+        }
+      }
+
+      var b64 = btoa(JSON.stringify(query));
+      var url = "https://babel.bitdb.network/q/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/" + b64;
+
+      var header = {
+        headers: { key: ['1K5w2AjkHLi32et2RUbwdbkLQmUvJZP3zy'] }
+      };
+
+      // Make an HTTP request to bitdb.network public endpoint
+      fetch(url, header).then(function(r) {
+        return r.json()
+      }).then(function(r) {
+        // "r.c" stands for confirmed transactions response array
+        // Parse the response and render the results on the screen
+
+        r.c.forEach(function(output) {
+          var div = document.createElement("div");
+          div.innerHTML = output.msg;
+          document.body.appendChild(div)
+        })
+
+        r.u.forEach(function(output) {
+          var div = document.createElement("div");
+          div.innerHTML = output.msg;
+          document.body.appendChild(div)
+        })
+      })
+    </script>
+
+<!-- pay with money button script -->
+    <script>
+      var payee = '18awEuWTvvzXksGpWhfGnZVU16GvWm4dkv'
+      payee = localStorage.getItem('payee')
+      function myfunction(){
+        var variable = document.getElementById('input_id').value;
+        document.getElementById('alert').innerHTML = username + ': '+ variable ;
+
+      const div = document.getElementById('some-div')
+      moneyButton.render(div, {
+        amount: "0.00038",
+        to: "18awEuWTvvzXksGpWhfGnZVU16GvWm4dkv",
+        currency: "USD",
+        label: "swipe",
+        buttonId: "234325",
+        buttonData: "{}",
+        type: "tip",
+        opReturn: 'calendarnotes '+ username+ ": "+variable,
+        onPayment: function (arg) { console.log('onPayment', arg) },
+        onError: function (arg) { console.log('onError', arg) }
+      })
+      }
+    </script>
+
+
+</head>
+<body>
+<div><h2>BSV Calendar :)</h2></div>
+
+<div >
+<object id="obj" width="1200" height="600" data="https://bico.media/eb72022f07ea177eef5e1f78506fec7bc68046dc9a2868c2521a8aa81c49bba6.html"></object>
+</div>
+
+<div >
+<object id="obj" width="1200" height="600" data="https://bico.media/2e5ecb68d05c7079ccd75d10f9483108fbd75f6f7c7ef59b44e70e055968d5a1.html"></object
+</div>
+
+<!-- Chat here and MB render-->
+<form>
+  <input type="text" id="input_id" value="Enter Notes Here" onfocus="this.value=''"  style="width: 600px;">
+  <div id="alert" style="color: red"></div>
+</form>
+
+
+<div id='some-div'></div>
+<button onclick='myfunction()'>render money button to save notes</button>
+
+
+<!-- Username, input here -->
+<div>Please use a unique username to save your notes to</div>
+<form>
+  <input type="text" id="input_id2" value="Enter Username Here" onfocus="this.value=''">
+  <div id="alert" style="color: red"></div>
+</form>
+<button onclick='save()'>save username</button>
+<button onclick='reload()'>reload</button><br>
+
+<!-- Let users pay themselves with money button -->
+<div>Change payee of money button to yourself if you want to !</div>
+<form>
+  <input type="text" id="payeechange" value="Enter BSV address here" onfocus="this.value=''">
+  <div id="alert" style="color: red"></div>
+</form>
+<button onclick='payeesave()'>change/save your BSV address</button>
+</body>
+
+<script>
+function save() {
+  username = document.getElementById('input_id2').value;
+  localStorage.setItem('username', username);
+}
+
+function reload() {
+location.reload();
+}
+
+function payeesave() {
+payee=document.getElementById('payeechange').value;
+localStorage.setItem('payee', payee);
+alert('your address changed/saved to' + payee)
+}
+
+  </script>
+<br><br><br>
+
+<h3>P.S. your notes are on the blockchain so... exercise caution!</h3>
+<h3> fees are set 0.00038 of a USD i.e. 1/30th of a cent </h3>
+<h3>bsv address is 34 chars check at <a href='https://www.lettercount.com/'>here</a></h3>
+
+<br><br><br>

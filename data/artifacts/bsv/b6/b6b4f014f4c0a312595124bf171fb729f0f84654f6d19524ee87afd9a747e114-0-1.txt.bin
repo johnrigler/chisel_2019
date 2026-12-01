@@ -1,0 +1,20 @@
+<script>
+  function download (payment) {
+    window.location =  "https://bitcoin.org/bitcoin.pdf"
+  }
+</script>
+
+<!-- This line should go where you want to put your button -->
+<div class="money-button"
+  data-to="1933"
+  data-amount="0.01"
+  data-currency="USD"
+  data-label="Download"
+  data-client-identifier="bc75520578ede0158ee302c0b51bdda8"
+  data-button-id="1549796369012"
+  data-button-data="{}"
+  data-type="buy"
+  data-on-payment="download"
+></div>
+<!-- This line can go anywhere -->
+<script src="https://www.moneybutton.com/moneybutton.js"></script>

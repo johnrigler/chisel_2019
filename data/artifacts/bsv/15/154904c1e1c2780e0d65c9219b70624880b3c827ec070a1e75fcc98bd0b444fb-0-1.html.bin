@@ -1,0 +1,14 @@
+<html>
+<script type="text/javascript" src="b://b15fa9b6cbef394586e5127e1e8684658d5fcc9073e1850ef07cc34600d62d62"></script>
+<script type="text/javascript" src="http://bico.media/6f25bd175674e9231fed1014bce29e65db6e09a0d05e6ce2e08ce0688baa4e9f.midi"></script>
+
+$( document ).ready(function() {
+    $("#player").midiPlayer({
+        color: "red",
+        onUnpdate: midiUpdate,
+        onStop: midiStop,
+        width: 250
+    });
+    $("#player").midiPlayer.play(song);
+});
+</html>

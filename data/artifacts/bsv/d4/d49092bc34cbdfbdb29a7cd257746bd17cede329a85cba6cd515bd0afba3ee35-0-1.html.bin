@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Celsius into Fahrenheit</h2>
+
+<script type="text/javascript">
+function temp (form) {
+  form.fahrenheit.value = form.celsius.value*1.8+32;
+}
+</script>
+
+<form>
+<div align="center"><center><p><input type="text" size="15" name="celsius"> <strong>Degrees
+Celsius</strong> <input type="button" value=" = " onclick="temp(this.form)"> <input
+Type="text" size="15" name="fahrenheit"> <strong>Degrees Fahrenheit</strong> </p>
+</center></div>
+</form>

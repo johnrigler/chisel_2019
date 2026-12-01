@@ -1,0 +1,175 @@
+There's more work to do on DoS, but I'm doing a quick build of what I have so far in case it's needed, before venturing into more complex ideas.  The build for this is version 0.3.19.
+
+- Added some DoS controls
+As Gavin and I have said clearly before, the software is not at all resistant to DoS attack.  This is one improvement, but there are still more ways to attack than I can count.  
+
+I'm leaving the -limitfreerelay part as a switch for now and it's there if you need it.
+
+- Removed "safe mode" alerts
+"safe mode" alerts was a temporary measure after the 0.3.9 overflow bug.  We can say all we want that users can just run with "-disablesafemode", but it's better just not to have it for the sake of appearances.  It was never intended as a long term feature.  Safe mode can still be triggered by seeing a longer (greater total PoW) invalid block chain.
+
+Builds:
+http://sourceforge.net/projects/bitcoin/files/Bitcoin/bitcoin-0.3.19/
+
+It would have been nice to get this attention in any other context.  WikiLeaks has kicked the hornet's nest, and the swarm is headed towards us.
+
+That means a lot coming from you, Hal.  Thanks.
+
+If you ever find anyone who turned it on.  It's disabled by default.
+
+It's all STL.  There are almost no buffers.
+
+@dtvan: all 3 excellent points. 
+1) IP records don't need to be in the chain, just do registrar function not DNS.  And CA problem solved, neat.
+2) Pick one TLD, .web +1.
+3) Expiration and significant renewal costs, very important.
+
+Avoiding CPU power fragmentation is no longer a reason.  Independent networks/chains can share CPU power without sharing much else.  See: http://bitcointalk.org/index.php?topic=1790.msg28696#msg28696 and http://bitcointalk.org/index.php?topic=1790.msg28715#msg28715
+
+I agree.  All transactions, IP changes, renewals, etc. should have some fee that goes to the miners.
+
+You might consider a certain amount of work to generate a domain, instead of a fixed total circulation.  The work per domain could be on a schedule that grows with Moore's Law.  That way the number of domains would grow with demand and the number of people using it.
+
+Right, the exchange rate between domains and bitcoins would float.
+
+A longer interval than 10 minutes would be appropriate for BitDNS.
+
+So far in this discussion there's already a lot of housekeeping data required.  It will be much easier if you can freely use all the space you need without worrying about paying fees for expensive space in Bitcoin's chain.  Some transactions:
+
+Changing the IP record.
+
+Name change.  A domain object could entitle you to one domain, and you could change it at will to any name that isn't taken.  This would encourage users to free up names they don't want anymore.  Generated domains start out blank and the miner sells it to someone who changes it to what they want.  
+
+Renewal.  Could be free, or maybe require consuming another domain object to renew.  In that case, domain objects (domaincoins?) could represent the right to own a domain for a year.  The spent fee goes to the miners in the next block fee.
+
+Some sample pseudocode using the new Accounts based commands in 0.3.18.
+
+print "send to " + getaccountaddress(username) + " to fund your account"
+print "balance: " + getbalance(username, 0)
+print "available balance: " + getbalance(username, 6)
+
+// if you make a sale, move the money from their account to your "" account
+if (move(username, "", amount, 6, "purchased item"))
+    SendTheGoods()
+
+// withdrawal
+sendfrom(username, bitcoinaddress, amount, 6, "withdrawal by user")
+
+You can use listtransactions(username) to show them a list of their recent transactions.
+
+Piling every proof-of-work quorum system in the world into one dataset doesn't scale.
+
+Bitcoin and BitDNS can be used separately.  Users shouldn't have to download all of both to use one or the other.  BitDNS users may not want to download everything the next several unrelated networks decide to pile in either.
+
+The networks need to have separate fates.  BitDNS users might be completely liberal about adding any large data features since relatively few domain registrars are needed, while Bitcoin users might get increasingly tyrannical about limiting the size of the chain so it's easy for lots of users and small devices.
+
+Fears about securely buying domains with Bitcoins are a red herring.  It's easy to trade Bitcoins for other non-repudiable commodities.
+
+If you're still worried about it, it's cryptographically possible to make a risk free trade.  The two parties would set up transactions on both sides such that when they both sign the transactions, the second signer's signature triggers the release of both.  The second signer can't release one without releasing the other.
+
+Not locktime.
+
+There's a possible design for far in the future:
+
+You intentionally write a double-spend.  You write it with the same inputs and outputs, but this time with a fee.  When your double-spend gets into a block, the first spend becomes invalid.  The payee does not really notice, because at the moment the new transaction becomes valid, the old one becomes invalid, and the new transaction simply takes its place.
+
+It's easier said than implemented.  There would be a fair amount of work to make a client that correctly writes the double-spend, manages the two versions in the wallet until one is chosen, handles all the corner cases.  Every assumption in the existing code is that you're not trying to write double-spends.
+
+There would need to be some changes on the Bitcoin Miner side also, to make the possibility to accept a double-spend into the transaction pool, but only strictly if the inputs and outputs match and the transaction fee is higher.  Currently, double-spends are never accepted into the transaction pool, so every node bears witness to which transaction it saw first by working to put it into a block.
+
+The incentive is to get the rewards from the extra side chains also for the same work.
+
+While you are generating bitcoins, why not also get free domain names for the same work?
+
+If you currently generate 50 BTC per week, now you could get 50 BTC and some domain names too.
+
+You have one piece of work.  If you solve it, it will solve a block from both Bitcoin and BitDNS.  In concept, they're tied together by a Merkle Tree.  To hand it in to Bitcoin, you break off the BitDNS branch, and to hand it in to BitDNS, you break off the Bitcoin branch.
+
+In practice, to retrofit it for Bitcoin, the BitDNS side would have to have maybe ~200 extra bytes, but that's not a big deal.  You've been talking about 50 domains per block, which would dwarf that little 200 bytes per block for backward compatibility.  We could potentially schedule a far in future block when Bitcoin would upgrade to a modernised arrangement with the Merkle Tree on top, if we care enough about saving a few bytes.
+
+Note that the chains are below this new Merkle Tree.  That is, each of Bitcoin and BitDNS have their own chain links inside their blocks.  This is inverted from the common timestamp server arrangement, where the chain is on top and then the Merkle Tree, because that creates one common master chain.  This is two timestamp servers not sharing a chain.
+
+I think it would be possible for BitDNS to be a completely separate network and separate block chain, yet share CPU power with Bitcoin.  The only overlap is to make it so miners can search for proof-of-work for both networks simultaneously.
+
+The networks wouldn't need any coordination.  Miners would subscribe to both networks in parallel.  They would scan SHA such that if they get a hit, they potentially solve both at once.  A solution may be for just one of the networks if one network has a lower difficulty.
+
+I think an external miner could call getwork on both programs and combine the work.  Maybe call Bitcoin, get work from it, hand it to BitDNS getwork to combine into a combined work.
+
+Instead of fragmentation, networks share and augment each other's total CPU power.  This would solve the problem that if there are multiple networks, they are a danger to each other if the available CPU power gangs up on one.  Instead, all networks in the world would share combined CPU power, increasing the total strength.  It would make it easier for small networks to get started by tapping into a ready base of miners.
+
+Thanks for setting this up Cdecker.  
+
+Is there any chance of getting it to build the GUI version also?  If this is Ubuntu, if you get wxWidgets 2.9.0 it should just be a matter of following the steps in build-unix.txt exactly.  Is this an environment where you can build wxWidgets once and leave it there and just keep using it?
+
+As long as the interface is designed for things like showing the user the last N transactions history, it's fine, now that we have the Accounts feature making it easier to do payment detection the right way.
+
+Gavin, could listtransactions have an option to list transactions for all accounts?
+
+I'm not sure what the interface could be, maybe:
+listtransactions <JSON null type> [count]
+
+It would be hard to do that from the command line though. 
+
+I can't think of a good solution for the interface, that's the problem.  Maybe "*" special case like "" is.  Everyone would have to make sure no user can create account name "*".
+
+I don't get how that's "easy" to track with transactions.
+
+I came to agree with Gavin about whitelisting when I realized how quickly new transaction types can be added.
+
+That's already possible.  <pubkey> OP_CHECKSIG.  <pubkey> can be 33 to 120 bytes.
+
+I also support a third transaction type for timestamp hash sized arbitrary data.  There's no point not having one since you can already do it anyway.  It would tell nodes they don't need to bother to index it.
+
+New transaction templates can be added as needed.  Within a few days, there will be plenty of GPU power that accepts and works on it.  Network support will be thorough long before there'll be enough clients who understand how to receive and interpret the new transaction.
+
+Timestamp hashes are still already possible:
+
+txin: 0.01
+txout: 0.00  <appid, hash> OP_CHECKSIG
+fee: 0.01 
+
+If there's an actual application like BitDNS getting ready to actually start inserting hashes, we can always add a specific transaction template for timestamps.
+
+I like Hal Finney's idea for user-friendly timestamping.  Convert the hash of a file to a bitcoin address and send 0.01 to it:
+
+I'm not talking about the normal risk for a given minconf level, I'm talking about additional pitfalls from listtransactions when used this way.
+
+The OP's example of listtransactions <account> [count=10] [txid] seems to imply and it would be very easy for programmers to assume that if they pass in the last txid of the previous call to listtransactions, they will never see the same transaction more than once, which is not the case.  It would be very easy to double-count payments if you don't maintain your own persistent map or dictionary to track which txid's you've already accepted.
+
+Suppose both spends are to the same address.  getreceivedbyaddress would always count only one or the other spend at any given time, never both.
+
+Using listtransactions, it would be very easy to count both.  You see the first spend, you count it.  You see the second spend, you count it.  Total is double counted.
+
+hanges:
+- Fixed a wallet.dat compatibility problem if you downgraded from 0.3.17 and then upgraded again
+- IsStandard() check to only include known transaction types in blocks
+- Jgarzik's optimisation to speed up the initial block download a little
+
+The main addition in this release is the Accounts-Based JSON-RPC commands that Gavin's been working on (more details at http://bitcointalk.org/index.php?topic=1886.0).  
+- getaccountaddress
+- sendfrom
+- move
+- getbalance
+- listtransactions
+
+Download:
+http://sourceforge.net/projects/bitcoin/files/Bitcoin/bitcoin-0.3.18/
+
+Then how do you cope with the issues I listed in the message you quoted?
+
+t's not safe to use listtransactions this way.
+
+I know I've been criticized for being reluctant about listtransactions.  Let me explain my reluctance.
+
+Transactions are dynamic.  Past transactions can become unconfirmed, go away and come back, become invalid and disappear, or be replaced by a different double-spend.  Their date can change, their order can change.
+
+Programmers are naturally inclined to want to use listtransactions like this: feed me the new transactions since I last asked, and I'll keep my own tally or static record of them.  This will seem to work in all regular use, but if you use the amounts for anything, it is highly exploitable:
+1) How do you know if a past transaction becomes invalid and disappears?
+2) When there's a block-chain reorg, it would be easy to double-count transactions when they get confirmed again.
+3) A transaction can be replaced by a double-spend with a different txid.  You would count both spends.
+
+The model where you assume you only need to see new transactions because you've already seen previous transactions is not true.  Old transactions can change at any time.
+
+Any time you take an action based on payment amounts received, you always need to go back to bitcoin and ask for a current balance total (or use move or sendfrom), and be ready for the possibility that it can go down.
+
+Now that we have the Accounts feature making it easier to do it the right way, we're better prepared to have listtransactions.

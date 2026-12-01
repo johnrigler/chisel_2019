@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Bitcoin Status</title>
+</head>
+<body>
+    <div id="loading" style="text-align: center">
+        loading...
+    </div>
+    <div>
+        <canvas id="tx-chart" width="400" height="100"></canvas>
+        <canvas id="price-chart" width="400" height="100"></canvas>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.3/Chart.min.js"></script>
+    <script>
+        $(function(){
+            var price_chart = document.getElementById("price-chart").getContext('2d');
+            var tx_chart = document.getElementById("tx-chart").getContext('2d');
+            var chartColors = {
+                red: 'rgb(255, 99, 132)',
+                orange: 'rgb(255, 159, 64)',
+                yellow: 'rgb(255, 205, 86)',
+                green: 'rgb(75, 192, 192)',
+                blue: 'rgb(54, 162, 235)',
+                purple: 'rgb(153, 102, 255)',
+                grey: 'rgb(201, 203, 207)'
+            };
+
+            var config = {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: '',
+                        backgroundColor: chartColors.yellow,
+                        borderColor: chartColors.yellow,
+                        data: [],
+                        fill: false,
+                    }, {
+                        label: '',
+                        fill: false,
+                        backgroundColor: chartColors.blue,
+                        borderColor: chartColors.blue,
+                        data: [],
+                    }, {
+                        label: '',
+                        fill: false,
+                        backgroundColor: chartColors.red,
+                        borderColor: chartColors.red,
+                        data: [],
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    title: {
+                        display: true,
+                        text: 'Price'
+                    },
+                    tooltips: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    hover: {
+                        mode: 'nearest',
+                        intersect: true
+                    },
+                    scales: {
+                        xAxes: [{
+                            display: true,
+                            scaleLabel: {
+                                display: true,
+                                labelString: 'Date'
+                            }
+                        }],
+                        yAxes: [{
+                            display: true,
+                            scaleLabel: {
+                                display: true,
+                                labelString: 'Price'
+                            }
+                        }]
+                    }
+                }
+            };
+
+
+            $.getJSON({
+                url: 'https://genesis.bitdb.network/q/1FnauZ9aUH2Bex6JzdcV4eNX7oLSSEbxtN/ewogICJ2IjogMywKICAicSI6IHsKICAgICJmaW5kIjogewogICAgICAiaW4uZS5hIjoiMUxGZnJETTI3S1hlVW4xeEg5TlRrbldIZXhUeHFpRWNuRiIsCiAgICAgICJvdXQuYjAiOnsib3AiOjEwNn0sCiAgICAgICJvdXQuczEiOiJzdGF0dXMiCiAgICB9LAogICAgImxpbWl0IjogNzIwLAogICAgInNvcnQiOiB7ICJibGsuaSI6IDEgfSwKICAgICJwcm9qZWN0Ijp7Im91dC5zMiI6MX0KICB9Cn0=',
+                beforeSend: function(xhr){xhr.setRequestHeader('key', 'qpne29ue8chsv9pxv653zxdhjn45umm4esyds75nx6');},
+            }).done(function(data){
+                $('#loading').html('');
+                var price_config = config;
+                var tx_num_config = JSON.parse(JSON.stringify(config));
+                tx_num_config.options.title.text = 'Tx number in latest 24 hours';
+                tx_num_config.options.scales.yAxes[0].scaleLabel.labelString = 'Tx Num';
+                var date = [];
+                var price_dataset = {bsv:[], bch:[], btc:[]};
+
+                var tx_num_dataset = {bsv:[], bch:[], btc:[]};
+
+                for(var i in data.c){
+                    var json = JSON.parse(data.c[i].out[0].s2);
+                    var the_date = new Date(json.timestamp*1000);
+                    date.push(the_date.toLocaleTimeString());
+                    for(var coin in json.data){
+                        price_dataset[coin].push(json.data[coin].price);
+                        tx_num_dataset[coin].push(json.data[coin].tx_num_24h);
+                    }
+                }
+
+                price_config.data.labels = date;
+                i = 0;
+                for(var key in price_dataset){
+                    price_config.data.datasets[i].label = key.toUpperCase();
+                    price_config.data.datasets[i].data = price_dataset[key];
+                    i++;
+                }
+
+                tx_num_config.data.labels = date;
+                i = 0;
+                for(key in tx_num_dataset){
+                    tx_num_config.data.datasets[i].label = key.toUpperCase();
+                    tx_num_config.data.datasets[i].data = tx_num_dataset[key];
+                    i++;
+                }
+
+                new Chart(price_chart, price_config);
+                new Chart(tx_chart, tx_num_config)
+            });
+        });
+    </script>
+</body>
+</html>

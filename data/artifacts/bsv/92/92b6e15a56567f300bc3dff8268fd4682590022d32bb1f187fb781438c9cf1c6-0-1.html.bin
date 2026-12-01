@@ -1,0 +1,114 @@
+<html>
+<head>
+
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+
+<style>
+    a:link, a:visited {
+        background-color: #22B14C;
+        color: White;
+        padding: 9px 24px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+    }
+    a:hover, a:active {
+        background-color: Green;
+    }
+    body{
+        text-align: center;
+    }
+    header {
+        background-color: #22B14C;
+        padding: 30px;
+    }   
+    section {
+        display: -webkit-flex;
+        display: flex;
+    }
+    nav {
+        -webkit-flex: 1;
+        -ms-flex: 1;
+        flex: 1;
+        background: #ccc;
+        padding: 20px;
+    }          
+    article {
+        -webkit-flex: 3;
+        -ms-flex: 3;
+        flex: 3;
+        background-color: #f1f1f1;
+        padding: 10px;
+    }
+    footer {
+        background-color: #22B14C;
+        padding: 10px;
+        text-align: center;
+        color: white;
+    }
+    @media (max-width: 600px) {
+        section {
+        -webkit-flex-direction: column;
+        flex-direction: column;
+        }   
+    }        
+</style>
+</head>
+<body style="font-family:calibri;">
+<header>
+    <img src="https://bico.media/d7afbd08ac0c1268742e6de3b474f0ecb2b6a5f8f09dfd7e21a73434f4fc1b00">
+</header>
+<Footer>
+    <h1>Welcome to the Bitlinks.Org</h1>
+    <h1>Bitlinks.Org User-Submitted On-Chain Suggestions Page</h1>
+    <p>Always use caution and verify transactions</p> 
+    <p>Not all links will be accepted</p>
+</footer>
+<script>
+    // The query we constructed from step 2.
+    var query = {
+        "v": 3,
+        "q": {
+        "find": {
+                "$text": { "$search": "blinksug: " }
+        }
+        },
+        "r": {
+        "f": "[ .[] | {msg: .out[0].s3} ]"
+        }
+    }
+    
+    // Turn the query into base64 encoded string.
+    // This is required for accessing a public bitdb node
+    var b64 = btoa(JSON.stringify(query));
+    var url = "https://babel.bitdb.network/q/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/" + b64;
+    
+    // Attach API KEY as header
+    var header = {
+        headers: { key: ['1EKPXTUS4GtzFGz6f35M4rRrNvUw8zTAXH'] }
+    };
+    
+    // Make an HTTP request to bitdb.network public endpoint
+    fetch(url, header).then(function(r) {
+        return r.json()
+    }).then(function(r) {
+        // "r.c" stands for confirmed transactions response array
+        // Parse the response and render the results on the screen
+    
+        r.c.forEach(function(output) {
+        var div = document.createElement("div");
+        div.innerHTML = output.msg.substr(7);
+        document.body.appendChild(div)
+        })
+    
+        r.u.forEach(function(output) {
+        var div = document.createElement("div");
+        div.innerHTML = output.msg.substr(7);
+        document.body.appendChild(div)
+        })
+    })
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,5 @@
+<p>Testing XSS sanitizing</p>
+<p><a href="javascript:alert('xss')">Click here</a></p>
+<script type="text/javascript">
+  console.log('xss')
+</script>

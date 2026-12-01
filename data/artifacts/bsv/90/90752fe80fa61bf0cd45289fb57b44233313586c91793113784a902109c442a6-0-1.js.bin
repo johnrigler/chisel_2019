@@ -1,0 +1,3 @@
+html.replace(/(<[^>]+)/gs, function(m, c) {
+    return c.replace(/\bb:\/{2}\b/g, 'http://d.com/');
+});

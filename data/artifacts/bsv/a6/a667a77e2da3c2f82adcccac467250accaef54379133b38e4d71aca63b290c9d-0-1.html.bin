@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2019新年愿望</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+<script src='https://unpkg.com/bsv'></script>
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+<script type="text/javascript">
+//Logic
+if(!bsv)console.log("MUST load BSV first")
+Uint8Array.prototype.toText=function (){
+  var dataString = "";
+  for (var i = 0; i < this.length; i++) {
+    dataString += String.fromCharCode(this[i]);
+  }
+  return dataString
+}
+
+// MBOutputs = outputs.map(toMBOut)
+
+var toMBOut = function (output) {
+  return {
+    amount: output.satoshis/100000000,
+    script: output.script.toASM(),
+    currency: 'BSV'
+  }
+}
+
+var buildDataOutput = function (namebuf, wishbuf) {
+  var script = new bsv.Script.buildDataOut("NYWISH")
+  script.add(namebuf)
+  script.add(wishbuf)
+  return new bsv.Transaction.Output({
+    satoshis:0,
+    script:script
+  })
+}
+var buildPayOutput = function (address, amount) {
+  return new bsv.Transaction.Output({
+    satoshis:amount,
+    script:new bsv.Script.buildPublicKeyHashOut(address)
+  })
+}
+</script>
+<script type="text/javascript">
+//P2P
+async function getAddr(addr){
+    var url=endpoint+'/addr/'+addr;
+    return fetch(url).then(function(r){
+        return r.json();
+    });
+}
+
+var getTX=async function(addrinfo){
+    var txs=[];
+    for(var i=0;i<addrinfo.transactions.length;i++){
+        var url=endpoint+'/tx/'+addrinfo.transactions[i];
+        var tx=await fetch(url).then(function(r){
+            return r.json();
+        });
+        tx.utxos=getUTXO(tx,addrinfo.addrStr);
+        txs[i]=tx;
+    }
+    return txs;
+}
+
+var getUTXO=function(tx,addr){
+    var utxos=[];
+    for(var i=0;i<tx.vout.length;i++){
+        if(tx.vout[i].scriptPubKey.type=='pubkeyhash'&&tx.vout[i].scriptPubKey.addresses[0]==addr&&tx.vout[i].spentTxId==null){
+            var utxo={
+                "txId":tx.txid,
+                "outputIndex":i,
+                "address":addr,
+                "script":tx.vout[i].scriptPubKey.hex,
+                "satoshis":tx.vout[i].valueSat,
+                "rawtx":tx.rawtx
+            }
+            utxos.push(utxo);
+        }
+    }
+    return utxos;
+}
+var broadcastTX=function(rawtx){
+    var url=endpoint+"/tx/send"
+    return fetch(url,{
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+        },
+        body: JSON.stringify({"rawtx":rawtx})
+    }).then(function(r){
+        if(r.ok)return r.text();
+        else throw r.text();
+    }).catch(async function(err){
+        var result=await err;
+        alert(result);
+    });
+}
+</script>
+</head>
+<body>
+  <nav class="navbar navbar-inverse">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#">许个愿</a>
+      </div>
+      <div id="navbar" class="navbar-collapse collapse" aria-expanded="false" style="height: 1px;">
+        <ul class="nav navbar-nav">
+          <li><a href="./93ab629f7291c8cc4710a3222688b3e28538705ea6838a0316e6d2f29db96933">更多有趣内容</a></li>
+          <li><a href="https://github.com/monkeylord/awesome-bitcoin-sv">Awesome-BSV</a></li>
+        </ul>
+      </div><!--/.nav-collapse -->
+    </div>
+  </nav>
+  <div class="container">
+    <h1>许下你的新年愿望<span id="info" class="glyphicon glyphicon-info-sign" aria-hidden="true" style="font-size:15pt;vertical-align:top" title="关于内容
+请注意区块链是可以追踪、不可否认、且无法擦除的。
+使用者产生的一切法律后果与本页面无关。
+许愿时请遵守礼仪和当地法律法规，以免在未来给自己造成麻烦。
+最后，让我们来许个愿吧。"></span></h1>
+    <br>在此留下永久的见证，为新的一年而努力。
+    <br>
+    <textarea class="form-control" id='wish' rows="3" onChange="prepareWish()" onKeyUp="prepareWish()" style="min-width: 80%"></textarea>
+    <div class="input-group">
+    <span class="input-group-addon">许愿人</span>
+    <input class="form-control" id='name' onChange="prepareWish()" onKeyUp="prepareWish()" style="min-width: 60%" placeholder="某人">
+    </div>
+    <br>
+    <div id="MB"></div>
+    <h3>许下的愿望：</h3>
+    <div id="wishes" class="container">
+      <br>
+      <div>啊，有哪些美好的愿望呢？</div>
+    </div>
+  </div>
+  <script type="text/javascript">
+  //UI
+  var myname = localStorage.getItem("myname")
+  document.getElementById('name').value = myname
+  prepareWish = function () {
+    var name = bsv.deps.Buffer.from(document.getElementById('name').value)
+    var wish = bsv.deps.Buffer.from(document.getElementById('wish').value)
+    var outs = [buildDataOutput(name,wish),buildPayOutput('1BHcPbcjRZ9ZJvAtr9nd4EQ4HbsUC77WDf',10000)]
+    var MBouts = outs.map(toMBOut)
+    var MBDiv = document.getElementById('MB')
+    MBDiv.innerHTML = ""
+    var wishDiv = document.createElement("div")
+    MBDiv.appendChild(wishDiv)
+    myname = name
+    moneyButton.render(wishDiv, {
+  //    amount: "1",
+  //    to: "12cRRk9wn2LofWKE2wwxb7mw5qNeMaW7zH",
+  //    currency: "USD",
+      label: "许个愿",
+      clientIdentifier: "8628f951336df6f4254647916d5ef64f",
+      type: "tip",
+      outputs: MBouts,
+      onPayment: function (arg) { afterWish() },
+      onError: function (arg) { alert("噢不，一定是哪里出错了。") }
+    })
+  }
+
+
+  var query = {
+    "v": 3,
+    "q": {
+      "find": { "out.s1": "NYWISH"},
+    },
+    "r": {
+      "f": "[ .[] | {name: .out[0].s2, wish: .out[0].s3} ]"
+    }
+  }
+  var b64 = btoa(JSON.stringify(query));
+  var url = "https://genesis.bitdb.network/q/1FnauZ9aUH2Bex6JzdcV4eNX7oLSSEbxtN/" + b64;
+  var header = {
+    headers: { key: ['159bcdKY4spcahzfTZhBbFBXrTWpoh4rd3'] }
+  };
+  displayWished = function (){
+    var wishes = document.getElementById('wishes')
+    fetch(url, header).then(function(r) {
+      return r.json()
+    }).then(function(r) {
+      wishes.innerHTML= "";
+      return r
+    }).then(function(r) {
+      // "r.c" stands for confirmed transactions response array
+      // Parse the response and render the results on the screen
+      r.u.forEach(function(output) {
+        var div = document.createElement("div");
+        var name = document.createElement("b");
+        name.innerHTML = output.name + " 的新年愿望是：";
+        var wish = document.createElement("p");
+        wish.innerHTML = output.wish;
+        div.appendChild(name)
+        div.appendChild(wish)
+        if(myname!=="某人" && output.name==myname)div.style="color: blue"
+        prependChild(wishes,div)
+      })
+      r.c.forEach(function(output) {
+        var div = document.createElement("div");
+        var name = document.createElement("b");
+        name.innerHTML = output.name + " 的新年愿望是：";
+        var wish = document.createElement("p");
+        wish.innerHTML = output.wish;
+        div.appendChild(name)
+        div.appendChild(wish)
+        if(myname!=="某人" && output.name==myname)div.style="color: blue"
+        wishes.appendChild(div)
+      })
+      prependChild(wishes, document.createElement("br"))
+    })
+  }
+  function prependChild(parent,newChild){
+    if(parent.firstChild){
+      parent.insertBefore(newChild,parent.firstChild);
+    } else {
+      parent.appendChild(newChild);
+    }
+    return parent;
+  }
+  afterWish = function () {
+    var MBDiv = document.getElementById('MB')
+    MBDiv.innerHTML = "许完了，再许一个么？"
+    localStorage.setItem("myname",myname)
+    setTimeout(displayWished,2000)
+  }
+  var statement="关于内容\r\n"+
+"请注意区块链是可以追踪、不可否认、且无法擦除的。\r\n"+
+"使用者产生的一切法律后果与本页面无关。\r\n"+
+"许愿时请遵守礼仪和当地法律法规，以免在未来给自己造成麻烦。\r\n"+
+"最后，让我们来许个愿吧。"
+  document.getElementById('info').onclick=function(){
+    alert(statement)
+  }
+  setTimeout(displayWished,1000)
+  </script>
+</body>
+</html>

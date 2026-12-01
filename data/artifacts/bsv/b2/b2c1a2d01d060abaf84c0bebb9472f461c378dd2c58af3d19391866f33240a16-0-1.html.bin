@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<style>body{font-family:helvetica,"droid sans",verdana;font-size:1.2em;padding:10% 20%;color:#333;background:#fefefe;} a,a:visited,a:hover{color:#527098} .xs{font-size: 0.85em}</style>
+	</head>
+	<body>
+
+		<tt>{{^needsMoreBeard}}<p>This document is ment to be created on the fly by the Mustache templating engine and should be requested via any gateway supporting the <a href="http://beard.bico.media">B://eard</a> notation.</p>{{/needsMoreBeard}}</tt>
+
+		<hr>
+
+		<h3>{{intro}}</h3>
+
+		<ul>
+		{{#foobar.products}}
+			<li>{{name}} - price: {{price}}
+		{{/foobar.products}}
+		</ul>
+
+		<p class="xs">Let Mustache create the page content on the fly by getting data for the <a href="https://bico.media/9b2542900e789935e2810e04838de81ade72b883d66ab68a1ead91fad66ec9fb">headline</a> and <a href="https://bico.media/9c2619fae7b5cbe8b510c1a771606a55cdf6a352e8febc936ed7de78fee4fba5">products</a> from the blockchain using <a href="http://beard.bico.media">B://eard</a> notation.</p>
+
+		<hr>
+
+		<p><i>2019-02-13 MWulff</i></p>
+
+		<tt class="xs">
+		{{mustache=B://}}
+		{{needsMoreBeard=B://9b2542900e789935e2810e04838de81ade72b883d66ab68a1ead91fad66ec9fb}}
+		{{intro=B://9b2542900e789935e2810e04838de81ade72b883d66ab68a1ead91fad66ec9fb}}
+		{{foobar=B://9c2619fae7b5cbe8b510c1a771606a55cdf6a352e8febc936ed7de78fee4fba5}}
+		</tt>
+
+	</body>
+</html>

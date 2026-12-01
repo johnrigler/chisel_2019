@@ -1,0 +1,152 @@
+<html>
+<head><title>Cookie Game</title>
+
+ <script src="https://www.moneybutton.com/moneybutton.js"></script>
+
+</head>
+<body>
+
+
+    <a href=# onclick="add()"><img src="https://i.imgur.com/11SAp3S.jpg"></a>
+    <br><br>
+    You got:
+    <input type='text' id='text' disabled style= text-align: center>
+
+    <script>
+      function getachievement() {
+        //check achievement
+        if(cookiecount>500){
+          alert('good job!')
+                  cookiecount = cookiecount - 500;
+          document.getElementById('achievement').style.display='inline';
+        }
+    }
+      var cookiecount =0;
+      var autoclick = 0;
+        function update() {
+          document.getElementById('text').value = cookiecount;
+          document.title = cookiecount+ ' Cookies';
+          document.getElementById('ammountAutoClick').innerHTML = 'You Own ' + autoclick + ' Autoclickers'
+          document.getElementById('costAutoClick').innerHTML = 'cost is ' +(autoclick+1)*12 + ' cookies'
+        }
+        function  timer () {
+          cookiecount+=autoclick;
+          update();
+        }
+        setInterval(timer, 1000)
+        function add() {
+          cookiecount++;
+          update();
+        }
+        function save() {
+          localStorage.setItem('cookiecount', cookiecount);
+          localStorage.setItem('autoclick', autoclick);
+        }
+        function load() {
+          cookiecount = parseInt(localStorage.getItem('cookiecount'));
+          document.getElementById('text').value = cookiecount;
+          autoclick = parseInt(localStorage.getItem('autoclick'));
+        }
+        function buyAutoClick() {
+          if(cookiecount>=((autoclick+1)*12)){
+            cookiecount=cookiecount-((autoclick+1)*12);
+            autoclick++;
+            update()
+          }
+          document.getElementById('costAutoClick').innerHTML = 'Cost is '+(autoclick+1)*12 + ' Cookies'
+        }
+    </script>
+    Cookies
+    <br><br>
+
+    <button><a href='#' onclick='save()'>Save</a></button>
+
+    <button><a href='#' onclick='load()'>Load</a></button>
+    <br><br>
+    <p>Buy 1 Auto Clicker</p>
+    <button><a href='#' onclick='buyAutoClick()'><img src='https://i.imgur.com/fh4zOCC.png' width ='30px' height = '30px'>
+      </a></button>
+      <p id='costAutoClick'>Cost is 12 Cookies</p>
+      <p id='ammountAutoClick'>You own 0 Auto Clickers</p>
+
+      <button onclick='getachievement()'>Get achievement > 500 cookies</button><br><br>
+      <img style='display:none' id ='achievement' src='https://i.imgur.com/0hb7ogD.jpg.jpg'>
+
+
+
+
+
+      <script>
+// search script using Babel BITDB
+    var username = 'Default-username'
+     var query = {
+       "v": 3,
+       "q": {
+         "find": {
+                 "$text": { "$search": "123cookiegame" }
+         }
+       },
+       "r": {
+         "f": "[ .[] | {msg: .out[0].s3} ]"
+       }
+     }
+
+     var b64 = btoa(JSON.stringify(query));
+     var url = "https://babel.bitdb.network/q/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/" + b64;
+
+     var header = {
+       headers: { key: ['1K5w2AjkHLi32et2RUbwdbkLQmUvJZP3zy'] }
+     };
+
+     // Make an HTTP request to bitdb.network public endpoint
+     fetch(url, header).then(function(r) {
+       return r.json()
+     }).then(function(r) {
+       // "r.c" stands for confirmed transactions response array
+       // Parse the response and render the results on the screen
+
+       r.c.forEach(function(output) {
+         var div = document.createElement("div");
+         div.innerHTML = output.msg;
+         document.body.appendChild(div)
+       })
+
+       r.u.forEach(function(output) {
+         var div = document.createElement("div");
+         div.innerHTML = output.msg;
+         document.body.appendChild(div)
+       })
+     })
+
+//  pay with money button script
+
+     function myfunction(){
+       username = document.getElementById('input_id2').value;
+       var variable = cookiecount;
+       document.getElementById('alert').innerHTML = username + ': '+ variable ;
+
+     const div = document.getElementById('some-div')
+     moneyButton.render(div, {
+       amount: "0.00038",
+       //BSV address where u want to be paid
+       to: "18awEuWTvvzXksGpWhfGnZVU16GvWm4dkv",
+       currency: "USD",
+       label: "swipe",
+       buttonId: "234325",
+       buttonData: "{}",
+       type: "tip",
+       opReturn: '123cookiegame '+ username+ ": "+variable,
+       onPayment: function (arg) { console.log('onPayment', arg) },
+       onError: function (arg) { console.log('onError', arg) }
+     })
+     }
+    </script>
+    <div>Save Hi Score</div>
+<form>
+  <input type="text" id="input_id2" value="Enter Username Here" onfocus="this.value=''">
+  <div id="alert" style="color: red"></div>
+</form>
+<div id='some-div'></div>
+<button onclick='myfunction()'>0.00038¢ to render money button & save Hi score</button><br><br>
+</body>
+</html>

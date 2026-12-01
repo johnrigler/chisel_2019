@@ -1,0 +1,39 @@
+<html>
+<head>
+<style>
+a:link, a:visited {
+  background-color: #36b7f4;
+  color: White;
+  padding: 10px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: Blue;
+}
+</style>
+</head>
+<body>
+
+<h1>Bitlinks.Org</h1>
+
+<h2>A Bitcoin SV link directory - Stored in a single Bitcoin SV transaction</h2>
+
+<h3>Uses bitcoinfiles.org to upload and display webpages</h3>
+
+<a href="https://static.bitcoinfiles.org/c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950">Celcius to Fahrenheit</a> 
+<p></p>
+<a href="https://static.bitcoinfiles.org/2e5ecb68d05c7079ccd75d10f9483108fbd75f6f7c7ef59b44e70e055968d5a1">Clock</a> 
+<p></p>
+<a href="https://static.bitcoinfiles.org/d7bac8a0e3adb2d3c2e55cb1c84a177d0269457aa7172a80297daaf5e9488cc5">Flappy Pikachu</a> 
+<p></p>
+<a href="https://static.bitcoinfiles.org/f830cad9c888f1715b7af7350aeff24676a5c00295928da631a71fb965fb58e8">Cellular Automata</a> 
+<p></p>
+<a href="https://static.bitcoinfiles.org/7a304727ff7fc11916d281118a270e7faea5f48a03713f250ea416109a082593">Machine Learning Game</a> 
+
+<p>A system of cells interlinked within cells interlinked within cells interlinked within one stem...</p>
+
+</body>
+</html>	

@@ -1,0 +1,6 @@
+#!/bin/sh
+
+rate=$(curl -sf https://api.binance.com/api/v3/ticker/price?symbol=BCHSVBTC | jq -r ".price")
+rate=$(LANG=C printf "%.5f" "$rate")
+
+echo "BSV $rate"

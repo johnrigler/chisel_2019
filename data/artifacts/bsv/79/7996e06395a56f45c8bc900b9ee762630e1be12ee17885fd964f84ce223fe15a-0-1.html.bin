@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<header>
+<style type="text/css">
+* {
+font-size: 100px; 
+}
+.sel { 
+    font-size: 32px; 
+}
+.stat { 
+    font-size: 48px; 
+}
+</style>
+
+</header>
+<body>
+<table>
+	<tr>
+		<td><table><tr id="checkx"></tr></table></td>
+		<td>&nbsp;&nbsp;</td>
+		<td>
+			<table>	
+					<tr>
+						<td class="stat">😀</td>
+						<td id="statok" class="stat" style='color:green;'>0</td>
+					</tr>
+			</table>
+		</td>
+	</tr>
+</table>	
+
+
+<table>
+<tr>
+<td><h1 id="conta"></h1></td>
+<td><h1> = </h1></td>
+<td><h1><input type="text" id='resultado' size=1></h1></td>
+</tr>
+</table>
+<div id="certo"></div>
+<script>
+
+function getRandomInt(max) {
+  return Math.floor(Math.random() * Math.floor(max));
+}
+
+function run(){
+	resultado=document.getElementById("resultado").value;
+	if (resultado==A*B) {
+		document.getElementById("certo").innerHTML="<div style='color:green;'>Certo!!!! 😀😀😀</div>";
+		CERTO=true;
+		statok++;
+	} else {
+		document.getElementById("certo").innerHTML="<div style='color:red;'>Errado ☹️</div>";
+	}
+}
+
+function checkIfNone(){
+	var checknone="true";
+	for(var i=1;i<=10;i++){
+		if (localStorage[i+"x"]=="true") checknone="false";
+	}
+	if (checknone=="true"){
+		for(var i=1;i<=10;i++){
+			localStorage[i+"x"]="true";
+		}	
+	}
+}
+
+function changeDataClick(i){
+	statok=0;
+	localStorage[i+"x"]=(localStorage[i+"x"]=="true")?"false":"true";
+	checkIfNone();
+	newData();
+}
+
+function drawCheck(){
+	var h="";
+	for(var i=1;i<=10;i++){
+		if (!localStorage[i+"x"]) localStorage[i+"x"]="true";
+		h+=`<td class="sel"><input type="checkbox" id="${i}x" ${(localStorage[i+"x"]=="true")?' checked="checked" ':''} onclick="changeDataClick(${i});" >${i}</td>`;
+	}
+	document.getElementById("checkx").innerHTML=h;
+}
+
+function newData(){
+	drawCheck();
+	CERTO=false;
+	A=getRandomInt(10)+1;
+	while (localStorage[A+"x"]=="false"){
+		A=getRandomInt(10)+1;
+	}
+	B=getRandomInt(10)+1;
+	var troca=getRandomInt(2);
+	if (troca==1) {
+		[A,B]=[B,A];
+	} 
+	document.getElementById("conta").innerHTML=A+" X "+B;
+	document.getElementById("certo").innerHTML="";
+	document.getElementById("resultado").value="";
+	document.getElementById("resultado").focus();
+	document.getElementById("statok").innerHTML=statok;
+}
+
+document.getElementById('resultado').addEventListener('keypress', function(event) {
+    if (event.keyCode == 13) {
+        if (CERTO==true){
+        		newData();
+        	}
+        	else {
+        		run();
+        	}
+    } 
+});
+
+statok=0;
+statnok=0;
+newData();
+
+</script>
+</body>
+</html>

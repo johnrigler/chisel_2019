@@ -1,0 +1,112 @@
+<html>
+<!-- uses https://jazz-soft.net/doc/JZZ/
+ and BITdb.network to play music/MIDI file from the blockchain in a jazz piano-->
+  
+  <title>pull arabesque from the SV blockchain</title>
+  <div id='asd'>asd</div>
+  <button onclick='myfunction()'>get hex data from blockchain</button>
+    <button onclick='myfunction2()'>hex to text button</button>
+    <script src='https://unpkg.com/jzz@0.6.6/javascript/JZZ.js'></script>
+    <script src="https://unpkg.com/jzz-midi-smf@1.0.9/javascript/JZZ.midi.SMF.js"></script>
+    <script src="https://unpkg.com/jzz-synth-tiny@1.0.3/javascript/JZZ.synth.Tiny.js"></script>
+
+    <body>
+
+    <h2>from Base64 string: <button onclick='fromBase64();'>Read...</button></h2>
+    <p id=log>no file selected</p>
+    <p><button id=btn onclick='playStop()' disabled>Play</button></p>
+
+
+<script>
+function myfunction(){
+var query = {
+  "v": 3,
+  "q": {
+    "find": { "tx.h": "20fd8bb221e5d3781e5ff9e34ee0067176d4497742d42299e0920a6c093716e1" },
+    "limit": 1
+  },
+  "r": {
+    "f": "[ .[] | {msg: .out[0].str} ]"
+  }
+}
+var b64 = btoa(JSON.stringify(query));
+var url = "https://genesis.bitdb.network/q/1FnauZ9aUH2Bex6JzdcV4eNX7oLSSEbxtN/" + b64;
+var header = {
+  headers: { key: [['1L4XX9iXMPVf1x7rYW9L1oDUaTqbDkkJ8']] }
+};
+fetch(url, header).then(function(r) {
+  return r.json()
+}).then(function(r) {
+  r.c.forEach(function(output) {
+    document.getElementById('asd').innerHTML = output.msg.substr(10);
+  })
+})
+}
+function myfunction2(){
+  function hex2a(hexx) {
+    var hex = hexx.toString();//force conversion
+    var str = '';
+    for (var i = 0; (i < hex.length && hex.substr(i, 2) !== '00'); i += 2)
+        str += String.fromCharCode(parseInt(hex.substr(i, 2), 16));
+    return str;
+}
+var song=hex2a(document.getElementById('asd').innerHTML);
+document.getElementById('asd').innerHTML=song
+}
+</script>
+
+    <script>
+    var log = document.getElementById('log');
+    var btn = document.getElementById('btn');
+    function report(s) { return function() { log.innerHTML = s; }; }
+    JZZ.synth.Tiny.register('Web Audio');
+    var out = JZZ().or(report('Cannot start MIDI engine!')).openMidiOut().or(report('Cannot open MIDI Out!'));
+    var player;
+    var playing = false;
+    function clear() {
+      if (player) player.stop();
+      playing = false;
+      log.innerHTML = 'please wait...';
+      btn.innerHTML = 'Play';
+      btn.disabled = true;
+    }
+    function load(data, name) {
+      try {
+        player = JZZ.MIDI.SMF(data).player();
+        player.connect(out);
+        player.onEnd = function() {
+          playing = false;
+          btn.innerHTML = 'Play';
+        }
+        playing = true;
+        player.play();
+        log.innerHTML = name;
+        btn.innerHTML = 'Stop';
+        btn.disabled = false;
+      }
+      catch (e) {
+        log.innerHTML = e;
+      }
+    }
+    function playStop() {
+      if (playing) {
+        player.stop();
+        playing = false;
+        btn.innerHTML = 'Play';
+      }
+      else {
+        player.play();
+        playing = true;
+        btn.innerHTML = 'Stop';
+      }
+    }
+    function fromBase64() {
+      clear();
+      load(JZZ.lib.fromBase64(document.getElementById('asd').innerHTML), 'Base64 data');
+    }
+    var image = new Image();
+    image.src = 'starrynight.jpg';
+    document.body.appendChild(image);
+    </script>
+    </body>
+</html>

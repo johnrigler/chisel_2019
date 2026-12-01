@@ -1,0 +1,26 @@
+<html>
+<head>
+<title>OnChain Serverless Webpage</title>
+
+<body>
+<center>
+	
+	test simple serverless website
+	
+	<!-- This line should go where you want to put your button -->
+<div class="money-button"
+  data-to="706"
+  data-amount=".50"
+  data-currency="USD"
+  data-label="Tip"
+  data-client-identifier="066f434d69de9157a398c978054e9185"
+  data-button-id="1548700131578"
+  data-button-data="{}"
+  data-type="tip"
+></div>
+<!-- This line can go anywhere -->
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+
+	</center>
+</body>
+</html>

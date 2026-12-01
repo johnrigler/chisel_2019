@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>Tip Ryan</title>
+</head>
+<body>
+<!-- This line should go where you want to put your button -->
+<div class="money-button"
+  data-to="6"
+  data-amount="1"
+  data-currency="USD"
+  data-label="Tip Ryan"
+  data-client-identifier="592000f5f286700f42bcfd813c0438d8"
+  data-button-id="1548810668528"
+  data-button-data="{}"
+  data-type="tip"
+  data-editable="true"
+></div>
+<!-- This line can go anywhere -->
+<script src="https://www.moneybutton.com/moneybutton.js"></script>
+</body>
+</html>

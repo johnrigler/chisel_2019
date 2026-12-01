@@ -1,0 +1,155 @@
+<meta content="width=device-width,initial-scale=1"name=viewport><meta content=summary_large_image name=twitter:card><meta content=@_unwriter name=twitter:creator><meta content=B name=twitter:title><meta content="Bitcoin Simple Storage Protocol"name=twitter:description><meta content=https://b.bitdb.network/store.png name=twitter:image><meta content=https://b.bitdb.network property=og:url><meta content=website property=og:type><meta content=B property=og:title><meta content="Bitcoin Simple Storage Protocol"property=og:description><meta content=https://b.bitdb.network/store.png property=og:image><style>a.permalink{display:block;color:#9acd32!important;padding:3px;margin:5px 0;display:inline-block;background:#000;font-weight:700;border-radius:1px}body{font-family:"Helvetica Neue",helvetica,arial;margin:0;font-size:12px}.line{padding:5px 0}a{color:#9acd32;overflow-wrap:break-word;word-wrap:break-word;-ms-word-break:break-all;word-break:break-word}a.btn{padding:10px;background:#9acd32;color:#fff;margin:20px 0;box-sizing:border-box;display:block;border-radius:3px}pre{background:rgba(0,0,0,.05);padding:10px;white-space:pre-wrap;white-space:-moz-pre-wrap;white-space:-pre-wrap;white-space:-o-pre-wrap;word-wrap:break-word}.label{font-weight:700;background:#2a2a2a;color:#fff;padding:2px 5px;border-radius:2px;margin-bottom:5px;display:flex}.logo{text-align:center;padding:40px}textarea{height:70px;background:rgba(255,255,255,.1);color:#fff;display:block;padding:10px;border:none;margin:5px 0;width:100%}.doc{display:flex}.doc .col{flex-grow:1;flex-basis:0;margin:0 10px}.row{padding:20px;margin:10px}.row audio,.row img,.row video{max-height:300px;max-width:100%;margin-top:20px}.row a{color:#fff;flex-grow:1;text-align:right}h1{font-size:40px;margin:0}h2{margin:0;font-size:20px;color:#9acd32}h3{margin:0;font-size:12px}.col{display:flex;flex-direction:column}#container{padding:20px}.header{background:#2a2a2a;color:#fff;padding:10px}.header input[type=file]{margin:20px 0;background:#9acd32;display:block;width:100%;padding:10px;box-sizing:border-box}.util{display:flex}.util a{color:#6495ed;padding-left:10px}.flexible{flex-grow:1}</style><script src=https://cdnjs.cloudflare.com/ajax/libs/showdown/1.9.0/showdown.min.js></script><script src=https://www.moneybutton.com/moneybutton.js></script><script src=https://unpkg.com/datapay></script><script src=https://unpkg.com/databutton></script><script>var h = null
+        if(window.location.hash) {
+          h = window.location.hash.slice(1)
+        }
+        var query;
+        if (h) {
+          query = {
+            v: 3,
+            q: {
+              find: {
+                "tx.h": h
+              },
+              limit: 1
+            }
+          };
+        } else {
+          query = {
+            v: 3,
+            q: {
+              find: {
+                "out.s1": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut"
+              },
+              sort: {
+                "blk.i": -1
+              },
+              limit: 50
+            }
+          };
+        }
+        var header = {
+          headers: { key: "1HKSLsGnqihN5f2e26eUjUiAaULd2Rj8Xq" }
+        };
+        var b64 = btoa(JSON.stringify(query))
+        var url = 'https://babel.bitdb.network/s/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/'+b64
+        var furl = 'https://babel.bitdb.network/q/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/'+b64
+        var render = function (tx, out, type, blk) {
+          var link = "<a target='_blank' href='https://whatsonchain.com/tx/" + tx + "'>" + tx + "</a>" + "&nbsp;<span>" + (blk ? "block " + blk.i : "mempool") + "</span>"
+          var p = document.createElement("div")
+          p.className = 'row'
+          var c = document.querySelector("#container")
+          console.log("tx = ", tx)
+          var share = "<a class='permalink' href='https://b.bitdb.network#" + tx + "'>Permalink</a><div class='util'><div class='flexible'></div><div>View on:" + 
+            "<a target='_blank' href='http://pagereturn.com/" + tx + "'>Pagereturn</a>" +
+            "<a target='_blank' href='https://static.bitcoinfiles.org/" + tx + "'>Bitcoinfiles</a>" +
+            "<a target='_blank' href='https://www.bitpaste.app/#/tx/" + tx + "'>Bitpaste</a>" +
+            "<a target='_blank' href='http://bico.media/" + tx + "'>Bico</a>" +
+            "</div></div><br>"
+          console.log("share = ", share)
+          try {
+            if (/image\/.*/.test(type)) {
+              let content = out[0].lb2
+              p.innerHTML = "<div class='label'>" + type + link + "</div>" + share + "<img src='data:" + type + ";base64," + content + "'>"
+              c.insertBefore(p, c.firstChild)
+            } else if (/audio\/.*/.test(type)) {
+              let content = out[0].lb2
+              p.innerHTML = "<div class='label'>" + type + link + "</div>" + share + "<audio controls><source src='data:" + type + ";base64," + content + "'></audio>"
+              c.insertBefore(p, c.firstChild)
+            } else if (/video\/.*/.test(type)) {
+              let content = out[0].lb2
+              p.innerHTML = "<div class='label'>" + type + link + "</div>" + share + "<video controls><source src='data:" + type + ";base64," + content + "'></video>"
+              c.insertBefore(p, c.firstChild)
+            } else if (/.*\/json/.test(type)) {
+              let content = out[0].ls2
+              p.innerHTML = "<div class='label'>" + type + link + "</div>" + share + "<pre>" + content + "</pre>"
+              console.log(p)
+              c.insertBefore(p, c.firstChild)
+            } else if (/text\/markdown/.test(type)) {
+              let content = out[0].ls2
+              var converter = new showdown.Converter()
+              var html = converter.makeHtml(content);
+              p.innerHTML = "<div class='label'>" + type + link + "</div>" + share + "<div>" + html + "</div>"
+              c.insertBefore(p, c.firstChild)
+            } else if (/application\/.+/.test(type)) {
+              let content = out[0].lb2
+              p.innerHTML = "<div class='label'>" + type + link + "</div>" + share + "<a class='btn' href='data:" + type + ";base64," + content + "' download>Download</a>"
+              c.insertBefore(p, c.firstChild)
+            } else {
+              let content = out[0].ls2
+              p.innerHTML = "<div class='label'>" + type + link + "</div>" + share + "<pre>" + content + "</pre>"
+              console.log("## firstchild = ", c.firstChild)
+              c.insertBefore(p, c.firstChild)
+            }
+          } catch (e) {
+          }
+        }
+        document.addEventListener("DOMContentLoaded", function(e) {
+          console.log(document.querySelector("#button"))
+          document.addEventListener("click", function(e) {
+            console.log(e.target.className)
+            if (e.target.className === 'permalink') {
+              location.reload()
+            }
+          })
+          document.querySelector("#file").onchange = function(e) {
+            console.log(e.target.files)
+            var filetype = e.target.files[0].type
+            var reader = new FileReader();
+            console.log(reader)
+            reader.addEventListener('load', function(event) {
+              databutton.build({
+                data: [
+                  "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut",
+                  event.target.result,
+                  filetype
+                ],
+                button: {
+                  $el: "#button",
+                  onPayment: function(msg) {
+                    console.log(msg)
+                  }
+                }
+              })
+            })
+            console.log("type = ", e.target.files[0])
+            reader.readAsArrayBuffer(e.target.files[0]);
+          }
+          var bitsocket = new EventSource(url)
+          // Event handler
+          bitsocket.onmessage = function(ee) {
+            var m = JSON.parse(ee.data)
+            console.log("m = ", m)
+            if (m.type === 'u') {
+              let out = m.data[0].out
+              let tx = m.data[0].tx.h
+              let type = m.data[0].out[0].s3
+              render(tx, out, type)
+            }
+          }
+        
+          console.log(furl)
+          fetch(furl, header).then(function(r) {
+            return r.json()
+          }).then(function(r) {
+            var items = [].concat(r.u).concat(r.c)
+            items.filter(function(item) {
+              return item.out[0]
+            }).reverse().forEach(function(item) {
+              let out = item.out
+              let type = item.out[0].s3
+              let tx = item.tx.h
+              render(tx, out, type, item.blk)
+            })
+          }).catch(function(e) {
+            console.log(e)
+          })
+        
+        
+        })</script><div class=header><div class=logo><h1><a href=/ >B://</a></h1><div>Bitcoin Simple Storage Protocol</div><br><div class=line>Bitcom Prefix: <a href="https://babel.bitdb.network/query/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/ewogICJ2IjogMywKICAicSI6IHsKICAgICJmaW5kIjogewogICAgICAib3V0LnMxIjogIjE5SHhpZ1Y0UXlCdjN0SHBRVmNVRVF5cTFwelpWZG9BdXQiCiAgICB9LAogICAgInByb2plY3QiOiB7CiAgICAgICJvdXQubHMyIjogMCwgIm91dC5saDIiOiAwLCAib3V0LmkiOiAwLCAib3V0LmIxIjogMCwgIm91dC5iMyI6IDAsICJvdXQuaDEiOiAwLCAib3V0LmgzIjogMAogICAgfSwKICAgICJsaW1pdCI6IDEwCiAgfSwKICAiciI6IHsKICAgICJmIjogIlsuW10gfCB7IHRyYW5zYWN0aW9uOiAudHguaCwgYmxvY2s6IC5ibGssIHB1c2hkYXRhOiB7IGIwOiBcIk9QX1JFVFVSTlwiLCBzMTogLm91dFswXS5zMSwgbGIyOiAub3V0WzBdLmxiMiwgczM6IC5vdXRbMF0uczMgfSB9XSIKICB9Cn0=">19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut</a></div><div class=line>Protocol Spec: <a href=https://github.com/unwriter/B>https://github.como/unwriter/B</a></div></div><div class=doc><div class=col><h2>Store</h2><div>Write data to Bitcoin with <a href=https://www.iana.org/assignments/media-types/media-types.xhtml>media type</a>, and <a href=https://www.iana.org/assignments/character-sets/character-sets.xhtml>encoding</a></div><br><h3>Syntax</h3><textarea readonly>
+        OP_RETURN 19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut [DATA] [MEDIA TYPE] [ENCODING]
+        </textarea><h3>Example 1</h3><textarea readonly>
+        OP_RETURN 19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut [Image Buffer] image/png binary</textarea><h3>Example 2</h3><textarea readonly>
+        OP_RETURN 19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut hello text/html utf-8</textarea></div><div class=col><h2>Reference</h2><div>Use the transaction id as reference from another Bitcoin-native data</div><br><h3>Syntax</h3><textarea readonly>
+        b://[txid]</textarea><h3>Example 1</h3><textarea readonly>
+        <img src=b://e29ea668ac505e971cdd383778284aa6b120f34f509270bd39065a20eb68f151></textarea><h3>Example 2</h3><textarea readonly>
+        A markdown image: ![image](b://e29ea668ac505e971cdd383778284aa6b120f34f509270bd39065a20eb68f151)</textarea></div></div><input id=file type=file><div id=button></div></div><div id=container></div>

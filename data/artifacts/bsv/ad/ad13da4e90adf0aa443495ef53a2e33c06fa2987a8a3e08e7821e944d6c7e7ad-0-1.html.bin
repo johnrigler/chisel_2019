@@ -1,0 +1,120 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width">
+<style>
+body { margin: 0; }
+img, video { width: 100%; max-width: 100%; }
+form { width: 100%; display: flex; padding: 10px; margin: 0; box-sizing: border-box; }
+.stretch { flex-grow: 1; }
+input[type=text]:focus { outline: none; }
+input[type=text] { background: rgba(0,0,0,0.05); padding: 10px; border: none; font-size: 14px; }
+input[type=submit] { padding: 5px 20px; color: black; border: none; font-size: 14px; background-color: gold; }
+#canvas { padding-top: 50px; width: 800px; max-width: 100%; margin: 0 auto;}
+pre {
+ white-space: pre-wrap;       /* css-3 */
+ white-space: -moz-pre-wrap;  /* Mozilla, since 1999 */
+ white-space: -pre-wrap;      /* Opera 4-6 */
+ white-space: -o-pre-wrap;    /* Opera 7 */
+ word-wrap: break-word;       /* Internet Explorer 5.5+ */
+}
+</style>
+<script>
+var h = null
+var str = ""
+
+if(window.location.hash) {
+  h = window.location.hash.slice(1)
+  console.log(h)
+}
+document.addEventListener("DOMContentLoaded", function(e) {
+  if (h) {
+    var query = {
+      "v": 3,
+      "q": { "find": { "tx.h": h }, "limit": 1 }
+    }
+    var i;
+
+    console.log(query)
+    document.querySelector("#hash").value = h
+    fetch("https://babel.bitdb.network/q/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/" + btoa(JSON.stringify(query)), {
+      headers: { key: "1MEjsi12X32jv8skdTXQTnYiYAKGrGDcq9" }
+    }).then(function(r) {
+      return r.json()
+    }).then(function(r) {
+      var f
+      console.log(r)
+      if (r.c.length > 0) {
+        v = r.c[0].out.filter(function(o) {
+          return o
+        })
+      } else {
+        v = r.u[0].out.filter(function(o) {
+          return o
+        })
+      }
+      var kk = Object.keys(v[0]).filter(function(k) {
+        return /l?s.+/.test(k)
+      })
+      console.log(v[0])
+      kk.forEach(function(c) {
+        var c = v[0][c]
+        if (/[bB]\:\/\/([a-fA-F0-9]{64})/.test(c)){
+          var regex = /[bB]\:\/\/([a-fA-F0-9]{64})/gm;
+          let m;
+          var res = "";
+          var txids = [];
+
+          var matches, txids = [];
+          while (matches = regex.exec(c)) {
+              txids.push(matches[1]);
+          }
+
+          query = {"v": "3","q": {"find": {"tx.h":{"$in": txids }}}};
+          var header = {
+            headers: { key: "1HKSLsGnqihN5f2e26eUjUiAaULd2Rj8Xq" }
+          };
+          var b64 = btoa(JSON.stringify(query))
+          var furl = 'https://babel.bitdb.network/q/1DHDifPvtPgKFPZMRSxmVHhiPvFmxZwbfh/'+b64
+          console.log(furl)
+          fetch(furl, header).then(function(r) {
+            return r.json()
+          }).then(function(r) {
+            var items = [].concat(r.c).concat(r.u)
+            items.forEach(function(item) {
+              let data = item.out[0].lb2;
+              let datatype = item.out[0].s3;
+              let txid = item.tx.h;
+              var regex_txid = new RegExp("[bB]\://"+txid)
+              c = c.replace(regex_txid, "data:"+datatype+";base64,"+data);
+            })
+            console.log("0",c)
+            document.querySelector("#canvas").innerHTML += c
+          }).catch(function(e) {
+            console.log(e)
+          });
+        }
+      });
+      document.querySelector("#canvas").innerHTML = str
+
+    })
+  }
+  document.querySelector("form").addEventListener("submit", function(e) {
+    e.preventDefault()
+    e.stopPropagation()
+    window.location.href = window.location.origin + window.location.pathname + "#" + document.querySelector("#hash").value
+    location.reload()
+  })
+})
+</script>
+</head>
+<body>
+<h1>parses b://<txid> and replace it with the data</h1>
+<div class='input'>
+<form>
+  <input type='text' id='hash' class='stretch' placeholder='Enter transaction hash that contains a transaction with image data-uri'>
+  <input type='submit' value='done'>
+</form>
+</div>
+<div id='canvas'></div>
+</body>
+</html>
