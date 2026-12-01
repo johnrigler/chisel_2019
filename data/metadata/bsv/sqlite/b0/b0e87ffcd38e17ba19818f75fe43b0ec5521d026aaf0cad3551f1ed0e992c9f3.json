@@ -1,0 +1,20 @@
+{
+  "txid": "b0e87ffcd38e17ba19818f75fe43b0ec5521d026aaf0cad3551f1ed0e992c9f3",
+  "height": 566677,
+  "tx_index": 73,
+  "time": 1548364628,
+  "block_hash": "0000000000000000023a7bafeef1899a5b8942fd3e80fb11a04742e280119c73",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I'm not sure how this propagated to memo.cash, the full post is here: https://sv.memo.cash/post/7732048120e10cbbf038703ef409627c0ab77dccd7375ebbd8896022b333281b",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

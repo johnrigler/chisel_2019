@@ -1,0 +1,20 @@
+{
+  "txid": "1770b508ef59c97788147aec46fd937ad96d4223b1a93d8d820dbee7c4274ae8",
+  "height": 567280,
+  "tx_index": 34,
+  "time": 1548727011,
+  "block_hash": "00000000000000000651a41b1a58cef378390dc55ee3c784a7890b28cd90f977",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 23:22 So the chief captain then let the young man depart, and charged him, See thou tell no man that thou hast shewed these things to me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

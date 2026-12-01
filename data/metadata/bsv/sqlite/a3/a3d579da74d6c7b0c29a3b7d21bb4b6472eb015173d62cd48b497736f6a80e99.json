@@ -1,0 +1,21 @@
+{
+  "txid": "a3d579da74d6c7b0c29a3b7d21bb4b6472eb015173d62cd48b497736f6a80e99",
+  "height": 568641,
+  "tx_index": 31,
+  "time": 1549547374,
+  "block_hash": "0000000000000000005a16c18a1f835d0294b91aad094c2626cf96a24b2f19f8",
+  "summary": {
+    "transactionBytes": 91488,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n%PDF-1.4\r\n%����\r\n11 0 obj\r\n<<\r\n/Linearized 1\r\n/L 91203\r\n/H [ 880 206 ]\r\n/O 13\r\n/E 62207\r\n/N 3\r\n/T 90856\r\n>>\r\nendobj\r\n                                                           \r\nxref\r\n11 17\r\n0000000017 00000 n\r\n0000000809 00000 n\r\n0000001086 00000 n\r\n0000001339 00000 n\r\n0000001726 00000 n\r\n0000001952 00000 n\r\n0000015422 00000 n\r\n0000015946 00000 n\r\n0000016434 00000 n\r\n0000016655 00000 n\r\n0000047207 00000 n\r\n0000047837 00000 n\r\n0000048057 00000 n\r\n0000048283 00000 n\r\n0000057305 00000 n\r\n0000057645 00000 n\r\n0",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "999d65a04799debb8f85c1c951af258697af197ee74c3c1e6cc7f1f6a1ab3b09",
+  "height": 566855,
+  "tx_index": 3,
+  "time": 1548469247,
+  "block_hash": "0000000000000000044c66391589615017f3c0dea4c1d041d78a91a159e5e58d",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:6 This they said, tempting him, that they might have to accuse him. But Jesus stooped down, and with his finger wrote on the ground, as though he heard them not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

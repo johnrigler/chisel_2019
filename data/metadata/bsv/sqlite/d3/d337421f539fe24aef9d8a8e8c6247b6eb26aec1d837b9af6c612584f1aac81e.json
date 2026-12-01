@@ -1,0 +1,20 @@
+{
+  "txid": "d337421f539fe24aef9d8a8e8c6247b6eb26aec1d837b9af6c612584f1aac81e",
+  "height": 566511,
+  "tx_index": 41,
+  "time": 1548259466,
+  "block_hash": "000000000000000002fa44fe41d200ed85d98746141896c6680c18754628b9e0",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 7:42 And when they had nothing to pay, he frankly forgave them both. Tell me therefore, which of them will love him most?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

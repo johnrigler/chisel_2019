@@ -1,0 +1,20 @@
+{
+  "txid": "fac89467eef7ab83dc636b594a262ed4ec8f9fff386549e2c0f7ae246fbe7d8c",
+  "height": 569696,
+  "tx_index": 233,
+  "time": 1550177645,
+  "block_hash": "0000000000000000005067e1ef8d96a25e6ca7e7e6477b8ae70dca637e206f37",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Tip of withdrawing bch\nOn coinbase wallet\nWhen on their site,click on account tab.\nSelect bitcoin cash and then click on details, to see your legacy address. Since memo use but a legacy address. Instead of acc.address",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

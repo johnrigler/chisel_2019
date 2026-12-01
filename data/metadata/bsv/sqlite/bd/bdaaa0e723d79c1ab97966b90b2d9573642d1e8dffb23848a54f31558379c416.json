@@ -1,0 +1,20 @@
+{
+  "txid": "bdaaa0e723d79c1ab97966b90b2d9573642d1e8dffb23848a54f31558379c416",
+  "height": 566636,
+  "tx_index": 87,
+  "time": 1548347412,
+  "block_hash": "00000000000000000764360fe1341bdf8c0ce2e2608e36fd3398116d0d895049",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 18:24 And when Jesus saw that he was very sorrowful, he said, How hardly shall they that have riches enter into the kingdom of God!",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

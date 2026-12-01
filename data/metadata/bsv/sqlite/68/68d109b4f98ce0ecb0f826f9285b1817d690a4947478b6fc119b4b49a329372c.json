@@ -1,0 +1,20 @@
+{
+  "txid": "68d109b4f98ce0ecb0f826f9285b1817d690a4947478b6fc119b4b49a329372c",
+  "height": 566765,
+  "tx_index": 113,
+  "time": 1548417982,
+  "block_hash": "0000000000000000050ee100cddb5d28478c4d36f96bf366f9599dcac911d950",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 2:10 And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

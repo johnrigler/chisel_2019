@@ -1,0 +1,20 @@
+{
+  "txid": "f8cd0db5687d6f855f33d282054f81052c6ab0527af3dc227b42908581aa49af",
+  "height": 566954,
+  "tx_index": 22,
+  "time": 1548535281,
+  "block_hash": "000000000000000004e4ac8f124e0d70b2d0929554ca4db2c40462d32e1f5581",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:20 Verily, verily, I say unto you, That ye shall weep and lament, but the world shall rejoice: and ye shall be sorrowful, but your sorrow shall be turned into joy.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

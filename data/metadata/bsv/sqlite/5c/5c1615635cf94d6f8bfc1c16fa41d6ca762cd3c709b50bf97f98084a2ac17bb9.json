@@ -1,0 +1,20 @@
+{
+  "txid": "5c1615635cf94d6f8bfc1c16fa41d6ca762cd3c709b50bf97f98084a2ac17bb9",
+  "height": 566970,
+  "tx_index": 65,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:25 And Simon Peter stood and warmed himself. They said therefore unto him, Art not thou also one of his disciples? He denied it, and said, I am not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

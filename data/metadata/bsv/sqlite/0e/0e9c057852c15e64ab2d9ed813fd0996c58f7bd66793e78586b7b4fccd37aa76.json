@@ -1,0 +1,20 @@
+{
+  "txid": "0e9c057852c15e64ab2d9ed813fd0996c58f7bd66793e78586b7b4fccd37aa76",
+  "height": 566773,
+  "tx_index": 65,
+  "time": 1548424522,
+  "block_hash": "0000000000000000053772da5a03442eac95939afc06cf89229921df7f4d578f",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:18 He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

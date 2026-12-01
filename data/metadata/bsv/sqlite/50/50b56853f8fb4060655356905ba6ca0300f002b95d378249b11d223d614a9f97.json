@@ -1,0 +1,20 @@
+{
+  "txid": "50b56853f8fb4060655356905ba6ca0300f002b95d378249b11d223d614a9f97",
+  "height": 566817,
+  "tx_index": 83,
+  "time": 1548450566,
+  "block_hash": "0000000000000000007af4c2ba9334516ee51c1cb95dd99e9e6381eac0134923",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:23 (Howbeit there came other boats from Tiberias nigh unto the place where they did eat bread, after that the Lord had given thanks:)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

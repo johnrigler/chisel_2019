@@ -1,0 +1,20 @@
+{
+  "txid": "e55e0aa77ba685b822b03b5e32f281f05c161b62d19888204b7f3cfb0537057d",
+  "height": 568080,
+  "tx_index": 27,
+  "time": 1549209546,
+  "block_hash": "000000000000000004280ee8c0531b14bd222eaf548d2b78a94275ea4cf71651",
+  "summary": {
+    "transactionBytes": 436,
+    "dataBytes": 200,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 1:3 Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

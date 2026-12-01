@@ -1,0 +1,48 @@
+{
+  "txid": "b0f61890f74109b7c89322dea07128e751d3dfb577bc10c4b2edaf3017897314",
+  "height": 567841,
+  "tx_index": 9,
+  "time": 1549065306,
+  "block_hash": "0000000000000000008ae69edab826828455737d6ac359c9d569159f7b54fbb1",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\niVBORw0KGgoAAAANSUhEUgAAANEAAAEPCAYAAADceSEEAAAABHNCSVQICAgIfAhkiAAAIABJREFUeJzsvdeXJFly5ve7ylWIzKzq6p6ewQzEghiAS4DkC\ntext/plain\nutf8\ngod",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 117,
+        "availableBytes": 117,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "god"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 117,
+      "availableBytes": 117,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "god",
+      "path": "data/artifacts/bsv/b0/b0f61890f74109b7c89322dea07128e751d3dfb577bc10c4b2edaf3017897314-0-1.txt.bin",
+      "sha256": "770011a127720e960fdbf693de9462ceae8e986e83a957becab6803e3aba71cd"
+    }
+  ]
+}

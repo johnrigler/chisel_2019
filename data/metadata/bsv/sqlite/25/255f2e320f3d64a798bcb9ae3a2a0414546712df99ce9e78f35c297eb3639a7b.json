@@ -1,0 +1,20 @@
+{
+  "txid": "255f2e320f3d64a798bcb9ae3a2a0414546712df99ce9e78f35c297eb3639a7b",
+  "height": 567266,
+  "tx_index": 12,
+  "time": 1548716946,
+  "block_hash": "00000000000000000753aeb138f98690a5345624a1cd160d8e97c188ebb91464",
+  "summary": {
+    "transactionBytes": 346,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: 2019 01 28 Interview Memo...pdf\nSize: 203162 bytes (198 KiB)\nSHA256: E1C7E06141A83AD8494E2CE695C703ADC3FFAD2D48B9B11D30BDCBA18851A1B4\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "84b4a3a8fd1093f0f9130f958fb38d1c0519f191a71cb95188c68ac801397fce",
+  "height": 568174,
+  "tx_index": 258,
+  "time": 1549266544,
+  "block_hash": "00000000000000000419c3efeb7cde7103c0f3d0d396440c7bed18d2ea5de5b4",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "3 John 1:11 Beloved, follow not that which is evil, but that which is good. He that doeth good is of God: but he that doeth evil hath not seen God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "dd4c15fce60313c1ccf78c22a42d450c39e8c05e4a8a9cd43b7037ad6da8e011",
+  "height": 566765,
+  "tx_index": 106,
+  "time": 1548417982,
+  "block_hash": "0000000000000000050ee100cddb5d28478c4d36f96bf366f9599dcac911d950",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: someone was saying that \"tips\" are an american thing, but they're not really, americans don't go around randomly giving one another $0.1 in the street XD",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

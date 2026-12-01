@@ -1,0 +1,20 @@
+{
+  "txid": "f51434a9743ffb7a21a8ae198919a2a142ac549855e1af2889669ac168d45d95",
+  "height": 567004,
+  "tx_index": 16,
+  "time": 1548572331,
+  "block_hash": "000000000000000003c9a6a76d0d8aeaa93f3703d2a74db30b1c971a723c207c",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: and we need multiple opreturns so we can encode self-contained hypermedia bundles with vout-only references that can survive transaction malleability",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

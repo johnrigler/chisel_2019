@@ -1,0 +1,20 @@
+{
+  "txid": "42b65d5c18a5814291be5a5f4a5c5cf08075e893c092ca98f7a9c6c52a519991",
+  "height": 566620,
+  "tx_index": 27,
+  "time": 1548337273,
+  "block_hash": "000000000000000008b02541ef7376dc9a87c700863b7aaae85e3c8c56c3e231",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 17:10 So likewise ye, when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

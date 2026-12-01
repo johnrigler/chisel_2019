@@ -1,0 +1,20 @@
+{
+  "txid": "a7c45cdaf6a3ac2074d0929ae7da552772782b87f484d01613267bd1b5a5d98d",
+  "height": 567411,
+  "tx_index": 23,
+  "time": 1548806123,
+  "block_hash": "0000000000000000058f769b50c8a93b0fddfc8cd47d2c99c2cb2a1aacb5362d",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 10:9 That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

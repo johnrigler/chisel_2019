@@ -1,0 +1,20 @@
+{
+  "txid": "23c88b10c2c4f73240729c7a1683677f85e246f2afd1940ec24a9b4bbc99baf1",
+  "height": 566867,
+  "tx_index": 44,
+  "time": 1548478129,
+  "block_hash": "000000000000000001c32020c6326c1fe414eb2c26009ad98c0870818d2b33f4",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:55 Yet ye have not known him; but I know him: and if I should say, I know him not, I shall be a liar like unto you: but I know him, and keep his saying.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

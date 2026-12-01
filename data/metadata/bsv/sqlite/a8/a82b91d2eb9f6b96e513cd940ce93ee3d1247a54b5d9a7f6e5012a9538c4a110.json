@@ -1,0 +1,20 @@
+{
+  "txid": "a82b91d2eb9f6b96e513cd940ce93ee3d1247a54b5d9a7f6e5012a9538c4a110",
+  "height": 566972,
+  "tx_index": 1062,
+  "time": 1548554273,
+  "block_hash": "000000000000000005bc2d4048f1da4d68680f155a80ccbd2163ca886fdff7e2",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:5 Then came Jesus forth, wearing the crown of thorns, and the purple robe. And Pilate saith unto them, Behold the man!",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

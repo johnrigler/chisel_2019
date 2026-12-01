@@ -1,0 +1,20 @@
+{
+  "txid": "6d5a9480c74fcae27cb315335d9f199b8bd78773aa68c8062e61023221f1c838",
+  "height": 568155,
+  "tx_index": 13,
+  "time": 1549258129,
+  "block_hash": "000000000000000004680234deef19feccf2ef8b9c24ce7b937323d29c787ac9",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:8 And there are three that bear witness in earth, the Spirit, and the water, and the blood: and these three agree in one.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

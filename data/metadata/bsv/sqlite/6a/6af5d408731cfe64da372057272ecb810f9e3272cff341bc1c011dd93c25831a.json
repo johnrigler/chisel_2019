@@ -1,0 +1,20 @@
+{
+  "txid": "6af5d408731cfe64da372057272ecb810f9e3272cff341bc1c011dd93c25831a",
+  "height": 567307,
+  "tx_index": 13,
+  "time": 1548742909,
+  "block_hash": "000000000000000002a327b6a45b5fc4c292ef0067c4ce598b306721c6558438",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 26:24 And as he thus spake for himself, Festus said with a loud voice, Paul, thou art beside thyself; much learning doth make thee mad.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

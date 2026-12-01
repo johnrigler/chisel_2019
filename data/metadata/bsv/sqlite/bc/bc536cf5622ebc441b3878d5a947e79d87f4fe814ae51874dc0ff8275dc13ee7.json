@@ -1,0 +1,20 @@
+{
+  "txid": "bc536cf5622ebc441b3878d5a947e79d87f4fe814ae51874dc0ff8275dc13ee7",
+  "height": 567359,
+  "tx_index": 76,
+  "time": 1548779093,
+  "block_hash": "0000000000000000033215129c876a35b980141db6fc30a12d882a410cee5ee5",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "person on the chain using it. Instead of one value, exchange price which is an avg and doesn't come from on-chain but off-chain data from exchanges, fair value comes from four diff",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

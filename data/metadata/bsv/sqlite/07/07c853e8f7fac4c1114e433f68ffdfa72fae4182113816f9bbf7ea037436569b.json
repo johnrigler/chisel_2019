@@ -1,0 +1,20 @@
+{
+  "txid": "07c853e8f7fac4c1114e433f68ffdfa72fae4182113816f9bbf7ea037436569b",
+  "height": 567295,
+  "tx_index": 54,
+  "time": 1548738589,
+  "block_hash": "0000000000000000067ae8921115b240a2c4e9234a1cf3abc6318551114e7296",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:24 And Festus said, King Agrippa, and all men which are here present with us, ye see this man, about whom all the multitude of the Jews have dealt with me, both at Jerusalem, and also here, crying that he ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

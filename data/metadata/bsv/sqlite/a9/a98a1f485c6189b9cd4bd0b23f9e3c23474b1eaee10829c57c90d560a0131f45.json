@@ -1,0 +1,20 @@
+{
+  "txid": "a98a1f485c6189b9cd4bd0b23f9e3c23474b1eaee10829c57c90d560a0131f45",
+  "height": 566583,
+  "tx_index": 79,
+  "time": 1548312023,
+  "block_hash": "0000000000000000053f6b0e2eaed05f58fc55988e7151657286d6c2fb6b392a",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:54 And he said also to the people, When ye see a cloud rise out of the west, straightway ye say, There cometh a shower; and so it is.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

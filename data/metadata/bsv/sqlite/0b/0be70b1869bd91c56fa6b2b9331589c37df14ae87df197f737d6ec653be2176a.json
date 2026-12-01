@@ -1,0 +1,20 @@
+{
+  "txid": "0be70b1869bd91c56fa6b2b9331589c37df14ae87df197f737d6ec653be2176a",
+  "height": 568153,
+  "tx_index": 27,
+  "time": 1549256850,
+  "block_hash": "000000000000000008a5a95a9be37b3afee54800b234dec8991781d8087c96c8",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 174,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 4:20 If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b6974adf22b43482a7c57864285f80284e007d616173221359c07db2b039c400",
+  "height": 568006,
+  "tx_index": 28,
+  "time": 1549156549,
+  "block_hash": "0000000000000000027fd3bc9ff6212610ce722fc94d0954c1eea74172bc098f",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 7:28 For the law maketh men high priests which have infirmity; but the word of the oath, which was since the law, maketh the Son, who is consecrated for evermore.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

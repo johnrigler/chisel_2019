@@ -1,0 +1,20 @@
+{
+  "txid": "68340feff955df2b7469db244e7194676005ca1a0f5f15e462169ca97600dc58",
+  "height": 567900,
+  "tx_index": 10,
+  "time": 1549099193,
+  "block_hash": "00000000000000000194cf070265d495b1ceaf470360aaa216d355851d09b69d",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 5:18 For the scripture saith, Thou shalt not muzzle the ox that treadeth out the corn. And, The labourer is worthy of his reward.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

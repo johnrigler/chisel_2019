@@ -1,0 +1,20 @@
+{
+  "txid": "1c69e693f0d6bfd028d2903f762a1195d6d56f490a3d4ee4a75e3a875e05ad52",
+  "height": 566659,
+  "tx_index": 56,
+  "time": 1548357325,
+  "block_hash": "00000000000000000212687f6fec3ea045fa188f0fda17dea21cab8ef44dc07f",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 19:42 Saying, If thou hadst known, even thou, at least in this thy day, the things which belong unto thy peace! but now they are hid from thine eyes.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

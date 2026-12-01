@@ -1,0 +1,20 @@
+{
+  "txid": "aafb12a4e41975a00579e1b354d48c773cf8c2fbd866974d3cd3989482825c69",
+  "height": 567004,
+  "tx_index": 70,
+  "time": 1548572331,
+  "block_hash": "000000000000000003c9a6a76d0d8aeaa93f3703d2a74db30b1c971a723c207c",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 21:8 And the other disciples came in a little ship; (for they were not far from land, but as it were two hundred cubits,) dragging the net with fishes.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a0305c75504a1d51aed4e0026e7f256b54a92085d4f452d23e6bf290c958f5cb",
+  "height": 568121,
+  "tx_index": 21,
+  "time": 1549230729,
+  "block_hash": "0000000000000000056d0c2e4c0e23a1a76e93e18f7c026c517dd566f8ccf35c",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 1:16 For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

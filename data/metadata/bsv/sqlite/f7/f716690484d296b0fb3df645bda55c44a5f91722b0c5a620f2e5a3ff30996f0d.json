@@ -1,0 +1,49 @@
+{
+  "txid": "f716690484d296b0fb3df645bda55c44a5f91722b0c5a620f2e5a3ff30996f0d",
+  "height": 567802,
+  "tx_index": 26,
+  "time": 1549042206,
+  "block_hash": "000000000000000004c99788632c6da552fb2e384fe9b7ddd4bfee24846773cc",
+  "summary": {
+    "transactionBytes": 43504,
+    "dataBytes": 43293,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\nbtcpoplogo(white background).png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 43212,
+        "availableBytes": 43212,
+        "complete": true,
+        "encoding": "binary",
+        "name": "btcpoplogo(white background).png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 43212,
+      "availableBytes": 43212,
+      "complete": true,
+      "encoding": "binary",
+      "name": "btcpoplogo(white background).png",
+      "path": "data/artifacts/bsv/f7/f716690484d296b0fb3df645bda55c44a5f91722b0c5a620f2e5a3ff30996f0d-0-1.png.bin",
+      "sha256": "defffaaf22e6acb14596ed4503afb47afab673a1d8c911f0eeaf6e1eab327ad7"
+    }
+  ]
+}

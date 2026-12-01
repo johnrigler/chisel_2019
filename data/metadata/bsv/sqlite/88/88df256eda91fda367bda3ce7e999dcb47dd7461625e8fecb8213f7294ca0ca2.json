@@ -1,0 +1,20 @@
+{
+  "txid": "88df256eda91fda367bda3ce7e999dcb47dd7461625e8fecb8213f7294ca0ca2",
+  "height": 568220,
+  "tx_index": 53,
+  "time": 1549297507,
+  "block_hash": "0000000000000000035b3d03c2d3120076c33a38664de9385bc280b8ad42cf24",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 8:10 And the third angel sounded, and there fell a great star from heaven, burning as it were a lamp, and it fell upon the third part of the rivers, and upon the fountains of waters;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "3dd7f7073575b841ad6947e318d8475c4a3ebc71f563aa922e95b063f65a740b",
+  "height": 568796,
+  "tx_index": 19,
+  "time": 1549644705,
+  "block_hash": "00000000000000000754cd30975e1f9928aad69a805d969bbf1122d4e07efd26",
+  "summary": {
+    "transactionBytes": 507,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It will split anyway. You see how many active users memo has now. Those 50-100 people will be the only unsplit users ever.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "063f739221656a7cd7b2a3e6ec286306a3e80f238dfce273e42db60b011aa0bb",
+  "height": 567342,
+  "tx_index": 24,
+  "time": 1548766555,
+  "block_hash": "00000000000000000359fa90ab9a4a39343a221dd4dc41cd8688e469597e2140",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 2:15 Which shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another;)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

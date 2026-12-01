@@ -1,0 +1,20 @@
+{
+  "txid": "6e4c6c3999bd89680d2d44f0264380c6a7cb677aba178a3fed01b1d7b8a48b9e",
+  "height": 567224,
+  "tx_index": 69,
+  "time": 1548690067,
+  "block_hash": "000000000000000004cfa56b9145440c896e3715ffeb4b2ddf8aaf20bf0b3e43",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 18:5 And when Silas and Timotheus were come from Macedonia, Paul was pressed in the spirit, and testified to the Jews that Jesus was Christ.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

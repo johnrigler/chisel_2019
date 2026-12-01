@@ -1,0 +1,20 @@
+{
+  "txid": "dfd12244fab35605d95d67626e1a6079764d8627c15ddc7c9b5052ebefea284d",
+  "height": 569625,
+  "tx_index": 20,
+  "time": 1550138522,
+  "block_hash": "000000000000000003dba428eb8b21cd4cd458e3d92f5c23ca987f2355599ea7",
+  "summary": {
+    "transactionBytes": 362,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Hello guys,please can any one be of help to me. I tried sending some bch from my account on the send tab, and it keeps saying invalid address. Any feedbacks",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

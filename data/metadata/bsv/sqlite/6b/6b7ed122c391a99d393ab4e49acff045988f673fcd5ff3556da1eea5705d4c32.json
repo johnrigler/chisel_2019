@@ -1,0 +1,20 @@
+{
+  "txid": "6b7ed122c391a99d393ab4e49acff045988f673fcd5ff3556da1eea5705d4c32",
+  "height": 566657,
+  "tx_index": 69,
+  "time": 1548355911,
+  "block_hash": "0000000000000000083f612a3c5fcff18d94970f6b0f7c7852c9de79d3dab002",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "While micropayments can't stop social media manipulation, combined with the transparency of the blockchain it makes these attacks a lot harder and more expensive to pull off.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

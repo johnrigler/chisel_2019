@@ -1,0 +1,20 @@
+{
+  "txid": "c40e53ccafd029dbb959af3e3feb17df36e030f46c3177e4d0f728f4976e8d49",
+  "height": 567095,
+  "tx_index": 27,
+  "time": 1548616729,
+  "block_hash": "000000000000000007321ac377f29cf4e8188e7f27003acece952869249ff237",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 206,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\n& after March 2017 the trend is flat bc it reached the limit whereas without the limit blocks should have been 1.2MB. However we’d never know what the block size limit shld be without the trend line",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

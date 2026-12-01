@@ -1,0 +1,20 @@
+{
+  "txid": "e6372d79bf3d308eb2430c2d8d3aa9c47340ef527149110a8f69cd769eb70595",
+  "height": 566693,
+  "tx_index": 54,
+  "time": 1548371449,
+  "block_hash": "0000000000000000040c1c30a7df36ba0a435a514808426f5c7f1162cbad44fd",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 21:21 Then let them which are in Judaea flee to the mountains; and let them which are in the midst of it depart out; and let not them that are in the countries enter thereinto.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

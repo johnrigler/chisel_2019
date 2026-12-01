@@ -1,0 +1,48 @@
+{
+  "txid": "12b1cf3dc1dc7b48a4f57c7efe9ea57628082deed859c368272f163eaa5207cf",
+  "height": 567989,
+  "tx_index": 8,
+  "time": 1549149111,
+  "block_hash": "0000000000000000067a5da7dff17a0f49063a7e712a6226aa26135ecf8390d8",
+  "summary": {
+    "transactionBytes": 835,
+    "dataBytes": 627,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{{B://8d1d2f84565df7f493fd23096beb9ec7fca44f7c6308b466917cd5d69b38e29a}}\n{{B://cb5ecaac993fa94c99a3c7e44494ea3bb32ec83e46688ed6df112893b7b2532c}}\n{{B://4e7ae6197def81db120d511dd8882129475d8593934d9f263aecfb30884868c3}}\n{{B://3f67cc322c28b3663ca571d1d35a3769b71a8fb423c5c046cff20daab5808cb6}}\n{{B://6c123c7e06673a9f6e248c62b396df9e48804c684bb4bdfea9503aef752612ef}}\n{{B://b3551d91a0f3243a05c924a4829b70559307f990f9d1b8e2f5da8c5fcdc796f8}}\n{{B://18b590a808df2f778852576a4e267abf129be696e0a10b2414c3a13aa0c36616}}\n{\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 583,
+        "availableBytes": 583,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 583,
+      "availableBytes": 583,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/12/12b1cf3dc1dc7b48a4f57c7efe9ea57628082deed859c368272f163eaa5207cf-0-1.txt.bin",
+      "sha256": "3aeb382374fbefa4c10a589b94e07c84916bd6a88dda4d0fa5c0c806aacda614"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "024dec250f239832156a94c113f513caebf487924d008e6fb00d76933b83c4e3",
+  "height": 567559,
+  "tx_index": 33,
+  "time": 1548894677,
+  "block_hash": "0000000000000000021d140935daa5a5d68f9890a011217301c127da7b273ca6",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n<script src=\"b://82969224bb3add0cffd1c123f706d059ed99e023890bc59f425dacde9507631d\"></script>\n\n</html>\ntext/html\nutf8\ndrum",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 109,
+        "availableBytes": 109,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "drum"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 109,
+      "availableBytes": 109,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "drum",
+      "path": "data/artifacts/bsv/02/024dec250f239832156a94c113f513caebf487924d008e6fb00d76933b83c4e3-0-1.html.bin",
+      "sha256": "cc486f3ffd59e672c6dcadd3018b4e19ec6ce3b123cf87f1432de92445ecb298"
+    }
+  ]
+}

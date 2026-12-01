@@ -1,0 +1,20 @@
+{
+  "txid": "a001ed74f10bb316fafcc6fd10a614bcec32120795403eff087fdae8db66ba74",
+  "height": 567095,
+  "tx_index": 19,
+  "time": 1548616729,
+  "block_hash": "000000000000000007321ac377f29cf4e8188e7f27003acece952869249ff237",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 180,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 7:44 Our fathers had the tabernacle of witness in the wilderness, as he had appointed, speaking unto Moses, that he should make it according to the fashion that he had seen.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

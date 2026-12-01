@@ -1,0 +1,20 @@
+{
+  "txid": "e42508befc850df2d78b09aab144c419e5c83176a62a08a7c572b65d36674a12",
+  "height": 567647,
+  "tx_index": 34,
+  "time": 1548947885,
+  "block_hash": "000000000000000004f19f6b58d341a62f0a1778e788468b4491ef5163fe7c1f",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: (as far as i know op_return is a shitty anti-bitcoin idea that isn't actually especially useful, mostly a defense for people's precious raspberry pis)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

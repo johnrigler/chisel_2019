@@ -1,0 +1,20 @@
+{
+  "txid": "1cccc333e887a669a5fc13dbe7ef52787609a273b3888a746d7230d4eec4ae48",
+  "height": 567214,
+  "tx_index": 90,
+  "time": 1548680930,
+  "block_hash": "0000000000000000037ac3ac672b09f4896a78cb6cfe468217e7c2b0a933a85d",
+  "summary": {
+    "transactionBytes": 809,
+    "dataBytes": 600,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "In early 2016 a group called Bitcoin Classic attempted to increase the maximum block size on 2mb by a hardfork, because they correctly predicted that SegWit is „too little, too late, too complicated.“ The Core devs took this as an attack or a coup, because SegWit was meant to achieve the same result in a much more elegant way. There has never been a clearer demonstration of self-centeredness and the will to lead of technologists in Bitcoin than here. The sole demand of the ecosystem to take non-technica",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

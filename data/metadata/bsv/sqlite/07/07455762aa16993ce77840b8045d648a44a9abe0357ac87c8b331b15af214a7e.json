@@ -1,0 +1,20 @@
+{
+  "txid": "07455762aa16993ce77840b8045d648a44a9abe0357ac87c8b331b15af214a7e",
+  "height": 566632,
+  "tx_index": 19,
+  "time": 1548344330,
+  "block_hash": "000000000000000008eb33f74f095c607a652ffb48703c8e34366abfab8bcb5f",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 18:14 I tell you, this man went down to his house justified rather than the other: for every one that exalteth himself shall be abased; and he that humbleth himself shall be exalted.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

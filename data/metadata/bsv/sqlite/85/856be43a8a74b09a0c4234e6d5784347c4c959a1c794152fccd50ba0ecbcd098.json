@@ -1,0 +1,20 @@
+{
+  "txid": "856be43a8a74b09a0c4234e6d5784347c4c959a1c794152fccd50ba0ecbcd098",
+  "height": 567265,
+  "tx_index": 2,
+  "time": 1548716524,
+  "block_hash": "0000000000000000057a3460c26d7bcd53eef74ca485375746b92f07324ad206",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 22:3 I am verily a man which am a Jew, born in Tarsus, a city in Cilicia, yet brought up in this city at the feet of Gamaliel, and taught according to the perfect manner of the law of the fathers, and was ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

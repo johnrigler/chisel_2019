@@ -1,0 +1,49 @@
+{
+  "txid": "9ec085a1ea4b2ab0d7866696f56a1936bb8bc4265150fd7b8bb918bbfa6d2fa0",
+  "height": 569142,
+  "tx_index": 29,
+  "time": 1549853264,
+  "block_hash": "0000000000000000062407fbe2339d039beadc18b4b56e4e0c13ff20120d50cc",
+  "summary": {
+    "transactionBytes": 7309,
+    "dataBytes": 7065,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\nChancellor on Brink",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 6996,
+        "availableBytes": 6996,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Chancellor on Brink"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 6996,
+      "availableBytes": 6996,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Chancellor on Brink",
+      "path": "data/artifacts/bsv/9e/9ec085a1ea4b2ab0d7866696f56a1936bb8bc4265150fd7b8bb918bbfa6d2fa0-0-1.jpg.bin",
+      "sha256": "88a98585eb695a52561d8b5742db6361f3b833e415e4ae80e6fd4429168880df"
+    }
+  ]
+}

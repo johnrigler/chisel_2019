@@ -1,0 +1,49 @@
+{
+  "txid": "7e18d03ff050c4001dbed051a8c36c4829e37f8fb152d899db78fd3e0ec49e76",
+  "height": 567364,
+  "tx_index": 59,
+  "time": 1548781849,
+  "block_hash": "00000000000000000149101bd8595b943657f658424a79184c68db1094a58b5a",
+  "summary": {
+    "transactionBytes": 5708,
+    "dataBytes": 5498,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 3.2//EN\">\n<!-- saved from url=(0053)http://www.save-a-patriot.org/files/view/ssbirth.html -->\n<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=windows-1252\">\n<title>Objection to SSA \"Enumeration at Birth\" program</title>\n</head>\n\n<body background=\"./Objection to SSA _Enumeration at Birth_ program_files/canvas.jpg\" text=\"Black\" link=\"#D9040E\" vlink=\"#D9040E\">\n\n<center>\n<font color=\"Red\">\n<h1><b>SSA Procedure For Objecting to \"Enumeration at Birt\ntext/html\nutf8\nObjection_to_SSA_Enumeration_at_Birth_ program.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 5400,
+        "availableBytes": 5400,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Objection_to_SSA_Enumeration_at_Birth_ program.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 5400,
+      "availableBytes": 5400,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Objection_to_SSA_Enumeration_at_Birth_ program.html",
+      "path": "data/artifacts/bsv/7e/7e18d03ff050c4001dbed051a8c36c4829e37f8fb152d899db78fd3e0ec49e76-0-1.html.bin",
+      "sha256": "90317654256bc62816a4abcb4d2286294b2d835841010a6e515c5bfebf0f6d46"
+    }
+  ]
+}

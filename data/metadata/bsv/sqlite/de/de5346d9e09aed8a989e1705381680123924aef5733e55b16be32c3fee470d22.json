@@ -1,0 +1,20 @@
+{
+  "txid": "de5346d9e09aed8a989e1705381680123924aef5733e55b16be32c3fee470d22",
+  "height": 568196,
+  "tx_index": 173,
+  "time": 1549280450,
+  "block_hash": "000000000000000007defcec03b8c943340a50ed6bc60098bc6fe68f1fcd4e52",
+  "summary": {
+    "transactionBytes": 360,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "https://github.com/bitcoincashorg/bitcoincash.org/blob/545cc027bc86c85dcbe478d1e82a40c2572bc2b5/spec/20190515-schnorr.md",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

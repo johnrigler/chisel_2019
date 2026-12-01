@@ -1,0 +1,20 @@
+{
+  "txid": "c995dac5293f4836a27f026848988631ed1f29e817a4935d7aa96633cfde82d6",
+  "height": 568184,
+  "tx_index": 10,
+  "time": 1549274467,
+  "block_hash": "00000000000000000072a15ca55518a6c036c98259cb50f96ad1413457f61b05",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 1:18 I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "63b6e0a82ba6ba66cbf99532293094c9c12f37d79fb59329ed76a8acbd1f4085",
+  "height": 566780,
+  "tx_index": 13,
+  "time": 1548427203,
+  "block_hash": "000000000000000000f53cb118284ef07780fed5eb2c79480ef8e3fccfc988ca",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:36 He that believeth on the Son hath everlasting life: and he that believeth not the Son shall not see life; but the wrath of God abideth on him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

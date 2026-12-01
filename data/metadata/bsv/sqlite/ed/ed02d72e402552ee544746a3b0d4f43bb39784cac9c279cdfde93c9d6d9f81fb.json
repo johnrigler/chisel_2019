@@ -1,0 +1,20 @@
+{
+  "txid": "ed02d72e402552ee544746a3b0d4f43bb39784cac9c279cdfde93c9d6d9f81fb",
+  "height": 566596,
+  "tx_index": 111,
+  "time": 1548321985,
+  "block_hash": "00000000000000000786e864616de6a2f020cbd566ccf6cbd1c43f8c863dea25",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 14:26 If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "bd5d4723724fa313ae72c8500007d5ec31424ae21ac9070a1aa29e3b7c369f04",
+  "height": 569228,
+  "tx_index": 17,
+  "time": 1549902621,
+  "block_hash": "000000000000000003c20ac23f87215859b354de3a81942cf6ebc6d1c7deda7a",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: so there's competition to \"validate\" the chain, \"validator nodes\" that try to do an excellent job validating a lot of programs really fast",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

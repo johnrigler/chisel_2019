@@ -1,0 +1,20 @@
+{
+  "txid": "ff7edec4d028fbc4e1ec5bf63f68e8161001e89518f5de250cfa9cd5ed253470",
+  "height": 567437,
+  "tx_index": 5,
+  "time": 1548826369,
+  "block_hash": "00000000000000000096b8325743181c3393532f1fa15fc33b881c9bb1bf7889",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: if anyone wants to hire me, i'm not entirely unavailable, especially if they need people to write in a lisp for some reason",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

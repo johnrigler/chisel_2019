@@ -1,0 +1,20 @@
+{
+  "txid": "0886f2316ae77bca5be00b86366edab9939db0a2bdbd19ffd04cb44cbcc29e80",
+  "height": 567191,
+  "tx_index": 10,
+  "time": 1548669425,
+  "block_hash": "000000000000000004430ee6a01d36b1c185d04998d13129f37abeb3a9426b1f",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:7 And when there had been much disputing, Peter rose up, and said unto them, Men and brethren, ye know how that a good while ago God made choice among us, that the Gentiles by my mouth should hear the word ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

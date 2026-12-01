@@ -1,0 +1,20 @@
+{
+  "txid": "16dd64c96d153ea2a214deea96c7d1bf4bd514802710fdd6812f0ef553132e3d",
+  "height": 566834,
+  "tx_index": 23,
+  "time": 1548458244,
+  "block_hash": "000000000000000003cdf35dc1371cb81c6fc3857b0735b72620d62dd622910f",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Abstract. A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

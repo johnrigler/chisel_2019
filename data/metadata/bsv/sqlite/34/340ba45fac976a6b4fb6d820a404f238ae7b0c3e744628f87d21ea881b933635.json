@@ -1,0 +1,20 @@
+{
+  "txid": "340ba45fac976a6b4fb6d820a404f238ae7b0c3e744628f87d21ea881b933635",
+  "height": 567180,
+  "tx_index": 47,
+  "time": 1548664581,
+  "block_hash": "000000000000000006b3765474dcc3c4c9fd35ec09b37607d9cb93dca4da2eab",
+  "summary": {
+    "transactionBytes": 427,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 14:1 And it came to pass in Iconium, that they went both together into the synagogue of the Jews, and so spake, that a great multitude both of the Jews and also of the Greeks believed.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

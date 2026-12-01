@@ -1,0 +1,20 @@
+{
+  "txid": "a584cef9f68405c457332d63e8232c9c006e721aac84b0ecd8ab41780668ed27",
+  "height": 568420,
+  "tx_index": 32,
+  "time": 1549407352,
+  "block_hash": "0000000000000000061966f94dd996fcdeac38f98be050b701f977f9a7a61886",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#BCH roadmap: Accept bitcoin protocol and make clever optimizations that gives magnitudes of scale and kiss (keep it scaling stupid). Also get rid off high-horse statist brown nosers. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "2e06c8304bcc0a3e058d635a580cefc8ec410358cbf9d88d3539c81a7d63932b",
+  "height": 566688,
+  "tx_index": 54,
+  "time": 1548369170,
+  "block_hash": "000000000000000001cbeff894f6312552388796708e2d9db90e21e62f5ccd9a",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 21:6 As for these things which ye behold, the days will come, in the which there shall not be left one stone upon another, that shall not be thrown down.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

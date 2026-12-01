@@ -1,0 +1,20 @@
+{
+  "txid": "472e98f297733e63480d699a254e05864e85761f8431e7327008adb4ed9b0d69",
+  "height": 567049,
+  "tx_index": 30,
+  "time": 1548593779,
+  "block_hash": "000000000000000005ac763a9a39f3dcbb005959f1dd97f62d6a74b0feef82bb",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 4:6 And Annas the high priest, and Caiaphas, and John, and Alexander, and as many as were of the kindred of the high priest, were gathered together at Jerusalem.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

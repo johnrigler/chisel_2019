@@ -1,0 +1,20 @@
+{
+  "txid": "bcb0c64294f4746f7ec917d47be3c31fc9036e9205b17193d3ffe658638eb6ad",
+  "height": 566626,
+  "tx_index": 107,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the token is only valuable because someone's willing to redeem it, so they might as well just run the contract too, since that's cheaper and we're trusting them anyway",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

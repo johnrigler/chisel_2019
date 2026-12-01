@@ -1,0 +1,20 @@
+{
+  "txid": "fbc33ef26f77adecdfc2f1a13685f106ad80883ae32352837ef3cc1233c24a77",
+  "height": 568143,
+  "tx_index": 8,
+  "time": 1549245170,
+  "block_hash": "000000000000000001ea50cbfa3e7f65b16cfe535ac95a78e4c6934e5199b67f",
+  "summary": {
+    "transactionBytes": 444,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:24 Let that therefore abide in you, which ye have heard from the beginning. If that which ye have heard from the beginning shall remain in you, ye also shall continue in the Son, and in the Father.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

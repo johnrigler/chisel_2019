@@ -1,0 +1,20 @@
+{
+  "txid": "274bce1820ed0f3f9a07aa941abf7b7ab7e3bb3249aed7b70369b48aa2fc435c",
+  "height": 569688,
+  "tx_index": 42,
+  "time": 1550172267,
+  "block_hash": "0000000000000000060ec00a4b1ae4bcf502e796d605472803dc28078e161655",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "\"For some reason FluffyPony really hates Bitcoin Cash.\nI don't understand, because Monero itself is a successful attempt at the community taking over a coin from bad actors in control of the repository.\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

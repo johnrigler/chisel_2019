@@ -1,0 +1,20 @@
+{
+  "txid": "9b2fde1c27f911c96eed5e484f47b4d72cfdd13a5ce1f2effde584f40b591b84",
+  "height": 566575,
+  "tx_index": 29,
+  "time": 1548305209,
+  "block_hash": "0000000000000000010bae2a5be8110cc75f3810679e9f1d87a403313c230c44",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:27 Consider the lilies how they grow: they toil not, they spin not; and yet I say unto you, that Solomon in all his glory was not arrayed like one of these.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

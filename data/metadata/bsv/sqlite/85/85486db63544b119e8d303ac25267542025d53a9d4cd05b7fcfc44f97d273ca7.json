@@ -1,0 +1,20 @@
+{
+  "txid": "85486db63544b119e8d303ac25267542025d53a9d4cd05b7fcfc44f97d273ca7",
+  "height": 566626,
+  "tx_index": 104,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: we can check our own smart contracts.. BSV sells us transaction timing in bulk, which is the main ingredient that's otherwise hard to find, everything else is cheap and easy",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

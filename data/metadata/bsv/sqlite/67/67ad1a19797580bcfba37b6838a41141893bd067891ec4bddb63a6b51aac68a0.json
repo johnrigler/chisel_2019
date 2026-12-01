@@ -1,0 +1,20 @@
+{
+  "txid": "67ad1a19797580bcfba37b6838a41141893bd067891ec4bddb63a6b51aac68a0",
+  "height": 566572,
+  "tx_index": 123,
+  "time": 1548304069,
+  "block_hash": "00000000000000000225af3917111498babcdbb3cfa0977cb2e9e878120e6bcc",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:20 But God said unto him, Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

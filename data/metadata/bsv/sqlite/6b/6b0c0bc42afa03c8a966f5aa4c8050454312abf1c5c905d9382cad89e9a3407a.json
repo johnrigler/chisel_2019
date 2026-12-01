@@ -1,0 +1,20 @@
+{
+  "txid": "6b0c0bc42afa03c8a966f5aa4c8050454312abf1c5c905d9382cad89e9a3407a",
+  "height": 567476,
+  "tx_index": 10,
+  "time": 1548845690,
+  "block_hash": "00000000000000000480a098ef1e42a4dfaf31774a3ab26f6b27bfe8f1cd598d",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 3:3 For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

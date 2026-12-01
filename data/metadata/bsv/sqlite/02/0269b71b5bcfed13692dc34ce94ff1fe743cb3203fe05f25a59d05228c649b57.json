@@ -1,0 +1,20 @@
+{
+  "txid": "0269b71b5bcfed13692dc34ce94ff1fe743cb3203fe05f25a59d05228c649b57",
+  "height": 568196,
+  "tx_index": 35,
+  "time": 1549280450,
+  "block_hash": "000000000000000007defcec03b8c943340a50ed6bc60098bc6fe68f1fcd4e52",
+  "summary": {
+    "transactionBytes": 449,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 3:3 Remember therefore how thou hast received and heard, and hold fast, and repent. If therefore thou shalt not watch, I will come on thee as a thief, and thou shalt not know what hour I will come upon thee.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,21 @@
+{
+  "txid": "524aaad8474b36dc751ed951b057b73daa61e170c68d4037ecd0804b774fc83b",
+  "height": 569091,
+  "tx_index": 6,
+  "time": 1549821407,
+  "block_hash": "0000000000000000039c577cccc480172d9641c91a5bfb11a0d9157bf426f514",
+  "summary": {
+    "transactionBytes": 6723,
+    "dataBytes": 6480,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nbody {\r\n\tfont-family: 'Poppins', sans-serif;\r\n\tcolor: #2c3e50;\r\n}\r\n\r\na {\r\n\ttransition: all .3s;\r\n}\r\n\r\n/*\tFORMS\r\n*/\r\n.form-control {\r\n\tborder: 2px solid #cbd0d3;\r\n\tborder-radius: 0;\r\n\tpadding: 0 25px;\r\n\tline-height: 45px;\r\n\theight: 45px;\r\n}\r\n\r\n/*\tEXTRA CLASSES\r\n*/\r\n.margin-zero {\r\n\tmargin: 0;\r\n}\r\n.margin-top-md {\r\n\tmargin-top: 30px;\r\n}\r\n.margin-bottom-md {\r\n\tmargin-top: 30px;\r\n}\r\n.letter-spacing-sm {\r\n\tletter-spacing: 1px;\r\n}\r\n.letter-spacing-md {\r\n\tletter-spacing: 2px;\r\n}\r\n.letter-spacing-lg {\r\n\tletter-spac\ntext/css; charset=utf-8\nUTF-8",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

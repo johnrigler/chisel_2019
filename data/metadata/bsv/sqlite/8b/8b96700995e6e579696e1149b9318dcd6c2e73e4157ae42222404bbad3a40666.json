@@ -1,0 +1,20 @@
+{
+  "txid": "8b96700995e6e579696e1149b9318dcd6c2e73e4157ae42222404bbad3a40666",
+  "height": 567337,
+  "tx_index": 7,
+  "time": 1548763943,
+  "block_hash": "000000000000000003406517a05a53bb2d20720ca918514ec8ec3a2dacc4605c",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 2:3 And thinkest thou this, O man, that judgest them which do such things, and doest the same, that thou shalt escape the judgment of God?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

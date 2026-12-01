@@ -1,0 +1,20 @@
+{
+  "txid": "60d6fdcd0427d52ecfaf8606decbe2cf82e7de40eec75fffd0d96ff56d9e0e07",
+  "height": 567291,
+  "tx_index": 38,
+  "time": 1548735364,
+  "block_hash": "00000000000000000161b5dc51e4f75c2e4af221ebd49652880bd56bfed26d98",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:8 While he answered for himself, Neither against the law of the Jews, neither against the temple, nor yet against Caesar, have I offended any thing at all.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

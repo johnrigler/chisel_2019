@@ -1,0 +1,20 @@
+{
+  "txid": "e5889a0494bae11912c3d466191020705c4c7c06f2d65c2208e6095e32560c6c",
+  "height": 568150,
+  "tx_index": 27,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:24 And he that keepeth his commandments dwelleth in him, and he in him. And hereby we know that he abideth in us, by the Spirit which he hath given us.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

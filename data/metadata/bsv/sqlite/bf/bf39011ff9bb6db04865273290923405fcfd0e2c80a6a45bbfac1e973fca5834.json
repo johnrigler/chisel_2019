@@ -1,0 +1,20 @@
+{
+  "txid": "bf39011ff9bb6db04865273290923405fcfd0e2c80a6a45bbfac1e973fca5834",
+  "height": 566756,
+  "tx_index": 103,
+  "time": 1548412036,
+  "block_hash": "000000000000000005f3d8830fe3919ba73caee92b3d749de7e9ad6cea73f583",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:14 And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

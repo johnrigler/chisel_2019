@@ -1,0 +1,49 @@
+{
+  "txid": "51ee979caa82de4f8f0e17a745d0d372c9da95a24228c05cc3ffe54e242d7d27",
+  "height": 569358,
+  "tx_index": 142,
+  "time": 1549978710,
+  "block_hash": "0000000000000000046c7801a2caa4e6f0af55743718799680d60ed03f65f893",
+  "summary": {
+    "transactionBytes": 5090,
+    "dataBytes": 4880,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head><title>Cookie Game</title>\n\n <script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n\n</head>\n<body>\n\n\n    <a href=# onclick=\"add()\"><img src=\"https://i.imgur.com/11SAp3S.jpg\"></a>\n    <br><br>\n    You got:\n    <input type='text' id='text' disabled style= text-align: center>\n\n    <script>\n      function getachievement() {\n        //check achievement\n        if(cookiecount>500){\n          alert('good job!')\n                  cookiecount = cookiecount - 500;\n          document.getEleme\ntext/html\nutf8\ncookiegame.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 4818,
+        "availableBytes": 4818,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "cookiegame.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 4818,
+      "availableBytes": 4818,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "cookiegame.html",
+      "path": "data/artifacts/bsv/51/51ee979caa82de4f8f0e17a745d0d372c9da95a24228c05cc3ffe54e242d7d27-0-1.html.bin",
+      "sha256": "1b10f1326563f834414b8a72e1d7159957031afd8b37b603dc1b0db050b5898a"
+    }
+  ]
+}

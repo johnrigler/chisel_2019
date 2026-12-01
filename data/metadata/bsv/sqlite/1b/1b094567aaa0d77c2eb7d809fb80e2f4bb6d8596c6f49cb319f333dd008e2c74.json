@@ -1,0 +1,20 @@
+{
+  "txid": "1b094567aaa0d77c2eb7d809fb80e2f4bb6d8596c6f49cb319f333dd008e2c74",
+  "height": 566927,
+  "tx_index": 28,
+  "time": 1548514387,
+  "block_hash": "000000000000000005233bce50eee4fe454cc0b8850208d7fbcb9b7e6453dd74",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:1 Now before the feast of the passover, when Jesus knew that his hour was come that he should depart out of this world unto the Father, having loved his own which were in the world, he loved them unto the end.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

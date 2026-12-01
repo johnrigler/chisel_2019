@@ -1,0 +1,48 @@
+{
+  "txid": "c2748f92009733faa18e6c295400eecd0218988d064028ea3878d110231570bf",
+  "height": 567451,
+  "tx_index": 19,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 609,
+    "dataBytes": 399,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nAugust 8, 1991                                                  2.\n\n\n5.      CONTINUED:\n\n\tCOLE\n\n\t\t\t\t   COLE\n\t\t\tCHET, I AM CALLING YOU FROM\n\t\t\tPORTLAND...  OREGON.\n\n\tDESMOND\n\n\t\t\t\t  DESMOND\n\t\t\tOK, Gordon.\n\n\t\t\t\t   COLE\n\t\t\tNO, IT'S OREGON, PORTLAND, OREGON.\n\t\t\tIT'S REGIONAL BUREAU CHIEF COLE.  OUT\n\t\t\tIN PORTLAND OREGON.  I NEED YOU OUT \n\t\t\tHERE, CHET.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 350,
+        "availableBytes": 350,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 350,
+      "availableBytes": 350,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/c2/c2748f92009733faa18e6c295400eecd0218988d064028ea3878d110231570bf-0-1.txt.bin",
+      "sha256": "587fa02595b6b474112cb9221f8e426c33c795473a3d4a14203e90a9a4af1eeb"
+    }
+  ]
+}

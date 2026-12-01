@@ -1,0 +1,20 @@
+{
+  "txid": "e7305a4fc6ffb90efb57eb0abe79c354c95e1fe013af5efc6f6db51c39ce3142",
+  "height": 566748,
+  "tx_index": 5,
+  "time": 1548405245,
+  "block_hash": "000000000000000003f25e37d1ac363a6797cdc7da3ba1499e584f9f79aa6992",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I just enabled big memos. It is an interesting change. Twitter was successful because of (or despite?) its restrictive short form. I did always feel like the previous memos were too short. So this is great for me. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

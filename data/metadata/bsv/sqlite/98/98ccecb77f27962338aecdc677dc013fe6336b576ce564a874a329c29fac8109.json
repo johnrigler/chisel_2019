@@ -1,0 +1,20 @@
+{
+  "txid": "98ccecb77f27962338aecdc677dc013fe6336b576ce564a874a329c29fac8109",
+  "height": 567735,
+  "tx_index": 39,
+  "time": 1548993904,
+  "block_hash": "000000000000000003a70c39d643591392a431c8ff550a3c8a49a22295aeeee2",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 1:11 In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a2a7ee765374968161e0395a316859984a2c61da13371abed401cf1f63ddc02d",
+  "height": 566768,
+  "tx_index": 50,
+  "time": 1548421146,
+  "block_hash": "000000000000000000cfd7d7ad8a1cc6146a2ae676898a2add37507f0e051410",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:3 Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "10f50341908da74a926cdf515b4a2d5008929ec72b8d6fce6180a4a8cd82f7e1",
+  "height": 566806,
+  "tx_index": 18,
+  "time": 1548443961,
+  "block_hash": "0000000000000000054be314a313ee81115ba4842dd37b1b1266af630c706eae",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:37 And the Father himself, which hath sent me, hath borne witness of me. Ye have neither heard his voice at any time, nor seen his shape.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

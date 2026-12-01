@@ -1,0 +1,20 @@
+{
+  "txid": "678d24175bdcc683653261ab5f38ec14893a8a84609bb00c0a84e0548aa04116",
+  "height": 566575,
+  "tx_index": 19,
+  "time": 1548305209,
+  "block_hash": "0000000000000000010bae2a5be8110cc75f3810679e9f1d87a403313c230c44",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the explorers are gonna have to catch up with how cool we are, add a monospace mode so you can see all the hip new on-chain ascii art",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

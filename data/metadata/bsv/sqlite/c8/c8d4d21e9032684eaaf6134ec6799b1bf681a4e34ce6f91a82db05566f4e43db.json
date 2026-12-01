@@ -1,0 +1,20 @@
+{
+  "txid": "c8d4d21e9032684eaaf6134ec6799b1bf681a4e34ce6f91a82db05566f4e43db",
+  "height": 568271,
+  "tx_index": 34,
+  "time": 1549328301,
+  "block_hash": "0000000000000000018736a2bf7687b2a98f3de80e0c2d4726e73719802f0e48",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 18:16 And saying, Alas, alas that great city, that was clothed in fine linen, and purple, and scarlet, and decked with gold, and precious stones, and pearls!",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

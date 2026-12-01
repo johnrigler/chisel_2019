@@ -1,0 +1,20 @@
+{
+  "txid": "2f1cf925e59c90d8076522ae6e780ba21318cadc9b91951ca2ef45c30ec4d27c",
+  "height": 567627,
+  "tx_index": 4,
+  "time": 1548934822,
+  "block_hash": "0000000000000000009a8f6b48b2f0098e62b287a6ceaad7cf6994df49752886",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: a fundamentally different assembly architecture for a general purpose computer! that's big news! used out-of-date ones will be useful just for, like, doin stuff",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

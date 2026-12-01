@@ -1,0 +1,49 @@
+{
+  "txid": "6768364fd814e4a2c5cd7ac431a799c805e677445aa0b33692110c6f0d8f07f3",
+  "height": 569005,
+  "tx_index": 13,
+  "time": 1549761404,
+  "block_hash": "000000000000000005b9c9d9d49b0ce26db445b4df1294dca1172042a06364c1",
+  "summary": {
+    "transactionBytes": 27156,
+    "dataBytes": 26912,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\nKurt Wuckert Jr 02/09/2019",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 26836,
+        "availableBytes": 26836,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Kurt Wuckert Jr 02/09/2019"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 26836,
+      "availableBytes": 26836,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Kurt Wuckert Jr 02/09/2019",
+      "path": "data/artifacts/bsv/67/6768364fd814e4a2c5cd7ac431a799c805e677445aa0b33692110c6f0d8f07f3-0-1.jpg.bin",
+      "sha256": "23ba0c4fc5541340235a92c3f9376f13dc479846f77ea2ee2d8c4e18922843c2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "dc6666deecd743b0de43ee51cb1ce64c82418a5cb4f7ed14e004941670a53065",
+  "height": 566762,
+  "tx_index": 19,
+  "time": 1548416347,
+  "block_hash": "0000000000000000022a034914e1e8939f108f56f7b40a93db64dce03b3d04f2",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:50 Jesus answered and said unto him, Because I said unto thee, I saw thee under the fig tree, believest thou? thou shalt see greater things than these.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

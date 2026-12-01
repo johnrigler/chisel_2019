@@ -1,0 +1,20 @@
+{
+  "txid": "a46ac0708ad1a8a12cd2b23f36d8c68682462471f3fba22ef7d4d8598bf495f8",
+  "height": 568154,
+  "tx_index": 20,
+  "time": 1549257651,
+  "block_hash": "000000000000000001a2ae47cc78adefb094212eecdc50b36e1768a4ba5e2411",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:4 For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

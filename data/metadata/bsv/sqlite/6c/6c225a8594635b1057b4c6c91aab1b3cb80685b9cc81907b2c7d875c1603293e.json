@@ -1,0 +1,20 @@
+{
+  "txid": "6c225a8594635b1057b4c6c91aab1b3cb80685b9cc81907b2c7d875c1603293e",
+  "height": 567102,
+  "tx_index": 62,
+  "time": 1548622342,
+  "block_hash": "0000000000000000031b30e911056bbfe059ac8d39337a788fb6950bf25745b3",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 198,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Some people think on chain is no place for social media at all (ie memo is in the way). It will be interesting to see the results of BSV large OP_RETURN experiment.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

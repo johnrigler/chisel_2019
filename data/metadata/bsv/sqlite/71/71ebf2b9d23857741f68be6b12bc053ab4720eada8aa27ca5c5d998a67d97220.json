@@ -1,0 +1,49 @@
+{
+  "txid": "71ebf2b9d23857741f68be6b12bc053ab4720eada8aa27ca5c5d998a67d97220",
+  "height": 569017,
+  "tx_index": 14,
+  "time": 1549770526,
+  "block_hash": "0000000000000000010c7d30ca6c985a39681a85d810ad7d2b9e057bc1ea3db4",
+  "summary": {
+    "transactionBytes": 8822,
+    "dataBytes": 8577,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n����\u0000\u0018Exif\u0000\u0000II*\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��\u0000\u0011Ducky\u0000\u0001\u0000\u0004\u0000\u0000\u0000<\u0000\u0000��\u0003/http://ns.adobe.com/xap/1.0/\u0000<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 5.5-c021 79.155772, 2014/01/13-19:44:00        \"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\" xmp:CreatorTool=\"Adobe P\nimage/jpeg\nbinary\nMorello Logo",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 8515,
+        "availableBytes": 8515,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Morello Logo"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 8515,
+      "availableBytes": 8515,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Morello Logo",
+      "path": "data/artifacts/bsv/71/71ebf2b9d23857741f68be6b12bc053ab4720eada8aa27ca5c5d998a67d97220-0-1.jpg.bin",
+      "sha256": "11bc147fafe81c61ccda3bcb0d79e6891a924455aaa04001fabc450cffa0ae67"
+    }
+  ]
+}

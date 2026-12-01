@@ -1,0 +1,20 @@
+{
+  "txid": "a60ba72e46e93997370f170a327e6d504433acaf1f0e85064e6bb7805ad8d339",
+  "height": 566858,
+  "tx_index": 50,
+  "time": 1548473271,
+  "block_hash": "000000000000000000634704e2650bb4657a95564c8b52356856b0983a774035",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:26 I have many things to say and to judge of you: but he that sent me is true; and I speak to the world those things which I have heard of him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

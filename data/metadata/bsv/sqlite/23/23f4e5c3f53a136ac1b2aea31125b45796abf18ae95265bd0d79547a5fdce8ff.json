@@ -1,0 +1,49 @@
+{
+  "txid": "23f4e5c3f53a136ac1b2aea31125b45796abf18ae95265bd0d79547a5fdce8ff",
+  "height": 567448,
+  "tx_index": 22,
+  "time": 1548832073,
+  "block_hash": "0000000000000000065bcaba01dfc9d6f844aa3e69a7be943fd07397d6742ce2",
+  "summary": {
+    "transactionBytes": 28579,
+    "dataBytes": 28335,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nascii\napu-family.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 28273,
+        "availableBytes": 28273,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "apu-family.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 28273,
+      "availableBytes": 28273,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "apu-family.png",
+      "path": "data/artifacts/bsv/23/23f4e5c3f53a136ac1b2aea31125b45796abf18ae95265bd0d79547a5fdce8ff-0-1.png.bin",
+      "sha256": "ec8d82e3b5c5984d5ffbd37937da79159215829ff2bdfdd1754eb4769d311a9d"
+    }
+  ]
+}

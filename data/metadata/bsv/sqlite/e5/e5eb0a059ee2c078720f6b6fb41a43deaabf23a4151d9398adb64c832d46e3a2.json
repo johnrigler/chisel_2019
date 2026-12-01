@@ -1,0 +1,20 @@
+{
+  "txid": "e5eb0a059ee2c078720f6b6fb41a43deaabf23a4151d9398adb64c832d46e3a2",
+  "height": 566583,
+  "tx_index": 89,
+  "time": 1548312023,
+  "block_hash": "0000000000000000053f6b0e2eaed05f58fc55988e7151657286d6c2fb6b392a",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 13:4 Or those eighteen, upon whom the tower in Siloam fell, and slew them, think ye that they were sinners above all men that dwelt in Jerusalem?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

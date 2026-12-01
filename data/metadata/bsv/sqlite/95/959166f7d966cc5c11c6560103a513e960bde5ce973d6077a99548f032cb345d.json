@@ -1,0 +1,20 @@
+{
+  "txid": "959166f7d966cc5c11c6560103a513e960bde5ce973d6077a99548f032cb345d",
+  "height": 567364,
+  "tx_index": 52,
+  "time": 1548781849,
+  "block_hash": "00000000000000000149101bd8595b943657f658424a79184c68db1094a58b5a",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 5:12 Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

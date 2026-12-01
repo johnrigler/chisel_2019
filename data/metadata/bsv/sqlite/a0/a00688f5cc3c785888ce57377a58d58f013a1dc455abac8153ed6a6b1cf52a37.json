@@ -1,0 +1,20 @@
+{
+  "txid": "a00688f5cc3c785888ce57377a58d58f013a1dc455abac8153ed6a6b1cf52a37",
+  "height": 567189,
+  "tx_index": 4,
+  "time": 1548668392,
+  "block_hash": "000000000000000004bb8867eb31689d7506766e0aefd989a323fc44d4402914",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:1 And certain men which came down from Judaea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

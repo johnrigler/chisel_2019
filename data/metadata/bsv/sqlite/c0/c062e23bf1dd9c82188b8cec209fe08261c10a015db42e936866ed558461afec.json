@@ -1,0 +1,20 @@
+{
+  "txid": "c062e23bf1dd9c82188b8cec209fe08261c10a015db42e936866ed558461afec",
+  "height": 566529,
+  "tx_index": 3,
+  "time": 1548271462,
+  "block_hash": "000000000000000004d574bb773dae81fd73fa8ffeb43d44c6309e8dd95ce9ed",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:3 And he said unto them, Take nothing for your journey, neither staves, nor scrip, neither bread, neither money; neither have two coats apiece.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

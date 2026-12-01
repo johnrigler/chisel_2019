@@ -1,0 +1,20 @@
+{
+  "txid": "7fb4bb0e5fc6b720daccf021f2980695494fc48d211e114c1ce770c2ba64c574",
+  "height": 566525,
+  "tx_index": 50,
+  "time": 1548270831,
+  "block_hash": "00000000000000000594e02e6c5d1717a6d03f401a14e9bc375d7eea1f185345",
+  "summary": {
+    "transactionBytes": 336,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Radagast: So theoretically you can even run your own bitdb to run websites locally on your laptop as long as you have bitcoin node.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

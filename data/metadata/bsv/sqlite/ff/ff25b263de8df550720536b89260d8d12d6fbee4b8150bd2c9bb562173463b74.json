@@ -1,0 +1,20 @@
+{
+  "txid": "ff25b263de8df550720536b89260d8d12d6fbee4b8150bd2c9bb562173463b74",
+  "height": 567648,
+  "tx_index": 45,
+  "time": 1548949073,
+  "block_hash": "00000000000000000688a1892c3271e549ff21661b14adadcff964d72f012d8a",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "how about letting blockspace producers decide what they include in blocks and at what cost (we cant know yet if its stupid or not).",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

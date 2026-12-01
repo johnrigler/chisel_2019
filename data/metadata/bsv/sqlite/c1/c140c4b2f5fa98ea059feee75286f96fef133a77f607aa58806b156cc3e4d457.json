@@ -1,0 +1,20 @@
+{
+  "txid": "c140c4b2f5fa98ea059feee75286f96fef133a77f607aa58806b156cc3e4d457",
+  "height": 566923,
+  "tx_index": 32,
+  "time": 1548512704,
+  "block_hash": "0000000000000000009c00ee7ecd6b94984626490bbf17b13cbfa75fcfb0ea54",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:42 Nevertheless among the chief rulers also many believed on him; but because of the Pharisees they did not confess him, lest they should be put out of the synagogue:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

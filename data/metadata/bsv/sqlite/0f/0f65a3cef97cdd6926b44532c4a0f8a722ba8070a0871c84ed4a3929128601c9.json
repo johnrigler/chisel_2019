@@ -1,0 +1,20 @@
+{
+  "txid": "0f65a3cef97cdd6926b44532c4a0f8a722ba8070a0871c84ed4a3929128601c9",
+  "height": 566626,
+  "tx_index": 102,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 195,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: PoS just doesn't prove anything, you're proving that you're staking something you made up you say is valuable because you say you're so awesome at staking it, it's just an empty boast",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

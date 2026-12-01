@@ -1,0 +1,20 @@
+{
+  "txid": "2d69d07e3987c571147d1f7a1cc40c300971c7fd5f4cf45d0736d7f13de09701",
+  "height": 566694,
+  "tx_index": 29,
+  "time": 1548372289,
+  "block_hash": "0000000000000000073c7bacb0d8b514889c895b5158ed4ef2484403dfc010cb",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 21:28 And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

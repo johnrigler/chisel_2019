@@ -1,0 +1,49 @@
+{
+  "txid": "a334df8e0902e79b58ca6912e3960b15a5cd80abce108591e1353a82fc4b23dc",
+  "height": 567198,
+  "tx_index": 37,
+  "time": 1548674030,
+  "block_hash": "000000000000000000296b55d3175f2048c8ab9334a3fc66a3f0c47883058ef0",
+  "summary": {
+    "transactionBytes": 11317,
+    "dataBytes": 11108,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n                               Apache License\n                         Version 2.0, January 2004\n                      http://www.apache.org/licenses/\n\n TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n 1. Definitions.\n\n    \"License\" shall mean the terms and conditions for use, reproduction,\n    and distribution as defined by Sections 1 through 9 of this document.\n\n    \"Licensor\" shall mean the copyright owner or entity authorized by\n    the copyright owner that is granting the License.\n\n    \"L\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 11064,
+        "availableBytes": 11064,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 11064,
+      "availableBytes": 11064,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a3/a334df8e0902e79b58ca6912e3960b15a5cd80abce108591e1353a82fc4b23dc-0-1.txt.bin",
+      "sha256": "81c407ac717813b0e3795402960e04003c7bba8ba59b621624707028531c9ade"
+    }
+  ]
+}

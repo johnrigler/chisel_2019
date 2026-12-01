@@ -1,0 +1,49 @@
+{
+  "txid": "04395a6598efebce7f75288617800883237ef7721c8c608f7e923c8b495a5465",
+  "height": 567360,
+  "tx_index": 45,
+  "time": 1548780049,
+  "block_hash": "000000000000000003f623c67bf0e0705356e9c0201fdf92ae8643956bda7ef2",
+  "summary": {
+    "transactionBytes": 3701,
+    "dataBytes": 3492,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n THE SOCIAL SECURITY NUMBER POLICY AND GENERAL PROCEDURES\r\n--------------------------------------------------------------------------\r\nTN 16 6-90                                                   RM 00905.100B.\r\n\r\n\r\n--------------------------------------------------------------------------\r\n00205.100\tPARENT OBJECTS TO ASSIGNMENT OF SSN TO CHILD\r\n    \t\tUNDER THE ENUMERATION AT BIRTH PROGRAM\r\n\r\nA. POLICY\tSSA does not change, void or cancel SSNs.  In special\r\n    \t\tsituations, SSA will delete the applicant inf\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 3448,
+        "availableBytes": 3448,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 3448,
+      "availableBytes": 3448,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/04/04395a6598efebce7f75288617800883237ef7721c8c608f7e923c8b495a5465-0-1.txt.bin",
+      "sha256": "94712cd4736cde787dee2bcda7c8b8b386f617f99b7bc9d7b965bfcbc09ad1a4"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "c9ffbbbabac8d78be16bb47559ed9107a990b542c817fa7b4a8cdf0b59787a9b",
+  "height": 568167,
+  "tx_index": 25,
+  "time": 1549262346,
+  "block_hash": "000000000000000007be42555ce2ccbc166f82648709e1ed5764ba14bd6c4532",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 John 1:10 If there come any unto you, and bring not this doctrine, receive him not into your house, neither bid him God speed:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

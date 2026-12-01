@@ -1,0 +1,20 @@
+{
+  "txid": "c3012d8a12943360fd0348301c3969d37a5bfd69891a52a1e8ff1685fffc01ec",
+  "height": 567671,
+  "tx_index": 15,
+  "time": 1548960245,
+  "block_hash": "000000000000000004f1c5b128ff8b0e2535339ad6c135f5797a3a660d9abbc4",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The industrial revolution started in the 18th century and it correlates with an unprecedented explosion of human population.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

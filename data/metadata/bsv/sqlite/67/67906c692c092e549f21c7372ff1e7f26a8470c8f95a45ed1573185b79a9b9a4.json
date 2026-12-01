@@ -1,0 +1,20 @@
+{
+  "txid": "67906c692c092e549f21c7372ff1e7f26a8470c8f95a45ed1573185b79a9b9a4",
+  "height": 567177,
+  "tx_index": 17,
+  "time": 1548661388,
+  "block_hash": "000000000000000002f8330090e47aad763a96504b7bc1c98a605cabedd6b219",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:42 And when the Jews were gone out of the synagogue, the Gentiles besought that these words might be preached to them the next sabbath.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

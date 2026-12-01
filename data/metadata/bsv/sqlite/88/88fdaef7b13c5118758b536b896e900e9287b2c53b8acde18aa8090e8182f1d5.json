@@ -1,0 +1,49 @@
+{
+  "txid": "88fdaef7b13c5118758b536b896e900e9287b2c53b8acde18aa8090e8182f1d5",
+  "height": 569005,
+  "tx_index": 12,
+  "time": 1549761404,
+  "block_hash": "000000000000000005b9c9d9d49b0ce26db445b4df1294dca1172042a06364c1",
+  "summary": {
+    "transactionBytes": 27149,
+    "dataBytes": 26905,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nascii\n_NERa0g__400x400.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 26836,
+        "availableBytes": 26836,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "_NERa0g__400x400.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 26836,
+      "availableBytes": 26836,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "_NERa0g__400x400.jpg",
+      "path": "data/artifacts/bsv/88/88fdaef7b13c5118758b536b896e900e9287b2c53b8acde18aa8090e8182f1d5-0-1.jpg.bin",
+      "sha256": "23ba0c4fc5541340235a92c3f9376f13dc479846f77ea2ee2d8c4e18922843c2"
+    }
+  ]
+}

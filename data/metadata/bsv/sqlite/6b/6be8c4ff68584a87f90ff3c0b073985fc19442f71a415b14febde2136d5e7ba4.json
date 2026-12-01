@@ -1,0 +1,20 @@
+{
+  "txid": "6be8c4ff68584a87f90ff3c0b073985fc19442f71a415b14febde2136d5e7ba4",
+  "height": 566613,
+  "tx_index": 116,
+  "time": 1548334103,
+  "block_hash": "000000000000000007ae092d323ea68ba6e24b31fc8455c547bb33ee9adc9590",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 197,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: CSW phrased it in a much more adversarial way, but it doesn't matter if it's phrased nicely, they're unlikely to enjoy chain death or becoming a PoS zombie, regardless of how it's spun.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

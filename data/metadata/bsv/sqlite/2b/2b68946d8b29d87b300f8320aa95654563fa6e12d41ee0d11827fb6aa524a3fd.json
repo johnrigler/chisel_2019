@@ -1,0 +1,20 @@
+{
+  "txid": "2b68946d8b29d87b300f8320aa95654563fa6e12d41ee0d11827fb6aa524a3fd",
+  "height": 566788,
+  "tx_index": 31,
+  "time": 1548433463,
+  "block_hash": "000000000000000002c808b1f8a7c6f7eeced1c1f1812f4a192deb520822216e",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "PaidSockPuppet: Just donated a couple AUD. Re bad merchant. I agree. Tell people about them. Rate them. Good sellers will want to maintain a good reputation.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

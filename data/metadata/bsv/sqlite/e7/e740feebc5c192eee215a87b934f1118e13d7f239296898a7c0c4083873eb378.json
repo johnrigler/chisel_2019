@@ -1,0 +1,20 @@
+{
+  "txid": "e740feebc5c192eee215a87b934f1118e13d7f239296898a7c0c4083873eb378",
+  "height": 566626,
+  "tx_index": 99,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 203,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: tokens are just something where there's a certain limited number of them, usually you can transfer them, sometimes only to authorized parties or sometimes to any random pseudonymous Anonymous",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

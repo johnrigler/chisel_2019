@@ -1,0 +1,20 @@
+{
+  "txid": "cea5cf7ef7af218f4941b987dd8c7a1c9f875ef8388c3bd1f04b330e9efae08c",
+  "height": 567295,
+  "tx_index": 52,
+  "time": 1548738589,
+  "block_hash": "0000000000000000067ae8921115b240a2c4e9234a1cf3abc6318551114e7296",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:23 And on the morrow, when Agrippa was come, and Bernice, with great pomp, and was entered into the place of hearing, with the chief captains, and principal men of the city, at Festus' commandment Paul was ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

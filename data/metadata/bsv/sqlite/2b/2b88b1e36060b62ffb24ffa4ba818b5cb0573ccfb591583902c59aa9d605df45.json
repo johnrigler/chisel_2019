@@ -1,0 +1,20 @@
+{
+  "txid": "2b88b1e36060b62ffb24ffa4ba818b5cb0573ccfb591583902c59aa9d605df45",
+  "height": 566562,
+  "tx_index": 178,
+  "time": 1548295446,
+  "block_hash": "0000000000000000013d918ac2589015a90032c79e50278fdfe1ad5428a68a79",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Science\n\"What started as a combination of personal curiosity and a lifelong habit of record-keeping has evolved into an invaluable source of data for scientists of all stripes.\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

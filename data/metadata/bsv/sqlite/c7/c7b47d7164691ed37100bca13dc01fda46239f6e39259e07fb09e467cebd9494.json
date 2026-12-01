@@ -1,0 +1,20 @@
+{
+  "txid": "c7b47d7164691ed37100bca13dc01fda46239f6e39259e07fb09e467cebd9494",
+  "height": 566554,
+  "tx_index": 34,
+  "time": 1548292101,
+  "block_hash": "0000000000000000010dd397fd84fa14771112988128bbad25e00bf801174651",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Most nodes are not mining these transactions.  It took a couple hours for these to confirm.  Until these are regularly mined, we will keep limits in place.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

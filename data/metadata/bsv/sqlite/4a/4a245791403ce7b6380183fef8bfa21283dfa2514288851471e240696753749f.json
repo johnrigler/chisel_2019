@@ -1,0 +1,20 @@
+{
+  "txid": "4a245791403ce7b6380183fef8bfa21283dfa2514288851471e240696753749f",
+  "height": 567929,
+  "tx_index": 13,
+  "time": 1549116023,
+  "block_hash": "00000000000000000726886b330cd80f89f7a6a126b361de5717c0e96541e631",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Tim 4:3 For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

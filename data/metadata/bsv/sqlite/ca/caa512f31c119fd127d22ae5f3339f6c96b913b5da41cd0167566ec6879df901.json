@@ -1,0 +1,49 @@
+{
+  "txid": "caa512f31c119fd127d22ae5f3339f6c96b913b5da41cd0167566ec6879df901",
+  "height": 569223,
+  "tx_index": 29,
+  "time": 1549900545,
+  "block_hash": "00000000000000000236f110699de802b38998fde638121fd79712d9c3487cfe",
+  "summary": {
+    "transactionBytes": 3696,
+    "dataBytes": 3486,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<!-- uses https://jazz-soft.net/doc/JZZ/\n and BITdb.network to play music/MIDI file from the blockchain in a jazz piano-->\n\n  <div id='asd' ></div>\n  <button onclick='myfunction(\"efd182c317e15112b7bb50c00732ff4f5a489f8e1614a695cacaa221f6ba4108\")' >get yesterday  from sv</button>\n  <link rel='stylesheet' type='text/css' href='https://bootswatch.com/4/sketchy/bootstrap.min.css' >\n    <script src='https://unpkg.com/jzz@0.6.6/javascript/JZZ.js'></script>\n    <script src=\"https://unpkg.com/jzz-midi-smf@1.\ntext/html\nutf8\nyesterday.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 3425,
+        "availableBytes": 3425,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "yesterday.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 3425,
+      "availableBytes": 3425,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "yesterday.html",
+      "path": "data/artifacts/bsv/ca/caa512f31c119fd127d22ae5f3339f6c96b913b5da41cd0167566ec6879df901-0-1.html.bin",
+      "sha256": "61d0487d2cfe677c769caa1b719a7f8f8c3965a262ac43f5d123357d7967d838"
+    }
+  ]
+}

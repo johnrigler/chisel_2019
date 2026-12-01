@@ -1,0 +1,20 @@
+{
+  "txid": "439e58b026fff87239cf5e533fe9f8e42b05c54a944122e06953c811722d87ad",
+  "height": 566567,
+  "tx_index": 138,
+  "time": 1548298913,
+  "block_hash": "00000000000000000165c4d5eddfb26830f1f4620ea9f8fa20053c0df6415831",
+  "summary": {
+    "transactionBytes": 436,
+    "dataBytes": 200,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 11:42 But woe unto you, Pharisees! for ye tithe mint and rue and all manner of herbs, and pass over judgment and the love of God: these ought ye to have done, and not to leave the other undone.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b439001da6db3b9384047bc1b605ca5784d35fdd38425102f642620419965feb",
+  "height": 568142,
+  "tx_index": 8,
+  "time": 1549244454,
+  "block_hash": "0000000000000000078bfbb51009a7f9fb130ebba0d689f4de0ab8dea369ff60",
+  "summary": {
+    "transactionBytes": 452,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:19 They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us: but they went out, that they might be made manifest that they were not all of us.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

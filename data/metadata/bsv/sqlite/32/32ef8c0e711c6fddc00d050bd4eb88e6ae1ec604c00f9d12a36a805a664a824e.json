@@ -1,0 +1,20 @@
+{
+  "txid": "32ef8c0e711c6fddc00d050bd4eb88e6ae1ec604c00f9d12a36a805a664a824e",
+  "height": 568951,
+  "tx_index": 134,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I will need to edit the config file to enable other IRC networks to connect in but I will do that as soon as I can.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

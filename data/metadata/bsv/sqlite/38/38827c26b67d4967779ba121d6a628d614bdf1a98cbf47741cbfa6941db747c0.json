@@ -1,0 +1,48 @@
+{
+  "txid": "38827c26b67d4967779ba121d6a628d614bdf1a98cbf47741cbfa6941db747c0",
+  "height": 567453,
+  "tx_index": 17,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 543,
+    "dataBytes": 332,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDESMOND\n\t\t\tWe're heading into a difficult situation.\n\n\t\t\t\t  STANLEY\n\t\t\tHow do you figure?\n\n\t\t\t\t  DESMOND\n\t\t\tI'll explain it to you.  Do you remember\n\t\t\tLil's dance?\n\n\tAs Desmond explains we -\n\n\t\t\t\t\t\t\tINTERCUT WITH:\n\n11.  FLASHBACK:  LIL'S DANCE\n\n\tIn slow motion.\n\n\tON LIL'S SOUR FACE\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 283,
+        "availableBytes": 283,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 283,
+      "availableBytes": 283,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/38/38827c26b67d4967779ba121d6a628d614bdf1a98cbf47741cbfa6941db747c0-0-1.txt.bin",
+      "sha256": "0e1d4f3bd386b01ef55c1d4e6f1ec50587f60f9482a19b6b413568d028f54422"
+    }
+  ]
+}

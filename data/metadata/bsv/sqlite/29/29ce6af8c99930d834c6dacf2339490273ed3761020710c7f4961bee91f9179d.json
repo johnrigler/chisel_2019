@@ -1,0 +1,49 @@
+{
+  "txid": "29ce6af8c99930d834c6dacf2339490273ed3761020710c7f4961bee91f9179d",
+  "height": 567236,
+  "tx_index": 70,
+  "time": 1548697610,
+  "block_hash": "000000000000000001d993d995df0583afaecffc1694d987b9cd39a88fe87090",
+  "summary": {
+    "transactionBytes": 5441,
+    "dataBytes": 5232,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nvideo/ogg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "video/ogg",
+        "mimeSource": "declared",
+        "bytes": 5189,
+        "availableBytes": 5189,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "video/ogg",
+      "mimeSource": "declared",
+      "bytes": 5189,
+      "availableBytes": 5189,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/29/29ce6af8c99930d834c6dacf2339490273ed3761020710c7f4961bee91f9179d-0-1.ogv.bin",
+      "sha256": "43d6da7ae31390b510fcace8b476b8b2b68ceac5420b1fd20495b04e5b213d99"
+    }
+  ]
+}

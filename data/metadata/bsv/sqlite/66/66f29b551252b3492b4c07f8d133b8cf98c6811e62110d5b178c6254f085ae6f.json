@@ -1,0 +1,21 @@
+{
+  "txid": "66f29b551252b3492b4c07f8d133b8cf98c6811e62110d5b178c6254f085ae6f",
+  "height": 566548,
+  "tx_index": 312,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 1341,
+    "dataBytes": 1131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "Commerce on the Internet has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments. While the system works well enough for most transactions, it still suffers from the inherent weaknesses of the trust based model. Completely non-reversible transactions are not really possible, since financial institutions cannot avoid mediating disputes. The cost of mediation increases transaction costs, limiting the minimum practical transaction size and c\navoidable. These costs and payment uncertainties can be avoided in person by using physical currency, but no mechanism exists to make payments over a communications channel without a trusted party.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "39e1d2cb41f77b9d852897b5dcc5d332ca6b5115f98fe4efddccf2482de2bcd4",
+  "height": 568996,
+  "tx_index": 28,
+  "time": 1549756727,
+  "block_hash": "00000000000000000549474520b14dbd044cc92054daa05f4bacac4a6cf6b4fe",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "m$\nBringing someone new in! $1 USD = 27,362 Satoshi. Let's see how far 20,000 satoshi carries you :)\nShould be all you need. <3",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

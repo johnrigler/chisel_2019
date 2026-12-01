@@ -1,0 +1,20 @@
+{
+  "txid": "f095fb740def40cbe536ea368bf5f89d2698e992df0248d7ef7c1b4b4ca4fc4b",
+  "height": 566544,
+  "tx_index": 56,
+  "time": 1548280480,
+  "block_hash": "00000000000000000052706b5623b13f95d67d96930eeaeb96d930c34c9e20c7",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:52 And sent messengers before his face: and they went, and entered into a village of the Samaritans, to make ready for him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

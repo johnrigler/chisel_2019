@@ -1,0 +1,20 @@
+{
+  "txid": "a875148341b800f6cfa50104848a1d14b886905b3593c768d79fd1725b8699a9",
+  "height": 566851,
+  "tx_index": 52,
+  "time": 1548468469,
+  "block_hash": "000000000000000006e52e0c98bcc08bfd404aa0c6a930d00ed95db270a286a6",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:52 They answered and said unto him, Art thou also of Galilee?  Search, and look: for out of Galilee ariseth no prophet.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

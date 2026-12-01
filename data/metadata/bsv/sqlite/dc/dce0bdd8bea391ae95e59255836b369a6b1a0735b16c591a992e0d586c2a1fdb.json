@@ -1,0 +1,20 @@
+{
+  "txid": "dce0bdd8bea391ae95e59255836b369a6b1a0735b16c591a992e0d586c2a1fdb",
+  "height": 567647,
+  "tx_index": 32,
+  "time": 1548947885,
+  "block_hash": "000000000000000004f19f6b58d341a62f0a1778e788468b4491ef5163fe7c1f",
+  "summary": {
+    "transactionBytes": 391,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: i've repeatedly heard an erroneous pro-sv argument that chain validators can just forget that op_returns ever happened-- that is not correct",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

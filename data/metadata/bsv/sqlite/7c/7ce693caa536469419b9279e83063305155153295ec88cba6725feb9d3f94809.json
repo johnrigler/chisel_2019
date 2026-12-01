@@ -1,0 +1,20 @@
+{
+  "txid": "7ce693caa536469419b9279e83063305155153295ec88cba6725feb9d3f94809",
+  "height": 568927,
+  "tx_index": 28,
+  "time": 1549721905,
+  "block_hash": "000000000000000006bc733bde405b61604ad551eb41083cab9b6732a9a14e36",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1LtyME6b5AnMopQrBPLk4FGN8UBuhxKqrn\n{\"lon\":145.48,\"lat\":-17.27,\"wind\":{\"speed\":1,\"deg\":360},\"temp\":25,\"humidity\":100,\"pressure\":1005,\"time\":1549719000}\n1549719000",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

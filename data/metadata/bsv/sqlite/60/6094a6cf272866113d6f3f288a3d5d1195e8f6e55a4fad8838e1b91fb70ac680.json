@@ -1,0 +1,20 @@
+{
+  "txid": "6094a6cf272866113d6f3f288a3d5d1195e8f6e55a4fad8838e1b91fb70ac680",
+  "height": 567295,
+  "tx_index": 50,
+  "time": 1548738589,
+  "block_hash": "0000000000000000067ae8921115b240a2c4e9234a1cf3abc6318551114e7296",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:21 But when Paul had appealed to be reserved unto the hearing of Augustus, I commanded him to be kept till I might send him to Caesar.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

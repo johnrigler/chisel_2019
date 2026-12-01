@@ -1,0 +1,20 @@
+{
+  "txid": "9e86183170080b26ac04feff8ccaf4e8be8d1944768b597ae6aab02d207b510e",
+  "height": 566793,
+  "tx_index": 27,
+  "time": 1548436314,
+  "block_hash": "0000000000000000040d0eb1931c251634cd5aae6aa853d9b94759a843e23814",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:50 Jesus saith unto him, Go thy way; thy son liveth. And the man believed the word that Jesus had spoken unto him, and he went his way.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

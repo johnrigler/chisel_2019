@@ -1,0 +1,20 @@
+{
+  "txid": "3b5c4de11e6932231e9b1713b07357afc808a01b2526b1bb64a3fb27a3a04e64",
+  "height": 569387,
+  "tx_index": 53,
+  "time": 1549997483,
+  "block_hash": "000000000000000006cb1940d4f5978ae1ad884937096bd8d34807c21eb9aaac",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "We're back up, I'm adding like a window to see transactions in the meantime so I can wrap up some other things and will post about it",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

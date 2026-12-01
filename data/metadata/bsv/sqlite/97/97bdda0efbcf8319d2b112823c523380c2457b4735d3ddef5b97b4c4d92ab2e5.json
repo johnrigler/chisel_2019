@@ -1,0 +1,49 @@
+{
+  "txid": "97bdda0efbcf8319d2b112823c523380c2457b4735d3ddef5b97b4c4d92ab2e5",
+  "height": 567525,
+  "tx_index": 41,
+  "time": 1548868730,
+  "block_hash": "00000000000000000563989ce94ee5d45dcdab930bcdfe3bb4cb3059c05ad9f4",
+  "summary": {
+    "transactionBytes": 7839,
+    "dataBytes": 7630,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<head>\n  <!-- Piano Code by Caroline Gabriel  -->\n  <title>Piano</title>\n  <style type=\"text/css\">\n    html  {\n      background: #000;\n      font-family: 'Noto Serif', serif;\n      -webkit-font-smoothing: antialiased;\n      text-align: center;\n    }\n    header {\n      position: relative;\n      margin: 30px 0;\n    }\n    header:after {\n      content: '';\n      width: 460px;\n      height: 15px;\n      display: inline-block;\n      text-align: center;\n      background-size: 70%;\n    }\n    h\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 7587,
+        "availableBytes": 7587,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 7587,
+      "availableBytes": 7587,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/97/97bdda0efbcf8319d2b112823c523380c2457b4735d3ddef5b97b4c4d92ab2e5-0-1.html.bin",
+      "sha256": "dbfc015c337f70ceb28ee004eeff5942422b182e6b892ca246dec9850eed228e"
+    }
+  ]
+}

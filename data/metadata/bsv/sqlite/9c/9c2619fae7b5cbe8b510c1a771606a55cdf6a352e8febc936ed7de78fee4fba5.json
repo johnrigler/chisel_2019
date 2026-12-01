@@ -1,0 +1,48 @@
+{
+  "txid": "9c2619fae7b5cbe8b510c1a771606a55cdf6a352e8febc936ed7de78fee4fba5",
+  "height": 568432,
+  "tx_index": 6,
+  "time": 1549411943,
+  "block_hash": "00000000000000000544ca9bef76b313a5c1b7ebf189e887d5aca454cb11be9e",
+  "summary": {
+    "transactionBytes": 361,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{products: [\n\t{name:'Knife', price: 2.25},\n\t{name:'Spoon', price: 2.50},\n\t{name:'Fork', price: 2.99},\n]}\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 104,
+        "availableBytes": 104,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 104,
+      "availableBytes": 104,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/9c/9c2619fae7b5cbe8b510c1a771606a55cdf6a352e8febc936ed7de78fee4fba5-0-1.txt.bin",
+      "sha256": "4f53d94098e01ee0e12410bf2377b492f6c277feaad860f02788b2b7aacd0dcb"
+    }
+  ]
+}

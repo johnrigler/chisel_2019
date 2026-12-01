@@ -1,0 +1,20 @@
+{
+  "txid": "bf96efbfa39b7330da49324c2b6b0f9592a194a8f32ac589411ca47d8960ba8f",
+  "height": 566681,
+  "tx_index": 83,
+  "time": 1548366594,
+  "block_hash": "000000000000000000da0e2157fbe086ca8d1fe173db0674d887beb42b865481",
+  "summary": {
+    "transactionBytes": 495,
+    "dataBytes": 288,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Lorem ipsum dolor sit amet, orci eu ante magnis, nonummy et non mauris, non ligula blandit fringilla proin in semper, eu dui curabitur id urna. Quisque in tempor vestibulum, ac ipsum scelerisque lacinia purus, diam imperdiet lacus sapien in, ullamcorper blandit aliquam justo nunc mollis.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

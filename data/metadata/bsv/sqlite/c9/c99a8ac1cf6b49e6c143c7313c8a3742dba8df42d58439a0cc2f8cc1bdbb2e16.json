@@ -1,0 +1,20 @@
+{
+  "txid": "c99a8ac1cf6b49e6c143c7313c8a3742dba8df42d58439a0cc2f8cc1bdbb2e16",
+  "height": 566548,
+  "tx_index": 130,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 363,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: there's a filtered turned on in this chat software, which is paying for your statements to go on-chain so it can do whatever it wants with them :)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

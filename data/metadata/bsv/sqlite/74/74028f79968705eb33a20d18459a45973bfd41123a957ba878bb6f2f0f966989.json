@@ -1,0 +1,20 @@
+{
+  "txid": "74028f79968705eb33a20d18459a45973bfd41123a957ba878bb6f2f0f966989",
+  "height": 567268,
+  "tx_index": 39,
+  "time": 1548720666,
+  "block_hash": "0000000000000000061439ab8e2e02890c32eaf8fbe6034875331168d4768f80",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 22:17 And it came to pass, that, when I was come again to Jerusalem, even while I prayed in the temple, I was in a trance;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

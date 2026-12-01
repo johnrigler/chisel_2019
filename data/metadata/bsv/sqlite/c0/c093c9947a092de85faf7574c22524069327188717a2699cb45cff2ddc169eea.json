@@ -1,0 +1,20 @@
+{
+  "txid": "c093c9947a092de85faf7574c22524069327188717a2699cb45cff2ddc169eea",
+  "height": 568220,
+  "tx_index": 19,
+  "time": 1549297507,
+  "block_hash": "0000000000000000035b3d03c2d3120076c33a38664de9385bc280b8ad42cf24",
+  "summary": {
+    "transactionBytes": 1541,
+    "dataBytes": 12,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "Transfer_151",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

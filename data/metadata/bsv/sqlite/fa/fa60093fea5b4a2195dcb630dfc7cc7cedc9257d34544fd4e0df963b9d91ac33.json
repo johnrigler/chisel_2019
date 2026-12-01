@@ -1,0 +1,49 @@
+{
+  "txid": "fa60093fea5b4a2195dcb630dfc7cc7cedc9257d34544fd4e0df963b9d91ac33",
+  "height": 569161,
+  "tx_index": 59,
+  "time": 1549863164,
+  "block_hash": "000000000000000001dd66f05ecd9994b7089012bdd84cee211e1ae8fb0bd7e1",
+  "summary": {
+    "transactionBytes": 3288,
+    "dataBytes": 2751,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nvue-devtool\n===========\n\nInstallation\n\n*   [Get the Chrome Extension](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) / ([beta channel](https://chrome.google.com/webstore/detail/vuejs-devtools/ljjemllljcmogpfapbkkighbhhppjdbg))\n    \n*   [Get the Firefox Addon](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/) / ([beta channel](https://github.com/vuejs/vue-devtools/releases))\n    \n*   [Get standalone Electron app (works with any environment!)](https:/\ntext/markdown",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 2704,
+        "availableBytes": 2704,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 2704,
+      "availableBytes": 2704,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/fa/fa60093fea5b4a2195dcb630dfc7cc7cedc9257d34544fd4e0df963b9d91ac33-0-1.md.bin",
+      "sha256": "6e9e6d268309960fb3085b31618577f53130ff251a0b7479e7098888cf28403b"
+    }
+  ]
+}

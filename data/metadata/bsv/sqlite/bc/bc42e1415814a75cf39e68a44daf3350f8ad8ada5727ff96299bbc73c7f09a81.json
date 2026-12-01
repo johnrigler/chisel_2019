@@ -1,0 +1,20 @@
+{
+  "txid": "bc42e1415814a75cf39e68a44daf3350f8ad8ada5727ff96299bbc73c7f09a81",
+  "height": 567221,
+  "tx_index": 100,
+  "time": 1548687402,
+  "block_hash": "000000000000000006bb05200b7f2ca8d53ee33d2205243b7e667fdf87b2e1de",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 17:19 And they took him, and brought him unto Areopagus, saying, May we know what this new doctrine, whereof thou speakest, is?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

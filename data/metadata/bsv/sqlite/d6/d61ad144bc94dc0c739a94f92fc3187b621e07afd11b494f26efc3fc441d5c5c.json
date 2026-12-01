@@ -1,0 +1,20 @@
+{
+  "txid": "d61ad144bc94dc0c739a94f92fc3187b621e07afd11b494f26efc3fc441d5c5c",
+  "height": 567126,
+  "tx_index": 20,
+  "time": 1548634405,
+  "block_hash": "0000000000000000048eb7b360b672779e32bc0ec3250faadca4adea98a4a40f",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: Your guys' API is now in a static state in my system, and I will be providing a beta connection for in-tranaction scripting etc",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

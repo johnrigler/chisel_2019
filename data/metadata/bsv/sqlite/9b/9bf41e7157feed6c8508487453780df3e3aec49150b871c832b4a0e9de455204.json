@@ -1,0 +1,20 @@
+{
+  "txid": "9bf41e7157feed6c8508487453780df3e3aec49150b871c832b4a0e9de455204",
+  "height": 566495,
+  "tx_index": 3,
+  "time": 1548249352,
+  "block_hash": "000000000000000004dd2d47c0935e7080776ec4fc4aa56c1bfcda732448ce0b",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:38 Give, and it shall be given unto you; good measure, pressed down, and shaken together, and running over, shall men give into your bosom. For with the same measure that ye mete withal it shall be measured ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

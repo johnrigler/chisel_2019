@@ -1,0 +1,20 @@
+{
+  "txid": "e8e4e2c5c9ef723134eca648fe13aaaab45a01dd9196be30385079f391d3818b",
+  "height": 566793,
+  "tx_index": 23,
+  "time": 1548436314,
+  "block_hash": "0000000000000000040d0eb1931c251634cd5aae6aa853d9b94759a843e23814",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "/refill: mises: metanet is pipe for scaling bitcoin, an incentive system with austrian aconomic algorithm, a good one if it succeeds, great work",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

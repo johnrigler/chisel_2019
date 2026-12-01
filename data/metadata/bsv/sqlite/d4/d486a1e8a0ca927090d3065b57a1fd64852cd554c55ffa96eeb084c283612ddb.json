@@ -1,0 +1,21 @@
+{
+  "txid": "d486a1e8a0ca927090d3065b57a1fd64852cd554c55ffa96eeb084c283612ddb",
+  "height": 567281,
+  "tx_index": 26,
+  "time": 1548727564,
+  "block_hash": "000000000000000002cdd674026bc0b2f14f943a8a4fc3084d6d55af9db31fdc",
+  "summary": {
+    "transactionBytes": 13457,
+    "dataBytes": 13247,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n  0 \r\nSECTION\r\n  2\r\nHEADER\r\n  9\r\n$ACADVER\r\n  1\r\nAC1009\r\n  9\r\n$INSBASE\r\n 10\r\n0.0\r\n 20\r\n0.0\r\n 30\r\n0.0\r\n  9\r\n$EXTMIN\r\n 10\r\n1.0000000000000000E+20\r\n 20\r\n1.0000000000000000E+20\r\n 30\r\n1.0000000000000000E+20\r\n  9\r\n$EXTMAX\r\n 10\r\n0.0\r\n 20\r\n0.0\r\n 30\r\n0.0\r\n  9\r\n$LIMMIN\r\n 10\r\n0.0\r\n 20\r\n0.0\r\n  9\r\n$LIMMAX\r\n 10\r\n53600.0\r\n 20\r\n41400.0\r\n  9\r\n$ORTHOMODE\r\n 70\r\n     1\r\n  9\r\n$REGENMODE\r\n 70\r\n     1\r\n  9\r\n$FILLMODE\r\n 70\r\n     1\r\n  9\r\n$QTEXTMODE\r\n 70\r\n     0\r\n  9\r\n$MIRRTEXT\r\n 70\r\n     0\r\n  9\r\n$DRAGMODE\r\n 70\r\n     2\r\n  9\r\n$LTSCALE\nbinary\nACAD-ACAD-Test 1.dxf",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

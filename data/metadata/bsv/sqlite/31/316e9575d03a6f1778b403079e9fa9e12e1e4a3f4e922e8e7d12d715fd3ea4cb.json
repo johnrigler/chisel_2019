@@ -1,0 +1,20 @@
+{
+  "txid": "316e9575d03a6f1778b403079e9fa9e12e1e4a3f4e922e8e7d12d715fd3ea4cb",
+  "height": 567805,
+  "tx_index": 116,
+  "time": 1549047071,
+  "block_hash": "000000000000000006cecc50ea2f7f70a3a3e39c856d875c1327ca19e7c2a878",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 1:16  For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "45eb06d8d85b4c6eb388b9bc0a83818277f0267cb2d6d59b823f0a2c2bcfeece",
+  "height": 566938,
+  "tx_index": 49,
+  "time": 1548524119,
+  "block_hash": "000000000000000001c329f9cc8f7aa523bd025b5186dc0bd3e797c5e16a74bc",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:12 Verily, verily, I say unto you, He that believeth on me, the works that I do shall he do also; and greater works than these shall he do; because I go unto my Father.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "595206b595049fc991c7cfd713a3abea9d32df6647ba1c4f34eaa47652ba624a",
+  "height": 567095,
+  "tx_index": 23,
+  "time": 1548616729,
+  "block_hash": "000000000000000007321ac377f29cf4e8188e7f27003acece952869249ff237",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nYeah, Jess is making a facetious argument for 4k, 3D video storage on chain. but there is a wide range between 220 bytes (memos), 17kB (Alice in Wonderland), and 100GB (4k, 3D video).",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "7a2725f9d3343f99c3d49fa0230e3ed059b836e5574ad1c6d8224413ac27328a",
+  "height": 567458,
+  "tx_index": 26,
+  "time": 1548837110,
+  "block_hash": "000000000000000004774870003b643966a3d1894373ef299a64b154a2617106",
+  "summary": {
+    "transactionBytes": 483,
+    "dataBytes": 276,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!doctype html>\r\n<html>\r\n  <head>\r\n    <title>This is the title of the BSV webpage!</title>\r\n  </head>\r\n<body style=\"background-color:orange;\">\r\n</body>  \r\n<body>\r\n        <p>My first website on blockchain :-)</p>\r\n  </body>\r\n</html>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 233,
+        "availableBytes": 233,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 233,
+      "availableBytes": 233,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/7a/7a2725f9d3343f99c3d49fa0230e3ed059b836e5574ad1c6d8224413ac27328a-0-1.html.bin",
+      "sha256": "f34fa8f9f0c7d944f0567107c77a7fa64920d27d1e7fe11e69f4b47f3a0881f9"
+    }
+  ]
+}

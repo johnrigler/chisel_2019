@@ -1,0 +1,48 @@
+{
+  "txid": "209451812c76fc3496191a09a8945a36318f6cc4a756d26ac674302018500b7b",
+  "height": 567391,
+  "tx_index": 37,
+  "time": 1548795470,
+  "block_hash": "0000000000000000035d48ad531072c3a8e9799ad7e61fb5d1cabf05552ac7ca",
+  "summary": {
+    "transactionBytes": 537,
+    "dataBytes": 329,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n  <head>\n    <title>Fiesta</title>\n\n    <style>\n      html, body {\n        background: url(https://media.giphy.com/media/l4pTfx2qLszoacZRS/giphy.gif) !important;\n      }\n\n      div.header, #container {\n        display: none;\n      }\n    </style>\n  </head>\n</html>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 286,
+        "availableBytes": 286,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 286,
+      "availableBytes": 286,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/20/209451812c76fc3496191a09a8945a36318f6cc4a756d26ac674302018500b7b-0-1.html.bin",
+      "sha256": "f379e33cfdd2c9b6308d7df107607c77e892b47a926190bd3c409703fbb6c707"
+    }
+  ]
+}

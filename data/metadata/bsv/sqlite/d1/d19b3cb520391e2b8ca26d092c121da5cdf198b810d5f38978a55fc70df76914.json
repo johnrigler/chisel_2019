@@ -1,0 +1,20 @@
+{
+  "txid": "d19b3cb520391e2b8ca26d092c121da5cdf198b810d5f38978a55fc70df76914",
+  "height": 568102,
+  "tx_index": 41,
+  "time": 1549221967,
+  "block_hash": "0000000000000000035b18b0fd87c76b01c7a872395e8c80686b1f962db494d6",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 4:1 Forasmuch then as Christ hath suffered for us in the flesh, arm yourselves likewise with the same mind: for he that hath suffered in the flesh hath ceased from sin;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

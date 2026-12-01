@@ -1,0 +1,20 @@
+{
+  "txid": "9404642512df2f1110820cfad8b050304bf5947dd06c6899a56548b3bb8407bd",
+  "height": 567277,
+  "tx_index": 10,
+  "time": 1548724267,
+  "block_hash": "000000000000000000368a9bd44c893463ac9321952fbd527fddb33fdd66a953",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 23:14 And they came to the chief priests and elders, and said, We have bound ourselves under a great curse, that we will eat nothing until we have slain Paul.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

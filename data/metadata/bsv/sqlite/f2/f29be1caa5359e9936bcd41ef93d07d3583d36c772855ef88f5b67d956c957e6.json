@@ -1,0 +1,20 @@
+{
+  "txid": "f29be1caa5359e9936bcd41ef93d07d3583d36c772855ef88f5b67d956c957e6",
+  "height": 569228,
+  "tx_index": 14,
+  "time": 1549902621,
+  "block_hash": "000000000000000003c20ac23f87215859b354de3a81942cf6ebc6d1c7deda7a",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: there's going to be validation asics as well as mining asics, special computers that chew through the programs really really fast to make sure they're right",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

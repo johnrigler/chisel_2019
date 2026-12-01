@@ -1,0 +1,20 @@
+{
+  "txid": "bdfc58c003a442b85fd0b6dec2809875fb2701a5149bd6fa1d35f9d839ee58d9",
+  "height": 566580,
+  "tx_index": 39,
+  "time": 1548307942,
+  "block_hash": "000000000000000004b581735f66685f9dc4f6bf5b94fdaa3af3567f23739e56",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:39 And this know, that if the goodman of the house had known what hour the thief would come, he would have watched, and not have suffered his house to be broken through.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

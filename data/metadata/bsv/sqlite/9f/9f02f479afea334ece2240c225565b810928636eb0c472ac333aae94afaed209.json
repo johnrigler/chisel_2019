@@ -1,0 +1,49 @@
+{
+  "txid": "9f02f479afea334ece2240c225565b810928636eb0c472ac333aae94afaed209",
+  "height": 568728,
+  "tx_index": 77,
+  "time": 1549604505,
+  "block_hash": "00000000000000000619894bb5ba6cadfde4a363463ad61eb2a85204597d1379",
+  "summary": {
+    "transactionBytes": 31902,
+    "dataBytes": 31510,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\nOrange.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 31451,
+        "availableBytes": 31451,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Orange.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 31451,
+      "availableBytes": 31451,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Orange.png",
+      "path": "data/artifacts/bsv/9f/9f02f479afea334ece2240c225565b810928636eb0c472ac333aae94afaed209-0-1.png.bin",
+      "sha256": "3b8473299528b4e0ce103b7ff8394b4b5d54ae07ecdcca7394403b1083cfffec"
+    }
+  ]
+}

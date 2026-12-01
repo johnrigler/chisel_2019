@@ -1,0 +1,20 @@
+{
+  "txid": "d2f81e5eb80efd39703bb0cd5b155dfb5683dfbdbfd367534e3f7ea6fc2d19f7",
+  "height": 566802,
+  "tx_index": 38,
+  "time": 1548440089,
+  "block_hash": "000000000000000005998879bb2104e935be2088ebc285bbb8b8aa2e05b74d68",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:16 And therefore did the Jews persecute Jesus, and sought to slay him, because he had done these things on the sabbath day.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

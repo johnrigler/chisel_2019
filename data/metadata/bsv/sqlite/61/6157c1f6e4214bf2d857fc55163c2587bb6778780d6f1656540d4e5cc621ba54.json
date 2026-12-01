@@ -1,0 +1,49 @@
+{
+  "txid": "6157c1f6e4214bf2d857fc55163c2587bb6778780d6f1656540d4e5cc621ba54",
+  "height": 569440,
+  "tx_index": 12,
+  "time": 1550028750,
+  "block_hash": "0000000000000000022187bd9e76c7584307a8b03d6a9101993430fab39f1c6e",
+  "summary": {
+    "transactionBytes": 1598,
+    "dataBytes": 1387,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n\t\t<style>body{font-family:helvetica,\"droid sans\",verdana;font-size:1.2em;padding:10% 20%;color:#333;background:#fefefe; a,a:visited,a:hover{color:#a0b1da}.xs{font-size: 0.75em}</style>\n\t</head>\n\t<body>\n\t\t\n\t\t<tt>{{^needsMoreBeard}}<p>This document is ment to be created on the fly by the Mustache templating engine and should be requested via any gateway supporting the <a href=\"http://beard.bico.media\">B://eard\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1339,
+        "availableBytes": 1339,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1339,
+      "availableBytes": 1339,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/61/6157c1f6e4214bf2d857fc55163c2587bb6778780d6f1656540d4e5cc621ba54-0-1.html.bin",
+      "sha256": "caa45a3ef814715ff7366bbf5b38495fabcf249a1222a1adacd7a529784aa556"
+    }
+  ]
+}

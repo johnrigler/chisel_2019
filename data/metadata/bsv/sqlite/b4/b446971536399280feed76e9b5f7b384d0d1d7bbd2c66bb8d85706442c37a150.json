@@ -1,0 +1,20 @@
+{
+  "txid": "b446971536399280feed76e9b5f7b384d0d1d7bbd2c66bb8d85706442c37a150",
+  "height": 566493,
+  "tx_index": 42,
+  "time": 1548249232,
+  "block_hash": "000000000000000002a41945842aaa64e951875d0ce81b5c3305ac5e6bd0615e",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:34 And if ye lend to them of whom ye hope to receive, what thank have ye? for sinners also lend to sinners, to receive as much again.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

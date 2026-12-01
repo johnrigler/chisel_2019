@@ -1,0 +1,20 @@
+{
+  "txid": "1e1bfb13bc196760ec090653d9e3cabd8a148abc75912b500b75b4f09ae1d283",
+  "height": 567527,
+  "tx_index": 20,
+  "time": 1548870589,
+  "block_hash": "000000000000000006d634124a57d71d5686f87820f1394e7d06f0ef9f11e489",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 9:9 For it is written in the law of Moses, Thou shalt not muzzle the mouth of the ox that treadeth out the corn. Doth God take care for oxen?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

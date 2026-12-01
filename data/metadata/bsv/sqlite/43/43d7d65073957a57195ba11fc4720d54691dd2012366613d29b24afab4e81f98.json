@@ -1,0 +1,20 @@
+{
+  "txid": "43d7d65073957a57195ba11fc4720d54691dd2012366613d29b24afab4e81f98",
+  "height": 566533,
+  "tx_index": 50,
+  "time": 1548276624,
+  "block_hash": "0000000000000000071b7cfe345a48b3ebc27100192a394b87094314cd681097",
+  "summary": {
+    "transactionBytes": 337,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: Yes I'm testing the latency for the fee amounts, so that we're paying as little as possible while getting really fast relays.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

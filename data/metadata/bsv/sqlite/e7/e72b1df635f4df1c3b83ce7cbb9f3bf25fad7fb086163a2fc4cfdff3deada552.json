@@ -1,0 +1,20 @@
+{
+  "txid": "e72b1df635f4df1c3b83ce7cbb9f3bf25fad7fb086163a2fc4cfdff3deada552",
+  "height": 566804,
+  "tx_index": 15,
+  "time": 1548440811,
+  "block_hash": "000000000000000000d0d9b2f1f2ff2fe00537ff2a27cba39e8bba97c207afd2",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:18 Therefore the Jews sought the more to kill him, because he not only had broken the sabbath, but said also that God was his Father, making himself equal with God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

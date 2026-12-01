@@ -1,0 +1,20 @@
+{
+  "txid": "aa69753b2d2d57fa3a491397d767dfae828d9dc472b9105b012b5a827c4fee07",
+  "height": 566787,
+  "tx_index": 68,
+  "time": 1548433084,
+  "block_hash": "00000000000000000426f0501f7fea6e57bec63cb5d87ded326d1f21abc5a546",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: i guess the real problem is there's no way to communicate that you want to buy work at low prices, all the supposedly free fora of the interwebs consider that spam",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

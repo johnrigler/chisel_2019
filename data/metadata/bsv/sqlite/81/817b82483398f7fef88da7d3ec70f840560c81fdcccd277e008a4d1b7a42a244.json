@@ -1,0 +1,48 @@
+{
+  "txid": "817b82483398f7fef88da7d3ec70f840560c81fdcccd277e008a4d1b7a42a244",
+  "height": 567802,
+  "tx_index": 24,
+  "time": 1549042206,
+  "block_hash": "000000000000000004c99788632c6da552fb2e384fe9b7ddd4bfee24846773cc",
+  "summary": {
+    "transactionBytes": 557,
+    "dataBytes": 346,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<h1>Pwned!!!!1!</1>\n\n<p style=\"font-size: 48px; text-align: center\">\n  <a href=\"javascript:alert('Ha ha sucker, now I have those secret videos of your wife.')\">Click here!</a>\n</p>\n\n<script>\n  alert(\"Ha ha you've been hacked and I've stolen all your bitcoins. Click the link to recover.\")\n</script>\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 298,
+        "availableBytes": 298,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 298,
+      "availableBytes": 298,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/81/817b82483398f7fef88da7d3ec70f840560c81fdcccd277e008a4d1b7a42a244-0-1.html.bin",
+      "sha256": "2c5b6c75033af9a7cb863a4a7d1402f81bbfa8a1921fd4e46ea717a9b0ce29c9"
+    }
+  ]
+}

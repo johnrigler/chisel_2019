@@ -1,0 +1,20 @@
+{
+  "txid": "d2add265dff0b1a2b1fd7a1a33449d48e762a458c62d3fbe5df101f444506c30",
+  "height": 567812,
+  "tx_index": 21,
+  "time": 1549049870,
+  "block_hash": "000000000000000001a0283527d1c6188f6267f12e9a2b5f681570086da7353b",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 2:20  Wherefore if ye be dead with Christ from the rudiments of the world, why, as though living in the world, are ye subject to ordinances,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

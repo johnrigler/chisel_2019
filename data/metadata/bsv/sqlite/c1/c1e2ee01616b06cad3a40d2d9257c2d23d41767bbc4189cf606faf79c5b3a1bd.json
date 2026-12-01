@@ -1,0 +1,20 @@
+{
+  "txid": "c1e2ee01616b06cad3a40d2d9257c2d23d41767bbc4189cf606faf79c5b3a1bd",
+  "height": 567175,
+  "tx_index": 3,
+  "time": 1548660589,
+  "block_hash": "000000000000000004705441be30785de9e12d658a81e7b1a5a23e60295cf991",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:39 And by him all that believe are justified from all things, from which ye could not be justified by the law of Moses.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "964783c4065a339041bb19f9f21d6cdfee1dc6be65cb474446e3a5fbf50221ae",
+  "height": 566522,
+  "tx_index": 31,
+  "time": 1548268790,
+  "block_hash": "000000000000000001f5d8c8ba476bc07dceeb2b4eae6b81b98395e55e8bca44",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BCH is not a finished product, the reasoning for the regular protocol upgrades in the short term is that there is still a long way to go before the bitcoin cash network can cope with global demand. It's better to have",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

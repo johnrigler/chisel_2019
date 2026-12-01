@@ -1,0 +1,20 @@
+{
+  "txid": "c2c66ca2e6fb2fe0754b298ea23b02a1d9018b66f6c9cf5f6e2e37476f62ff38",
+  "height": 568503,
+  "tx_index": 21,
+  "time": 1549469269,
+  "block_hash": "0000000000000000044efd6bf2ca70cd2d292708bc401ba0cb3cfa3b956af1a0",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nfrom the charts, it looks like there is a core group of people (from the start of memo) posting then each new group comes in and posts for a few weeks then leaves.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

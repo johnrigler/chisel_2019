@@ -1,0 +1,49 @@
+{
+  "txid": "c6ff58f09f4a15ff572af7bdc884fafd78c91eab13a53428e09eac431b02d686",
+  "height": 569142,
+  "tx_index": 24,
+  "time": 1549853264,
+  "block_hash": "0000000000000000062407fbe2339d039beadc18b4b56e4e0c13ff20120d50cc",
+  "summary": {
+    "transactionBytes": 4327,
+    "dataBytes": 4117,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n<head>\n<link rel='stylesheet' href='https://bootswatch.com/4/sketchy/bootstrap.min.css'>\n\n<style>\n  .previewstyle {\n    height: 100px;\n  }\n</style>\n<!-- Upload chat  thru bitdb -->\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n\n<script>\nvar username = 'Default-username'\n  username = localStorage.getItem('username')\n// The query we constructed from step 2.\nvar query = {\n  \"v\": 3,\n  \"q\": {\n    \"find\": {\n            \"$text\": { \"$search\": \"123chat\" }\n    }\n  },\n  \"r\": {\n    \"f\": \"[ .[] | {\ntext/html\nutf8\nBEESV.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 4060,
+        "availableBytes": 4060,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "BEESV.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 4060,
+      "availableBytes": 4060,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "BEESV.html",
+      "path": "data/artifacts/bsv/c6/c6ff58f09f4a15ff572af7bdc884fafd78c91eab13a53428e09eac431b02d686-0-1.html.bin",
+      "sha256": "af1a9dcaeee1f3faa91cfac47b261733d42f799df66008052560705cf98b50b0"
+    }
+  ]
+}

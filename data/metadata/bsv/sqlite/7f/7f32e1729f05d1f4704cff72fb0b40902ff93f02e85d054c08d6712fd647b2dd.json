@@ -1,0 +1,48 @@
+{
+  "txid": "7f32e1729f05d1f4704cff72fb0b40902ff93f02e85d054c08d6712fd647b2dd",
+  "height": 568397,
+  "tx_index": 8,
+  "time": 1549392186,
+  "block_hash": "0000000000000000061a3bc1080e4eab382c26e84ce4e7404e57d99190e6d0cb",
+  "summary": {
+    "transactionBytes": 845,
+    "dataBytes": 600,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n\n<script>\n    function play_pause() {\n        var myAudio = document.getElementById(\"myAudio\");\n        if (myAudio.paused) {\n            myAudio.play();\n        } else {\n            myAudio.pause();\n        }\n    }\n</script>\n\n<body>\n\n    <button type=\"button\" onclick=\"play_pause()\">Play/Pause</button>\n\n    <audio id=\"myAudio\" preload loop>\n      <source src=\"b://261222f297180b81877b795361ac21b740cb45591cd03bc07b12e8d6fe30cac2.mp3\" type=\"audio/mpeg\">\n      Your browser does not suppor\ntext/html\nutf8\nbucket1",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 546,
+        "availableBytes": 546,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "bucket1"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 546,
+      "availableBytes": 546,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "bucket1",
+      "path": "data/artifacts/bsv/7f/7f32e1729f05d1f4704cff72fb0b40902ff93f02e85d054c08d6712fd647b2dd-0-1.html.bin",
+      "sha256": "550398c0b3678de390763cf7a9696ba8f3fafcc27ee18d04263b8d03a8970463"
+    }
+  ]
+}

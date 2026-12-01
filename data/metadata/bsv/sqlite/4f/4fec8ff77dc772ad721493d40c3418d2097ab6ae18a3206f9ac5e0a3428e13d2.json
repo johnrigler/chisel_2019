@@ -1,0 +1,20 @@
+{
+  "txid": "4fec8ff77dc772ad721493d40c3418d2097ab6ae18a3206f9ac5e0a3428e13d2",
+  "height": 566856,
+  "tx_index": 141,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 442,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:9 And they which heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even unto the last: and Jesus was left alone, and the woman standing in the midst.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

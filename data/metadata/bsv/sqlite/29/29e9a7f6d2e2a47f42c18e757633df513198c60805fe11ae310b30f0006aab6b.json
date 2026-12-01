@@ -1,0 +1,20 @@
+{
+  "txid": "29e9a7f6d2e2a47f42c18e757633df513198c60805fe11ae310b30f0006aab6b",
+  "height": 568928,
+  "tx_index": 38,
+  "time": 1549722209,
+  "block_hash": "0000000000000000041e51f90eedc0633a475da31d2d750c37c5206c99837189",
+  "summary": {
+    "transactionBytes": 587,
+    "dataBytes": 198,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n[tox]\nenvlist = py36\n\n[testenv]\ndeps=\n\tpytest\n\tcoverage\ncommands=\n\tcoverage run --source=lib -m py.test -v {posargs}\n\tcoverage report\n\ntext/plain; charset=utf-8\nUTF-8",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

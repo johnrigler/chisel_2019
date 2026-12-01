@@ -1,0 +1,20 @@
+{
+  "txid": "ffc1ff049ed533b5acdc244e36315b6c1fdc7f39de896ab1a5912dd0887bf4eb",
+  "height": 566925,
+  "tx_index": 13,
+  "time": 1548513649,
+  "block_hash": "000000000000000000f695a36b54d53818ac39cb3867b64b116f56b877469c2c",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:47 And if any man hear my words, and believe not, I judge him not: for I came not to judge the world, but to save the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

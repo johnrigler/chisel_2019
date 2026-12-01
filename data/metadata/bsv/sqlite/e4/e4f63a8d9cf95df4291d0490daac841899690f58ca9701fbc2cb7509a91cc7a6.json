@@ -1,0 +1,48 @@
+{
+  "txid": "e4f63a8d9cf95df4291d0490daac841899690f58ca9701fbc2cb7509a91cc7a6",
+  "height": 567471,
+  "tx_index": 15,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 703,
+    "dataBytes": 493,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n16.  EXT.  SHERIFF'S STATION - DAY\n\n\tAs Desmond and Stanley walk to the adjoining morgue they see a pile of\n\tsteel BARS similar to the one they saw Cable bending in the picture.\n\n\tAT THE MORGUE DOOR\n\n\tStanley moves up to Desmond and speaks confidentially.\n\n\t\t\t\t  STANLEY\n\t\t\tYou know, Agent Desmond, I figure this\n\t\t\twhole office, furniture included, is\n\t\t\tworth 27,000 dollars.\n\n\tDesmond doesn't know what to say to him.  They enter the morgue.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 444,
+        "availableBytes": 444,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 444,
+      "availableBytes": 444,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/e4/e4f63a8d9cf95df4291d0490daac841899690f58ca9701fbc2cb7509a91cc7a6-0-1.txt.bin",
+      "sha256": "9584f84f9810d3b2b251833a0e53069f2be5cc8066764d20541d2e1af8f3a970"
+    }
+  ]
+}

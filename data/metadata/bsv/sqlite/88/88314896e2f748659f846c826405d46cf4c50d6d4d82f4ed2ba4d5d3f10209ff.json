@@ -1,0 +1,20 @@
+{
+  "txid": "88314896e2f748659f846c826405d46cf4c50d6d4d82f4ed2ba4d5d3f10209ff",
+  "height": 566852,
+  "tx_index": 14,
+  "time": 1548468845,
+  "block_hash": "000000000000000007a10bdc749414c5db3b265d8cdc23520e751b57ffb7c6a5",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:2 And early in the morning he came again into the temple, and all the people came unto him; and he sat down, and taught them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

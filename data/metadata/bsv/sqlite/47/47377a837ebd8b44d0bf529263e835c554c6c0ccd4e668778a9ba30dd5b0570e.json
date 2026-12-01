@@ -1,0 +1,20 @@
+{
+  "txid": "47377a837ebd8b44d0bf529263e835c554c6c0ccd4e668778a9ba30dd5b0570e",
+  "height": 567326,
+  "tx_index": 22,
+  "time": 1548756881,
+  "block_hash": "000000000000000007354d4ca9e060b7ccdc7da7f35420e37a40e32ece574868",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 28:26 Saying, Go unto this people, and say, Hearing ye shall hear, and shall not understand; and seeing ye shall see, and not perceive:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

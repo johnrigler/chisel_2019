@@ -1,0 +1,20 @@
+{
+  "txid": "04324005f3ff96b81c908f12dc443398085b25b8afedb088ce098474c2109cdf",
+  "height": 566966,
+  "tx_index": 113,
+  "time": 1548546304,
+  "block_hash": "000000000000000004d064b1fac85a3d1ed40cf26f93e919d67d5a5945d5db4e",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 201,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\n& we won’t learn what the OP_RETURN limit should be by bickering among ourselves. We need experiments & data. & the experiment is being done on SV, so no threat to BCH if it doesn’t work out.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

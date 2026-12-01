@@ -1,0 +1,20 @@
+{
+  "txid": "d9dac12238fd86a54d029a57254b0abea5517e09fb1450c44a2ad76d24ad6e2f",
+  "height": 567220,
+  "tx_index": 72,
+  "time": 1548685999,
+  "block_hash": "00000000000000000430b3072be112353cf5fa72bab620898e5d3414044943f2",
+  "summary": {
+    "transactionBytes": 3626,
+    "dataBytes": 32,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "How long has this been going on?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "201d816bd9477f64902bd308d5b83941438ff70d25f4af1d53fbb33230ec9e5c",
+  "height": 566572,
+  "tx_index": 59,
+  "time": 1548304069,
+  "block_hash": "00000000000000000225af3917111498babcdbb3cfa0977cb2e9e878120e6bcc",
+  "summary": {
+    "transactionBytes": 353,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "craig: but this will lead to terrible chain bloat, the centralized platforms and government data collections can delete not needed data in the future",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

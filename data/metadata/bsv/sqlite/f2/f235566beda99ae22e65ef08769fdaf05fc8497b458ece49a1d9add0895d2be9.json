@@ -1,0 +1,20 @@
+{
+  "txid": "f235566beda99ae22e65ef08769fdaf05fc8497b458ece49a1d9add0895d2be9",
+  "height": 566970,
+  "tx_index": 68,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 447,
+    "dataBytes": 211,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:28 Then led they Jesus from Caiaphas unto the hall of judgment: and it was early; and they themselves went not into the judgment hall, lest they should be defiled; but that they might eat the passover.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

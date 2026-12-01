@@ -1,0 +1,20 @@
+{
+  "txid": "b3c62619dd127e9559a9be9d09eec251934db712fe54d93050ffb806996b38b9",
+  "height": 568993,
+  "tx_index": 38,
+  "time": 1549754867,
+  "block_hash": "000000000000000001a3a09155a5adf8a881987182c80431f3b3a09f2991d4bb",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#testchannel Amrita: their chat doesn't work but it still shows there, I will have links built in here as soon as I can look through the template more, IRC filters links so I had trouble earlier linking to the explorer",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

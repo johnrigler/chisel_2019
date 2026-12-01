@@ -1,0 +1,48 @@
+{
+  "txid": "a51506842697396ae3aee642b8af3eda346d8ff0ff0bc3b2c611f3e15a1154a9",
+  "height": 569246,
+  "tx_index": 4,
+  "time": 1549912387,
+  "block_hash": "00000000000000000129c4c6319971186911be473fd06839cd70b0e3d57f7739",
+  "summary": {
+    "transactionBytes": 501,
+    "dataBytes": 258,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\\# Intro\n\nThis is my introduction.\n\n\\# Body\n\nAnd here's my really long body. Really like the size widget.\n\n\\# Conclusion\n\nWondering if I'll get a preview before paying to post it.\ntext/markdown\nutf-8\nThe Proof is in the Pudding",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 179,
+        "availableBytes": 179,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "The Proof is in the Pudding"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 179,
+      "availableBytes": 179,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "The Proof is in the Pudding",
+      "path": "data/artifacts/bsv/a5/a51506842697396ae3aee642b8af3eda346d8ff0ff0bc3b2c611f3e15a1154a9-0-1.md.bin",
+      "sha256": "f8adb5b10bdabed0bebb9dc192eb3de418735dd6993309d3c58f7a2ac94d6358"
+    }
+  ]
+}

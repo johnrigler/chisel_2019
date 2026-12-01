@@ -1,0 +1,21 @@
+{
+  "txid": "fc3844f7240ea82568bd3cb8a73ffb93b19a019589f11d3dfdde1d75aa527966",
+  "height": 569030,
+  "tx_index": 45,
+  "time": 1549781685,
+  "block_hash": "000000000000000002a181cf862063cb42f96431d7350d8109a771887ca7d930",
+  "summary": {
+    "transactionBytes": 71412,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n1595\n\n\nTHE TRAGEDY OF ROMEO AND JULIET\n\nby William Shakespeare\n\n\n\nDramatis Personae\n\n  Chorus.\n\n  Escalus, Prince of Verona.\n  Paris, a young Count, kinsman to the Prince.\n  Montague, heads of two houses at variance with each other.\n  Capulet, heads of two houses at variance with each other.\n  An old Man, of the Capulet family.\n  Romeo, son to Montague.\n  Tybalt, nephew to Lady Capulet.\n  Mercutio, kinsman to the Prince and friend to Romeo.\n  Benvolio, nephew to Montague, and friend to Romeo\n  Tybalt, nephe",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

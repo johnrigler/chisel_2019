@@ -1,0 +1,20 @@
+{
+  "txid": "599eb254794ac2be34ae418b31d9eeccfd3f8779bb7fab06f3d250cb823f3a7d",
+  "height": 567319,
+  "tx_index": 34,
+  "time": 1548752809,
+  "block_hash": "0000000000000000032c2b3faea7280b6c85ef7c7c26923cb03cc5e3ec2bf9f2",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 28:3 And when Paul had gathered a bundle of sticks, and laid them on the fire, there came a viper out of the heat, and fastened on his hand.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

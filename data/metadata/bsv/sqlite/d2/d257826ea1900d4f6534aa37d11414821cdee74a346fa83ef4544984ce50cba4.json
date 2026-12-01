@@ -1,0 +1,21 @@
+{
+  "txid": "d257826ea1900d4f6534aa37d11414821cdee74a346fa83ef4544984ce50cba4",
+  "height": 566637,
+  "tx_index": 37,
+  "time": 1548348049,
+  "block_hash": "000000000000000003b054219e5cf4f4bc05de98255680eeed19ffa33aa2de98",
+  "summary": {
+    "transactionBytes": 1890,
+    "dataBytes": 1682,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "2. Transactions\n\nWe define an electronic coin as a chain of digital signatures. Each owner transfers the coin to the next by digitally signing a hash of the previous transaction and the public key of the next owner and adding these to the end of the coin. A payee can verify the signatures to verify the chain of ownership.\n\nhttps://imgur.com/2bI9yNz\n\nThe problem of course is the payee can't verify that one of the owners did not double-spend the coin. A common solution is to introduce a trusted central author",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

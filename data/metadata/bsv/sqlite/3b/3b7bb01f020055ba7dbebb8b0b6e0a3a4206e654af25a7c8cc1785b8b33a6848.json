@@ -1,0 +1,20 @@
+{
+  "txid": "3b7bb01f020055ba7dbebb8b0b6e0a3a4206e654af25a7c8cc1785b8b33a6848",
+  "height": 569697,
+  "tx_index": 230,
+  "time": 1550179044,
+  "block_hash": "000000000000000006f922fd7f62477b759ac4dfaeb0a2410245c602289d33d5",
+  "summary": {
+    "transactionBytes": 361,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Made a reply that refers to this:\nhttps://memo.cash/post/79bdf9a03ff0def3d87e7d84145289902d8280a3df3c4ebe279075a59809220c",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

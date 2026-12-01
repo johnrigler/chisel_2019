@@ -1,0 +1,20 @@
+{
+  "txid": "6f0fd35b7359b183c1b9293449b420303ff08f3828dec8ef291be2e731d09b4c",
+  "height": 568951,
+  "tx_index": 245,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: We'll have peer-to-peer features also for off-chain networking so everything won't be required to be stored, everything will be optional eventually.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

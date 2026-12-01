@@ -1,0 +1,20 @@
+{
+  "txid": "6624f5acd03aece9371daf466d2a06f8d6cfdd8946d6bae903066983b930d9ad",
+  "height": 566805,
+  "tx_index": 98,
+  "time": 1548443510,
+  "block_hash": "00000000000000000563ca0b4d32d5e60dcda8877dcd61016706fca87c50d78f",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:29 And shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

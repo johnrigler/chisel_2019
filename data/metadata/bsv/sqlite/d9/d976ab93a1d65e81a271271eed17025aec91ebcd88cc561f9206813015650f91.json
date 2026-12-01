@@ -1,0 +1,48 @@
+{
+  "txid": "d976ab93a1d65e81a271271eed17025aec91ebcd88cc561f9206813015650f91",
+  "height": 567280,
+  "tx_index": 53,
+  "time": 1548727011,
+  "block_hash": "00000000000000000651a41b1a58cef378390dc55ee3c784a7890b28cd90f977",
+  "summary": {
+    "transactionBytes": 484,
+    "dataBytes": 277,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/76r60OG8wHo\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n</html>\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 234,
+        "availableBytes": 234,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 234,
+      "availableBytes": 234,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/d9/d976ab93a1d65e81a271271eed17025aec91ebcd88cc561f9206813015650f91-0-1.html.bin",
+      "sha256": "dae69b1010221bfbb62f99fe9ba4ad9937de53aab700e4e7a5d5d03c0d40cdc4"
+    }
+  ]
+}

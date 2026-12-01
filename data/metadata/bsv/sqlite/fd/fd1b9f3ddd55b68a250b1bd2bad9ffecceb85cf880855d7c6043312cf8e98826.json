@@ -1,0 +1,20 @@
+{
+  "txid": "fd1b9f3ddd55b68a250b1bd2bad9ffecceb85cf880855d7c6043312cf8e98826",
+  "height": 566668,
+  "tx_index": 2,
+  "time": 1548360829,
+  "block_hash": "000000000000000000ce0dc79e353b3fb2a739cb002e6bc683727b5c0e3bd9ab",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:14 But when the husbandmen saw him, they reasoned among themselves, saying, This is the heir: come, let us kill him, that the inheritance may be ours.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

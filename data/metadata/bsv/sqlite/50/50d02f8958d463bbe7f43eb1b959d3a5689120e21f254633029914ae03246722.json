@@ -1,0 +1,20 @@
+{
+  "txid": "50d02f8958d463bbe7f43eb1b959d3a5689120e21f254633029914ae03246722",
+  "height": 568252,
+  "tx_index": 54,
+  "time": 1549316845,
+  "block_hash": "000000000000000003da0c605de48f41699d19c67c7bcf7167f254fd4e4652a1",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 206,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "One can not declare that BSV has the best implementation. Especially since it is weaker on the one issue it prides itself on, which is scaling, and being a usable currency.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

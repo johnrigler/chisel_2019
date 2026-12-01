@@ -1,0 +1,49 @@
+{
+  "txid": "7996e06395a56f45c8bc900b9ee762630e1be12ee17885fd964f84ce223fe15a",
+  "height": 569507,
+  "tx_index": 7,
+  "time": 1550063340,
+  "block_hash": "0000000000000000015b9d4233b956832e772234f067698cf86bec16adfea198",
+  "summary": {
+    "transactionBytes": 2902,
+    "dataBytes": 2657,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\r\n<html>\r\n<header>\r\n<style type=\"text/css\">\r\n* {\r\nfont-size: 100px; \r\n}\r\n.sel { \r\n    font-size: 32px; \r\n}\r\n.stat { \r\n    font-size: 48px; \r\n}\r\n</style>\r\n\r\n</header>\r\n<body>\r\n<table>\r\n\t<tr>\r\n\t\t<td><table><tr id=\"checkx\"></tr></table></td>\r\n\t\t<td>&nbsp;&nbsp;</td>\r\n\t\t<td>\r\n\t\t\t<table>\t\r\n\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t<td class=\"stat\">😀</td>\r\n\t\t\t\t\t\t<td id=\"statok\" class=\"stat\" style='color:green;'>0</td>\r\n\t\t\t\t\t</tr>\r\n\t\t\t</table>\r\n\t\t</td>\r\n\t</tr>\r\n</table>\t\r\n\r\n\r\n<table>\r\n<tr>\r\n<td><h1 id=\"conta\"></h1></td>\r\ntext/html\nUTF-8\nindex.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 2599,
+        "availableBytes": 2599,
+        "complete": true,
+        "encoding": "UTF-8",
+        "name": "index.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 2599,
+      "availableBytes": 2599,
+      "complete": true,
+      "encoding": "UTF-8",
+      "name": "index.html",
+      "path": "data/artifacts/bsv/79/7996e06395a56f45c8bc900b9ee762630e1be12ee17885fd964f84ce223fe15a-0-1.html.bin",
+      "sha256": "c4105fc3f0b96d56fa4638c15ade764d3792272f2a46c9c48af829bbbdbd5699"
+    }
+  ]
+}

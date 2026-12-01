@@ -1,0 +1,20 @@
+{
+  "txid": "3f84c34e2dd0f39b0bc3d0a1c3739923ce4e181117a4beda6cc5d4090844e147",
+  "height": 566942,
+  "tx_index": 80,
+  "time": 1548525950,
+  "block_hash": "00000000000000000382ac302c7d269b6889dfc60ccc9d93c21498b9beacb450",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:28 Ye have heard how I said unto you, I go away, and come again unto you. If ye loved me, ye would rejoice, because I said, I go unto the Father: for my Father is greater than I.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

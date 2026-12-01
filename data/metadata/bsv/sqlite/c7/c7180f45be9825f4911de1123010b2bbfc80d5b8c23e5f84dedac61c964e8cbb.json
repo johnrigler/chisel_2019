@@ -1,0 +1,20 @@
+{
+  "txid": "c7180f45be9825f4911de1123010b2bbfc80d5b8c23e5f84dedac61c964e8cbb",
+  "height": 567683,
+  "tx_index": 4,
+  "time": 1548965843,
+  "block_hash": "0000000000000000004fb2c58ef1eb7f14214bd1eea781f1b42dc4b2cb2fa72f",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Can one place a MONEY BUTTON into an OP_Return so that if one views the transactions data they would get paid?: Cryptocapitalist is there going to be an app for this?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

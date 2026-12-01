@@ -1,0 +1,20 @@
+{
+  "txid": "2cb78a52e79cb518599cd5436c6611ac37736a0d2075495c1891e05076f40c78",
+  "height": 567007,
+  "tx_index": 16,
+  "time": 1548573622,
+  "block_hash": "000000000000000008ee9a95b7a84db8b8701b6363ac7369ee550633c1887466",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 21:24 This is the disciple which testifieth of these things, and wrote these things: and we know that his testimony is true.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

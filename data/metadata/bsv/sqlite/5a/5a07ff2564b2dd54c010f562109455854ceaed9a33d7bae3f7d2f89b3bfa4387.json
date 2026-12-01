@@ -1,0 +1,20 @@
+{
+  "txid": "5a07ff2564b2dd54c010f562109455854ceaed9a33d7bae3f7d2f89b3bfa4387",
+  "height": 568182,
+  "tx_index": 57,
+  "time": 1549273466,
+  "block_hash": "00000000000000000035cf39ce5d1ea1e84056ce68219a0b208bbc80605f0ee4",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Aaron Swartz's (one of the co-founders of Reddit) idea for how to use Blockchain to created a decentralized, trustless DNS system for the Internet\nhttp://www.aaronsw.com/weblog/squarezooko",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

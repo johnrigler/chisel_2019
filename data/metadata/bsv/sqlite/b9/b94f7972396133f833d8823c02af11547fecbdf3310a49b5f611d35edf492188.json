@@ -1,0 +1,20 @@
+{
+  "txid": "b94f7972396133f833d8823c02af11547fecbdf3310a49b5f611d35edf492188",
+  "height": 566533,
+  "tx_index": 66,
+  "time": 1548276624,
+  "block_hash": "0000000000000000071b7cfe345a48b3ebc27100192a394b87094314cd681097",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:27 But I tell you of a truth, there be some standing here, which shall not taste of death, till they see the kingdom of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

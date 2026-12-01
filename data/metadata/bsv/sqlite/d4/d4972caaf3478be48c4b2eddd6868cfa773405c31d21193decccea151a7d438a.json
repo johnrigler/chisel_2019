@@ -1,0 +1,48 @@
+{
+  "txid": "d4972caaf3478be48c4b2eddd6868cfa773405c31d21193decccea151a7d438a",
+  "height": 567471,
+  "tx_index": 19,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 1005,
+    "dataBytes": 795,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nAugust 8, 1991                                                  12.\n\n\n17.     CONTINUED: (2)\n\n\t\t\t\t  DESMOND\n\t\t\tYeah.\n\t\t    (looking into the personal effects)\n\t\t\tPersonal effects include a watch, under\n\t\t\tgarments, and a blue waitress\n\t\t\tuniform...  the ring is missing.  It says\n\t\t\tthe rest of her things haven't been\n\t\t\tremoved yet from the trailer.  Let's\n\t\t\thope it's there.\n\n\tStanley picks up her left hand.\n\n\tINSERT: BANKS LEFT HAND\n\n\tIn Stanley's hand.\n\n\tON THE SCENE\n\n\t\t\t\t  STANLEY\n\t\t\tThere appears to be\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 746,
+        "availableBytes": 746,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 746,
+      "availableBytes": 746,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/d4/d4972caaf3478be48c4b2eddd6868cfa773405c31d21193decccea151a7d438a-0-1.txt.bin",
+      "sha256": "ff4665c0924df0af0d17b098329ed5210f2e05e40f387e721c8ff07535720be8"
+    }
+  ]
+}

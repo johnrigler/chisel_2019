@@ -1,0 +1,20 @@
+{
+  "txid": "a6e6a8511c39ee01b5e7cf01bedf94be52492fd4d3ccdc2718cf62e51938e773",
+  "height": 566533,
+  "tx_index": 62,
+  "time": 1548276624,
+  "block_hash": "0000000000000000071b7cfe345a48b3ebc27100192a394b87094314cd681097",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:23 And he said to them all, If any man will come after me, let him deny himself, and take up his cross daily, and follow me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

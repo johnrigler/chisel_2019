@@ -1,0 +1,20 @@
+{
+  "txid": "381e1681aeea47ec414e8e31820b914d1e155bd98d6a9fbdd7a9b618fad1319c",
+  "height": 566690,
+  "tx_index": 22,
+  "time": 1548369786,
+  "block_hash": "000000000000000001dd5d1d66373f1e3b76ef4d453bcfb4940c75963fc4cd4e",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 21:16 And ye shall be betrayed both by parents, and brethren, and kinsfolks, and friends; and some of you shall they cause to be put to death.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

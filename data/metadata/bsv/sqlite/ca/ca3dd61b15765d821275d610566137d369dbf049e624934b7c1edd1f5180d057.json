@@ -1,0 +1,20 @@
+{
+  "txid": "ca3dd61b15765d821275d610566137d369dbf049e624934b7c1edd1f5180d057",
+  "height": 566581,
+  "tx_index": 288,
+  "time": 1548310971,
+  "block_hash": "0000000000000000017434666fb28d8dd9c0df8e0df490eac799d44153ff5c08",
+  "summary": {
+    "transactionBytes": 391,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:47 And that servant, which knew his lord's will, and prepared not himself, neither did according to his will, shall be beaten with many stripes.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

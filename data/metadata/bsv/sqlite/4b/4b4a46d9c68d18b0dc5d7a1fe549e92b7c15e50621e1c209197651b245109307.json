@@ -1,0 +1,20 @@
+{
+  "txid": "4b4a46d9c68d18b0dc5d7a1fe549e92b7c15e50621e1c209197651b245109307",
+  "height": 566891,
+  "tx_index": 49,
+  "time": 1548486882,
+  "block_hash": "00000000000000000735e8370ddfb3a7a99c46b0ae57eff7966d3911119f0db9",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 9:39 And Jesus said, For judgment I am come into this world, that they which see not might see; and that they which see might be made blind.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

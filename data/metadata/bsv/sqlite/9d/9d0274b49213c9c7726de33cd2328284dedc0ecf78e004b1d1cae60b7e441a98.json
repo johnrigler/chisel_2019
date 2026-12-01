@@ -1,0 +1,20 @@
+{
+  "txid": "9d0274b49213c9c7726de33cd2328284dedc0ecf78e004b1d1cae60b7e441a98",
+  "height": 566718,
+  "tx_index": 21,
+  "time": 1548383809,
+  "block_hash": "000000000000000003c7bd21d1b7cbc6c658b6b02f0a3a888c169958eeabfe3a",
+  "summary": {
+    "transactionBytes": 334,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Bitcoin SV\nwill be interesting to see how large the average SV memo gets. do people gravitate toward shorter messages or longer?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

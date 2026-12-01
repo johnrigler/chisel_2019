@@ -1,0 +1,20 @@
+{
+  "txid": "3a8f24c43ecda75ec114e009ab1b5d0887b80bc8c24cfc03507acf3f0e4926ca",
+  "height": 566572,
+  "tx_index": 38,
+  "time": 1548304069,
+  "block_hash": "00000000000000000225af3917111498babcdbb3cfa0977cb2e9e878120e6bcc",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 174,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: it isn't FUD, it is a lesson to all of us that low-bit private keys, such as those used by HD wallets on Bitcoin, should only be used once and not over and over again",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

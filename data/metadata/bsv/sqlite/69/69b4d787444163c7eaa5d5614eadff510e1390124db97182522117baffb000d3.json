@@ -1,0 +1,20 @@
+{
+  "txid": "69b4d787444163c7eaa5d5614eadff510e1390124db97182522117baffb000d3",
+  "height": 567220,
+  "tx_index": 59,
+  "time": 1548685999,
+  "block_hash": "00000000000000000430b3072be112353cf5fa72bab620898e5d3414044943f2",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 17:15 And they that conducted Paul brought him unto Athens: and receiving a commandment unto Silas and Timotheus for to come to him with all speed, they departed.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

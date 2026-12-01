@@ -1,0 +1,20 @@
+{
+  "txid": "bed7de51dc1ec4d0c198de647deb156d1f5efa324546987f487c7be74d61d9db",
+  "height": 566929,
+  "tx_index": 30,
+  "time": 1548515329,
+  "block_hash": "000000000000000007c1a8c690833bb1e19a8a8aa041a1fceff6ee15f9d67f43",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:5 After that he poureth water into a bason, and began to wash the disciples' feet, and to wipe them with the towel wherewith he was girded.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

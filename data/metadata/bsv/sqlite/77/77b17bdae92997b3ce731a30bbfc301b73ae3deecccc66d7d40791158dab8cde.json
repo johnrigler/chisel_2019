@@ -1,0 +1,20 @@
+{
+  "txid": "77b17bdae92997b3ce731a30bbfc301b73ae3deecccc66d7d40791158dab8cde",
+  "height": 566804,
+  "tx_index": 26,
+  "time": 1548440811,
+  "block_hash": "000000000000000000d0d9b2f1f2ff2fe00537ff2a27cba39e8bba97c207afd2",
+  "summary": {
+    "transactionBytes": 344,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It would be cool to see a miner willing to mine some bigger ones, let's say for a slightly increased fee.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

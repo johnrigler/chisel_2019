@@ -1,0 +1,20 @@
+{
+  "txid": "0ec5fd4d069ab2274c5e9639cd03b0119312ed51fcc4631501b7ad4104d1a3c3",
+  "height": 566632,
+  "tx_index": 24,
+  "time": 1548344330,
+  "block_hash": "000000000000000008eb33f74f095c607a652ffb48703c8e34366abfab8bcb5f",
+  "summary": {
+    "transactionBytes": 353,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: 2019 01 23 SETTLEMENT AGREEMENT.pdf\nSize: 2447375 bytes (2390 KiB)\nSHA256: A7CC0C6961DEAA6D3EFCA32282D55AF4C1DE20C9C14BD695D0C3C14B9D774B34\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

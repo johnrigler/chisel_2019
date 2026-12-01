@@ -1,0 +1,20 @@
+{
+  "txid": "34dbe747e23cbc7c4df68ca8607d0b22c008c3da37cb43092053f00e574d431c",
+  "height": 568966,
+  "tx_index": 476,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 428,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: are you able to change the bitsocket query? or do you have _unwriter do that? Not sure I have all the addresses that have been used, but I think I have them (3 by my count)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

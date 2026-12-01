@@ -1,0 +1,48 @@
+{
+  "txid": "a036415c47373866333895094c85be85755beeaa03bef76b1f152b3b759638f4",
+  "height": 567183,
+  "tx_index": 13,
+  "time": 1548665452,
+  "block_hash": "00000000000000000650214203d70c78c88e014dd44bf95d1c12e8b3bdc417df",
+  "summary": {
+    "transactionBytes": 976,
+    "dataBytes": 767,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{\n  \"name\": \"datapay\",\n  \"version\": \"0.0.4\",\n  \"description\": \"post data over bitcoin sv\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"mocha\",\n    \"build\": \"browserify index.js --standalone datapay > dist/datapay.js && uglifyjs dist/datapay.js > dist/datapay.min.js\"\n  },\n  \"keywords\": [\n    \"bsv\",\n    \"bitcoinsv\",\n    \"bitcoin\",\n    \"blockchain\",\n    \"cryptocurrency\"\n  ],\n  \"author\": \"unwriter\",\n  \"license\": \"MIT\",\n  \"unpkg\": \"dist/datapay.min.js\",\n  \"dependencies\": {\n    \"bitcore-explorers\": \"^1.0.1\"\napplication/json",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/json",
+        "mimeSource": "declared",
+        "bytes": 717,
+        "availableBytes": 717,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/json",
+      "mimeSource": "declared",
+      "bytes": 717,
+      "availableBytes": 717,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a0/a036415c47373866333895094c85be85755beeaa03bef76b1f152b3b759638f4-0-1.json.bin",
+      "sha256": "a405a64f6c6c8566f5b593cf2de35b9d151eb84cc209f7b64212ec72f045e8b1"
+    }
+  ]
+}

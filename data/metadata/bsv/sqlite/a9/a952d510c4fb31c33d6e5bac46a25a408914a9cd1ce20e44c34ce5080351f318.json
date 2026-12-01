@@ -1,0 +1,20 @@
+{
+  "txid": "a952d510c4fb31c33d6e5bac46a25a408914a9cd1ce20e44c34ce5080351f318",
+  "height": 568624,
+  "tx_index": 9,
+  "time": 1549538721,
+  "block_hash": "0000000000000000039d757c0922a7005fa05b7363ac1b5da559771fb270d9de",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Maybe in your world BTC is still bitcoin. But in mine, it lost too much of original design to still be called bitcoin. Hence if it wouldn't there would be no need for BCH/BSV forks.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

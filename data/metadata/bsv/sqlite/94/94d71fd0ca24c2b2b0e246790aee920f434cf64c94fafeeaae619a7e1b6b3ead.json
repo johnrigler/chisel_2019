@@ -1,0 +1,20 @@
+{
+  "txid": "94d71fd0ca24c2b2b0e246790aee920f434cf64c94fafeeaae619a7e1b6b3ead",
+  "height": 569402,
+  "tx_index": 19,
+  "time": 1550006665,
+  "block_hash": "0000000000000000032aaaac537a31d694bfc50d5ce07cfc302acbcf054792eb",
+  "summary": {
+    "transactionBytes": 496,
+    "dataBytes": 289,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "(This may relate to the single child policy, etc. dropping off.  Now, I'll need to think about that more, but you guys understand, I hope, that the math has to add up into life or it's of the devil, the bad math who makes the interface go down the drain.)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "241ddb62f0050c398f6febd8211036f9191aafa10264b5f35073fddc68d38b4a",
+  "height": 567344,
+  "tx_index": 28,
+  "time": 1548768410,
+  "block_hash": "00000000000000000618302fe09244dfcc2bed68bea41a83b86c3f6c7b9301b8",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 2:22 Thou that sayest a man should not commit adultery, dost thou commit adultery? thou that abhorrest idols, dost thou commit sacrilege?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

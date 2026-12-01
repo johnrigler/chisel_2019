@@ -1,0 +1,20 @@
+{
+  "txid": "027ed8f5cc75dcae7ff1a88cb5264abec8d50ce8683a52f732bd8e2199920d91",
+  "height": 568023,
+  "tx_index": 12,
+  "time": 1549172930,
+  "block_hash": "000000000000000002e9951246562b016ba25028edb36d629d5a64b999ad2950",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 174,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 11:8 By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

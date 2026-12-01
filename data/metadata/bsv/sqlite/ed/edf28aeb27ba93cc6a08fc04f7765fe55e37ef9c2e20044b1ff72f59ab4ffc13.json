@@ -1,0 +1,20 @@
+{
+  "txid": "edf28aeb27ba93cc6a08fc04f7765fe55e37ef9c2e20044b1ff72f59ab4ffc13",
+  "height": 566759,
+  "tx_index": 35,
+  "time": 1548414203,
+  "block_hash": "0000000000000000077a227d8927c5fd534d0e4240784890e82917803db31bbd",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Sure. But I see no reason not to increase OP_RETURN on BCH as well. I guess it is the miners who decide if they want to mine a huge OP_RETURN tx. Yes? ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

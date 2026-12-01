@@ -1,0 +1,20 @@
+{
+  "txid": "5fe50325e184e1d8d67144339e0dd6a1d435567d8045025a3c6178589185c356",
+  "height": 568507,
+  "tx_index": 15,
+  "time": 1549473443,
+  "block_hash": "0000000000000000077dfc4847d6fc82be20acf980056379bcb6bd0bea8aa93f",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Having a single corp dictate what is accepted or not cannot be the basis of \"real development\". It's nchain/coingeeks pet project, nothing more.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

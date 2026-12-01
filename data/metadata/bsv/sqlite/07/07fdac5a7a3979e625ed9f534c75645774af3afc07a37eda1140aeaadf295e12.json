@@ -1,0 +1,49 @@
+{
+  "txid": "07fdac5a7a3979e625ed9f534c75645774af3afc07a37eda1140aeaadf295e12",
+  "height": 567552,
+  "tx_index": 22,
+  "time": 1548887569,
+  "block_hash": "0000000000000000035d5494ab07f28d68216c45b3f33d2c380218bb8820437c",
+  "summary": {
+    "transactionBytes": 1487,
+    "dataBytes": 1276,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\nIn the last second of life, they're gonna show you how\nHow they run this show, sure, run it into the ground\nThe stars are projectors, yeah\nProjectin' our lives down to this planet Earth\nThe stars are projectors, yeah\nProjectin' our minds down to this planet Earth\nEveryone wants a double feature\nThey wanna be their own damn teacher, and how\nAll the stars are projectors, yeah\nProjectin' our lives down to this planet Earth\nIt's all about moderate climates\nYou gotta be cold and be hot for sure\nIt's all about t\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 1227,
+        "availableBytes": 1227,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 1227,
+      "availableBytes": 1227,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/07/07fdac5a7a3979e625ed9f534c75645774af3afc07a37eda1140aeaadf295e12-0-1.txt.bin",
+      "sha256": "e6b523baf9e24a9edd619b352520ee9468f89811d198408b709c8a2f5c61cc83"
+    }
+  ]
+}

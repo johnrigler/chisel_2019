@@ -1,0 +1,20 @@
+{
+  "txid": "c1b0e68173a66a70c6ab559b836f2d991e8056d1b26e961c9aa09b46d934459d",
+  "height": 567264,
+  "tx_index": 42,
+  "time": 1548716421,
+  "block_hash": "000000000000000001d6ce6149ae1a70216d3f6d372be28e71fc66f6212a6a9b",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 21:34 And some cried one thing, some another, among the multitude: and when he could not know the certainty for the tumult, he commanded him to be carried into the castle.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

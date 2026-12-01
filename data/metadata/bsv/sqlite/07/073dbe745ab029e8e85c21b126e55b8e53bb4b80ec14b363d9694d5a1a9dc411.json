@@ -1,0 +1,20 @@
+{
+  "txid": "073dbe745ab029e8e85c21b126e55b8e53bb4b80ec14b363d9694d5a1a9dc411",
+  "height": 566961,
+  "tx_index": 124,
+  "time": 1548541944,
+  "block_hash": "0000000000000000044cd1ccd9359b5a0ccd2187f93be64b6724ebcc9014fe2c",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 17:14 I have given them thy word; and the world hath hated them, because they are not of the world, even as I am not of the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

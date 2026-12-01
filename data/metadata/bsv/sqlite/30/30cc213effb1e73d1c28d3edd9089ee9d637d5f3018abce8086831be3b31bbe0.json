@@ -1,0 +1,20 @@
+{
+  "txid": "30cc213effb1e73d1c28d3edd9089ee9d637d5f3018abce8086831be3b31bbe0",
+  "height": 568193,
+  "tx_index": 150,
+  "time": 1549278651,
+  "block_hash": "0000000000000000000fba5d6185a59e80bd07fce8729b95edf8111a3b32862a",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It's when I first started investing.  I viewed Bitcoin as a hedge against a government gone mad.  (America is a chillingly convoluted place.)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,21 @@
+{
+  "txid": "51c859a994dfa87a680a87c8018c81e63cee6a115fa4d7b30c56fb0ddd84e83e",
+  "height": 569113,
+  "tx_index": 18,
+  "time": 1549834669,
+  "block_hash": "000000000000000002dbf218795e1747112a98a89823640d855210152239ac0e",
+  "summary": {
+    "transactionBytes": 98245,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/*!\n * Bootstrap v4.2.1 (https://getbootstrap.com/)\n * Copyright 2011-2018 The Bootstrap Authors\n * Copyright 2011-2018 Twitter, Inc.\n * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)\n */:root{--blue:#007bff;--indigo:#6610f2;--purple:#6f42c1;--pink:#e83e8c;--red:#dc3545;--orange:#fd7e14;--yellow:#ffc107;--green:#28a745;--teal:#20c997;--cyan:#17a2b8;--white:#fff;--gray:#6c757d;--gray-dark:#343a40;--primary:#007bff;--secondary:#6c757d;--success:#28a745;--info:#17a2b8;--warning:#ffc",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

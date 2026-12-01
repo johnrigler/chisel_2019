@@ -1,0 +1,20 @@
+{
+  "txid": "c2dec0a3f682820a90f71678950a30ea959b6613cae7b435e245c0402ff41338",
+  "height": 567899,
+  "tx_index": 12,
+  "time": 1549098624,
+  "block_hash": "0000000000000000054d16a4fdc4ca6d3bb018e2b0f4fe3dbc3819995a806b6b",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 5:16 If any man or woman that believeth have widows, let them relieve them, and let not the church be charged; that it may relieve them that are widows indeed.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

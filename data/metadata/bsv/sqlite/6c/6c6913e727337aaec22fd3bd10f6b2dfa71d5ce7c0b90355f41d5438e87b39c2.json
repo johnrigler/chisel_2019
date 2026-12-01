@@ -1,0 +1,20 @@
+{
+  "txid": "6c6913e727337aaec22fd3bd10f6b2dfa71d5ce7c0b90355f41d5438e87b39c2",
+  "height": 566918,
+  "tx_index": 638,
+  "time": 1548509846,
+  "block_hash": "0000000000000000037528b5b6c19321ff8d03c0dfd459fdada60d78df367eeb",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:6 This he said, not that he cared for the poor; but because he was a thief, and had the bag, and bare what was put therein.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "74fb5c354a5d001138a90f50e9cd08ab54bf0fc9c879e27a967c5214add44b06",
+  "height": 567802,
+  "tx_index": 18,
+  "time": 1549042206,
+  "block_hash": "000000000000000004c99788632c6da552fb2e384fe9b7ddd4bfee24846773cc",
+  "summary": {
+    "transactionBytes": 685,
+    "dataBytes": 474,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<title>Tip $pete</title>\n</head>\n<body>\n\r\n<div class=\"money-button\"\r\n  data-to=\"1813\"\r\n  data-amount=\"0.10\"\r\n  data-currency=\"USD\"\r\n  data-label=\"Donate to $pete\"\r\n  data-client-identifier=\"85a55ac674fef14a9182ee4481e2ef9d\"\r\n  data-button-id=\"1548830952246\"\r\n  data-button-data=\"{}\"\r\n  data-type=\"tip\"\r\n></div>\r\n\n\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n</body>\n</html>\n\ntext/html\nbinary\nMB-Pieter.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 411,
+        "availableBytes": 411,
+        "complete": true,
+        "encoding": "binary",
+        "name": "MB-Pieter.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 411,
+      "availableBytes": 411,
+      "complete": true,
+      "encoding": "binary",
+      "name": "MB-Pieter.html",
+      "path": "data/artifacts/bsv/74/74fb5c354a5d001138a90f50e9cd08ab54bf0fc9c879e27a967c5214add44b06-0-1.html.bin",
+      "sha256": "a3fa35765ff19797fb005c4ea1cd325aa3df5a6b6375dfd332bfd272733d7c40"
+    }
+  ]
+}

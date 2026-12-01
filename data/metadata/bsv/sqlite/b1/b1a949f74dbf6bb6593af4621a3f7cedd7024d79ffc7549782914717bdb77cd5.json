@@ -1,0 +1,20 @@
+{
+  "txid": "b1a949f74dbf6bb6593af4621a3f7cedd7024d79ffc7549782914717bdb77cd5",
+  "height": 567772,
+  "tx_index": 15,
+  "time": 1549015631,
+  "block_hash": "0000000000000000009cdd1178f595108dba04453ad45e59b7a2ab86afb385ad",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 6:5 Servants, be obedient to them that are your masters according to the flesh, with fear and trembling, in singleness of your heart, as unto Christ;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

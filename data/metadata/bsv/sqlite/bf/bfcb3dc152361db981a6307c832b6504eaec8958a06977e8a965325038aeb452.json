@@ -1,0 +1,21 @@
+{
+  "txid": "bfcb3dc152361db981a6307c832b6504eaec8958a06977e8a965325038aeb452",
+  "height": 569161,
+  "tx_index": 71,
+  "time": 1549863164,
+  "block_hash": "000000000000000001dd66f05ecd9994b7089012bdd84cee211e1ae8fb0bd7e1",
+  "summary": {
+    "transactionBytes": 5433,
+    "dataBytes": 5042,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{\"version\":3,\"sources\":[\"webpack:///webpack/bootstrap 0044434f3c2313d6ad99\"],\"names\":[\"parentJsonpFunction\",\"window\",\"chunkIds\",\"moreModules\",\"executeModules\",\"moduleId\",\"chunkId\",\"result\",\"i\",\"resolves\",\"length\",\"installedChunks\",\"push\",\"Object\",\"prototype\",\"hasOwnProperty\",\"call\",\"modules\",\"shift\",\"__webpack_require__\",\"s\",\"installedModules\",\"2\",\"exports\",\"module\",\"l\",\"m\",\"c\",\"d\",\"name\",\"getter\",\"o\",\"defineProperty\",\"configurable\",\"enumerable\",\"get\",\"n\",\"__esModule\",\"object\",\"property\",\"p\",\"oe\",\"err\",\"con\napplication/json; charset=utf-8\nUTF-8",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

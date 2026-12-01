@@ -1,0 +1,20 @@
+{
+  "txid": "8890ae3bf3d65bdc34a3c02be24b8b7838e53d4f8759d74d50d1ec7a9bb7998c",
+  "height": 568259,
+  "tx_index": 56,
+  "time": 1549321432,
+  "block_hash": "0000000000000000067457f82a05659e48841794a6d5fd7134fbde8a6c11ae23",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 16:17 And the seventh angel poured out his vial into the air; and there came a great voice out of the temple of heaven, from the throne, saying, It is done.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

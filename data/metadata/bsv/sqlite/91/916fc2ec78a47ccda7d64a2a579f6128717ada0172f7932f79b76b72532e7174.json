@@ -1,0 +1,49 @@
+{
+  "txid": "916fc2ec78a47ccda7d64a2a579f6128717ada0172f7932f79b76b72532e7174",
+  "height": 569142,
+  "tx_index": 28,
+  "time": 1549853264,
+  "block_hash": "0000000000000000062407fbe2339d039beadc18b4b56e4e0c13ff20120d50cc",
+  "summary": {
+    "transactionBytes": 22055,
+    "dataBytes": 21811,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nBitcoin: A Peer-to-Peer Electronic Cash System\rSatoshi Nakamoto satoshin@gmx.com www.bitcoin.org\rAbstract. A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution. Digital signatures provide part of the solution, but the main benefits are lost if a trusted third party is still required to prevent double-spending. We propose a solution to the double-spending problem using a peer-to-peer network. T\ntext/plain\nutf8\nBitcoin White Paper",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 21744,
+        "availableBytes": 21744,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Bitcoin White Paper"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 21744,
+      "availableBytes": 21744,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Bitcoin White Paper",
+      "path": "data/artifacts/bsv/91/916fc2ec78a47ccda7d64a2a579f6128717ada0172f7932f79b76b72532e7174-0-1.txt.bin",
+      "sha256": "0d8ec31ea934c28de4445e6b81fde07da8428df74eb6fef365d6670c7c8f5d37"
+    }
+  ]
+}

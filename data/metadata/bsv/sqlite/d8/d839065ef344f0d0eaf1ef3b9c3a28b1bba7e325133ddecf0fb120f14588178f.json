@@ -1,0 +1,20 @@
+{
+  "txid": "d839065ef344f0d0eaf1ef3b9c3a28b1bba7e325133ddecf0fb120f14588178f",
+  "height": 566603,
+  "tx_index": 156,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 171,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: \"bsv apologizes for how that transaction of alice in wonderland somehow just ******* disappeared while the rest of the chain was still there\" -- not imaginable",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

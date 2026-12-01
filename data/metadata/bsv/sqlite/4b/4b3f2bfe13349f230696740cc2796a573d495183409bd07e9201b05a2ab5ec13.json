@@ -1,0 +1,20 @@
+{
+  "txid": "4b3f2bfe13349f230696740cc2796a573d495183409bd07e9201b05a2ab5ec13",
+  "height": 567945,
+  "tx_index": 56,
+  "time": 1549127543,
+  "block_hash": "00000000000000000136dd096dd19249a9439709cdd8bfca37eb7fc77f1c3bee",
+  "summary": {
+    "transactionBytes": 452,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Titus 3:8 This is a faithful saying, and these things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

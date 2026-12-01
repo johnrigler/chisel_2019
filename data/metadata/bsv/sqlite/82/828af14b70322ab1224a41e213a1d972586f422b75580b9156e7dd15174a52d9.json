@@ -1,0 +1,20 @@
+{
+  "txid": "828af14b70322ab1224a41e213a1d972586f422b75580b9156e7dd15174a52d9",
+  "height": 568138,
+  "tx_index": 22,
+  "time": 1549241931,
+  "block_hash": "000000000000000007bd3656c360d67f817e70bd692e2e85df80a4aebdce3add",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:7 Brethren, I write no new commandment unto you, but an old commandment which ye had from the beginning. The old commandment is the word which ye have heard from the beginning.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

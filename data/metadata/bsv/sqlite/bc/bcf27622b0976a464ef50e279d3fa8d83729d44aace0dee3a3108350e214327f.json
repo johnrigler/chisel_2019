@@ -1,0 +1,20 @@
+{
+  "txid": "bcf27622b0976a464ef50e279d3fa8d83729d44aace0dee3a3108350e214327f",
+  "height": 567450,
+  "tx_index": 24,
+  "time": 1548833153,
+  "block_hash": "0000000000000000045590f4c7b4cb3d3394298e71ea22b58549ca738357df6d",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 16:7 Salute Andronicus and Junia, my kinsmen, and my fellow-prisoners, who are of note among the apostles, who also were in Christ before me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

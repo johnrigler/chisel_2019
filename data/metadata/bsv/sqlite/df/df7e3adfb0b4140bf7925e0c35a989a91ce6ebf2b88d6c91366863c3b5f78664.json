@@ -1,0 +1,48 @@
+{
+  "txid": "df7e3adfb0b4140bf7925e0c35a989a91ce6ebf2b88d6c91366863c3b5f78664",
+  "height": 569693,
+  "tx_index": 180,
+  "time": 1550175318,
+  "block_hash": "0000000000000000052a126fb0e3f3629cfc0951a8c2d5438d0b87f2a795cd37",
+  "summary": {
+    "transactionBytes": 552,
+    "dataBytes": 341,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# ¡Teje eres un cabronazo!\n\nHe creado este mensaje inmutable en Bitcoin por si acaso estás de bajona puedas venir en cualquier momento a recordar que eres un cabronazo.\n\nEste mensaje permanecerá aquí hasta tu último día en la tierra y nadie podrá borrarlo.\n\n_Tu gran amigo, Guille._\ntext/markdown\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 289,
+        "availableBytes": 289,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 289,
+      "availableBytes": 289,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/df/df7e3adfb0b4140bf7925e0c35a989a91ce6ebf2b88d6c91366863c3b5f78664-0-1.md.bin",
+      "sha256": "b173280beb79c8647cbe1d287226eda03a42606ebebbe9550fcc061a54024dfe"
+    }
+  ]
+}

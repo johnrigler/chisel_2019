@@ -1,0 +1,20 @@
+{
+  "txid": "950043659040d13674d8444f0088beffe50f70150e2d15b437a42c5e0e0eda81",
+  "height": 566756,
+  "tx_index": 101,
+  "time": 1548412036,
+  "block_hash": "000000000000000005f3d8830fe3919ba73caee92b3d749de7e9ad6cea73f583",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:12 But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

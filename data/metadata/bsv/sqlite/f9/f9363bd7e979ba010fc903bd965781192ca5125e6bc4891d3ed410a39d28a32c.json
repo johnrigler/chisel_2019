@@ -1,0 +1,20 @@
+{
+  "txid": "f9363bd7e979ba010fc903bd965781192ca5125e6bc4891d3ed410a39d28a32c",
+  "height": 567238,
+  "tx_index": 24,
+  "time": 1548698605,
+  "block_hash": "000000000000000003de9f3af19766d0038de653b98312edc483a37d8a58c60f",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Now, take a look at the 5-pager bitcoin whitepaper vs. the yet-incomplete LN 50 pages whitepaper; this is just a relative not an absolute complexity comparison but you get the gist.\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

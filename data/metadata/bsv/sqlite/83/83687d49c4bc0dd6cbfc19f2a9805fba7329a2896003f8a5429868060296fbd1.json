@@ -1,0 +1,49 @@
+{
+  "txid": "83687d49c4bc0dd6cbfc19f2a9805fba7329a2896003f8a5429868060296fbd1",
+  "height": 567426,
+  "tx_index": 19,
+  "time": 1548820071,
+  "block_hash": "000000000000000007b7f189239adbbc0111dd7ae675eac3bb979c4924bf51c7",
+  "summary": {
+    "transactionBytes": 1700,
+    "dataBytes": 1457,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html><head>\n<title>Money Button</title>\n</head>\n<body>\n<div id=\"money-button\"></div>\n<div id=\"results\"></div>\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n<script type=\"text/javascript\">\nfunction buf2hex(buffer) {\n  return Array.prototype.map.call(new Uint8Array(buffer), x => ('00' + x.toString(16)).slice(-2)).join('')\n}\n\nlet html = document.documentElement.outerHTML\nlet binhtml = new TextEncoder(\"utf-8\").encode(html)\nlet hexhtml = buf2hex(binhtml)\nlet script = `OP_RETURN 313948786967\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1414,
+        "availableBytes": 1414,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1414,
+      "availableBytes": 1414,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/83/83687d49c4bc0dd6cbfc19f2a9805fba7329a2896003f8a5429868060296fbd1-0-1.html.bin",
+      "sha256": "752c0267631d0cb8e970f89a27b6844da609651b1b7ab8ed42a5f1c7dbb48ab7"
+    }
+  ]
+}

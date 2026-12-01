@@ -1,0 +1,20 @@
+{
+  "txid": "ef348804e160a968f339f978be60a4146884eed564a2938da1e5805cbf3ec68a",
+  "height": 566716,
+  "tx_index": 27,
+  "time": 1548383149,
+  "block_hash": "000000000000000002641f948a858cd368b3379612498e9820245284203d9a72",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: anyway what are you afraid is going to happen to you, the javascript sandbox is pretty sturdy by now, that's why javascript wins even though we all hate it",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

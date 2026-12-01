@@ -1,0 +1,49 @@
+{
+  "txid": "72b2601448cf430293abb10246256cebcabaea5789c1c0570b8e7686505340a7",
+  "height": 569017,
+  "tx_index": 12,
+  "time": 1549770526,
+  "block_hash": "0000000000000000010c7d30ca6c985a39681a85d810ad7d2b9e057bc1ea3db4",
+  "summary": {
+    "transactionBytes": 2102,
+    "dataBytes": 1891,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nThis process's UUID: 17736e3f-bffa-4336-b7c9-4dd2feab16a8\nParent's UUID: 0ec6a2c9-fb49-402f-b6b4-4bbcd0baf4ff\n\n\n~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~o#o~\n[[]] Archive Using BitPaste: Please archive the current state of this\nchecklist using BitPaste-- https://www.bitpaste.app/#/\n-~OoOoooOoOoooOoOoooOoOoooOoOoooOoOoooOoOoooOoOoooOoOoooOoOoooOoOooo~-\n\n\n\n``@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@''\n[[]] Speak On Metanet.Cafe IRC: Please say something on the\nmetanet.c\ntext/plain\nutf8\n17736e3f-bffa-4336-b7c9-4dd2feab16a8.evolproc",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 1798,
+        "availableBytes": 1798,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "17736e3f-bffa-4336-b7c9-4dd2feab16a8.evolproc"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 1798,
+      "availableBytes": 1798,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "17736e3f-bffa-4336-b7c9-4dd2feab16a8.evolproc",
+      "path": "data/artifacts/bsv/72/72b2601448cf430293abb10246256cebcabaea5789c1c0570b8e7686505340a7-0-1.txt.bin",
+      "sha256": "c51a6691d77c354c43f79eb8be998db34c377a42a2867f239c921eb34c518291"
+    }
+  ]
+}

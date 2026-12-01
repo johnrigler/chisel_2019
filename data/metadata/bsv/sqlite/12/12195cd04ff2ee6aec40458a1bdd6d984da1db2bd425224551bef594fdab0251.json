@@ -1,0 +1,20 @@
+{
+  "txid": "12195cd04ff2ee6aec40458a1bdd6d984da1db2bd425224551bef594fdab0251",
+  "height": 567044,
+  "tx_index": 5,
+  "time": 1548590001,
+  "block_hash": "00000000000000000327f9c65323ce8086cacfaed5cc95eabe96c1122f1e0a07",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 3:18 But those things, which God before had shewed by the mouth of all his prophets, that Christ should suffer, he hath so fulfilled.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

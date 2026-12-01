@@ -1,0 +1,20 @@
+{
+  "txid": "f533f7dd2660bf4285980e56f16847d4df9fb9af5f9635f96a74aa293811a6c6",
+  "height": 566605,
+  "tx_index": 78,
+  "time": 1548327776,
+  "block_hash": "0000000000000000088cc2c79f84ed136a69b0e49b594cefcb16b9b5d7e20b23",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "fuckthecops: bad actor does 51%%20attack => writes double spend transactions from his own wallet to two other wallets he owns on binance",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

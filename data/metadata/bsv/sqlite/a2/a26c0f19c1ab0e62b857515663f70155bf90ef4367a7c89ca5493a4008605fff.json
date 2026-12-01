@@ -1,0 +1,49 @@
+{
+  "txid": "a26c0f19c1ab0e62b857515663f70155bf90ef4367a7c89ca5493a4008605fff",
+  "height": 568518,
+  "tx_index": 13,
+  "time": 1549478106,
+  "block_hash": "00000000000000000567e803be9a90fe61feb258379b31eaa0fdc6c465da7a87",
+  "summary": {
+    "transactionBytes": 4284,
+    "dataBytes": 4073,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nChild abuse images hidden in crypto-currency block chain\n3 hours ago\n\nImages of child sexual abuse have been found embedded in the system powering a high-profile crypto-currency.\n\nSomebody added the illegal images to the core ledger of Bitcoin Satoshi Vision (BSV) by using a payment processor.\n\nThis ledger, known as the block chain, is a running record of crypto-currency transactions, shared among users of the platform.\n\nExperts have warned that abuse of block chain technology is a growing problem.\n\nHow did\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 4024,
+        "availableBytes": 4024,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 4024,
+      "availableBytes": 4024,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/a2/a26c0f19c1ab0e62b857515663f70155bf90ef4367a7c89ca5493a4008605fff-0-1.txt.bin",
+      "sha256": "29d5c9201c2946edc086f38a914efa97a0fd45a95a2dd1103b40f9fb8633cdf5"
+    }
+  ]
+}

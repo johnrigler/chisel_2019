@@ -1,0 +1,20 @@
+{
+  "txid": "b394c9ce17cf0199f7106c4821984054d0cc0b968e26bfc3213e3819d2382cf0",
+  "height": 566756,
+  "tx_index": 142,
+  "time": 1548412036,
+  "block_hash": "000000000000000005f3d8830fe3919ba73caee92b3d749de7e9ad6cea73f583",
+  "summary": {
+    "transactionBytes": 337,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "<iframe src=\"https://api.svblox.com/v1/file/495a2270ff7854246851715ab30582d152b6302a05fe5eb1dc5d9fcfc224bbdd/1/file.html\"></iframe>",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

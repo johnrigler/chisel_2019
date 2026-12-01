@@ -1,0 +1,20 @@
+{
+  "txid": "9d3e589e893eb1f43b073ef5f823b9256d4378b506281d66ad11fdf52f68a66f",
+  "height": 566804,
+  "tx_index": 17,
+  "time": 1548440811,
+  "block_hash": "000000000000000000d0d9b2f1f2ff2fe00537ff2a27cba39e8bba97c207afd2",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:20 For the Father loveth the Son, and sheweth him all things that himself doeth: and he will shew him greater works than these, that ye may marvel.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

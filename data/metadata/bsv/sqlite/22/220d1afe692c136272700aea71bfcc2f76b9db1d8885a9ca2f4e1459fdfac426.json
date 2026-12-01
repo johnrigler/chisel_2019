@@ -1,0 +1,49 @@
+{
+  "txid": "220d1afe692c136272700aea71bfcc2f76b9db1d8885a9ca2f4e1459fdfac426",
+  "height": 567802,
+  "tx_index": 22,
+  "time": 1549042206,
+  "block_hash": "000000000000000004c99788632c6da552fb2e384fe9b7ddd4bfee24846773cc",
+  "summary": {
+    "transactionBytes": 9153,
+    "dataBytes": 8942,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\nrick.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 8884,
+        "availableBytes": 8884,
+        "complete": true,
+        "encoding": "binary",
+        "name": "rick.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 8884,
+      "availableBytes": 8884,
+      "complete": true,
+      "encoding": "binary",
+      "name": "rick.jpg",
+      "path": "data/artifacts/bsv/22/220d1afe692c136272700aea71bfcc2f76b9db1d8885a9ca2f4e1459fdfac426-0-1.jpg.bin",
+      "sha256": "898986781376de99a5154f4733f0f84ac92c707a35aa994e187a8e534cd648e0"
+    }
+  ]
+}

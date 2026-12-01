@@ -1,0 +1,20 @@
+{
+  "txid": "878315680ddcb2a7a63e0cb4dcfb1614d8b17d1bbe08ccfe1927785e9f9bd43b",
+  "height": 566806,
+  "tx_index": 17,
+  "time": 1548443961,
+  "block_hash": "0000000000000000054be314a313ee81115ba4842dd37b1b1266af630c706eae",
+  "summary": {
+    "transactionBytes": 426,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:36 But I have greater witness than that of John: for the works which the Father hath given me to finish, the same works that I do, bear witness of me, that the Father hath sent me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

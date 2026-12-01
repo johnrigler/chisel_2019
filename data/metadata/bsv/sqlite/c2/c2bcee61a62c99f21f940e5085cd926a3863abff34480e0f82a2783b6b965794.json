@@ -1,0 +1,20 @@
+{
+  "txid": "c2bcee61a62c99f21f940e5085cd926a3863abff34480e0f82a2783b6b965794",
+  "height": 569646,
+  "tx_index": 7,
+  "time": 1550145421,
+  "block_hash": "000000000000000004b954d856872ea7f89e7832a0bd4a4f2f69f52bad308480",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 196,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The math does not check out.\n\nBeing in early is not enough, you have to have large amounts of funds kept online.\n\nAll aspects of LN points towards centralization.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

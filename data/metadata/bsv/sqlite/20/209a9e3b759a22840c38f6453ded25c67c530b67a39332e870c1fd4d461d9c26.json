@@ -1,0 +1,48 @@
+{
+  "txid": "209a9e3b759a22840c38f6453ded25c67c530b67a39332e870c1fd4d461d9c26",
+  "height": 567451,
+  "tx_index": 18,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n5.    INT.  DESMOND'S CAR - DAY\n\n\tDesmond picks up the ringing phone.\n\n\t\t\t\t  DESMOND\n\n\t\t\tYes...\n\n\tINTERCUT WITH:\n\n\t\t\t\t  (more)\n\n\n\t\t\t\t\t\t\t\t(CONTINUED)\n\n\n\n\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 153,
+        "availableBytes": 153,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 153,
+      "availableBytes": 153,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/20/209a9e3b759a22840c38f6453ded25c67c530b67a39332e870c1fd4d461d9c26-0-1.txt.bin",
+      "sha256": "6b2fabe0ef0914e6175f1b475adb6c9a83d904241bdd263058a175eef232d4b3"
+    }
+  ]
+}

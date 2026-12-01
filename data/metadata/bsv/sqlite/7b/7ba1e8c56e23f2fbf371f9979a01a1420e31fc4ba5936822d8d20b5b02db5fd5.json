@@ -1,0 +1,20 @@
+{
+  "txid": "7ba1e8c56e23f2fbf371f9979a01a1420e31fc4ba5936822d8d20b5b02db5fd5",
+  "height": 566972,
+  "tx_index": 1067,
+  "time": 1548554273,
+  "block_hash": "000000000000000005bc2d4048f1da4d68680f155a80ccbd2163ca886fdff7e2",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:10 Then saith Pilate unto him, Speakest thou not unto me? knowest thou not that I have power to crucify thee, and have power to release thee?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

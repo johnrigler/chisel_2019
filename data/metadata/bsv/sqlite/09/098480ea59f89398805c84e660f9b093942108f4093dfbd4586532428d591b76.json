@@ -1,0 +1,20 @@
+{
+  "txid": "098480ea59f89398805c84e660f9b093942108f4093dfbd4586532428d591b76",
+  "height": 567512,
+  "tx_index": 49,
+  "time": 1548861484,
+  "block_hash": "000000000000000005fc7ed6d15fc88f62bbbaff266c1c7c1f0ccbc43ed59eba",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: it's just a bizarre gentleman's agreement not to spend all those anyone-can-spend addresses, once they're most of the hash craig/calvin might just uh spend them",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

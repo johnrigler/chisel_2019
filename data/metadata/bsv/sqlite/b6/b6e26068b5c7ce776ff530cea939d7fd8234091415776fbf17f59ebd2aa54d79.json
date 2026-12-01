@@ -1,0 +1,20 @@
+{
+  "txid": "b6e26068b5c7ce776ff530cea939d7fd8234091415776fbf17f59ebd2aa54d79",
+  "height": 568652,
+  "tx_index": 12,
+  "time": 1549557443,
+  "block_hash": "000000000000000001d4ed340a494b2bfbd1c7b436745f60dc99039152be8b96",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "3/ ..To allow for this vision and end, the SV implementation of Bitcoin will be removing the flawed code that allows “burning” of coins permanently. This is not an instantaneous...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

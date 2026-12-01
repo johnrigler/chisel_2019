@@ -1,0 +1,49 @@
+{
+  "txid": "6750f19f9d5ff307105793a42f89e99c26d2830aa9d5673f5e1b3cae64b7c851",
+  "height": 569071,
+  "tx_index": 16,
+  "time": 1549812225,
+  "block_hash": "0000000000000000031c163c4bc5b5914307165924f477de2b6ba1d4e0172ad5",
+  "summary": {
+    "transactionBytes": 34995,
+    "dataBytes": 34751,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\nCat Ham",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 34694,
+        "availableBytes": 34694,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Cat Ham"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 34694,
+      "availableBytes": 34694,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Cat Ham",
+      "path": "data/artifacts/bsv/67/6750f19f9d5ff307105793a42f89e99c26d2830aa9d5673f5e1b3cae64b7c851-0-1.jpg.bin",
+      "sha256": "5c5aa94466224e7cac1a58e1f50c022c5161c8c1e2c3d80e989979ab3607b483"
+    }
+  ]
+}

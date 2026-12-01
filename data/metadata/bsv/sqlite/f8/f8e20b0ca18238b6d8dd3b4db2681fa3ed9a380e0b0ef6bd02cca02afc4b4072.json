@@ -1,0 +1,48 @@
+{
+  "txid": "f8e20b0ca18238b6d8dd3b4db2681fa3ed9a380e0b0ef6bd02cca02afc4b4072",
+  "height": 569058,
+  "tx_index": 13,
+  "time": 1549799446,
+  "block_hash": "000000000000000004bab89a2447750d6f2bdbed29558ecb2d165834a10299e2",
+  "summary": {
+    "transactionBytes": 95413,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "signature",
+        "bytes": 95136,
+        "availableBytes": 49959,
+        "complete": false,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "signature",
+      "bytes": 95136,
+      "availableBytes": 49959,
+      "complete": false,
+      "encoding": "",
+      "name": "",
+      "recovery_error": "Unsupported protocol or incomplete payload"
+    }
+  ]
+}

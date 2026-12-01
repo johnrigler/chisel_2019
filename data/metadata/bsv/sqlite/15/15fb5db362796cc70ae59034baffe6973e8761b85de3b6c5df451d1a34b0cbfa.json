@@ -1,0 +1,20 @@
+{
+  "txid": "15fb5db362796cc70ae59034baffe6973e8761b85de3b6c5df451d1a34b0cbfa",
+  "height": 566547,
+  "tx_index": 296,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:10 But into whatsoever city ye enter, and they receive you not, go your ways out into the streets of the same, and say,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

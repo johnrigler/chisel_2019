@@ -1,0 +1,20 @@
+{
+  "txid": "16f5c9d01626bd9bb4323addec882fb7f888bc11689360dee4d8c920de36647d",
+  "height": 569304,
+  "tx_index": 25,
+  "time": 1549945881,
+  "block_hash": "00000000000000000502304cd18a4700a7b06b95004f9653425938c5cf555974",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet guest_72001: <a href='https://whatsonchain.com/tx/b2ded5b326baa98e39109d7c69a6a76a7f600c81c52aa49daa81db181613c4aa' target='_blank'>&#62;</a>&nbsp;|",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

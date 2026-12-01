@@ -1,0 +1,20 @@
+{
+  "txid": "3916681a68765c93ae49947fde1b04af48b2728f2d920dce8209a0b5c261b00d",
+  "height": 566758,
+  "tx_index": 22,
+  "time": 1548413484,
+  "block_hash": "000000000000000001462cb29b6fd926cbbba7e53eaeb54ea82829273eb5b7c4",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:29 The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

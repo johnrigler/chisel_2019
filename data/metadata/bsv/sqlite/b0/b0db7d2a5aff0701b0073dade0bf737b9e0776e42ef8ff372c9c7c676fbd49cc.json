@@ -1,0 +1,20 @@
+{
+  "txid": "b0db7d2a5aff0701b0073dade0bf737b9e0776e42ef8ff372c9c7c676fbd49cc",
+  "height": 566603,
+  "tx_index": 187,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 334,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: how much is a flight to the moon worth? if one BSV buys several flights to the moon, is it then worth $1,000,000,000?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

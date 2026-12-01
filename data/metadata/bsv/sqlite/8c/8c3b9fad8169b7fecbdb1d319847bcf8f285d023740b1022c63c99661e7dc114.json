@@ -1,0 +1,20 @@
+{
+  "txid": "8c3b9fad8169b7fecbdb1d319847bcf8f285d023740b1022c63c99661e7dc114",
+  "height": 568825,
+  "tx_index": 83,
+  "time": 1549665587,
+  "block_hash": "00000000000000000292cb47bc4590662206b87b8840eab23a08124c44cef069",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 207,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "yeah, think the best way is to share it with people you know & then send them a few sats directly to their newly created memo (ignores ppl coming to memo w/o knowing anyone)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

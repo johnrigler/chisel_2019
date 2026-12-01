@@ -1,0 +1,20 @@
+{
+  "txid": "ed34ab2a61c4719f83051d2b2257d9a37e21555fbd4ae75c545a40f00cb62572",
+  "height": 567430,
+  "tx_index": 31,
+  "time": 1548823189,
+  "block_hash": "000000000000000004913adda942b88d346a0800c64f713358e6e676b769b314",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 14:8 For whether we live, we live unto the Lord; and whether we die, we die unto the Lord: whether we live therefore, or die, we are the Lord's.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

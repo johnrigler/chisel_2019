@@ -1,0 +1,20 @@
+{
+  "txid": "c7b0a06e6afbfdb9b8e156ee993ee976ccbbf55f598dfb6ed8c9399b0fad746b",
+  "height": 566575,
+  "tx_index": 30,
+  "time": 1548305209,
+  "block_hash": "0000000000000000010bae2a5be8110cc75f3810679e9f1d87a403313c230c44",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:28 If then God so clothe the grass, which is to day in the field, and to morrow is cast into the oven; how much more will he clothe you, O ye of little faith?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

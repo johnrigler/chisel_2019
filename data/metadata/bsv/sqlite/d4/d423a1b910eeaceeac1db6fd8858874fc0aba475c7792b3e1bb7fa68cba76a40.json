@@ -1,0 +1,49 @@
+{
+  "txid": "d423a1b910eeaceeac1db6fd8858874fc0aba475c7792b3e1bb7fa68cba76a40",
+  "height": 567582,
+  "tx_index": 1019,
+  "time": 1548911989,
+  "block_hash": "0000000000000000018aa42693daafa45ce9854b9a121cd52aff2cbf8f70f30a",
+  "summary": {
+    "transactionBytes": 1680,
+    "dataBytes": 1469,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n#Writing in Markdown Syntax\n \n[Markdown, created by John Gruber](http://daringfireball.net/projects/markdown/), is a plain-text syntax and a software tool that converts plain text to HTML. Of course, it's also simple for other tools to convert text in Markdown's syntax to other formats such as _Microsoft Word_ or _Adobe PDF_.\n \n>Markdown is intended to be as easy-to-read and easy-to-write as is feasible. \n-[John Gruber](http://daringfireball.net/projects/markdown/syntax)\n \nBasic characters denote format suc\ntext/markdown\nutf8\nWhat is markdown.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 1399,
+        "availableBytes": 1399,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "What is markdown.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 1399,
+      "availableBytes": 1399,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "What is markdown.md",
+      "path": "data/artifacts/bsv/d4/d423a1b910eeaceeac1db6fd8858874fc0aba475c7792b3e1bb7fa68cba76a40-0-1.md.bin",
+      "sha256": "47790fc6f2bdd9c4f4572ba27ce97676225f756d66837aaff2bbdda56355d2e3"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "808173450db12b42986004087eaf4e41daec667f33fe4d89865efa846bb08f30",
+  "height": 568822,
+  "tx_index": 2,
+  "time": 1549661626,
+  "block_hash": "00000000000000000719c302f3565a2060eac4f82847a270f2fc4839f06fb060",
+  "summary": {
+    "transactionBytes": 6384,
+    "dataBytes": 6173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# GitHub Markdown Kitchen Sink\n\nA large collection of code samples which have been tested against GitHub's markdown parser... so you don't have to.\n\n#### Resources\n\n##### This Repo\n\n- README.md ([preview](https://github.com/adamschwartz/github-markdown-kitchen-sink/blob/master/README.md), [raw](https://raw.github.com/adamschwartz/github-markdown-kitchen-sink/master/README.md)) – this file\n- TEST.md ([preview](https://github.com/adamschwartz/github-markdown-kitchen-sink/blob/master/TEST.md), [raw](https://\ntext/markdown\nutf8\nmdtest2.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 6112,
+        "availableBytes": 6112,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "mdtest2.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 6112,
+      "availableBytes": 6112,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "mdtest2.md",
+      "path": "data/artifacts/bsv/80/808173450db12b42986004087eaf4e41daec667f33fe4d89865efa846bb08f30-0-1.md.bin",
+      "sha256": "7bbd1b969943151991a2b97b91614d1b88ff518c507e5a36a4cd4ab6b19c4212"
+    }
+  ]
+}

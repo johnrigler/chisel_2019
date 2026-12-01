@@ -1,0 +1,20 @@
+{
+  "txid": "76d81ddf69fb65aa8fe712520b2e5928b32f21ff74222ad9818514f3c7a45447",
+  "height": 566567,
+  "tx_index": 142,
+  "time": 1548298913,
+  "block_hash": "00000000000000000165c4d5eddfb26830f1f4620ea9f8fa20053c0df6415831",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 11:46 And he said, Woe unto you also, ye lawyers! for ye lade men with burdens grievous to be borne, and ye yourselves touch not the burdens with one of your fingers.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

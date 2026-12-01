@@ -1,0 +1,49 @@
+{
+  "txid": "14659afc3ad44aee239f55d89b4bce8a9fc66fc2e836cf9eed66e698fb9fa9d4",
+  "height": 567558,
+  "tx_index": 71,
+  "time": 1548893509,
+  "block_hash": "00000000000000000334c4b8a5bdfa222bb83b36351960ca966350d7d15f2c86",
+  "summary": {
+    "transactionBytes": 2701,
+    "dataBytes": 2491,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nfunction begin_mining()\n{\n\tvar job = get_work();\n\tjob.start_date = new Date().getTime();\n\n\tvar worker = new Worker(\"miner.js\");\n\tworker.onmessage = onWorkerMessage;\n\tworker.onerror = onWorkerError;\n\tworker.postMessage(job);\n}\n\nfunction onWorkerMessage(event) {\n\tvar job = event.data;\n\n\t// We've got a Golden Ticket!!!\n\tif(job.golden_ticket !== false) {\n\t\t$('#golden-ticket').val(job.golden_ticket);\n\n\t\t// TODO: Submit Work\n\t}\n\telse {\n\t\t// :'( it was just an update\n\t\tvar total_time = (new Date().getTime()) - job\ntext/javascript\nutf8\nwork-manager.js",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 2423,
+        "availableBytes": 2423,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "work-manager.js"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 2423,
+      "availableBytes": 2423,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "work-manager.js",
+      "path": "data/artifacts/bsv/14/14659afc3ad44aee239f55d89b4bce8a9fc66fc2e836cf9eed66e698fb9fa9d4-0-1.js.bin",
+      "sha256": "3af8ec47e4c70de33a60f34331110ba9911f9f1106978bb8ae252b7b6a1e0386"
+    }
+  ]
+}

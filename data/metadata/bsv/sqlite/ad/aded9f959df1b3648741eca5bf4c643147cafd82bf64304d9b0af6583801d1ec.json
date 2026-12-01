@@ -1,0 +1,21 @@
+{
+  "txid": "aded9f959df1b3648741eca5bf4c643147cafd82bf64304d9b0af6583801d1ec",
+  "height": 567265,
+  "tx_index": 21,
+  "time": 1548716524,
+  "block_hash": "0000000000000000057a3460c26d7bcd53eef74ca485375746b92f07324ad206",
+  "summary": {
+    "transactionBytes": 94734,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n!function(t,s){\"object\"==typeof exports&&\"object\"==typeof module?module.exports=s():\"function\"==typeof define&&define.amd?define(\"jsnes\",[],s):\"object\"==typeof exports?exports.jsnes=s():t.jsnes=s()}(\"undefined\"!=typeof self?self:this,function(){return function(t){function s(e){if(i[e])return i[e].exports;var h=i[e]={i:e,l:!1,exports:{}};return t[e].call(h.exports,h,h.exports,s),h.l=!0,h.exports}var i={};return s.m=t,s.c=i,s.d=function(t,i,e){s.o(t,i)||Object.defineProperty(t,i,{configurable:!1,enumerable:!0",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

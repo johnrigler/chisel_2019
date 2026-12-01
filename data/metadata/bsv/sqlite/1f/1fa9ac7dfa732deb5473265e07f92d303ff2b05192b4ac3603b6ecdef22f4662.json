@@ -1,0 +1,20 @@
+{
+  "txid": "1fa9ac7dfa732deb5473265e07f92d303ff2b05192b4ac3603b6ecdef22f4662",
+  "height": 567484,
+  "tx_index": 12,
+  "time": 1548850249,
+  "block_hash": "000000000000000002ae17120c7d7e2afe8c6d0c2ca4b973c104978e0d1274b1",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 4:5 Therefore judge nothing before the time, until the Lord come, who both will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts: and then shall every man have ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

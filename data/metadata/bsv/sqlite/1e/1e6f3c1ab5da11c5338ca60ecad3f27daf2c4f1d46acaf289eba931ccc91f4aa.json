@@ -1,0 +1,20 @@
+{
+  "txid": "1e6f3c1ab5da11c5338ca60ecad3f27daf2c4f1d46acaf289eba931ccc91f4aa",
+  "height": 568012,
+  "tx_index": 46,
+  "time": 1549160753,
+  "block_hash": "000000000000000001712ba47e09205e73e6c902ae3bf91c7c3ab8ccdddb6cc9",
+  "summary": {
+    "transactionBytes": 336,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The topic message box was changed recently.  I'm not familiar with Gboard but will look into it.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

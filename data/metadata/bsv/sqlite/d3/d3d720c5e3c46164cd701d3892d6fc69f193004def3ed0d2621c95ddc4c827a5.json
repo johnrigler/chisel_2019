@@ -1,0 +1,20 @@
+{
+  "txid": "d3d720c5e3c46164cd701d3892d6fc69f193004def3ed0d2621c95ddc4c827a5",
+  "height": 569037,
+  "tx_index": 15,
+  "time": 1549786615,
+  "block_hash": "000000000000000005d4f9718efc26a5ba4d404c70ba53c253b72974fc0d3df8",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Answer: Because someone doesn’t like the fact that Bitcoin had been working perfectly for 8 years.\nPerhaps someone just didn’t like Bitcoin.\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

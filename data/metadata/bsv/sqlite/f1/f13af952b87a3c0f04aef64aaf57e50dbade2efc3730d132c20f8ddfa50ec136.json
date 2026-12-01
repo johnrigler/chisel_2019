@@ -1,0 +1,21 @@
+{
+  "txid": "f13af952b87a3c0f04aef64aaf57e50dbade2efc3730d132c20f8ddfa50ec136",
+  "height": 568728,
+  "tx_index": 73,
+  "time": 1549604505,
+  "block_hash": "00000000000000000619894bb5ba6cadfde4a363463ad61eb2a85204597d1379",
+  "summary": {
+    "transactionBytes": 2353,
+    "dataBytes": 1962,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\"use strict\";\n\nrequire(\"./helpers/setup\");\n\nvar wd = require(\"wd\"),\n    _ = require('underscore'),\n    serverConfigs = require('./helpers/appium-servers');\n\ndescribe(\"android simple\", function () {\n  this.timeout(300000);\n  var driver;\n  var allPassed = true;\n\n  before(function () {\n    var serverConfig = process.env.npm_package_config_sauce ?\n      serverConfigs.sauce : serverConfigs.local;\n    driver = wd.promiseChainRemote(serverConfig);\n    require(\"./helpers/logging\").configure(driver);\n\n    var desire\napplication/javascript; charset=utf-8\napplication/javascript; charset=utf-8",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b9bfd9c2c909fd7e649d920c425bc43d9119b4dd7f3b2f84d8bc139272a82004",
+  "height": 567958,
+  "tx_index": 5,
+  "time": 1549133812,
+  "block_hash": "0000000000000000068eb55c6f8563eaac5258930322d0f293a39a436adf1a3e",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 174,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 1:5 For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee? And again, I will be to him a Father, and he shall be to me a Son?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

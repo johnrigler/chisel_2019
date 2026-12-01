@@ -1,0 +1,20 @@
+{
+  "txid": "8156d97d4d55a1ca287bef66c108437200b3dfe9af1a110c9d54ce3f2af32c28",
+  "height": 566548,
+  "tx_index": 219,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 333,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "thacypha: https://bitcoinsv.io/2019/01/23/warming-up-the-scaling-test-network-for-bitcoin-sv-24-hours-of-sustained-64-mb-blocks/",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

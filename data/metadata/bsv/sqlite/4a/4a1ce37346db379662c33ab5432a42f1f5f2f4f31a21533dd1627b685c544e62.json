@@ -1,0 +1,20 @@
+{
+  "txid": "4a1ce37346db379662c33ab5432a42f1f5f2f4f31a21533dd1627b685c544e62",
+  "height": 566775,
+  "tx_index": 56,
+  "time": 1548426246,
+  "block_hash": "000000000000000002a544b98d134764116c012a32ccb6333304bf470d09878c",
+  "summary": {
+    "transactionBytes": 444,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:29 He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom's voice: this my joy therefore is fulfilled.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

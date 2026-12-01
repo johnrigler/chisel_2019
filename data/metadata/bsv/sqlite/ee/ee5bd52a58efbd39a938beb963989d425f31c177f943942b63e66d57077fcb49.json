@@ -1,0 +1,20 @@
+{
+  "txid": "ee5bd52a58efbd39a938beb963989d425f31c177f943942b63e66d57077fcb49",
+  "height": 566769,
+  "tx_index": 57,
+  "time": 1548421669,
+  "block_hash": "00000000000000000595cd2549674ad18a758bbea5fd4785ac81b4871dcd0653",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:5 Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

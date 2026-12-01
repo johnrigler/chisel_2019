@@ -1,0 +1,20 @@
+{
+  "txid": "d13b25b4d67def25c94d8501ae018f06eb2502dfd45d4bf895d21fb3eaf3d224",
+  "height": 566768,
+  "tx_index": 93,
+  "time": 1548421146,
+  "block_hash": "000000000000000000cfd7d7ad8a1cc6146a2ae676898a2add37507f0e051410",
+  "summary": {
+    "transactionBytes": 581,
+    "dataBytes": 374,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <title>Page Title</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"main.css\" />\n  <script src=\"main.js\"></script>\n</head>\n<body>\n  <h1>HELLO WORLD</h1>\n</body>\n</html>",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

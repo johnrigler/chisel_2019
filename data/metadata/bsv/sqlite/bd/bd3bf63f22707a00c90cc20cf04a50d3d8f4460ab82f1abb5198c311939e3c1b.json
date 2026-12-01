@@ -1,0 +1,49 @@
+{
+  "txid": "bd3bf63f22707a00c90cc20cf04a50d3d8f4460ab82f1abb5198c311939e3c1b",
+  "height": 567406,
+  "tx_index": 1,
+  "time": 1548801409,
+  "block_hash": "0000000000000000007741795259e86ecb68cc4e8ab1bf2da327d81e4d64caa9",
+  "summary": {
+    "transactionBytes": 1211,
+    "dataBytes": 1001,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nIn their own solitary cells, there are 25 isolated inmates. \nThere's a central cell with one light bulb, which is initially off. \nNo prisoner can see the light in/from central cell from his or her own cell.\nWardens are picking one inmate every day equally, at random, and that prisoner visits the central cell. \nWhile there, the prisoner can toggle the light, if wishes. \nAlso, the prisoner has the option of stating that all of 25 prisoners have been to the central cell by now. \n\nIf this assertion is false, al\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 952,
+        "availableBytes": 952,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 952,
+      "availableBytes": 952,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/bd/bd3bf63f22707a00c90cc20cf04a50d3d8f4460ab82f1abb5198c311939e3c1b-0-1.txt.bin",
+      "sha256": "c00bba51d017c37469ae00a7e5e4a366e74f57a99276e8351d14d88bd6377a6c"
+    }
+  ]
+}

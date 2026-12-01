@@ -1,0 +1,20 @@
+{
+  "txid": "eba8109ea584f6710a497e3755f9befabf86595aae606fcc4aeb932af5c447a7",
+  "height": 567791,
+  "tx_index": 95,
+  "time": 1549029082,
+  "block_hash": "000000000000000000bb7c63eb837811257b18903aa643e275b3a6d4378edc1a",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Php 2:25 Yet I supposed it necessary to send to you Epaphroditus, my brother, and companion in labour, and fellowsoldier, but your messenger, and he that ministered to my wants.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

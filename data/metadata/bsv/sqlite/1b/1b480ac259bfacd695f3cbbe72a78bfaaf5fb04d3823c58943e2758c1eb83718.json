@@ -1,0 +1,20 @@
+{
+  "txid": "1b480ac259bfacd695f3cbbe72a78bfaaf5fb04d3823c58943e2758c1eb83718",
+  "height": 566828,
+  "tx_index": 15,
+  "time": 1548453982,
+  "block_hash": "0000000000000000047b6f0c94d7448dff9327d5e27b078aac742e4690a67a4e",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:45 It is written in the prophets, And they shall be all taught of God. Every man therefore that hath heard, and hath learned of the Father, cometh unto me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

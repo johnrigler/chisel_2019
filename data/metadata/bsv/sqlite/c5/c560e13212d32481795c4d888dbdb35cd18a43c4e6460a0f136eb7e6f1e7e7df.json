@@ -1,0 +1,20 @@
+{
+  "txid": "c560e13212d32481795c4d888dbdb35cd18a43c4e6460a0f136eb7e6f1e7e7df",
+  "height": 568104,
+  "tx_index": 21,
+  "time": 1549224530,
+  "block_hash": "0000000000000000062d5c82afd15f708dab32a72936efa0d44e002b0dd6cdaa",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 4:15 But let none of you suffer as a murderer, or as a thief, or as an evildoer, or as a busybody in other men's matters.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

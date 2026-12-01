@@ -1,0 +1,49 @@
+{
+  "txid": "7a304727ff7fc11916d281118a270e7faea5f48a03713f250ea416109a082593",
+  "height": 568618,
+  "tx_index": 18,
+  "time": 1549535330,
+  "block_hash": "00000000000000000659b72a7aea5fcb994179a06fa4b9b5b851dcc1f3234bae",
+  "summary": {
+    "transactionBytes": 21765,
+    "dataBytes": 21554,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n<head>\n  <meta charset=\"UTF-8\">\n  <script language=\"javascript\" type=\"text/javascript\" src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.0/p5.min.js\"></script>\n  <script language=\"javascript\" type=\"text/javascript\" src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.0/addons/p5.dom.min.js\"></script>\n  <style>\n  body {\n    padding: 50px;\n    font-family: arial;\n    font-size: 12px;\n  }\n\n  </style>\n\n  </head>\n\n  <body>\n    <div id=\"canvascontainer\"></div>\n    <p>\n      speed: <input id=\"speedSli\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 21506,
+        "availableBytes": 21506,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 21506,
+      "availableBytes": 21506,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/7a/7a304727ff7fc11916d281118a270e7faea5f48a03713f250ea416109a082593-0-1.html.bin",
+      "sha256": "fa875ec706f7dfb04aa82ccba5d3e0b3e3da3b7268014d99e658b7223db85336"
+    }
+  ]
+}

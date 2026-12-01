@@ -1,0 +1,48 @@
+{
+  "txid": "94266c4787af937e12fec158abf19c4263a9d6c321242d7d8e8885cfdcee6596",
+  "height": 567453,
+  "tx_index": 22,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 763,
+    "dataBytes": 553,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nSTANLEY\n\t\t\tWhat did Gordon's tie mean?\n\n\t\t\t\t  DESMOND\n\t\t\tWhat?  That's just Gordon's bad taste.\n\n\t\t\t\t  STANLEY\n\t\t\tWhy couldn't he have just told you all\n\t\t\tthese things?\n\n\t\t\t\t  DESMOND\n\t\t\tHe talks loud.  And he loves his code.\n\n\t\t\t\t  STANLEY\n\t\t\tI see.  He does talk loud.\n\n\t\t\t\t  DESMOND\n\t\t\tGordon would not have sent us to Deer\n\t\t\tMeadow without thinking it was a \n\t\t\thigh priority situation.\n\n\t\t\t\t  STANLEY\n\t\t\tIt must be a high priority situation.\n\n12.  EXT.  HIGHWAY - SAME\n\n\tDesmond's car drives off.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 504,
+        "availableBytes": 504,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 504,
+      "availableBytes": 504,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/94/94266c4787af937e12fec158abf19c4263a9d6c321242d7d8e8885cfdcee6596-0-1.txt.bin",
+      "sha256": "d1d151577e88a2732e84374c77ab578f447e70c45ac05ea92c52edaa59f22c35"
+    }
+  ]
+}

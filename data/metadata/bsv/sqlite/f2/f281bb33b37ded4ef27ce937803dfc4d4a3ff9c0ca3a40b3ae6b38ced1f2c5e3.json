@@ -1,0 +1,20 @@
+{
+  "txid": "f281bb33b37ded4ef27ce937803dfc4d4a3ff9c0ca3a40b3ae6b38ced1f2c5e3",
+  "height": 566880,
+  "tx_index": 18,
+  "time": 1548482029,
+  "block_hash": "0000000000000000023136e46878be4fbb4289e46e80d1f1175d9f1da856fdc2",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 9:17 They say unto the blind man again, What sayest thou of him, that he hath opened thine eyes? He said, He is a prophet.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

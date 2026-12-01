@@ -1,0 +1,20 @@
+{
+  "txid": "4669476ed23b83641286450dc5a7105ec302f58aa6372208eb792ab860b1e8af",
+  "height": 566787,
+  "tx_index": 90,
+  "time": 1548433084,
+  "block_hash": "00000000000000000426f0501f7fea6e57bec63cb5d87ded326d1f21abc5a546",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "How Encryption Works\nhttps://youtu.be/1SA4NGsQtsM\nI interview Kieran Mesquita, Head of Blockchain at BlockBoxx, to get a 101 explanation on how encryption works and how it's involved with bitcoin technology.\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

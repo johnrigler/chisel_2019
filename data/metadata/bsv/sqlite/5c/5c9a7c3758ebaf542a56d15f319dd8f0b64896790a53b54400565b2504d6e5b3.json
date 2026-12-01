@@ -1,0 +1,20 @@
+{
+  "txid": "5c9a7c3758ebaf542a56d15f319dd8f0b64896790a53b54400565b2504d6e5b3",
+  "height": 566514,
+  "tx_index": 48,
+  "time": 1548260989,
+  "block_hash": "00000000000000000248d41c0228dcdbd6123467877910818c4b1bee5313c6f1",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 181,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:1 And it came to pass afterward, that he went throughout every city and village, preaching and shewing the glad tidings of the kingdom of God: and the twelve were with him,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

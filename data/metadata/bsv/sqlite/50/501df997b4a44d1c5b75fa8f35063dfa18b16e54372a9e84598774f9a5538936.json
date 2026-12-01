@@ -1,0 +1,20 @@
+{
+  "txid": "501df997b4a44d1c5b75fa8f35063dfa18b16e54372a9e84598774f9a5538936",
+  "height": 569176,
+  "tx_index": 33,
+  "time": 1549871781,
+  "block_hash": "000000000000000003232727bcfcf47ee64b011d9d85fd8ae94c656636cff9f8",
+  "summary": {
+    "transactionBytes": 355,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo.cash (unsplit or BCH) and abc.memo.cash is BCH only.\n\nConfigure your settings if you want to be only on BCH.\n\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "6d7386b14e49819b8eb0db9e55c7a2e2224ccde60dfd7a7c5dd436a9c9ddfc48",
+  "height": 568252,
+  "tx_index": 51,
+  "time": 1549316845,
+  "block_hash": "000000000000000003da0c605de48f41699d19c67c7bcf7167f254fd4e4652a1",
+  "summary": {
+    "transactionBytes": 346,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo.cash should show both sv and abc txs ... It's sad the community have to split where it's not necessary",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

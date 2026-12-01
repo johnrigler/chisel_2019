@@ -1,0 +1,49 @@
+{
+  "txid": "9b25954dc1360bf5481e05af11728abc235e319f002b6f9ac22dee9323a96652",
+  "height": 567471,
+  "tx_index": 23,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 2109,
+    "dataBytes": 1899,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDESMOND\n\t\t\tDid you ever see Teresa take cocaine?\n\n\t\t\t\t   IRENE\n\t\t\tNo.\n\n\t\t\t\t  DESMOND\n\t\t\tDo you take cocaine, Irene?\n\n\t\t\t\t   IRENE\n\t\t\tNo, I do not.  I never took cocaine or any\n\t\t\tother drugs.  I don't take drugs.\n\n\t\t\t\t  STANLEY\n\t\t\tNicotine is a drug.  Caffeine is a drug.\n\n\t\t\t\t   IRENE\n\t\t\tWho's Shorty?  Those drugs are legal.\n\n\t\t\t\t  DESMOND\n\t\t\tHe's with me.\n\t\t\t    (back on the track)\n\t\t\tAnything you would like to tell us about\n\t\t\tTeresa Banks that would help us out?\n\n\t\t\t\t   IRENE\n\t\t\tI've thought about that. \ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 1850,
+        "availableBytes": 1850,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 1850,
+      "availableBytes": 1850,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/9b/9b25954dc1360bf5481e05af11728abc235e319f002b6f9ac22dee9323a96652-0-1.txt.bin",
+      "sha256": "2ee1188aec3b57cf47daa71a452462526f0bb353c2ae71ce42af591d3b0056c5"
+    }
+  ]
+}

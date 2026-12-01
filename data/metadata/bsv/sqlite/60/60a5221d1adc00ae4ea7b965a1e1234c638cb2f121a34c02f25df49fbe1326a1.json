@@ -1,0 +1,20 @@
+{
+  "txid": "60a5221d1adc00ae4ea7b965a1e1234c638cb2f121a34c02f25df49fbe1326a1",
+  "height": 566551,
+  "tx_index": 198,
+  "time": 1548291024,
+  "block_hash": "00000000000000000372455c97769cb80d5adf588c95a548f83b0aadc5e95b63",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 11:4 And forgive us our sins; for we also forgive every one that is indebted to us. And lead us not into temptation; but deliver us from evil.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "d6610fc9b67e54af28bd4ab746070abe73d00dccf33a251fe798aaa1690c39f7",
+  "height": 569394,
+  "tx_index": 2,
+  "time": 1550003069,
+  "block_hash": "000000000000000005ce6d1fb9ab2dbbd716de4253998b2be83e03d998c833d5",
+  "summary": {
+    "transactionBytes": 12252,
+    "dataBytes": 12008,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nascii\nlowes.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 11950,
+        "availableBytes": 11950,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "lowes.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 11950,
+      "availableBytes": 11950,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "lowes.jpg",
+      "path": "data/artifacts/bsv/d6/d6610fc9b67e54af28bd4ab746070abe73d00dccf33a251fe798aaa1690c39f7-0-1.jpg.bin",
+      "sha256": "bbf349c56a61a5948b92798bff4938045782b5bfb73e9930b9aaedb0c5aa0289"
+    }
+  ]
+}

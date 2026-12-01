@@ -1,0 +1,20 @@
+{
+  "txid": "7cdc17ff09d5027b1e6c6166030a7e94cd6c851f14bcde80c547bcb062d2d5b3",
+  "height": 566751,
+  "tx_index": 27,
+  "time": 1548406757,
+  "block_hash": "000000000000000006982aec7006dd838474ccbb378a3748466f226493e2f0c1",
+  "summary": {
+    "transactionBytes": 339,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "amaury's trust-issues seem different; my guess is that he would love to get rid of miners completely",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

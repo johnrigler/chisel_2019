@@ -1,0 +1,20 @@
+{
+  "txid": "e2b3ebe0cd39bc3f1c27a9e7cde3a96ce8922258f4bd0b8bd16a86a59da1869f",
+  "height": 568181,
+  "tx_index": 22,
+  "time": 1549272086,
+  "block_hash": "000000000000000003fe67241d1f88a4fbf50ab456150012d529bea0d753d1e0",
+  "summary": {
+    "transactionBytes": 433,
+    "dataBytes": 197,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 1:4 John to the seven churches which are in Asia: Grace be unto you, and peace, from him which is, and which was, and which is to come; and from the seven Spirits which are before his throne;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

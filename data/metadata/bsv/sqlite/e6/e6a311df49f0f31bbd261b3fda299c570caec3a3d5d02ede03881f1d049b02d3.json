@@ -1,0 +1,20 @@
+{
+  "txid": "e6a311df49f0f31bbd261b3fda299c570caec3a3d5d02ede03881f1d049b02d3",
+  "height": 566530,
+  "tx_index": 30,
+  "time": 1548273305,
+  "block_hash": "0000000000000000073955614591ce1a75ae3a20c8c4a22756a79420f675b187",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: I'm running a dedicated node that allows cheaper transactions that I attempt as primary which this API uses if thats what you mean, I'm actually going to post the network architecture map today.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

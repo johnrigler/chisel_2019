@@ -1,0 +1,20 @@
+{
+  "txid": "0efac13dde06d7f533949d2055c49e0391480f31114bcb034277d444353c32cb",
+  "height": 569389,
+  "tx_index": 39,
+  "time": 1549999771,
+  "block_hash": "000000000000000005468a864507d8371394133615e030cbeff4059ad18298b0",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 192,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "If you have something to contribute, contribute it.  We'll learn, together. I'm all for it, but no more cowardly scheming to keep the public in your clutches.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

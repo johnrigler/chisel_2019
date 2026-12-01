@@ -1,0 +1,48 @@
+{
+  "txid": "101f3d3c8e5bdb58b38c9c2fbd3d64498a70c450a82507ca96a548a62e0d7ca3",
+  "height": 567471,
+  "tx_index": 13,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 602,
+    "dataBytes": 392,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nCable retrieves a box with the paper work and some personal effects.\n\tHe throws it to Desmond.\n\n\t\t\t\t   CABLE\n\t\t\tA basic kill.  Banks was a drifter and\n\t\t\tnobody knew her.  My boys have been all\n\t\t\tover this.  It's a dead end.\n\n\t\t\t\t  DESMOND\n\t\t\tThat's why we're here, Sheriff Cable.\n\t\t\tWhere's the body?\n\n\t\t\t\t   CABLE\n\t\t\tOut back in our morgue\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 343,
+        "availableBytes": 343,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 343,
+      "availableBytes": 343,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/10/101f3d3c8e5bdb58b38c9c2fbd3d64498a70c450a82507ca96a548a62e0d7ca3-0-1.txt.bin",
+      "sha256": "5a12d406ece7da41689441e079645b4f7e360e55d77a09cc470c2df3eb896bbe"
+    }
+  ]
+}

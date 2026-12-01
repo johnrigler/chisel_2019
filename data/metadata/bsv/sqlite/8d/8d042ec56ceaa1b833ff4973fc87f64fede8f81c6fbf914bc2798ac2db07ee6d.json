@@ -1,0 +1,20 @@
+{
+  "txid": "8d042ec56ceaa1b833ff4973fc87f64fede8f81c6fbf914bc2798ac2db07ee6d",
+  "height": 566570,
+  "tx_index": 95,
+  "time": 1548302091,
+  "block_hash": "00000000000000000607e825ee7c9c52735b71e0df8bc619cf757d5c60ca3021",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: Someone moved all their 50 coinbase UTXOs for the year of 2010 on Dec. 8th, 2018: https://blockchair.com/bitcoin-sv/outputs?q=spending_transaction_id(278485043)&s=spending_index(asc)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

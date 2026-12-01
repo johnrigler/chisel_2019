@@ -1,0 +1,20 @@
+{
+  "txid": "b4beb74f662a328aea60db3aad7d66850971096d1d88c1e4edcd3f989dc737f4",
+  "height": 566548,
+  "tx_index": 293,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:20 Notwithstanding in this rejoice not, that the spirits are subject unto you; but rather rejoice, because your names are written in heaven.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

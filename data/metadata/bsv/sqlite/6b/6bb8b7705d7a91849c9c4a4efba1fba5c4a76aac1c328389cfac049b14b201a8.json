@@ -1,0 +1,20 @@
+{
+  "txid": "6bb8b7705d7a91849c9c4a4efba1fba5c4a76aac1c328389cfac049b14b201a8",
+  "height": 566776,
+  "tx_index": 26,
+  "time": 1548426564,
+  "block_hash": "00000000000000000280cfb5e21e460d8d5eafd9337c74b9dadf009fd245184f",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: right now BSV is departing from tradition by not trying at all to get exchanges to list it or make pairs with it and telling them to fuck off",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

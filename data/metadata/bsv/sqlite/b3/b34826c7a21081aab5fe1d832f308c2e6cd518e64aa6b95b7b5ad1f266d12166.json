@@ -1,0 +1,20 @@
+{
+  "txid": "b34826c7a21081aab5fe1d832f308c2e6cd518e64aa6b95b7b5ad1f266d12166",
+  "height": 566805,
+  "tx_index": 86,
+  "time": 1548443510,
+  "block_hash": "00000000000000000563ca0b4d32d5e60dcda8877dcd61016706fca87c50d78f",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Bitcom: Bitcom borrows from the UNIX filesystem metaphor to represent a global directory of Bitcoin application protocols, where:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "ec298b2dc24dbd3aacf3ae9b16c224cd621a931330223e015ac5cd169e94ec84",
+  "height": 567216,
+  "tx_index": 73,
+  "time": 1548682310,
+  "block_hash": "0000000000000000013807a86cc2b35196cff9f44b170f951952053f92abd30d",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 16:34 And when he had brought them into his house, he set meat before them, and rejoiced, believing in God with all his house.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

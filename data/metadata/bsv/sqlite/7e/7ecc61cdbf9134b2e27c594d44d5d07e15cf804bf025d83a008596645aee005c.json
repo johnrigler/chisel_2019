@@ -1,0 +1,20 @@
+{
+  "txid": "7ecc61cdbf9134b2e27c594d44d5d07e15cf804bf025d83a008596645aee005c",
+  "height": 567868,
+  "tx_index": 2,
+  "time": 1549084284,
+  "block_hash": "000000000000000003894c84e45276e21749437f8edc1a4770810d48def06694",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 1:4 Neither give heed to fables and endless genealogies, which minister questions, rather than godly edifying which is in faith: so do.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

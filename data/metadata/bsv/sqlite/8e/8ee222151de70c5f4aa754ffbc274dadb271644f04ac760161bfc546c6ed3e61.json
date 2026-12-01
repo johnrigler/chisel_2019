@@ -1,0 +1,20 @@
+{
+  "txid": "8ee222151de70c5f4aa754ffbc274dadb271644f04ac760161bfc546c6ed3e61",
+  "height": 566493,
+  "tx_index": 64,
+  "time": 1548249232,
+  "block_hash": "000000000000000002a41945842aaa64e951875d0ce81b5c3305ac5e6bd0615e",
+  "summary": {
+    "transactionBytes": 418,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Andreas Antonopoulos  realized that BTC was hijacked, because he posted all about it in 2013: https://bitcointalk.org/index.php?topic=181168.msg1977971#msg1977971\nThen someone sent him a huge \"donation\" of BTC. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

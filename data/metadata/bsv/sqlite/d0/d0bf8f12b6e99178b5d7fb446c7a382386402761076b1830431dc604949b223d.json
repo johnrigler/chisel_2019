@@ -1,0 +1,20 @@
+{
+  "txid": "d0bf8f12b6e99178b5d7fb446c7a382386402761076b1830431dc604949b223d",
+  "height": 567047,
+  "tx_index": 35,
+  "time": 1548592070,
+  "block_hash": "0000000000000000050b61cc460e0a986216102befe04135afdf9121dff963ba",
+  "summary": {
+    "transactionBytes": 507,
+    "dataBytes": 297,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "text/plain\nbitcoin-cli getpeerinfo | jq '[ .[] | .subver + .addr ] | sort' ; for IP in $(bitcoin-cli getpeerinfo | jq -r '.[] | .addr as $a | .subver | select(contains(\"SV\") or contains(\"sv\") | not) | $a | split(\":\")[0]') ; do bitcoin-cli setban $IP add; done ; bitcoin-cli getconnectioncount\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

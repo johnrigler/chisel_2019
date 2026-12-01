@@ -1,0 +1,20 @@
+{
+  "txid": "a4fc508f3cfd68d939654d6847abb69a06840c13451baadf6d835e8cbad3b90d",
+  "height": 567067,
+  "tx_index": 53,
+  "time": 1548603444,
+  "block_hash": "000000000000000001dc3d40fc7c04bdfa57f64bdbe108f56ab48bd93fc42e2a",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 5:24 Now when the high priest and the captain of the temple and the chief priests heard these things, they doubted of them whereunto this would grow.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

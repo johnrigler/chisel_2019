@@ -1,0 +1,49 @@
+{
+  "txid": "cd4444559f3d108af0892cb3762cd0ff696d909d769e8da6df773cd0f82a175c",
+  "height": 567275,
+  "tx_index": 19,
+  "time": 1548723307,
+  "block_hash": "000000000000000006432640052676b157d86b0c7acc4c50464fe672498750fe",
+  "summary": {
+    "transactionBytes": 12966,
+    "dataBytes": 12756,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n  0\nSECTION\n  2\nHEADER\n  9\n$ACADVER\n  1\nAC1009\n  9\n$INSBASE\n 10\n0.0\n 20\n0.0\n 30\n0.0\n  9\n$EXTMIN\n 10\n1.0000000000000000E+20\n 20\n1.0000000000000000E+20\n 30\n1.0000000000000000E+20\n  9\n$EXTMAX\n 10\n0.0\n 20\n0.0\n 30\n0.0\n  9\n$LIMMIN\n 10\n0.0\n 20\n0.0\n  9\n$LIMMAX\n 10\n53600.0\n 20\n41400.0\n  9\n$ORTHOMODE\n 70\n     1\n  9\n$REGENMODE\n 70\n     1\n  9\n$FILLMODE\n 70\n     1\n  9\n$QTEXTMODE\n 70\n     0\n  9\n$MIRRTEXT\n 70\n     0\n  9\n$DRAGMODE\n 70\n     2\n  9\n$LTSCALE\n 40\n1.0\n  9\n$OSMODE\n 70\n   175\n  9\n$ATTMODE\n 70\n     1\n  9\n$TEXTSIZE\n\ntext/plain\nutf8\nacad_test_1.dxf",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 12693,
+        "availableBytes": 12693,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "acad_test_1.dxf"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 12693,
+      "availableBytes": 12693,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "acad_test_1.dxf",
+      "path": "data/artifacts/bsv/cd/cd4444559f3d108af0892cb3762cd0ff696d909d769e8da6df773cd0f82a175c-0-1.txt.bin",
+      "sha256": "733d473b8b91c35f9cf719724e04beb7cfe2464b6464680d175639795d248d04"
+    }
+  ]
+}

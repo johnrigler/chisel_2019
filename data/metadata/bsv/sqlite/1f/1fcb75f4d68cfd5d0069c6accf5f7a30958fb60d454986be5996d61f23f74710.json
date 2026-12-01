@@ -1,0 +1,49 @@
+{
+  "txid": "1fcb75f4d68cfd5d0069c6accf5f7a30958fb60d454986be5996d61f23f74710",
+  "height": 567289,
+  "tx_index": 37,
+  "time": 1548733324,
+  "block_hash": "000000000000000004235bf47ed6084cbd76da60a8bba3dc57a2e4ecf7e5ab17",
+  "summary": {
+    "transactionBytes": 1387,
+    "dataBytes": 1177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<canvas id=\"gc\" width=\"400\" height=\"400\"></canvas>\n<script>\nwindow.onload=function() {\n\tcanv=document.getElementById(\"gc\");\n\tctx=canv.getContext(\"2d\");\n\tdocument.addEventListener(\"keydown\",keyPush);\n\tsetInterval(game,1000/15);\n}\npx=py=10;\ngs=tc=20;\nax=ay=15;\nxv=yv=0;\ntrail=[];\ntail = 5;\nfunction game() {\n\tpx+=xv;\n\tpy+=yv;\n\tif(px<0) {\n\t\tpx= tc-1;\n\t}\n\tif(px>tc-1) {\n\t\tpx= 0;\n\t}\n\tif(py<0) {\n\t\tpy= tc-1;\n\t}\n\tif(py>tc-1) {\n\t\tpy= 0;\n\t}\n\tctx.fillStyle=\"black\";\n\tctx.fillRect(0,0,canv.width,canv.height);\n\n\tctx.fillSty\ntext/html\nutf8\nsnake.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1120,
+        "availableBytes": 1120,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "snake.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1120,
+      "availableBytes": 1120,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "snake.html",
+      "path": "data/artifacts/bsv/1f/1fcb75f4d68cfd5d0069c6accf5f7a30958fb60d454986be5996d61f23f74710-0-1.html.bin",
+      "sha256": "1686142c720831779aa3b2b85d390c528775a1e7ca1e54916f9dad36ef1079a4"
+    }
+  ]
+}

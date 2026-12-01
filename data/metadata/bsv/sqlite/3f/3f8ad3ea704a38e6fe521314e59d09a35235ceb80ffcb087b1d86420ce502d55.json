@@ -1,0 +1,20 @@
+{
+  "txid": "3f8ad3ea704a38e6fe521314e59d09a35235ceb80ffcb087b1d86420ce502d55",
+  "height": 566570,
+  "tx_index": 103,
+  "time": 1548302091,
+  "block_hash": "00000000000000000607e825ee7c9c52735b71e0df8bc619cf757d5c60ca3021",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:8 Also I say unto you, Whosoever shall confess me before men, him shall the Son of man also confess before the angels of God:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "95fd51b55ec9a73cec6fd9270cd9c4bb36930be5ed46d0a86ec2ebcc8059491c",
+  "height": 566740,
+  "tx_index": 215,
+  "time": 1548400624,
+  "block_hash": "0000000000000000061e1e6b545d87e850c22c17fbac3f0a119437672e35a601",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:1 Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

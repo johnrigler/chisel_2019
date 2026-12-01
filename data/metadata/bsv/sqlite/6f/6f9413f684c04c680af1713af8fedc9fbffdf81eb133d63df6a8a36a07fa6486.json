@@ -1,0 +1,20 @@
+{
+  "txid": "6f9413f684c04c680af1713af8fedc9fbffdf81eb133d63df6a8a36a07fa6486",
+  "height": 566922,
+  "tx_index": 23,
+  "time": 1548512209,
+  "block_hash": "0000000000000000006eb4386328ad3474bc1179be7a3fe729f250265a2fa53a",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: it's ok! interface needs some polish! lots of stuff should be links but isn't?? like it says the name of a channel but it's not a link to the channel :/",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

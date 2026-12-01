@@ -1,0 +1,20 @@
+{
+  "txid": "ae52f4316a59feb6f87cdac1830e8f52a922e65cedbb387fc2cf37460983f83c",
+  "height": 567269,
+  "tx_index": 9,
+  "time": 1548720983,
+  "block_hash": "0000000000000000054e171275a1ed239830de8b63617506ae534ae9eab81acf",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 22:26 When the centurion heard that, he went and told the chief captain, saying, Take heed what thou doest: for this man is a Roman.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

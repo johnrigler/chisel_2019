@@ -1,0 +1,20 @@
+{
+  "txid": "7614b72fc36b7907065100e334ea2c0e3c36a10ff6f266a7f47141bd583416f1",
+  "height": 566991,
+  "tx_index": 36,
+  "time": 1548563450,
+  "block_hash": "000000000000000007b29ceac0b73bbabd350cf39cf18af84ef2a7d03d73662f",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:1 The first day of the week cometh Mary Magdalene early, when it was yet dark, unto the sepulchre, and seeth the stone taken away from the sepulchre.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

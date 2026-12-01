@@ -1,0 +1,20 @@
+{
+  "txid": "de0b6b3c7d2ed6912899a207e6697a9573aba0ef8e986c0a427d1b725815d4ab",
+  "height": 568298,
+  "tx_index": 18,
+  "time": 1549343886,
+  "block_hash": "0000000000000000022517e1ada89ef5509293c4c26106d51fdb655a950b0d19",
+  "summary": {
+    "transactionBytes": 438,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 22:11 He that is unjust, let him be unjust still: and he which is filthy, let him be filthy still: and he that is righteous, let him be righteous still: and he that is holy, let him be holy still.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

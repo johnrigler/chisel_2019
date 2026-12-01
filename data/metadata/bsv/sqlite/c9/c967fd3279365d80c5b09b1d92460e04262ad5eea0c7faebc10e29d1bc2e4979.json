@@ -1,0 +1,20 @@
+{
+  "txid": "c967fd3279365d80c5b09b1d92460e04262ad5eea0c7faebc10e29d1bc2e4979",
+  "height": 567558,
+  "tx_index": 48,
+  "time": 1548893509,
+  "block_hash": "00000000000000000334c4b8a5bdfa222bb83b36351960ca966350d7d15f2c86",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 13:11 When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

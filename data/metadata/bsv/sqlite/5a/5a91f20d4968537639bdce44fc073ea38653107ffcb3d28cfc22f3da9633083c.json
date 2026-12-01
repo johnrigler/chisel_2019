@@ -1,0 +1,20 @@
+{
+  "txid": "5a91f20d4968537639bdce44fc073ea38653107ffcb3d28cfc22f3da9633083c",
+  "height": 567500,
+  "tx_index": 30,
+  "time": 1548857164,
+  "block_hash": "00000000000000000757b1bfb1cddae2182c1ecf432d3f942c2b68139c4db73b",
+  "summary": {
+    "transactionBytes": 426,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 6:7 Now therefore there is utterly a fault among you, because ye go to law one with another. Why do ye not rather take wrong? why do ye not rather suffer yourselves to be defrauded?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

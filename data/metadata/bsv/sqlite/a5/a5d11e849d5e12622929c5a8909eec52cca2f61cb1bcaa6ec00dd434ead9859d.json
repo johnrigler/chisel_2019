@@ -1,0 +1,20 @@
+{
+  "txid": "a5d11e849d5e12622929c5a8909eec52cca2f61cb1bcaa6ec00dd434ead9859d",
+  "height": 568276,
+  "tx_index": 20,
+  "time": 1549331166,
+  "block_hash": "000000000000000003f84c6633693652b924f633ac8661ac5389b786dd171cc9",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 19:5 And a voice came out of the throne, saying, Praise our God, all ye his servants, and ye that fear him, both small and great.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "8375cb0d4f80c2f47141c27e69683c24457c7a250f14c17e332c510a2c0830ec",
+  "height": 566722,
+  "tx_index": 57,
+  "time": 1548387350,
+  "block_hash": "00000000000000000220072e5b0b396bd1ea129cdddec6b99a3fe111d9956e6e",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:2 And they began to accuse him, saying, We found this fellow perverting the nation, and forbidding to give tribute to Caesar, saying that he himself is Christ a King.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

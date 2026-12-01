@@ -1,0 +1,20 @@
+{
+  "txid": "f73883063ef0e51c82557624108fcbc0d88660bbf5ad5dc79a0a4483265ae45d",
+  "height": 568805,
+  "tx_index": 50,
+  "time": 1549651731,
+  "block_hash": "00000000000000000211fc6cfaf5ec8eacff68606c2ff221df21a7ca1a2f2af1",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Everything is finalised in a couple of seconds\nIf there is a constant stream of 20txs/sec (or more) will it be slower ?\nWaiting for the next stress test to see how Avalanche handles it",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

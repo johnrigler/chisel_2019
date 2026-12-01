@@ -1,0 +1,20 @@
+{
+  "txid": "4b054eb1c8f1c3b915d7609cabf8ec562ddc463db7c0a3becc04552c4c3b8324",
+  "height": 567052,
+  "tx_index": 31,
+  "time": 1548594664,
+  "block_hash": "00000000000000000968a1172ae77ff2b2cc140d9f7d0d918bed2b1e0dca474f",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "https://memo.cash/post/7732048120e10cbbf038703ef409627c0ab77dccd7375ebbd8896022b333281b Good feature for BCH.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

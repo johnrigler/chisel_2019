@@ -1,0 +1,20 @@
+{
+  "txid": "51de0c436d611d9b0ae0fbcda1ab47eed151172b6335df54af2ac420177998db",
+  "height": 567998,
+  "tx_index": 1,
+  "time": 1549153069,
+  "block_hash": "00000000000000000072a1cae9706cb7c0b28cdd30a450bcb506984c3314f009",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 211,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The network effect is too strong with apps. ie - you can't compete with Twitter by making Twitter clone.\nYou are already seeing this with bitdb. Explosion on BSV, nothing on BCH",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

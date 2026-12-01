@@ -1,0 +1,20 @@
+{
+  "txid": "28c107d75e04d3136ca2cf554a3f6189288a646d91d7dbcf8885640c3ce1d03d",
+  "height": 567859,
+  "tx_index": 37,
+  "time": 1549077246,
+  "block_hash": "00000000000000000496d9c4d95bb257d159dccba7d6d5b44ea46aec8832aa03",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Thess 1:9 Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

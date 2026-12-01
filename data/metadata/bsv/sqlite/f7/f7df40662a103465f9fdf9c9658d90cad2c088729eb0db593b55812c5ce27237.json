@@ -1,0 +1,20 @@
+{
+  "txid": "f7df40662a103465f9fdf9c9658d90cad2c088729eb0db593b55812c5ce27237",
+  "height": 569226,
+  "tx_index": 27,
+  "time": 1549901689,
+  "block_hash": "0000000000000000081c9071d9326c461661d2f00e653a9e66045dc327062e85",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: otoh they're still essential to the chain, they're essential to verify the chain from the genesis block, they're hashed into the blocks they're in",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

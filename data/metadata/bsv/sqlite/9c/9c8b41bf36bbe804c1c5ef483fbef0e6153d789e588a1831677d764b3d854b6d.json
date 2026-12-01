@@ -1,0 +1,20 @@
+{
+  "txid": "9c8b41bf36bbe804c1c5ef483fbef0e6153d789e588a1831677d764b3d854b6d",
+  "height": 566547,
+  "tx_index": 208,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 334,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: Radagast: I got the original BlackNet announcement off of an MIT archive, and I created the large OP_RETURN transaction :)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b76d8b3019c817ee9e10a4c95e03c934e7d04733bb2db66d71678680ee68a8aa",
+  "height": 566934,
+  "tx_index": 110,
+  "time": 1548519266,
+  "block_hash": "000000000000000000d96a675d088991ba21f35f4447c01ce1f3971aad7ce4fd",
+  "summary": {
+    "transactionBytes": 435,
+    "dataBytes": 199,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:29 For some of them thought, because Judas had the bag, that Jesus had said unto him, Buy those things that we have need of against the feast; or, that he should give something to the poor.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

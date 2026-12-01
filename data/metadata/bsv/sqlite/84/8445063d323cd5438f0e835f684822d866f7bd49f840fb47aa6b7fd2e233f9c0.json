@@ -1,0 +1,20 @@
+{
+  "txid": "8445063d323cd5438f0e835f684822d866f7bd49f840fb47aa6b7fd2e233f9c0",
+  "height": 569323,
+  "tx_index": 15,
+  "time": 1549956323,
+  "block_hash": "000000000000000004c3fd89c63bcf2c3b58deec5391a8a911457bc96839bf21",
+  "summary": {
+    "transactionBytes": 1230,
+    "dataBytes": 19,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "SendRandomRedBag_37",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

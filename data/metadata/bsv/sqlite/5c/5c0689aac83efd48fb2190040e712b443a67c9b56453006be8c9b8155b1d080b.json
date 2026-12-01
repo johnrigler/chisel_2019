@@ -1,0 +1,20 @@
+{
+  "txid": "5c0689aac83efd48fb2190040e712b443a67c9b56453006be8c9b8155b1d080b",
+  "height": 566761,
+  "tx_index": 71,
+  "time": 1548415733,
+  "block_hash": "00000000000000000605370d0d23c2a6c8bc6775db09ac58d7f66b7cec7bb384",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "/logout: when i program, i typically ALWAYS look for a string terminator, to prevent people from playing games like overrunning their username with the logout command",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

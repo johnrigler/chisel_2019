@@ -1,0 +1,49 @@
+{
+  "txid": "a0959d3ec0ee33699aa52f84764d527d65d7bfe9f446d3dfaa0e62584bd7d6be",
+  "height": 567530,
+  "tx_index": 42,
+  "time": 1548871792,
+  "block_hash": "000000000000000003caeb64bcc241d2dc39c18a5dfa9482221102cf7ff3efbd",
+  "summary": {
+    "transactionBytes": 8142,
+    "dataBytes": 7934,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<head>\n  <!-- Piano Code by Caroline Gabriel  -->\n  <!-- Some changes made by $Pete, @Pieter89077035 because I wanted the audio experience. and US keyboard :-) -->\n  <title>Piano</title>\n  <style type=\"text/css\">\n    html  {\n      background: #000;\n      font-family: 'Noto Serif', serif;\n      -webkit-font-smoothing: antialiased;\n      text-align: center;\n    }\n    header {\n      position: relative;\n      margin: 30px 0;\n    }\n    header:after {\n      content: '';\n      width: 460px;\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 7891,
+        "availableBytes": 7891,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 7891,
+      "availableBytes": 7891,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a0/a0959d3ec0ee33699aa52f84764d527d65d7bfe9f446d3dfaa0e62584bd7d6be-0-1.html.bin",
+      "sha256": "96cb3c983ab1c13748ac2385d504d4f2641c0e48da9d1e95f009704d6e309107"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "53b3b84fb0fb41b65a6e811fef9cc8d66af397568c8c688f832d93da32e85aaa",
+  "height": 567424,
+  "tx_index": 60,
+  "time": 1548818149,
+  "block_hash": "000000000000000000460e31a0a387d0ea39e3fa76b409bd31e448ded927d65e",
+  "summary": {
+    "transactionBytes": 508,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Ed\nThis will be my LAST memo post using BCH... switching to BSV now... 65K characters to write as much as you like... you should try it using sv.memo.cash",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "168b287b091b56bbbbd3f01afaa15fd40b51172a863c7b3531cf108d5b52362c",
+  "height": 568674,
+  "tx_index": 25,
+  "time": 1549574033,
+  "block_hash": "0000000000000000040688c1b210a071feca548c17e8d02977b250277af4a81d",
+  "summary": {
+    "transactionBytes": 350,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Made an anti-LN tweet with my alt account with the #CultOfCore hashtag and the account immediately got banned.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

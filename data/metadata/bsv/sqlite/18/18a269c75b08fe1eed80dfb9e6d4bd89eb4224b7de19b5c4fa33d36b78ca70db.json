@@ -1,0 +1,20 @@
+{
+  "txid": "18a269c75b08fe1eed80dfb9e6d4bd89eb4224b7de19b5c4fa33d36b78ca70db",
+  "height": 568187,
+  "tx_index": 10,
+  "time": 1549275187,
+  "block_hash": "00000000000000000032e7dcf5941699a5b005c64b027c6fdfc76aaddca9132b",
+  "summary": {
+    "transactionBytes": 439,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 2:5 Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly, and will remove thy candlestick out of his place, except thou repent.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

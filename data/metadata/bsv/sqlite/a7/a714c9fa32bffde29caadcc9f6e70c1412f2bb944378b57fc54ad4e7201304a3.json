@@ -1,0 +1,20 @@
+{
+  "txid": "a714c9fa32bffde29caadcc9f6e70c1412f2bb944378b57fc54ad4e7201304a3",
+  "height": 566504,
+  "tx_index": 28,
+  "time": 1548253489,
+  "block_hash": "000000000000000001b5c518552bd11fb23424623bf84846fc9cd09e5fc65a50",
+  "summary": {
+    "transactionBytes": 434,
+    "dataBytes": 197,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 7:8 For I also am a man set under authority, having under me soldiers, and I say unto one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

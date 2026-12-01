@@ -1,0 +1,20 @@
+{
+  "txid": "a4483f78cbfb58b10e94d475474221e056c0133de5c270eec6d655ec3433be25",
+  "height": 566917,
+  "tx_index": 17,
+  "time": 1548507068,
+  "block_hash": "000000000000000005f27a4af6e4819b4294ab5bc51a2f7c692d75dc71db0cc7",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 201,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "We have some fantastic developments planned for ElectrumSV this year, from scalability to usability to exciting new features using on-chain metadata.\n\nYou will not recognise us in a few months' time.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

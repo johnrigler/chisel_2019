@@ -1,0 +1,20 @@
+{
+  "txid": "40a882d28d7c88526200ef35edcaf51243c658dd7e032cbc785904200bc5e562",
+  "height": 566626,
+  "tx_index": 257,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 17:24 For as the lightning, that lighteneth out of the one part under heaven, shineth unto the other part under heaven; so shall also the Son of man be in his day.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

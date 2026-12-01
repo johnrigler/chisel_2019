@@ -1,0 +1,20 @@
+{
+  "txid": "a3a083ac68c3f9f0bc853de1724ea301c4bfcef597d64198b7bc57d093f50523",
+  "height": 566943,
+  "tx_index": 57,
+  "time": 1548526884,
+  "block_hash": "0000000000000000057dd6070cd476d7ba7894d17c51fe1ec14edb49440477d7",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 15:2 Every branch in me that beareth not fruit he taketh away: and every branch that beareth fruit, he purgeth it, that it may bring forth more fruit.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

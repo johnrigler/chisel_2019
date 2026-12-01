@@ -1,0 +1,20 @@
+{
+  "txid": "bc643f10713f15116c6f440d3506d739b006d6a405e915aea168cd1cc19d64bf",
+  "height": 566691,
+  "tx_index": 31,
+  "time": 1548370224,
+  "block_hash": "0000000000000000034174f40b1e806e505037a2022715be4586c99cb470a110",
+  "summary": {
+    "transactionBytes": 432,
+    "dataBytes": 195,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Introduction to A Course In Miracles. This is a course in miracles. It is a required course. Only the time you take it is voluntary.\nFree will does not mean that you can establish the curriculum.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

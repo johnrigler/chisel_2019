@@ -1,0 +1,20 @@
+{
+  "txid": "9ffe09250b3a02025023b0e3bbb58178526e2e821244589d67386f5748c99e56",
+  "height": 566758,
+  "tx_index": 16,
+  "time": 1548413484,
+  "block_hash": "000000000000000001462cb29b6fd926cbbba7e53eaeb54ea82829273eb5b7c4",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:23 He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

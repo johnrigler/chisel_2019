@@ -1,0 +1,49 @@
+{
+  "txid": "3fff512aab002e4fd633ae9894fde5cb33bf77fa1b489202f445469e15fdac7b",
+  "height": 569039,
+  "tx_index": 2,
+  "time": 1549786715,
+  "block_hash": "00000000000000000562cc2c62f311eea081ef4b234927320490b6a19f6bf25f",
+  "summary": {
+    "transactionBytes": 29752,
+    "dataBytes": 29507,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\napplication/vnd.openxmlformats-officedocument.wordprocessingml.document\nbinary\nLOTTO BSV.docx",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "mimeSource": "declared",
+        "bytes": 29382,
+        "availableBytes": 29382,
+        "complete": true,
+        "encoding": "binary",
+        "name": "LOTTO BSV.docx"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "mimeSource": "declared",
+      "bytes": 29382,
+      "availableBytes": 29382,
+      "complete": true,
+      "encoding": "binary",
+      "name": "LOTTO BSV.docx",
+      "path": "data/artifacts/bsv/3f/3fff512aab002e4fd633ae9894fde5cb33bf77fa1b489202f445469e15fdac7b-0-1.docx.bin",
+      "sha256": "19ce64c519d965b81ec1dd8a5f93ee9b0a5f1047f03a4a998553479152da5aee"
+    }
+  ]
+}

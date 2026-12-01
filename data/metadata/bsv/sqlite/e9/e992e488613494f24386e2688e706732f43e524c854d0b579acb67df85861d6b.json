@@ -1,0 +1,20 @@
+{
+  "txid": "e992e488613494f24386e2688e706732f43e524c854d0b579acb67df85861d6b",
+  "height": 569067,
+  "tx_index": 17,
+  "time": 1549808190,
+  "block_hash": "000000000000000001ba71846b438c163b00693472aaef2b3180f0d727cb238c",
+  "summary": {
+    "transactionBytes": 636,
+    "dataBytes": 427,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1AKyFQWGGrpj1Nwp6H6uUEercQP213zj3P\nfile/new\n/**\n * @function    file/new\n * @description Initiates a simple file object.\n * @param       {string}  type  File media-type\n * @param       {buffer}  data  File blob data\n * @return      {object}\n */\nmodule.exports = ({ ctx }, type, data) => {\n  if ( !type || !type.length || !data ) {\n    throw new Error('Invalid arguments');\n  }\n  return {\n    data,\n    type: type.toString()\n  }\n}",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

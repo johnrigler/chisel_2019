@@ -1,0 +1,48 @@
+{
+  "txid": "d49092bc34cbdfbdb29a7cd257746bd17cede329a85cba6cd515bd0afba3ee35",
+  "height": 568566,
+  "tx_index": 68,
+  "time": 1549509305,
+  "block_hash": "00000000000000000116dfdd6271d75a8d9bcb6911a7e00a60b6b2b85f53a9a2",
+  "summary": {
+    "transactionBytes": 760,
+    "dataBytes": 517,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<body>\n\n<h2>Celsius into Fahrenheit</h2>\n\n<script type=\"text/javascript\">\nfunction temp (form) {\n  form.fahrenheit.value = form.celsius.value*1.8+32;\n}\n</script>\n\n<form>\n<div align=\"center\"><center><p><input type=\"text\" size=\"15\" name=\"celsius\"> <strong>Degrees\nCelsius</strong> <input type=\"button\" value=\" = \" onclick=\"temp(this.form)\"> <input\nType=\"text\" size=\"15\" name=\"fahrenheit\"> <strong>Degrees Fahrenheit</strong> </p>\n</center></div>\n</form>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 474,
+        "availableBytes": 474,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 474,
+      "availableBytes": 474,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/d4/d49092bc34cbdfbdb29a7cd257746bd17cede329a85cba6cd515bd0afba3ee35-0-1.html.bin",
+      "sha256": "36e7a4e0125ced556b53ad88dcc1509bdc712ac0e60b45dbaf9b4e5ecf8ed370"
+    }
+  ]
+}

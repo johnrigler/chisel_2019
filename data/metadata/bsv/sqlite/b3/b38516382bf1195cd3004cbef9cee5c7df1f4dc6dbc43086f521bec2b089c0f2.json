@@ -1,0 +1,20 @@
+{
+  "txid": "b38516382bf1195cd3004cbef9cee5c7df1f4dc6dbc43086f521bec2b089c0f2",
+  "height": 567744,
+  "tx_index": 6,
+  "time": 1548998402,
+  "block_hash": "000000000000000006b185f7512cf1e05b111fa01eefbe7008578f5cc2b86ff2",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 2:19 Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints, and of the household of God;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

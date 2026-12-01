@@ -1,0 +1,20 @@
+{
+  "txid": "182a828147d833c8114a5f17dde67d52afa37f7f56959d6acd168c0e4b45fc76",
+  "height": 567238,
+  "tx_index": 23,
+  "time": 1548698605,
+  "block_hash": "000000000000000003de9f3af19766d0038de653b98312edc483a37d8a58c60f",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Combining inputs can taint non-split coins with split coins, so as a precaution it is disabled by default.  It could be better and improvements are planned.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

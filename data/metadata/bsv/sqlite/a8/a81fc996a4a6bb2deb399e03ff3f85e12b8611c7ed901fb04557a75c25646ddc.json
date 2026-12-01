@@ -1,0 +1,20 @@
+{
+  "txid": "a81fc996a4a6bb2deb399e03ff3f85e12b8611c7ed901fb04557a75c25646ddc",
+  "height": 566609,
+  "tx_index": 24,
+  "time": 1548329989,
+  "block_hash": "0000000000000000059f34505a956d6d905add62573830237069216f556ab2e0",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:3 Then the steward said within himself, What shall I do? for my lord taketh away from me the stewardship: I cannot dig; to beg I am ashamed.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

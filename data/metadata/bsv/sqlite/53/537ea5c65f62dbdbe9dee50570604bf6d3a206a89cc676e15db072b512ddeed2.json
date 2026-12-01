@@ -1,0 +1,20 @@
+{
+  "txid": "537ea5c65f62dbdbe9dee50570604bf6d3a206a89cc676e15db072b512ddeed2",
+  "height": 567123,
+  "tx_index": 17,
+  "time": 1548633066,
+  "block_hash": "00000000000000000246d51914e15a8330659e929b902be547267b6cad522972",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 9:29 And he spake boldly in the name of the Lord Jesus, and disputed against the Grecians: but they went about to slay him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "5728579351397d05f96d8673fbd7ab18788a2bb57798d771ae6aeed88a3fbd87",
+  "height": 567128,
+  "tx_index": 2,
+  "time": 1548635164,
+  "block_hash": "000000000000000007cd3397bb7af02df70ccdfd0729ae833c253c0ec186cb3d",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 10:2 A devout man, and one that feared God with all his house, which gave much alms to the people, and prayed to God alway.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

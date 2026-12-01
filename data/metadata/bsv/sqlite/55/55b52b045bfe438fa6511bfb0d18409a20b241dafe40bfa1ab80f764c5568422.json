@@ -1,0 +1,20 @@
+{
+  "txid": "55b52b045bfe438fa6511bfb0d18409a20b241dafe40bfa1ab80f764c5568422",
+  "height": 567785,
+  "tx_index": 52,
+  "time": 1549024205,
+  "block_hash": "0000000000000000068f67f23af08e8992180b6c1d38c1c22d9350bffb9d06e5",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "You guessed. https://github.com/bitcoin-sv/bitcoin-sv/blob/master/src/script/standard.h line 30\n```\nstatic const unsigned int MAX_OP_RETURN_RELAY = 223;\n```",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

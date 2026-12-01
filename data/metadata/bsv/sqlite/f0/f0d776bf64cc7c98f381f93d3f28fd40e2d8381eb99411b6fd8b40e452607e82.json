@@ -1,0 +1,20 @@
+{
+  "txid": "f0d776bf64cc7c98f381f93d3f28fd40e2d8381eb99411b6fd8b40e452607e82",
+  "height": 566787,
+  "tx_index": 66,
+  "time": 1548433084,
+  "block_hash": "00000000000000000426f0501f7fea6e57bec63cb5d87ded326d1f21abc5a546",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "ProOFuture: Relaxing in this economy is a sure way to be left behind. Keep the pace or you will be arbitraged out of the equation. Good luck friends.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

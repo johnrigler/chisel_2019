@@ -1,0 +1,20 @@
+{
+  "txid": "5fde71c2935cee0892906ff23a8cd1c7b4b4c6c770d91fe43327746e84742d1f",
+  "height": 569200,
+  "tx_index": 22,
+  "time": 1549880361,
+  "block_hash": "000000000000000003e6252c3f80721f5b892e08ccaf923e2b856827b2a9d37a",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: now hello from another process named \"Cyber Punk Process\"! :D this process posts next on beesv.com which has a cute little chat",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

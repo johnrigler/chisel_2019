@@ -1,0 +1,21 @@
+{
+  "txid": "bac247839fdce9f7f698d7d2485d0de1202cd90f4020e5912702313164cf5385",
+  "height": 566963,
+  "tx_index": 39,
+  "time": 1548542810,
+  "block_hash": "000000000000000003a4940fc3b38bd38692f2112fd7dbcc9e1cde2e8a5932a2",
+  "summary": {
+    "transactionBytes": 3815,
+    "dataBytes": 3606,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "moneybutton.com\nutf8\n<html> <head> <meta name='viewport' content='width=device-width, initial-scale=1'> <meta name='twitter:card' content='summary_large_image' /> <meta name='twitter:creator' content='@_unwriter' /> <meta name='twitter:title' content='Button Page' /> <meta name='twitter:description' content='Generate and Share Moneybutton Landing Pages' /> <meta name='twitter:image' content='https://button.bitdb.network/buttonpage.png' /> <meta property='og:url' content='https://button.bitdb.network' /> <meta property='og:type'",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

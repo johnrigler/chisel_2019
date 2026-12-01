@@ -1,0 +1,20 @@
+{
+  "txid": "133e0241b2696b61779ab03def762567192f5923dcb1ddf2ccfa6e283710f9b6",
+  "height": 566772,
+  "tx_index": 3,
+  "time": 1548422601,
+  "block_hash": "0000000000000000061cf099cd7794bd8613271d286c47af9afac78806aa1742",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:11 Verily, verily, I say unto thee, We speak that we do know, and testify that we have seen; and ye receive not our witness.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

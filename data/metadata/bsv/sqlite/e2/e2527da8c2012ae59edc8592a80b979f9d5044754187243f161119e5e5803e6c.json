@@ -1,0 +1,20 @@
+{
+  "txid": "e2527da8c2012ae59edc8592a80b979f9d5044754187243f161119e5e5803e6c",
+  "height": 567567,
+  "tx_index": 39,
+  "time": 1548902873,
+  "block_hash": "000000000000000004be9f0f73c6224f2c2b370e42135a0557ea37d05510337a",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 15:3 For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

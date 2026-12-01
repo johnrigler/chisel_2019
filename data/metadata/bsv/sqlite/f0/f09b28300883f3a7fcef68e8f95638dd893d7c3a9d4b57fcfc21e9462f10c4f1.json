@@ -1,0 +1,20 @@
+{
+  "txid": "f09b28300883f3a7fcef68e8f95638dd893d7c3a9d4b57fcfc21e9462f10c4f1",
+  "height": 566921,
+  "tx_index": 61,
+  "time": 1548511761,
+  "block_hash": "000000000000000003c88d9be3feabcad62e133f1e481b6d2f5b3577e88caf3c",
+  "summary": {
+    "transactionBytes": 438,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:35 Then Jesus said unto them, Yet a little while is the light with you. Walk while ye have the light, lest darkness come upon you: for he that walketh in darkness knoweth not whither he goeth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

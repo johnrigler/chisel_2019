@@ -1,0 +1,49 @@
+{
+  "txid": "6a656806cee20e3849a6725ad9ac5008ccaf8fe2dee760958cb2f2e79799f15d",
+  "height": 567650,
+  "tx_index": 9,
+  "time": 1548949441,
+  "block_hash": "00000000000000000593050912528907ab86cd2df35fc8f0534f9e9a3dc2517f",
+  "summary": {
+    "transactionBytes": 28898,
+    "dataBytes": 28687,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n// Remix.js\n// Thor Kell & Paul Lamere, 12/2012\n// Based on Paul Lamere's Infinite Jukebox and assorted other javascript projects\n\nfunction createJRemixer(context, jquery, apiKey) {\n    var $ = jquery;\n    $.ajaxSetup({ cache: false });\n\n    var remixer = {\n        // If you have an EN TRack ID and the location of the audio.\n        remixTrackById: function(trackID, trackURL, callback) {\n            var track;\n            var url = '//developer.echonest.com/api/v4/track/profile?format=json&bucket=audio_summ\ntext/javascript\nutf8\nremix.js",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 28626,
+        "availableBytes": 28626,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "remix.js"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 28626,
+      "availableBytes": 28626,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "remix.js",
+      "path": "data/artifacts/bsv/6a/6a656806cee20e3849a6725ad9ac5008ccaf8fe2dee760958cb2f2e79799f15d-0-1.js.bin",
+      "sha256": "9daf0c7469131f4cf052d53aebdb488b1475faf756240b4ac2fd3288ebaa8fbd"
+    }
+  ]
+}

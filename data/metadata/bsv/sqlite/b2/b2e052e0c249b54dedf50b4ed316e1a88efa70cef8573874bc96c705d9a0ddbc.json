@@ -1,0 +1,20 @@
+{
+  "txid": "b2e052e0c249b54dedf50b4ed316e1a88efa70cef8573874bc96c705d9a0ddbc",
+  "height": 566684,
+  "tx_index": 25,
+  "time": 1548367369,
+  "block_hash": "00000000000000000014736ff62ddafa19cdec01e5c4d05456d9f4e7fce3f5d9",
+  "summary": {
+    "transactionBytes": 345,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BCH is amaury's pet-project; in the end & when it matters it will go his way over what 'community' wishes",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

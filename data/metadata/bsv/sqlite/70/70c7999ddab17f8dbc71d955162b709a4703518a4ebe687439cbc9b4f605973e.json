@@ -1,0 +1,21 @@
+{
+  "txid": "70c7999ddab17f8dbc71d955162b709a4703518a4ebe687439cbc9b4f605973e",
+  "height": 567567,
+  "tx_index": 48,
+  "time": 1548902873,
+  "block_hash": "000000000000000004be9f0f73c6224f2c2b370e42135a0557ea37d05510337a",
+  "summary": {
+    "transactionBytes": 5183,
+    "dataBytes": 4976,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "EkJfKTwDg7H+nnPxgKoQ/0KxQQ65Gh0qxbV9gffasjFrUmBhs1YDgCVF5oFTx+wOSbciDZb8TiIisz0l4rz/ornkdXEFSwsa2YyWSLSSTOvMzHr/oMIe25uKDeoer8fcVfnzcfw6eHDxbqXgjRJK2HV+ZEanfAtEv5eGRmxwi3kLtrJOKzjmtmA0ugOG9HVOst5SfBJ/GpzMDhdTrPGt2Cv8kGVM68VdGLmwuFTOjhmhJguKIYrFtQd/iLVfDNDUrhWSEUADd20hvrsqi268/vtJguLmqnWvJvaHe4cJ2KTD6g1PmCARn3Y/16KqlsgkNGfjMeGrbrtuUSU6+ZFnVe+J61VC9w51fs/yowV5S0YDeQzf69LefY0Rk8dnGzjNuU7hi18aws+n025MmEjEaRSkFvbrBflHoiKy/kKQxh6ZiUQ7DoesCCkW+MR6v6F3wg/BdfeXYVqHyKOJ44qQ5jxEACKqhDKAKQvGujOYNpFeQXQQd1wcQjF9ejGubKKa",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

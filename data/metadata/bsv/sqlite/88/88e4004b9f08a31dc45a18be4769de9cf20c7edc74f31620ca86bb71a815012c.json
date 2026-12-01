@@ -1,0 +1,20 @@
+{
+  "txid": "88e4004b9f08a31dc45a18be4769de9cf20c7edc74f31620ca86bb71a815012c",
+  "height": 566505,
+  "tx_index": 10,
+  "time": 1548253685,
+  "block_hash": "000000000000000005f5769861b7e3a7f5be304e7df5a96933c55972d77aca34",
+  "summary": {
+    "transactionBytes": 427,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 7:12 Now when he came nigh to the gate of the city, behold, there was a dead man carried out, the only son of his mother, and she was a widow: and much people of the city was with her.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "5c278bed3715df659b0320f723481fe778c400e25f56de01ed672268b3e717d0",
+  "height": 568144,
+  "tx_index": 44,
+  "time": 1549248367,
+  "block_hash": "000000000000000006b02ccefddd5619f71531a65f9a227920dab21130ba410d",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:27 But the anointing which ye have received of him abideth in you, and ye need not that any man teach you: but as the same anointing teacheth you of all things, and is truth, and is no lie, and even as it ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

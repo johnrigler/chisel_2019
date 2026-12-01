@@ -1,0 +1,49 @@
+{
+  "txid": "a4fccae67e00478b9dccd4e09d8dff8c71b9f5ffa0203523a7f0ed17d4e67474",
+  "height": 568711,
+  "tx_index": 5,
+  "time": 1549591545,
+  "block_hash": "00000000000000000825db65bb97af017412b81348eba9243530cdaed54ab554",
+  "summary": {
+    "transactionBytes": 18511,
+    "dataBytes": 14137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/**\n * Copyright 2018 Yours Inc.\n *\n * Permission is hereby granted, free of charge, to any person obtaining a copy\n * of this software and associated documentation files (the \"Software\"), to deal\n * in the Software without restriction, including without limitation the rights\n * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n * copies of the Software, and to permit persons to whom the Software is furnished\n * to do so, subject to the following conditions:\n *\n * The above copyright\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 14094,
+        "availableBytes": 14094,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 14094,
+      "availableBytes": 14094,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a4/a4fccae67e00478b9dccd4e09d8dff8c71b9f5ffa0203523a7f0ed17d4e67474-0-1.html.bin",
+      "sha256": "ea235e0c8eab8054f4d711405b49416df35fb549325a96c32ae89b0b4541ba0b"
+    }
+  ]
+}

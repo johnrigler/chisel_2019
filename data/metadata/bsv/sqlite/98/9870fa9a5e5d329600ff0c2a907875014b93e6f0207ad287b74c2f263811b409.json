@@ -1,0 +1,20 @@
+{
+  "txid": "9870fa9a5e5d329600ff0c2a907875014b93e6f0207ad287b74c2f263811b409",
+  "height": 567639,
+  "tx_index": 10,
+  "time": 1548943013,
+  "block_hash": "000000000000000002c226f7081d0b482937cc7160ab79bf10a2b887a23ab2a0",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 201,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "https://www.cashaccount.info\n\nWhile Bitcoin [Core] proponents are mostly worried about the fiat price, Bitcoin [Cash] users are worried about how to make it more user-friendly and useful in commerce.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "7639ff9024069c9f2e193573caa585a6d4c30100cde4701d85cebd133a9d309b",
+  "height": 566551,
+  "tx_index": 190,
+  "time": 1548291024,
+  "block_hash": "00000000000000000372455c97769cb80d5adf588c95a548f83b0aadc5e95b63",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:38 Now it came to pass, as they went, that he entered into a certain village: and a certain woman named Martha received him into her house.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

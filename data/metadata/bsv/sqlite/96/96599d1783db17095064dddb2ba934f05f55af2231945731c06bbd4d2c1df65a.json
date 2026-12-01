@@ -1,0 +1,20 @@
+{
+  "txid": "96599d1783db17095064dddb2ba934f05f55af2231945731c06bbd4d2c1df65a",
+  "height": 566931,
+  "tx_index": 19,
+  "time": 1548516111,
+  "block_hash": "000000000000000003492fec7f448366f6f614a061d12e1151e7b10c443a255d",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:12 So after he had washed their feet, and had taken his garments, and was set down again, he said unto them, Know ye what I have done to you?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

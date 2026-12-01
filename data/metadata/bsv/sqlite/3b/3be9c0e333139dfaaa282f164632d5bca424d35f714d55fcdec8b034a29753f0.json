@@ -1,0 +1,20 @@
+{
+  "txid": "3be9c0e333139dfaaa282f164632d5bca424d35f714d55fcdec8b034a29753f0",
+  "height": 566515,
+  "tx_index": 14,
+  "time": 1548261289,
+  "block_hash": "000000000000000005b4d5097d8cac869c43547dd43ee0a2322d8fa1901f1cb2",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:2 And certain women, which had been healed of evil spirits and infirmities, Mary called Magdalene, out of whom went seven devils,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

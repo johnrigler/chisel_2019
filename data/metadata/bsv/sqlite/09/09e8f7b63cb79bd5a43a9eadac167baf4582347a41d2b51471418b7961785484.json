@@ -1,0 +1,20 @@
+{
+  "txid": "09e8f7b63cb79bd5a43a9eadac167baf4582347a41d2b51471418b7961785484",
+  "height": 566508,
+  "tx_index": 8,
+  "time": 1548256729,
+  "block_hash": "00000000000000000345454fe17783ed3632a78683d6cb8a716a23c7bb068e7c",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 7:28 For I say unto you, Among those that are born of women there is not a greater prophet than John the Baptist: but he that is least in the kingdom of God is greater than he.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

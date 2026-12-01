@@ -1,0 +1,48 @@
+{
+  "txid": "b4b221b97d5954b67624a5dcc81fdafb1c247fed37a4372ab3358a174fd5a2e2",
+  "height": 567650,
+  "tx_index": 2,
+  "time": 1548949441,
+  "block_hash": "00000000000000000593050912528907ab86cd2df35fc8f0534f9e9a3dc2517f",
+  "summary": {
+    "transactionBytes": 490,
+    "dataBytes": 280,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<p><strong>u / why<br /></strong></p>\n<p>&nbsp;</p>\n<p><audio src='b://5ec3aa4453d29a270ebef1a7390e36082833ff00fcd3fbff1188f618a5fa4037' controls=\"controls\">\nYour browser does not support the audio element.</audio></p>\n<p>&nbsp;</p>\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 232,
+        "availableBytes": 232,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 232,
+      "availableBytes": 232,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/b4/b4b221b97d5954b67624a5dcc81fdafb1c247fed37a4372ab3358a174fd5a2e2-0-1.html.bin",
+      "sha256": "ede022043b5958f4cab8d5e2aafba54126b084ec9b376eb16a52770659678b10"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "5e4b13d2f975e50fa2733466152111931b525666fef3096e5bc5b162beb9c838",
+  "height": 566547,
+  "tx_index": 287,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:1 After these things the LORD appointed other seventy also, and sent them two and two before his face into every city and place, whither he himself would come.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

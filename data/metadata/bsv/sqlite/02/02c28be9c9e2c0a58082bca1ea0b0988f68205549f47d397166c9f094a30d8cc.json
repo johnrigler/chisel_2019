@@ -1,0 +1,20 @@
+{
+  "txid": "02c28be9c9e2c0a58082bca1ea0b0988f68205549f47d397166c9f094a30d8cc",
+  "height": 566596,
+  "tx_index": 64,
+  "time": 1548321985,
+  "block_hash": "00000000000000000786e864616de6a2f020cbd566ccf6cbd1c43f8c863dea25",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the blockchain is irreversible data storage, all the forbidden data everyone stored back in the early years when they first figured that out is still there",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

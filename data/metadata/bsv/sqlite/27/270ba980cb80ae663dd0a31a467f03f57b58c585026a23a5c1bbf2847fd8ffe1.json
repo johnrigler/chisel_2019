@@ -1,0 +1,20 @@
+{
+  "txid": "270ba980cb80ae663dd0a31a467f03f57b58c585026a23a5c1bbf2847fd8ffe1",
+  "height": 566530,
+  "tx_index": 47,
+  "time": 1548273305,
+  "block_hash": "0000000000000000073955614591ce1a75ae3a20c8c4a22756a79420f675b187",
+  "summary": {
+    "transactionBytes": 336,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: I built a really advanced setup yesterday and am going to move things to application tunneling through a ARGO load balancer.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

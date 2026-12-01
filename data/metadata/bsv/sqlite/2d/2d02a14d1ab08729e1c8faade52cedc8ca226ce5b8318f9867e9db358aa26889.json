@@ -1,0 +1,20 @@
+{
+  "txid": "2d02a14d1ab08729e1c8faade52cedc8ca226ce5b8318f9867e9db358aa26889",
+  "height": 569217,
+  "tx_index": 33,
+  "time": 1549894952,
+  "block_hash": "00000000000000000215ce7738faebfea57e1b37ff79be50494ae63da7be763c",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "even if you import to a BSV or BCH only wallet? like if you import to a BCH only wallet then send a txn to another wallet would that split the coins bc it only sends out a BCH txn?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

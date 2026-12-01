@@ -1,0 +1,20 @@
+{
+  "txid": "6af5dd6b6d0946f18ac7576798869b21b95273772292bd853ded5c98863b585c",
+  "height": 567104,
+  "tx_index": 20,
+  "time": 1548623224,
+  "block_hash": "00000000000000000316b8c5a3f49e24ffe2a3e66c203fa78e552e6f97437aab",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 8:20 But Peter said unto him, Thy money perish with thee, because thou hast thought that the gift of God may be purchased with money.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

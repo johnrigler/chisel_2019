@@ -1,0 +1,20 @@
+{
+  "txid": "293f731b2b36c567e300688d4a3f2dedaf96b5ccf89155c7b7d019be639c65e5",
+  "height": 569228,
+  "tx_index": 13,
+  "time": 1549902621,
+  "block_hash": "000000000000000003c20ac23f87215859b354de3a81942cf6ebc6d1c7deda7a",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: it's not going to be just dead data either it's also going to start being programs, programs that have to run and return true to prove they deserve to be on the chain",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "66f102af98918d13fad4987a3acd7bb6ec9fad632a0766702dfd6ad0fd839be5",
+  "height": 568156,
+  "tx_index": 17,
+  "time": 1549258684,
+  "block_hash": "000000000000000007789e1887df4a53e704deed4bd7bb039ab204f853b9fb4b",
+  "summary": {
+    "transactionBytes": 429,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:13 These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe on the name of the Son of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

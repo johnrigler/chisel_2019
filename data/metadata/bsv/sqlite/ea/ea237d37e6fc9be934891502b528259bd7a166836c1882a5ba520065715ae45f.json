@@ -1,0 +1,20 @@
+{
+  "txid": "ea237d37e6fc9be934891502b528259bd7a166836c1882a5ba520065715ae45f",
+  "height": 566705,
+  "tx_index": 19,
+  "time": 1548377301,
+  "block_hash": "00000000000000000003472ed053321db5234b3c77a4af7371502f9b7e1e2c66",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 22:19 And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you: this do in remembrance of me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

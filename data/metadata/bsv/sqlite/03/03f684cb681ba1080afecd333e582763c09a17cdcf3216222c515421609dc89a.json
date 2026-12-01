@@ -1,0 +1,49 @@
+{
+  "txid": "03f684cb681ba1080afecd333e582763c09a17cdcf3216222c515421609dc89a",
+  "height": 569017,
+  "tx_index": 11,
+  "time": 1549770526,
+  "block_hash": "0000000000000000010c7d30ca6c985a39681a85d810ad7d2b9e057bc1ea3db4",
+  "summary": {
+    "transactionBytes": 2018,
+    "dataBytes": 1773,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\nLogo of Talkitalian.online",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 1698,
+        "availableBytes": 1698,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Logo of Talkitalian.online"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 1698,
+      "availableBytes": 1698,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Logo of Talkitalian.online",
+      "path": "data/artifacts/bsv/03/03f684cb681ba1080afecd333e582763c09a17cdcf3216222c515421609dc89a-0-1.png.bin",
+      "sha256": "14771271834ee0b479771a118898db95f7b390a8392f84c5e6316432940501c9"
+    }
+  ]
+}

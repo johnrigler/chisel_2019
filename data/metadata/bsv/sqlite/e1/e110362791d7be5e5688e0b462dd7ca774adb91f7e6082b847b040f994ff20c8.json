@@ -1,0 +1,49 @@
+{
+  "txid": "e110362791d7be5e5688e0b462dd7ca774adb91f7e6082b847b040f994ff20c8",
+  "height": 568935,
+  "tx_index": 53,
+  "time": 1549724842,
+  "block_hash": "000000000000000004bc447ea96adbab9f9f7da20070d7d61f53d3be00d0b906",
+  "summary": {
+    "transactionBytes": 1774,
+    "dataBytes": 1382,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# Bitcoin: A Peer-to-Peer Electronic Cash System\n#### Satoshi Nakamoto\n#### [satoshin@gmx.com](mailto:satoshin@gmx.com) \n#### [https://www.bitcoin.org](https://www.bitcoin.org)\n\n**Abstract**. A purely peer-to-peer version of electronic cash would allow online\npayments to be sent directly from one party to another without going through a\nfinancial institution. Digital signatures provide part of the solution, but the main\nbenefits are lost if a trusted third party is still required to prevent double-spending.\ntext/markdown\nutf8\nbitcoin-abstract.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 1312,
+        "availableBytes": 1312,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "bitcoin-abstract.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 1312,
+      "availableBytes": 1312,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "bitcoin-abstract.md",
+      "path": "data/artifacts/bsv/e1/e110362791d7be5e5688e0b462dd7ca774adb91f7e6082b847b040f994ff20c8-0-1.md.bin",
+      "sha256": "0c1c369d1aaa593703fd4e7d1b8068982598906c415d47510e386da6036166ff"
+    }
+  ]
+}

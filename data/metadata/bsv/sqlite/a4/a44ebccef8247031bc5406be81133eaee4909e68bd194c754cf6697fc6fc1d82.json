@@ -1,0 +1,20 @@
+{
+  "txid": "a44ebccef8247031bc5406be81133eaee4909e68bd194c754cf6697fc6fc1d82",
+  "height": 566626,
+  "tx_index": 97,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: you can write a complicated script and they care enough to run it because it's an assertion about where BSV goes and BSV is how they get paid, so, they're interested, they have interest, they have incentive",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

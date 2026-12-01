@@ -1,0 +1,20 @@
+{
+  "txid": "cf5fa3dc3c6849c592b7f1cd21d0db203254033d28e7c20b7846b97a9f99cbe0",
+  "height": 566795,
+  "tx_index": 14,
+  "time": 1548437115,
+  "block_hash": "0000000000000000051f7ea1f55a922ed73917716587f37c382a2b5472d5848b",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: is forth-like the best kind of op codes it could have? maybe, forth is optimized for minimal byte usage?? but more importantly: who cares, it works fine, that's enough",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

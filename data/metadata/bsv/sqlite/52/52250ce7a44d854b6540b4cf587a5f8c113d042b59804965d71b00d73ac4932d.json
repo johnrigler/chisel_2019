@@ -1,0 +1,20 @@
+{
+  "txid": "52250ce7a44d854b6540b4cf587a5f8c113d042b59804965d71b00d73ac4932d",
+  "height": 567810,
+  "tx_index": 16,
+  "time": 1549048823,
+  "block_hash": "000000000000000006e01a28219c16b5f265a606c0d40debb1b8807d2ce61387",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 1:28  Whom we preach, warning every man, and teaching every man in all wisdom; that we may present every man perfect in Christ Jesus:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

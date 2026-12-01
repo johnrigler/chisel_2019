@@ -1,0 +1,49 @@
+{
+  "txid": "c0aa4ad84133ed303f0a8f10b6c4f6b1e8caa3a84de756963629d3c91631ace3",
+  "height": 567609,
+  "tx_index": 74,
+  "time": 1548922729,
+  "block_hash": "000000000000000001309997684911ec147f0829e36ac7fb83af1bf3c299fe8e",
+  "summary": {
+    "transactionBytes": 27958,
+    "dataBytes": 27713,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nascii\nwhaven.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 27654,
+        "availableBytes": 27654,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "whaven.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 27654,
+      "availableBytes": 27654,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "whaven.jpg",
+      "path": "data/artifacts/bsv/c0/c0aa4ad84133ed303f0a8f10b6c4f6b1e8caa3a84de756963629d3c91631ace3-0-1.jpg.bin",
+      "sha256": "1a3463b145c2b1e748c744fa50541770660174f6f8780b664dba2687a5512ecf"
+    }
+  ]
+}

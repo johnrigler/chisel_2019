@@ -1,0 +1,48 @@
+{
+  "txid": "8a0b0f5b02016ddf6aab5e45d2326c75b2414bf1bd45922281d4ee3087784854",
+  "height": 568446,
+  "tx_index": 35,
+  "time": 1549425966,
+  "block_hash": "000000000000000003857cbce751e204957a57073902229ec12a4220989f2ab9",
+  "summary": {
+    "transactionBytes": 539,
+    "dataBytes": 296,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n  <body>\n    <img src='b://f44e4dccdaa9ae2d45646b8c033527a2c1fd452b83bb7c8ef23797ca625d3d21'>\n  </body>\n<audio autoplay loop>\n      <source src='b://f1c3af62ba22f027e715898220fab0c3e8bb74ca4b2dc7f747ae43b80d200f07'>\n</audio>\n</html>\n\n\n\ntext/html\nutf8\ntarbaby",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 242,
+        "availableBytes": 242,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "tarbaby"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 242,
+      "availableBytes": 242,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "tarbaby",
+      "path": "data/artifacts/bsv/8a/8a0b0f5b02016ddf6aab5e45d2326c75b2414bf1bd45922281d4ee3087784854-0-1.html.bin",
+      "sha256": "33e06fdc083de0fb5885de2fd000be652ba9b27dc9f62499e955c707c0a6e57f"
+    }
+  ]
+}

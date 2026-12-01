@@ -1,0 +1,20 @@
+{
+  "txid": "4b7e40d9d74947e7c5a002b2a703c5d7df2effa0ffb61188716f24e68ee2c79d",
+  "height": 566602,
+  "tx_index": 22,
+  "time": 1548323570,
+  "block_hash": "0000000000000000073a91ef95abadae78cfc07af633971113c8b4085282c8f9",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 14:35 It is neither fit for the land, nor yet for the dunghill; but men cast it out. He that hath ears to hear, let him hear.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

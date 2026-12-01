@@ -1,0 +1,20 @@
+{
+  "txid": "e153b50403bc864abdbef8adb02897c52815a117f6718790c3eafeb811a17a68",
+  "height": 566506,
+  "tx_index": 15,
+  "time": 1548254809,
+  "block_hash": "000000000000000006fc54263b7f66f650375e921adfac8964f6c8f6d89d8f06",
+  "summary": {
+    "transactionBytes": 345,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: At 60-70 people on Slack, on month of subscription fees on Slack could pay for moving your entire 5-year-old Slack archive to Bitchat",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

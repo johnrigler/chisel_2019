@@ -1,0 +1,20 @@
+{
+  "txid": "89d417084ba51c96f2944828d4d7b8f1f4ce5ea30e491da9161d089b82c88032",
+  "height": 566955,
+  "tx_index": 21,
+  "time": 1548536218,
+  "block_hash": "0000000000000000036ef12ebc62c94ab65c09dbf32078593dc74ddf8ce89d04",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:22 And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

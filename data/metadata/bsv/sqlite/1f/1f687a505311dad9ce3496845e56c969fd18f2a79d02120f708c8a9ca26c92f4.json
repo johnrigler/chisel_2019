@@ -1,0 +1,20 @@
+{
+  "txid": "1f687a505311dad9ce3496845e56c969fd18f2a79d02120f708c8a9ca26c92f4",
+  "height": 566613,
+  "tx_index": 122,
+  "time": 1548334103,
+  "block_hash": "000000000000000007ae092d323ea68ba6e24b31fc8455c547bb33ee9adc9590",
+  "summary": {
+    "transactionBytes": 361,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: We exist together in an extremely adversarial environment. They're likely to be destroyed without our help, and we're not offering to help them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

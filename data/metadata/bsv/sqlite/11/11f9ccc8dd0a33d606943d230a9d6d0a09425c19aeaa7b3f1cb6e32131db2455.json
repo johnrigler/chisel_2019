@@ -1,0 +1,20 @@
+{
+  "txid": "11f9ccc8dd0a33d606943d230a9d6d0a09425c19aeaa7b3f1cb6e32131db2455",
+  "height": 569178,
+  "tx_index": 13,
+  "time": 1549872869,
+  "block_hash": "000000000000000005bdf7d8645fc8ad07318144ce520f8f9a215557a08a186e",
+  "summary": {
+    "transactionBytes": 348,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "If I do BSV, would I not be able to use memo.cash?\nWould I have to use bsv.memo.cash or whatever the name is?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

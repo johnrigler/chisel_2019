@@ -1,0 +1,20 @@
+{
+  "txid": "45d78d83519a660ca3fc0b8ed6a47c00b1fd7a8b0bfb69b0dd2d05f41e9661f4",
+  "height": 566958,
+  "tx_index": 85,
+  "time": 1548539569,
+  "block_hash": "000000000000000004d5185721a691c85969e840a940ca6632f65a55117b6246",
+  "summary": {
+    "transactionBytes": 432,
+    "dataBytes": 196,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 17:8 For I have given unto them the words which thou gavest me; and they have received them, and have known surely that I came out from thee, and they have believed that thou didst send me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "6ea13bc35e6bf7748cfd3f78dcc5fe4c9234b54154327803b478bf23bf04d5f7",
+  "height": 566985,
+  "tx_index": 2571,
+  "time": 1548561262,
+  "block_hash": "0000000000000000078ecf691bb3c81b63c78941410b09eaf73df4f72dafcaf7",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:28 After this, Jesus knowing that all things were now accomplished, that the scripture might be fulfilled, saith, I thirst.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

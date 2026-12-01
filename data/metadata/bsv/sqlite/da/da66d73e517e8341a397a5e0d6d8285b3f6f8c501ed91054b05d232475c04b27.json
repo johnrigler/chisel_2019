@@ -1,0 +1,49 @@
+{
+  "txid": "da66d73e517e8341a397a5e0d6d8285b3f6f8c501ed91054b05d232475c04b27",
+  "height": 567273,
+  "tx_index": 4,
+  "time": 1548721789,
+  "block_hash": "00000000000000000535c58f233f7fb791e060e74abc827d709e440d3a2a92e4",
+  "summary": {
+    "transactionBytes": 1328,
+    "dataBytes": 1120,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nhttps://archive.is/UFlW1\r\n\r\nhttp://archive.is/xRv5X\r\nhttp://archive.is/73WpS\r\nhttp://archive.is/8u9hR\r\nhttp://archive.is/k05qb\r\nhttp://archive.is/fckd0\r\nhttp://archive.is/pkdgA\r\nhttp://archive.is/h93Zm\r\nhttp://archive.is/qcC0y\r\nhttp://archive.is/homzV\r\nhttp://archive.is/VbKg0\r\nhttp://archive.is/KTBXH\r\nhttp://archive.is/jCaoW\r\nhttp://archive.is/zf5zl\r\nhttp://archive.is/wzjpf\r\nhttp://archive.is/tSxe9\r\nhttp://archive.is/N8jkj\r\nhttp://archive.is/vV5Nr\r\nhttp://archive.is/rTVyi\r\nhttp://archive.is/4EEeG\r\nhttp://ar\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 1076,
+        "availableBytes": 1076,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 1076,
+      "availableBytes": 1076,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/da/da66d73e517e8341a397a5e0d6d8285b3f6f8c501ed91054b05d232475c04b27-0-1.txt.bin",
+      "sha256": "c2a0a89474b9ac8f0e5c473c70559daf67a495c21e69ed7cf9d6771dc3e9a1d3"
+    }
+  ]
+}

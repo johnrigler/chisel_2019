@@ -1,0 +1,20 @@
+{
+  "txid": "4cc66fae242704d44f54530a5a558deb55f36ffd69f24bbd7dce1f78308d02dd",
+  "height": 566818,
+  "tx_index": 14,
+  "time": 1548450892,
+  "block_hash": "0000000000000000019109dd692ded5aa51ac741dbf68f6ca9ef13cef84fc2e1",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Did coinbase forget they owe some people some BSV coins? There hasn't been an update on anything since Nov 26th.  Getting tired of waiting. This is ridiculous. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

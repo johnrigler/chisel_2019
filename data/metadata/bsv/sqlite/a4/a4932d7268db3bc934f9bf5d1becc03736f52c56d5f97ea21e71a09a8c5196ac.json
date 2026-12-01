@@ -1,0 +1,20 @@
+{
+  "txid": "a4932d7268db3bc934f9bf5d1becc03736f52c56d5f97ea21e71a09a8c5196ac",
+  "height": 567905,
+  "tx_index": 9,
+  "time": 1549100645,
+  "block_hash": "000000000000000006e586361d0401ec979d3c11066f9fa8ab11a60f870c553f",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 6:2 And they that have believing masters, let them not despise them, because they are brethren; but rather do them service, because they are faithful and beloved, partakers of the benefit. These things teach ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

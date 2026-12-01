@@ -1,0 +1,20 @@
+{
+  "txid": "174e150897022b512362dfc50823bede0dee6de03bf0f8825e9201686e3017c3",
+  "height": 566643,
+  "tx_index": 44,
+  "time": 1548349370,
+  "block_hash": "00000000000000000285026697938fb5f4abd8ee4bf9779691b5123b62738a64",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "There is now a setting on sv.memo.cash to enable big memos (up to 8192 characters).  If you are using un-split coins this will cause them to be split.  Also transactions may take awhile to confirm and can get lost.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "428c3b5932cc3bc4940ed0a19dc0b0f52f3f688a771782ac0ed9e1f4475fb937",
+  "height": 568468,
+  "tx_index": 16,
+  "time": 1549438763,
+  "block_hash": "00000000000000000233268e96670ad47e32e724cc6719fe62adb65e0aab44dc",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 203,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "比特币\n我觉得还是作为一个世界性的价值交换属性的货币更好，通缩不是事儿，主要是要流通和大范围的认可，需要消除更多的交易壁垒，比如零确认。",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

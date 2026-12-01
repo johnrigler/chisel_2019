@@ -1,0 +1,48 @@
+{
+  "txid": "7c3076b9da0122ac083a2ba351e6a8c1bf6b9755f6653b99974884e588c96f93",
+  "height": 567453,
+  "tx_index": 21,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 975,
+    "dataBytes": 764,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nON LIL'S RED WIG\n\n\t\t\t\t  DESMOND\n\t\t\tRight, which is probably why Lil was\n\t\t\twearing a red wig meaning we are\n\t\t\theaded into a dangerous situation.  Let\n\t\t\tme ask you something, Stanley, did you\n\t\t\tnotice anything about the dress?\n\n\t\t\t\t  STANLEY\n\t\t\tThe dress she was wearing had been\n\t\t\taltered to fit her.  I noticed a different\n\t\t\tcolored thread where the dress had been\n\t\t\ttaken in.  It wasn't her dress or she\n\t\t\tmust have lost some weight.\n\n\t\t\t\t  DESMOND\n\t\t\tGordon said you were good.  The tailored\n\t\t\tdress i\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 715,
+        "availableBytes": 715,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 715,
+      "availableBytes": 715,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/7c/7c3076b9da0122ac083a2ba351e6a8c1bf6b9755f6653b99974884e588c96f93-0-1.txt.bin",
+      "sha256": "2847909800c74804b10c49ffd1070811f540d560d0fe1691dab71b9210dfbd83"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "3d9fd0f6b4a85ff01b06ea1ce1a87af05a05f18799f7c03addef9a0fc180b970",
+  "height": 566615,
+  "tx_index": 9,
+  "time": 1548335091,
+  "block_hash": "0000000000000000081b25233ad70f5d401f0889d7000aa9574910aff70a58db",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:31 And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

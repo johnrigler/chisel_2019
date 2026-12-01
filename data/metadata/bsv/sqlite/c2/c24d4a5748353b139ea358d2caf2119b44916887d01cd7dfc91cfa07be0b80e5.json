@@ -1,0 +1,20 @@
+{
+  "txid": "c24d4a5748353b139ea358d2caf2119b44916887d01cd7dfc91cfa07be0b80e5",
+  "height": 567945,
+  "tx_index": 53,
+  "time": 1549127543,
+  "block_hash": "00000000000000000136dd096dd19249a9439709cdd8bfca37eb7fc77f1c3bee",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Titus 3:5 Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

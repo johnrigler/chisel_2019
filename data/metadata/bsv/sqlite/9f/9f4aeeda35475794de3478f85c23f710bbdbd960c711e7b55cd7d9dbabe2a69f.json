@@ -1,0 +1,20 @@
+{
+  "txid": "9f4aeeda35475794de3478f85c23f710bbdbd960c711e7b55cd7d9dbabe2a69f",
+  "height": 566864,
+  "tx_index": 8,
+  "time": 1548476697,
+  "block_hash": "0000000000000000078747b31440c7341ac4274837798a327088be459971e89e",
+  "summary": {
+    "transactionBytes": 357,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "OpenBazaar\nVersion 2.3.0 is out, Has a small multi-wallet so you don't need multiple stores for each coin. Plus it runs far less sluggish than before.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

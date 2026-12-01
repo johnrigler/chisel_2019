@@ -1,0 +1,20 @@
+{
+  "txid": "4b0c69268c32b8156ba3beb64f5c8471613c83cc70bb201bfeebaecfdc966f02",
+  "height": 566551,
+  "tx_index": 182,
+  "time": 1548291024,
+  "block_hash": "00000000000000000372455c97769cb80d5adf588c95a548f83b0aadc5e95b63",
+  "summary": {
+    "transactionBytes": 438,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:30 And Jesus answering said, A certain man went down from Jerusalem to Jericho, and fell among thieves, which stripped him of his raiment, and wounded him, and departed, leaving him half dead.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

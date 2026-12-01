@@ -1,0 +1,20 @@
+{
+  "txid": "c0038fba309a1f1f80ba7040d15ded88f021e1addebde3ff73e2064aef65a750",
+  "height": 566514,
+  "tx_index": 55,
+  "time": 1548260989,
+  "block_hash": "00000000000000000248d41c0228dcdbd6123467877910818c4b1bee5313c6f1",
+  "summary": {
+    "transactionBytes": 346,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "@memo, maybe lock the post reply button/submit bind to the return key? Not sure how this was double posted.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

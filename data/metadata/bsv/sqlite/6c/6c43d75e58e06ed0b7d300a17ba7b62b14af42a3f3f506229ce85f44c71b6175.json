@@ -1,0 +1,20 @@
+{
+  "txid": "6c43d75e58e06ed0b7d300a17ba7b62b14af42a3f3f506229ce85f44c71b6175",
+  "height": 566571,
+  "tx_index": 9,
+  "time": 1548302394,
+  "block_hash": "00000000000000000019a5f39ee49e49a5cd46293a15d3a896a8e3417163bd28",
+  "summary": {
+    "transactionBytes": 350,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: Actually, for now I'll set it to automatic restart so it should not go down even if a key runs out, and I will fund them when I return <3",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

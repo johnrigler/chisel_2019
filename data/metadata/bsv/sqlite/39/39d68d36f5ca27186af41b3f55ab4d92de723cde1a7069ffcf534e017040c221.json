@@ -1,0 +1,20 @@
+{
+  "txid": "39d68d36f5ca27186af41b3f55ab4d92de723cde1a7069ffcf534e017040c221",
+  "height": 567530,
+  "tx_index": 26,
+  "time": 1548871792,
+  "block_hash": "000000000000000003caeb64bcc241d2dc39c18a5dfa9482221102cf7ff3efbd",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 9:16 For though I preach the gospel, I have nothing to glory of: for necessity is laid upon me; yea, woe is unto me, if I preach not the gospel!",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

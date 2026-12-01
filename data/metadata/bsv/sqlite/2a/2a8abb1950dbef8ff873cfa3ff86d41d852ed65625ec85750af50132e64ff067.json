@@ -1,0 +1,20 @@
+{
+  "txid": "2a8abb1950dbef8ff873cfa3ff86d41d852ed65625ec85750af50132e64ff067",
+  "height": 568028,
+  "tx_index": 3,
+  "time": 1549176365,
+  "block_hash": "000000000000000000ce1ae400ed12973298f0166f85cc927711b4a0e2e9c6c1",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 11:28 Through faith he kept the passover, and the sprinkling of blood, lest he that destroyed the firstborn should touch them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "2aa7ee27fbc33f15e16cbb6e45c94345f1d0e7f321905e08cdf9560df712dc84",
+  "height": 568966,
+  "tx_index": 496,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 426,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I think so too, that is my idea to have the API reading and writing all working really well, then have a CDN side of things that serves out data that isn't live streaming.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "473fa610888907ea4d0f36bc12f991453439c990635a53ad0d13b325efbfa904",
+  "height": 567376,
+  "tx_index": 47,
+  "time": 1548788209,
+  "block_hash": "000000000000000001760ed38220de2288222a55e95f1819f443f0c8d5079b23",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 7:1 Know ye not, brethren, (for I speak to them that know the law,) how that the law hath dominion over a man as long as he liveth?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

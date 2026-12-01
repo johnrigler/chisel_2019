@@ -1,0 +1,20 @@
+{
+  "txid": "815a8a2972640fb4eb299cd8a73e83310aa3c97576fae3388761f7b9bd41fc8b",
+  "height": 567530,
+  "tx_index": 23,
+  "time": 1548871792,
+  "block_hash": "000000000000000003caeb64bcc241d2dc39c18a5dfa9482221102cf7ff3efbd",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 9:13 Do ye not know that they which minister about holy things live of the things of the temple? and they which wait at the altar are partakers with the altar?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

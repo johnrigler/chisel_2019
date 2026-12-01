@@ -1,0 +1,48 @@
+{
+  "txid": "b659cc16951409ce72acbb73e3239e142af4467a38c97585d38f9bb7699f0e06",
+  "height": 567471,
+  "tx_index": 18,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 649,
+    "dataBytes": 438,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nSTANLEY\n\t\t\t    (into his recorder)\n\t\t\tCrushed skull.  Probable cause repeated\n\t\t\tblows to the back of the head with an\n\t\t\tobtuse angled blunt object.  Subject\n\t\t\tlooks to be between 16 and 18 years of\n\t\t\tage.\n\n\t\t\t\t  DESMOND\n\t\t\tCole said she was 17.\n\n\tStanley's eyes drift to Teresa's left hand.\n\n\t\t\t\t  STANLEY\n\t\t\tI wonder where her ring is?\n\n\tDesmond notices the mark on her hand as well.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 389,
+        "availableBytes": 389,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 389,
+      "availableBytes": 389,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/b6/b659cc16951409ce72acbb73e3239e142af4467a38c97585d38f9bb7699f0e06-0-1.txt.bin",
+      "sha256": "dd2d4fbdb0045c662d159c78e42cf7f1a8398436c6a68cebf309f4d495ebabfe"
+    }
+  ]
+}

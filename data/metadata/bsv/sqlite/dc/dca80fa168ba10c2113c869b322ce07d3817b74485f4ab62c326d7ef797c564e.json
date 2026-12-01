@@ -1,0 +1,20 @@
+{
+  "txid": "dca80fa168ba10c2113c869b322ce07d3817b74485f4ab62c326d7ef797c564e",
+  "height": 567354,
+  "tx_index": 36,
+  "time": 1548773989,
+  "block_hash": "0000000000000000004b4a84bef517658d8f672ce93e29f39b49fcd4973dae42",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Stop relying on Coin Market Cap, their data is highly misleading!\nhttps://www.reddit.com/r/btc/comments/al0brr/stop_relying_on_coin_market_cap_their_data_is/\n\nA recent post I made highlighting how inaccurate CMC is.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

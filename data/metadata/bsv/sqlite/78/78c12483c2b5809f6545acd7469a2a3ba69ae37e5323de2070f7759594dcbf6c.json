@@ -1,0 +1,20 @@
+{
+  "txid": "78c12483c2b5809f6545acd7469a2a3ba69ae37e5323de2070f7759594dcbf6c",
+  "height": 567002,
+  "tx_index": 11,
+  "time": 1548568194,
+  "block_hash": "0000000000000000068b85b6aec610a50544528a2dfa5f4904ef795c5a561d65",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 180,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:26 And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a20d917d2b270f5f0a8235a0d730684eec12c26e6646cb442dd9d4d9a1ca4ec0",
+  "height": 568097,
+  "tx_index": 5,
+  "time": 1549217784,
+  "block_hash": "00000000000000000209d9253ab4fc070b426765d8b82acb1a9252bf9581b102",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 3:1 Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

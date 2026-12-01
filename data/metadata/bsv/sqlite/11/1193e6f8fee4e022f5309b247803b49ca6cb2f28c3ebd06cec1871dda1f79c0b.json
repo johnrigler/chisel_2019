@@ -1,0 +1,49 @@
+{
+  "txid": "1193e6f8fee4e022f5309b247803b49ca6cb2f28c3ebd06cec1871dda1f79c0b",
+  "height": 568822,
+  "tx_index": 1,
+  "time": 1549661626,
+  "block_hash": "00000000000000000719c302f3565a2060eac4f82847a270f2fc4839f06fb060",
+  "summary": {
+    "transactionBytes": 2953,
+    "dataBytes": 2743,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n[View raw (TEST.md)](https://raw.github.com/adamschwartz/github-markdown-kitchen-sink/master/README.md)\n\nThis is a paragraph.\n\n    This is a paragraph.\n\n\n\nHeader 1\n========\n\nHeader 2\n--------\n\n    Header 1\n    ========\n\n    Header 2\n    --------\n\n\n\n# Header 1\n## Header 2\n### Header 3\n#### Header 4\n##### Header 5\n###### Header 6\n\n    # Header 1\n    ## Header 2\n    ### Header 3\n    #### Header 4\n    ##### Header 5\n    ###### Header 6\n\n\n\n# Header 1 #\n## Header 2 ##\n### Header 3 ###\n#### Header 4 ####\n##### Hea\ntext/markdown\nutf8\nmdtest-1.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 2681,
+        "availableBytes": 2681,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "mdtest-1.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 2681,
+      "availableBytes": 2681,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "mdtest-1.md",
+      "path": "data/artifacts/bsv/11/1193e6f8fee4e022f5309b247803b49ca6cb2f28c3ebd06cec1871dda1f79c0b-0-1.md.bin",
+      "sha256": "8e5737d7d6a65394ddd9240881514c96d265d1bc80d4dab9bd4be4517eda4be2"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "0f927ecf6d6c9fbeb519f0c49261439ee9be305008359bf1415ac45468b66424",
+  "height": 567448,
+  "tx_index": 15,
+  "time": 1548832073,
+  "block_hash": "0000000000000000065bcaba01dfc9d6f844aa3e69a7be943fd07397d6742ce2",
+  "summary": {
+    "transactionBytes": 663,
+    "dataBytes": 454,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<title>Tip $pete</title>\n</head>\n<body>\n\r\n<div class=\"money-button\"\r\n  data-to=\"1560\"\r\n  data-amount=\"0.10\"\r\n  data-currency=\"USD\"\r\n  data-label=\"Donate to $pete\"\r\n  data-client-identifier=\"85a55ac674fef14a9182ee4481e2ef9d\"\r\n  data-button-id=\"1548830952246\"\r\n  data-button-data=\"{}\"\r\n  data-type=\"tip\"\r\n></div>\r\n\n\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n</body>\n</html>\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 411,
+        "availableBytes": 411,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 411,
+      "availableBytes": 411,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/0f/0f927ecf6d6c9fbeb519f0c49261439ee9be305008359bf1415ac45468b66424-0-1.html.bin",
+      "sha256": "9bf09ed955c723fcf7bc84e70ded62956562743ceacf93e84bec929afbfdd20a"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "44c1b1f97edea84b9d41a989759d90a9fc348ed97d01a73829825a3aee868848",
+  "height": 567274,
+  "tx_index": 23,
+  "time": 1548722453,
+  "block_hash": "000000000000000004b6e250f98df361632ad67d67d63a370ac112d020ba777b",
+  "summary": {
+    "transactionBytes": 999,
+    "dataBytes": 790,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\">\n\t\t<title>BSV so hot</title>\n\t\t<link href=\"/71e17647a6c7f1b21b8e31ad1c5e6275857375c3a754f72107d5c6041755a2f7.css\" rel=\"stylesheet\" type=\"text/css\">\n\t</head>\n\t<body>\n\t\t<h1>Welcome</h1>\n\n\t\t<p>Do you know why </p>\n\t\t\n\t\t<img alt=\"BSV so hot\" src=\"/f77f522dfcc844e86f15f860335ed7bc011c359a39b9363825ac1f9065d95793\"> ?\t\n\n\t\t<p>Its because he has lost of fuuurrrrrr.</p>\n\t\t<hr>\n\t\t<p>Say hi to my cat Mr. Brandon Sadrino Vladenski</p>\n\t\t<img alt=\"Say hi to Mr. BSV\" \ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 747,
+        "availableBytes": 747,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 747,
+      "availableBytes": 747,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/44/44c1b1f97edea84b9d41a989759d90a9fc348ed97d01a73829825a3aee868848-0-1.html.bin",
+      "sha256": "5103880c77635bdb3f61c9a35bac8cb761e868cc6600f4c2d6f31be485ebd54c"
+    }
+  ]
+}

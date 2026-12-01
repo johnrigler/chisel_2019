@@ -1,0 +1,20 @@
+{
+  "txid": "573ec1e4bf62e8e848122f71282d931ef21aaef51db637bdd34d3879025f8199",
+  "height": 566742,
+  "tx_index": 18,
+  "time": 1548401545,
+  "block_hash": "0000000000000000049b95c4dd51c9fcaccf719bc48a309c859fbd2af0d682a3",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:19 And he said unto them, What things? And they said unto him, Concerning Jesus of Nazareth, which was a prophet mighty in deed and word before God and all the people:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "2e4f959708942c34a2d89a7844bed94a5d0d1d7233d764ecc87566e33bcc037b",
+  "height": 566843,
+  "tx_index": 23,
+  "time": 1548463309,
+  "block_hash": "0000000000000000018e28ea5ca0bafb96e7b95dac02aed32e74886740a5778b",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:22 Moses therefore gave unto you circumcision; (not because it is of Moses, but of the fathers;) and ye on the sabbath day circumcise a man.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

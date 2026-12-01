@@ -1,0 +1,20 @@
+{
+  "txid": "5eeba6ea85152466d72183c15296fce0b4d44990e5f021a965ed856f08759e79",
+  "height": 567885,
+  "tx_index": 10,
+  "time": 1549090211,
+  "block_hash": "0000000000000000044fde16980515d9d74a23baa0a89679b708ff2b95fbc2ed",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 3:2 A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

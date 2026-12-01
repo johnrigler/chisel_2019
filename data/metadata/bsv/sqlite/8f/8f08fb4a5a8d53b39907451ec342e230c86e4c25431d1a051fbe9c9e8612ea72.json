@@ -1,0 +1,48 @@
+{
+  "txid": "8f08fb4a5a8d53b39907451ec342e230c86e4c25431d1a051fbe9c9e8612ea72",
+  "height": 567742,
+  "tx_index": 39,
+  "time": 1548997928,
+  "block_hash": "0000000000000000066fc632bf885fc75af88455a5a441b9b8c02f4bd2d3d70e",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# Main content\n\nI have a message for you:\n\n> {{B://d573ea924827bfd154c72764d4ca6b7309ed48a7ff83ea6b9c560281c32c78cd}}\n\nI hope you like it. \ntext/markdown\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 139,
+        "availableBytes": 139,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 139,
+      "availableBytes": 139,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/8f/8f08fb4a5a8d53b39907451ec342e230c86e4c25431d1a051fbe9c9e8612ea72-0-1.md.bin",
+      "sha256": "686c7e140ab424276843734526dcef57c5114045afadd90ef7237e8e0abe5a3b"
+    }
+  ]
+}

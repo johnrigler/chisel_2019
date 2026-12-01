@@ -1,0 +1,20 @@
+{
+  "txid": "4a72215e2bd758e214cad0c6b6554838ade9f0203ffe093d2bec76f09da47476",
+  "height": 566786,
+  "tx_index": 15,
+  "time": 1548431869,
+  "block_hash": "000000000000000006b77b889c0a6ddbccc567824d52fcc5cee25aeb7592b317",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:25 The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

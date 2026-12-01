@@ -1,0 +1,20 @@
+{
+  "txid": "4af1ea456c88e243c7458f4e73df6eebc4bb39f6419f4c3d79bfd3b7ee91af6e",
+  "height": 566612,
+  "tx_index": 12,
+  "time": 1548330710,
+  "block_hash": "000000000000000007493ed0887547f87c46e9e1a3cb9d5959075ca5c532e8dc",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 171,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:8 And the lord commended the unjust steward, because he had done wisely: for the children of this world are in their generation wiser than the children of light.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

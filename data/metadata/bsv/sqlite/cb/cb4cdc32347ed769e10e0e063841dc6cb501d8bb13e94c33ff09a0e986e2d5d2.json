@@ -1,0 +1,20 @@
+{
+  "txid": "cb4cdc32347ed769e10e0e063841dc6cb501d8bb13e94c33ff09a0e986e2d5d2",
+  "height": 566722,
+  "tx_index": 24,
+  "time": 1548387350,
+  "block_hash": "00000000000000000220072e5b0b396bd1ea129cdddec6b99a3fe111d9956e6e",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "VISHNUU: not sure if there is any but, check this out : https://www.reddit.com/r/Monero/comments/aj21yt/big_bang_attack_on_xmr/   the actual exploit is uploaded on github 11 days ago.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "948e1a074dc095311a009731912c153a70b97ec89a0ecf11123a23a07e84619f",
+  "height": 566597,
+  "tx_index": 4,
+  "time": 1548322163,
+  "block_hash": "0000000000000000071601d39f14a95f25827f8f804a07935bdca1a338699cc7",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 14:28 For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

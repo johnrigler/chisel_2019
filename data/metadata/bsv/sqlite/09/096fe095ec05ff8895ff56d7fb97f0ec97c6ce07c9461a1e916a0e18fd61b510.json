@@ -1,0 +1,21 @@
+{
+  "txid": "096fe095ec05ff8895ff56d7fb97f0ec97c6ce07c9461a1e916a0e18fd61b510",
+  "height": 569106,
+  "tx_index": 48,
+  "time": 1549830524,
+  "block_hash": "00000000000000000059751f05d85edf7280abb7819b6560d880c5908456c7c4",
+  "summary": {
+    "transactionBytes": 70179,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/*! jQuery v3.3.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/parseXML,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax/xhr,-manipulation/_evalUrl,-event/ajax,-effects,-effects/Tween,-effects/animatedSelector | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t(e)}:t(e)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "17f07e873a00fecce74771be20feb8a02403cb35eb8026eaa4f42f1708b4cbf3",
+  "height": 567117,
+  "tx_index": 66,
+  "time": 1548629689,
+  "block_hash": "0000000000000000059b29241a6c6bcf204474099c8c1615d08718c60b095d06",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 9:12 And hath seen in a vision a man named Ananias coming in, and putting his hand on him, that he might receive his sight.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

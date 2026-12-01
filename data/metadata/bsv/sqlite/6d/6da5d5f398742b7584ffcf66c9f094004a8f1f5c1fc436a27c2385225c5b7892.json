@@ -1,0 +1,49 @@
+{
+  "txid": "6da5d5f398742b7584ffcf66c9f094004a8f1f5c1fc436a27c2385225c5b7892",
+  "height": 568446,
+  "tx_index": 37,
+  "time": 1549425966,
+  "block_hash": "000000000000000003857cbce751e204957a57073902229ec12a4220989f2ab9",
+  "summary": {
+    "transactionBytes": 30260,
+    "dataBytes": 29901,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nMay 04, 2017\nOH NO, NOT ANOTHER BLOODY SATOSHI SIGHTING...\nSo, the intertubes are a-buzz with Yet Another Satoshi Sighting.\n\nYASS... It seems that Craig S Wright, erstwhile scamming Satoshi #777, is no longer hiding away in obscurity as befits his skullduggering claims and dark history, but is actually talking openly to all comers. The horror, the horror.\n\nOpen the Kimono, Satoshi\nWe may as well get it all off the chest and move on. Let's open the kimono, let's do a little reveal (!) and *let's move on folk\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 29852,
+        "availableBytes": 29852,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 29852,
+      "availableBytes": 29852,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/6d/6da5d5f398742b7584ffcf66c9f094004a8f1f5c1fc436a27c2385225c5b7892-0-1.txt.bin",
+      "sha256": "3e495f18f7146a88a8e7d98faebf6eed3e53326b25af203697d60423d22b13dd"
+    }
+  ]
+}

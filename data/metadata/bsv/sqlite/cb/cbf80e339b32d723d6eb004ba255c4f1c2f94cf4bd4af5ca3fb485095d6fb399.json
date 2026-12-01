@@ -1,0 +1,20 @@
+{
+  "txid": "cbf80e339b32d723d6eb004ba255c4f1c2f94cf4bd4af5ca3fb485095d6fb399",
+  "height": 567234,
+  "tx_index": 21,
+  "time": 1548695911,
+  "block_hash": "000000000000000003a4d3abf3f7fa4b59ee1d09b26cf0a48a95658e473db4c4",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 19:6 And when Paul had laid his hands upon them, the Holy Ghost came on them; and they spake with tongues, and prophesied.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

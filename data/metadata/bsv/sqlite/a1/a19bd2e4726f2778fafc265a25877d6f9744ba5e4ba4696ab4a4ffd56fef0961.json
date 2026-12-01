@@ -1,0 +1,20 @@
+{
+  "txid": "a19bd2e4726f2778fafc265a25877d6f9744ba5e4ba4696ab4a4ffd56fef0961",
+  "height": 566634,
+  "tx_index": 28,
+  "time": 1548345201,
+  "block_hash": "000000000000000005eefb1c2429d51e9ec4b19be8ce48d013e754a1e64fa376",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mboyd1: yes that will be a good thing.  the IRC nerds will adopt early.  eventually it will have enough polish that enterprise use cases can be onboarded (slack replacement)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

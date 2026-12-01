@@ -1,0 +1,20 @@
+{
+  "txid": "490188cf09b6416eae331904f8d797830f2dc796ab9b0fa5e13faf0c239409fc",
+  "height": 567291,
+  "tx_index": 43,
+  "time": 1548735364,
+  "block_hash": "00000000000000000161b5dc51e4f75c2e4af221ebd49652880bd56bfed26d98",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:12 Then Festus, when he had conferred with the council, answered, Hast thou appealed unto Caesar? unto Caesar shalt thou go.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "7f5323ad42b66ccdf74a27fae37eeb4d0dd060a5f0ff2b26af6313b471b906d5",
+  "height": 568982,
+  "tx_index": 27,
+  "time": 1549749168,
+  "block_hash": "00000000000000000652b935c54664174f76774d1165039e5d74dff2d9bc51e2",
+  "summary": {
+    "transactionBytes": 12540,
+    "dataBytes": 12331,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n﻿The Shape of Human Intelligence: How Paracas Candelabra Explains Everything\r\nCaution: This Paper Is a Work in Progress.\r\nPage  of \r\n\r\n\r\nDear Readers,\r\nHurricanes reflect galaxies, and DNA reflects the Laws of Nature.  We are vegetables to that code that runs this screen saver, and vegetables have two forms.  \r\nWe as seeds swim upstream.  He broke the egg.  True life is available.  Win!\r\nAnd winning is to die for.  Screen saver, sleep, etc. is on the one hand; regular mode, awake mode, etc. is on the othe\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 12287,
+        "availableBytes": 12287,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 12287,
+      "availableBytes": 12287,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/7f/7f5323ad42b66ccdf74a27fae37eeb4d0dd060a5f0ff2b26af6313b471b906d5-0-1.txt.bin",
+      "sha256": "c2786fcd8fdd11d5601e73c0f2f082eda9a4c0f641681ea8f0566080494dc0de"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "fc63bf4affb876fc6ca3f2f0c681652f77f41f575d56090fed889c8710d4037b",
+  "height": 566547,
+  "tx_index": 299,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:13 Woe unto thee, Chorazin! woe unto thee, Bethsaida! for if the mighty works had been done in Tyre and Sidon, which have been done in you, they had a great while ago repented, sitting in sackcloth and ashes.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

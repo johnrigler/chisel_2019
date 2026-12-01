@@ -1,0 +1,48 @@
+{
+  "txid": "82610ee9433486878e62bc52d3466a5c5389354e088cff4ef729cede6c51863a",
+  "height": 567742,
+  "tx_index": 42,
+  "time": 1548997928,
+  "block_hash": "0000000000000000066fc632bf885fc75af88455a5a441b9b8c02f4bd2d3d70e",
+  "summary": {
+    "transactionBytes": 501,
+    "dataBytes": 291,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{{B://686e79625001b1cb64549b348c043c711ec4bce13040791d1c52e6e424e510ab}}\n\n{{B://8f08fb4a5a8d53b39907451ec342e230c86e4c25431d1a051fbe9c9e8612ea72}}\n\n{{B://6ecdebbedc66c8fa598b671200cd09eb662c6d7c724cc9c20a12f8ffb2f3127a}}\ntext/markdown\nutf8\nInclude Bs nested.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 220,
+        "availableBytes": 220,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Include Bs nested.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 220,
+      "availableBytes": 220,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Include Bs nested.md",
+      "path": "data/artifacts/bsv/82/82610ee9433486878e62bc52d3466a5c5389354e088cff4ef729cede6c51863a-0-1.md.bin",
+      "sha256": "dcaf7d8083918b63a3234f93d165fb90e6ea67d6cdb262233596c86b30fe9416"
+    }
+  ]
+}

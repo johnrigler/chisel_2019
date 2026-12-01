@@ -1,0 +1,49 @@
+{
+  "txid": "f46e48ed944496eab436a569d2f16d840ab1eee1d9ade003711abd535b826bfa",
+  "height": 568680,
+  "tx_index": 10,
+  "time": 1549579369,
+  "block_hash": "000000000000000003e7f34ea9f2900dfb77ab41e82b8ebd5543c934f9dcbafa",
+  "summary": {
+    "transactionBytes": 2024,
+    "dataBytes": 1780,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nvar enterButton = document.getElementById(\"enter\");\r\nvar input = document.getElementById(\"userInput\");\r\nvar ul = document.querySelector(\"ul\");\r\nvar item = document.getElementsByTagName(\"li\");\r\n\r\nfunction inputLength(){\r\n\treturn input.value.length;\r\n} \r\n\r\nfunction listLength(){\r\n\treturn item.length;\r\n}\r\n\r\nfunction createListElement() {\r\n\tvar li = document.createElement(\"li\"); // creates an element \"li\"\r\n\tli.appendChild(document.createTextNode(input.value)); //makes text from input field the li text\r\n\tul.appe\ntext/javascript\nutf8\nscript_method3.js",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 1710,
+        "availableBytes": 1710,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "script_method3.js"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 1710,
+      "availableBytes": 1710,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "script_method3.js",
+      "path": "data/artifacts/bsv/f4/f46e48ed944496eab436a569d2f16d840ab1eee1d9ade003711abd535b826bfa-0-1.js.bin",
+      "sha256": "07c689692ef4b2995a4e9d49fc584737864cbd672bd72b429399abe60ef54089"
+    }
+  ]
+}

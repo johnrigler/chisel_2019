@@ -1,0 +1,48 @@
+{
+  "txid": "d4305bc2c4170a0693f869ac680242657e5dc6f73e20708c93105b9d3ba5ebb6",
+  "height": 567451,
+  "tx_index": 22,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 645,
+    "dataBytes": 434,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n\tAugust 8, 1991                                                  3.\n\n\n6.      CONTINUED:\n\n\tANOTHER ANGLE\n\n\tDesmond exits the plane.\n\n7.    INT.  SECURITY LOUNGE OF THE AIRPORT - SAME\n\n\tDesmond enters.  Cole and another man, SAM STANLEY, walk towards him.\n\n\t\t\t\t   COLE\n\t\t   (motioning to the man standing there)\n\t\t\tCHET, GIVE SAM STANLEY THE GLAD\n\t\t\tHAND.  HE'S COME OVER FROM SPOKANE.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 385,
+        "availableBytes": 385,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 385,
+      "availableBytes": 385,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/d4/d4305bc2c4170a0693f869ac680242657e5dc6f73e20708c93105b9d3ba5ebb6-0-1.txt.bin",
+      "sha256": "6c5ad7183b3b6111c5700e1006c872a958fc66d439b9609a2844f93465b07d94"
+    }
+  ]
+}

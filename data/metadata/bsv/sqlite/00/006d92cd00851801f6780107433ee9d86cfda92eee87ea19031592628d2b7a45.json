@@ -1,0 +1,20 @@
+{
+  "txid": "006d92cd00851801f6780107433ee9d86cfda92eee87ea19031592628d2b7a45",
+  "height": 567479,
+  "tx_index": 14,
+  "time": 1548847085,
+  "block_hash": "00000000000000000433e4bb86f914a5cb0c1db437cf9738a60d3e88ef2e82a9",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 3:8 Now he that planteth and he that watereth are one: and every man shall receive his own reward according to his own labour.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

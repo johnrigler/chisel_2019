@@ -1,0 +1,20 @@
+{
+  "txid": "a4ec0caac5d828be95560244a66b6551ae22e7eb35c406958e80d6fb02bc9c98",
+  "height": 566717,
+  "tx_index": 35,
+  "time": 1548383545,
+  "block_hash": "000000000000000006dafa7d3563bbc75dd1551bff6190df785e1bb4358456b8",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 22:53 When I was daily with you in the temple, ye stretched forth no hands against me: but this is your hour, and the power of darkness.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

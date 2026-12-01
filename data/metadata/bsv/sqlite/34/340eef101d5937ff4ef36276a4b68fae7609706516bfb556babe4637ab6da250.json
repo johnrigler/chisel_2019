@@ -1,0 +1,20 @@
+{
+  "txid": "340eef101d5937ff4ef36276a4b68fae7609706516bfb556babe4637ab6da250",
+  "height": 566856,
+  "tx_index": 151,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:19 Then said they unto him, Where is thy Father? Jesus answered, Ye neither know me, nor my Father: if ye had known me, ye should have known my Father also.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

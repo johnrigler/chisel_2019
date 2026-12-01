@@ -1,0 +1,20 @@
+{
+  "txid": "3f4b5c96ce24df0d16b4d7b316eae7135b836d623a83f5873977ece6ad8742de",
+  "height": 567512,
+  "tx_index": 47,
+  "time": 1548861484,
+  "block_hash": "000000000000000005fc7ed6d15fc88f62bbbaff266c1c7c1f0ccbc43ed59eba",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: segwit is a desperately kludgey hack where the segwit coins are in anyone-can-spend addresses, but everyone promises not to",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

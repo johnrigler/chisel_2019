@@ -1,0 +1,20 @@
+{
+  "txid": "e1236f4d8eddb062974826b3e444795a2c76256ba6788a244c29eb7393f641ec",
+  "height": 566548,
+  "tx_index": 225,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 333,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: because it's encrypted into blocks that are hashed, you can't tell from outside a transaction what kind of data it is",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

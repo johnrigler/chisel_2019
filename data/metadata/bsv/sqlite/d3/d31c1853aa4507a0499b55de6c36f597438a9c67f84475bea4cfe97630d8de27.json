@@ -1,0 +1,49 @@
+{
+  "txid": "d31c1853aa4507a0499b55de6c36f597438a9c67f84475bea4cfe97630d8de27",
+  "height": 567268,
+  "tx_index": 62,
+  "time": 1548720666,
+  "block_hash": "0000000000000000061439ab8e2e02890c32eaf8fbe6034875331168d4768f80",
+  "summary": {
+    "transactionBytes": 14235,
+    "dataBytes": 14027,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\naudio/ogg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "audio/ogg",
+        "mimeSource": "declared",
+        "bytes": 13984,
+        "availableBytes": 13984,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "audio/ogg",
+      "mimeSource": "declared",
+      "bytes": 13984,
+      "availableBytes": 13984,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/d3/d31c1853aa4507a0499b55de6c36f597438a9c67f84475bea4cfe97630d8de27-0-1.ogg.bin",
+      "sha256": "bd6e70714a100f3a3b56379c3fc6fe07d59cbd65f3a92db05cb5758ace835ad5"
+    }
+  ]
+}

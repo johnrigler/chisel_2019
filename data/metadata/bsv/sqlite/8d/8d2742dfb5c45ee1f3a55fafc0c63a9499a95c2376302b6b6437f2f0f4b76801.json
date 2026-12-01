@@ -1,0 +1,20 @@
+{
+  "txid": "8d2742dfb5c45ee1f3a55fafc0c63a9499a95c2376302b6b6437f2f0f4b76801",
+  "height": 566924,
+  "tx_index": 44,
+  "time": 1548513306,
+  "block_hash": "00000000000000000426d7550b100d84672c9e5dcc22db9971a1509dd035f8c1",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: its not in yet, once the chat commands are active I will be adding them so there is a /help command and they will also broadcast out every so often",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

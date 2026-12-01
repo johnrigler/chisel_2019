@@ -1,0 +1,20 @@
+{
+  "txid": "bb14b878d1ddde36ed19162acd980c3dc8243a51092fc422714bf8f081aadad4",
+  "height": 566618,
+  "tx_index": 25,
+  "time": 1548336314,
+  "block_hash": "000000000000000004443effbf3f104af1175e13fe2f40245dd23b3b5515c54b",
+  "summary": {
+    "transactionBytes": 432,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "m$\nMemo, in android app you lose unfinished post because of a notification which would automatically switch to notifications screen. Very annoying as you can't finish a post.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

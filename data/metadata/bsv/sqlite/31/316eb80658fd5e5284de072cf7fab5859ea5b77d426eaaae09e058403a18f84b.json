@@ -1,0 +1,20 @@
+{
+  "txid": "316eb80658fd5e5284de072cf7fab5859ea5b77d426eaaae09e058403a18f84b",
+  "height": 567128,
+  "tx_index": 3,
+  "time": 1548635164,
+  "block_hash": "000000000000000007cd3397bb7af02df70ccdfd0729ae833c253c0ec186cb3d",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 10:3 He saw in a vision evidently about the ninth hour of the day an angel of God coming in to him, and saying unto him, Cornelius.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

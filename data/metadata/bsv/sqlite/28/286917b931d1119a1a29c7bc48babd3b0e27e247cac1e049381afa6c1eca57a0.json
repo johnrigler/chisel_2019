@@ -1,0 +1,20 @@
+{
+  "txid": "286917b931d1119a1a29c7bc48babd3b0e27e247cac1e049381afa6c1eca57a0",
+  "height": 566765,
+  "tx_index": 109,
+  "time": 1548417982,
+  "block_hash": "0000000000000000050ee100cddb5d28478c4d36f96bf366f9599dcac911d950",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 2:6 And there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

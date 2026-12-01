@@ -1,0 +1,20 @@
+{
+  "txid": "6d20c159d44336f823d31ce469f12f83586ed142a1b09e2a80264d088930becf",
+  "height": 566567,
+  "tx_index": 95,
+  "time": 1548298913,
+  "block_hash": "00000000000000000165c4d5eddfb26830f1f4620ea9f8fa20053c0df6415831",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "anon: Hey DEVELOPER, you should remove the bots or at least stop them from writing on the blockchain- to minimize transaction fee waste.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

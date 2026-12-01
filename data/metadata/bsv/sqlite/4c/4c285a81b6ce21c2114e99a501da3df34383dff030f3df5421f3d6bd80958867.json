@@ -1,0 +1,20 @@
+{
+  "txid": "4c285a81b6ce21c2114e99a501da3df34383dff030f3df5421f3d6bd80958867",
+  "height": 567239,
+  "tx_index": 70,
+  "time": 1548700669,
+  "block_hash": "0000000000000000073118d3653161384264efae987c15d2932bbe5965097733",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BCH is a sandpit for retard devs to experiment. Just like BTC was for long time until they became super conservative just so agenda with 1MB could be sold.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

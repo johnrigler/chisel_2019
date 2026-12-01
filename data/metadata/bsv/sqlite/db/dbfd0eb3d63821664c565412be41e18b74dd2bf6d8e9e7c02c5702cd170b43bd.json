@@ -1,0 +1,20 @@
+{
+  "txid": "dbfd0eb3d63821664c565412be41e18b74dd2bf6d8e9e7c02c5702cd170b43bd",
+  "height": 568949,
+  "tx_index": 73,
+  "time": 1549729999,
+  "block_hash": "000000000000000000f2a6ac99306cdc65abcde4307d55ca4c6fadd85bc236dd",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: FYI the chat is doing a transaction for every peer send so there are duplicates showing on the chain, but that is fine I will fix this soon, for now it gives us entertainment on the mempool graph :)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

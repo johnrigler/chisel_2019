@@ -1,0 +1,20 @@
+{
+  "txid": "c4dc1a66460f1f4b8e0d28bff003e2d2e6349746b4f826bcbaf47ad1f94bd3c4",
+  "height": 566933,
+  "tx_index": 34,
+  "time": 1548516977,
+  "block_hash": "000000000000000006da176e96537156b0114618a91ef41960912b1280dbb30a",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:16 Verily, verily, I say unto you, The servant is not greater than his lord; neither he that is sent greater than he that sent him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

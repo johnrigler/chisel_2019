@@ -1,0 +1,20 @@
+{
+  "txid": "9afe902d2193db2e9fd1ab10fb9cfc574baeef47e075403ae8edbba620f90241",
+  "height": 566707,
+  "tx_index": 38,
+  "time": 1548378741,
+  "block_hash": "000000000000000000c4d7d78d91b0e871d5a4d38e207a135b245246ee56c278",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 22:25 And he said unto them, The kings of the Gentiles exercise lordship over them; and they that exercise authority upon them are called benefactors.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

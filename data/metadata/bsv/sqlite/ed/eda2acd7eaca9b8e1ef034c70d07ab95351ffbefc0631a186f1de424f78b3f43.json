@@ -1,0 +1,20 @@
+{
+  "txid": "eda2acd7eaca9b8e1ef034c70d07ab95351ffbefc0631a186f1de424f78b3f43",
+  "height": 569085,
+  "tx_index": 40,
+  "time": 1549820025,
+  "block_hash": "000000000000000004132c3a1f76e20795a76061f52c7889a37b157958581861",
+  "summary": {
+    "transactionBytes": 363,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Multialgo is not a good approach against ASICs. There aren't any ASICs for it because DGB is an irrelevant, obscure network.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

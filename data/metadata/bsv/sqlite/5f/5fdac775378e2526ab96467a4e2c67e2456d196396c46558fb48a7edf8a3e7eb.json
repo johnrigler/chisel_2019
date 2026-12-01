@@ -1,0 +1,20 @@
+{
+  "txid": "5fdac775378e2526ab96467a4e2c67e2456d196396c46558fb48a7edf8a3e7eb",
+  "height": 567163,
+  "tx_index": 2,
+  "time": 1548653841,
+  "block_hash": "0000000000000000040803753e11de83826ca74c2a87e680906bb6261702e6aa",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:2 As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

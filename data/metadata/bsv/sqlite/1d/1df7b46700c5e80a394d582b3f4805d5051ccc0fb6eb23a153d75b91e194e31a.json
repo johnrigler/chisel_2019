@@ -1,0 +1,20 @@
+{
+  "txid": "1df7b46700c5e80a394d582b3f4805d5051ccc0fb6eb23a153d75b91e194e31a",
+  "height": 566921,
+  "tx_index": 62,
+  "time": 1548511761,
+  "block_hash": "000000000000000003c88d9be3feabcad62e133f1e481b6d2f5b3577e88caf3c",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:36 While ye have light, believe in the light, that ye may be the children of light. These things spake Jesus, and departed, and did hide himself from them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

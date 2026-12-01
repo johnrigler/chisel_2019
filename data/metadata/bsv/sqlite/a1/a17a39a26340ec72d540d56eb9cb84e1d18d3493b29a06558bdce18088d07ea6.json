@@ -1,0 +1,20 @@
+{
+  "txid": "a17a39a26340ec72d540d56eb9cb84e1d18d3493b29a06558bdce18088d07ea6",
+  "height": 566798,
+  "tx_index": 23,
+  "time": 1548438049,
+  "block_hash": "00000000000000000141f4dd740aa52689f3ab41c3642411b61a711ca469859b",
+  "summary": {
+    "transactionBytes": 438,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:4 For an angel went down at a certain season into the pool, and troubled the water: whosoever then first after the troubling of the water stepped in was made whole of whatsoever disease he had.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

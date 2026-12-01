@@ -1,0 +1,20 @@
+{
+  "txid": "cca05fe4d4cb224d0e53c04f8b04c6466d4bb954bcba5991c380b49e1924243c",
+  "height": 566730,
+  "tx_index": 48,
+  "time": 1548393864,
+  "block_hash": "00000000000000000382a9e34c127dc907164e59d0017dd4516c398afaf55ca6",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:38 And a superscription also was written over him in letters of Greek, and Latin, and Hebrew, THIS IS THE KING OF THE JEWS.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "6315875940120909303a68ab5f93f781fd2b7168080af6381f856922aa2b1c26",
+  "height": 567826,
+  "tx_index": 18,
+  "time": 1549057069,
+  "block_hash": "0000000000000000022cff9c128d430019220e046a8609a861c83b4e3f75ce65",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 4:12  Epaphras, who is one of you, a servant of Christ, saluteth you, always labouring fervently for you in prayers, that ye may stand perfect and complete in all the will of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

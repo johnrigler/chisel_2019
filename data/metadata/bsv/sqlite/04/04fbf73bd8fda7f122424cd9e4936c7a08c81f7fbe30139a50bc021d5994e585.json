@@ -1,0 +1,20 @@
+{
+  "txid": "04fbf73bd8fda7f122424cd9e4936c7a08c81f7fbe30139a50bc021d5994e585",
+  "height": 568068,
+  "tx_index": 26,
+  "time": 1549203388,
+  "block_hash": "000000000000000005eebbae932750a3e6b4f68cfba8a1bab73687ef93a13dbe",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "James 4:11 Speak not evil one of another, brethren. He that speaketh evil of his brother, and judgeth his brother, speaketh evil of the law, and judgeth the law: but if thou judge the law, thou art not a doer of ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

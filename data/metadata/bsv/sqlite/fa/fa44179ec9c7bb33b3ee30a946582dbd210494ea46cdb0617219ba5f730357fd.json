@@ -1,0 +1,20 @@
+{
+  "txid": "fa44179ec9c7bb33b3ee30a946582dbd210494ea46cdb0617219ba5f730357fd",
+  "height": 569020,
+  "tx_index": 21,
+  "time": 1549772868,
+  "block_hash": "000000000000000002defd436e4ea96cd98081f24baa555a46e8178b3b223f59",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: chain data will be the first and often also the last and only dependency of programs in the future-- it includes all the code and all the data to build things with",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "046d78b2154383e5b3bc2e8a1b6071a2b1b7fa880ea117ab528d47136fec5994",
+  "height": 568502,
+  "tx_index": 91,
+  "time": 1549468971,
+  "block_hash": "000000000000000002efee54661a24ca16c2b657eb281b3b5a06d9e145e02e2e",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "LN is not part of the base protocol. I do not see what is wrong with Schnoor. It is superiour to ECDSA in every aspect. Only reason ECDSA was used was due to its (now void) patent. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "9caa2beae264e4db2243500b6264e4a083b7168a24fbb5485db49c0a6794c582",
+  "height": 566966,
+  "tx_index": 111,
+  "time": 1548546304,
+  "block_hash": "000000000000000004d064b1fac85a3d1ed40cf26f93e919d67d5a5945d5db4e",
+  "summary": {
+    "transactionBytes": 358,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nNo one here seems to know or have strong arguments as to what the OP_RETURN limit should be & most arguments seem to be rooted in blind tribalism.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

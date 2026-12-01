@@ -1,0 +1,20 @@
+{
+  "txid": "f7ea810a5e7f45ba6fb5661a7b3a917cc8ccab65e43b05fdae47cf869eeea928",
+  "height": 567241,
+  "tx_index": 55,
+  "time": 1548703464,
+  "block_hash": "0000000000000000006e8b8b87b7d87ede146111dcf55425d05031966ade1c72",
+  "summary": {
+    "transactionBytes": 429,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 20:7 And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

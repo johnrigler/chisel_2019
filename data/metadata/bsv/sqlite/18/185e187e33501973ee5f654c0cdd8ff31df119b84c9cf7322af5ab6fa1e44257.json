@@ -1,0 +1,20 @@
+{
+  "txid": "185e187e33501973ee5f654c0cdd8ff31df119b84c9cf7322af5ab6fa1e44257",
+  "height": 569146,
+  "tx_index": 27,
+  "time": 1549855523,
+  "block_hash": "0000000000000000055e4d675b112018b20269378085bf686f16c98fdc4806ee",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "oh... damn. idk. I havent split my coins here. are the addresses for BCH and BSV different or the same? maybe if you import the key to a BSV only wallet you can move BSV only? not sure",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

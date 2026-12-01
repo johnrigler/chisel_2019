@@ -1,0 +1,20 @@
+{
+  "txid": "e42a5832efc872993c99aeabf20d6aa2a6b2f299f3efcceaaa2a28c9e3a72eba",
+  "height": 567386,
+  "tx_index": 51,
+  "time": 1548793221,
+  "block_hash": "0000000000000000063fb2fd7feab8bf66b537deb59e65eb7258eb1ad20b4587",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 8:1 There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b955dcd3f9789af752f35cdb29deb0cc4afbb2402ccbdfd466b591a64d9e913c",
+  "height": 569226,
+  "tx_index": 26,
+  "time": 1549901689,
+  "block_hash": "0000000000000000081c9071d9326c461661d2f00e653a9e66045dc327062e85",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet string-pete: If miners can prune OP_RETURN content.. Would that break the whole thing? f.e. the Piano :0a68bb439a78ab5a721f0a139abedcbe0259f7f050fbba2ebed6006bb953bd5e",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

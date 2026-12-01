@@ -1,0 +1,20 @@
+{
+  "txid": "31c9fd81578e1a9bfe2528ec5ab6fec34e294263f3488dea67d9d40f3529b96c",
+  "height": 567782,
+  "tx_index": 35,
+  "time": 1549021883,
+  "block_hash": "000000000000000004451ecbf29cc19092a0303864e5c9a593e4957ac30ff428",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "ABC: 194 commit since Jan 1 https://reviews.bitcoinabc.org/source/bitcoin-abc/graph/master/ | SV: Cannot find its official code tree. Unofficial one is https://github.com/bitcoin-sv/bitcoin-sv",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

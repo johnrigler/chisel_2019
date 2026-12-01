@@ -1,0 +1,49 @@
+{
+  "txid": "9d177fac45772064a0b800e18095eb23019ecea1515603a0869f8bcdd668c161",
+  "height": 568174,
+  "tx_index": 284,
+  "time": 1549266544,
+  "block_hash": "00000000000000000419c3efeb7cde7103c0f3d0d396440c7bed18d2ea5de5b4",
+  "summary": {
+    "transactionBytes": 17900,
+    "dataBytes": 17689,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<title>Lorem Ipsum - All the facts - Lipsum generator</title>\n    <meta name=\"keywords\" content=\"Lorem Ipsum, Lipsum, Lorem, Ipsum, Text, Generate, Generator, Facts, Information, What, Why, Where, Dummy Text, Typesetting, Printing, de Finibus, Bonorum et Malorum, de Finibus Bonorum et Malorum, Extremes of Good and Evil, Cicero, Latin, Garbled, Scrambled, Lorem ipsum dolor sit amet, dolor, sit amet, consectetur, adipiscing, elit, sed, eiusmod, tempor, incididunt\" />\n \ntext/html\nutf8\nDnKgoi5UcAALEZ2.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 17623,
+        "availableBytes": 17623,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "DnKgoi5UcAALEZ2.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 17623,
+      "availableBytes": 17623,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "DnKgoi5UcAALEZ2.jpg",
+      "path": "data/artifacts/bsv/9d/9d177fac45772064a0b800e18095eb23019ecea1515603a0869f8bcdd668c161-0-1.html.bin",
+      "sha256": "b872b654b4b99b2ec83679a9082837080d3daa8c4007dfdf9eac71854d6775b5"
+    }
+  ]
+}

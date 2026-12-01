@@ -1,0 +1,48 @@
+{
+  "txid": "7c296a29f3b9842a3407e75de561a799c3029ca7bb9b63c103bcfc8c1ed39995",
+  "height": 567482,
+  "tx_index": 1,
+  "time": 1548849232,
+  "block_hash": "000000000000000006cd81c93e713e6085b1195475519bf258cfb4d87d9c0988",
+  "summary": {
+    "transactionBytes": 718,
+    "dataBytes": 508,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nSo I mean for today, You could have, some bitcoin business have a tab, so you pay them and you work your tab there and presumably you can cash your tab out if you don't use it. If you have repeat custom... or maybe the shops in the local area could make a shared tab or something in anticipation of... you know somebody in the local area ... technology expert could make a local bitcoin tab that's interoperable between the shops and some sort of app to do it\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 459,
+        "availableBytes": 459,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 459,
+      "availableBytes": 459,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/7c/7c296a29f3b9842a3407e75de561a799c3029ca7bb9b63c103bcfc8c1ed39995-0-1.txt.bin",
+      "sha256": "63d63b8dc892bd61a7a07e811b67c4614f953550c4b0a4eaef2c0e07df509c33"
+    }
+  ]
+}

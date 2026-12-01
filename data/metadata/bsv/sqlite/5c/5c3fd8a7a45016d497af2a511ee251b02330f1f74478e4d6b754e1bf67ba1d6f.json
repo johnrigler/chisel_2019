@@ -1,0 +1,48 @@
+{
+  "txid": "5c3fd8a7a45016d497af2a511ee251b02330f1f74478e4d6b754e1bf67ba1d6f",
+  "height": 567886,
+  "tx_index": 24,
+  "time": 1549091534,
+  "block_hash": "000000000000000000a6084a8e6abe5bd6e54b515e7e86b90a6dc65d64f8d394",
+  "summary": {
+    "transactionBytes": 576,
+    "dataBytes": 365,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nBob claps his hand and a circle of fire appears in the room.\n\n\t\t\t\t    BOB\n\t\t\t\t(subtitled)\n\t\t\tFire Walk With Me.\n\n\tTHROUGH THE CIRCLE\n\n\tWe see the RED ROOM.\n\n\tON THE SCENE\n\n\tBob crawls into the Red Room and Mike starts to yell and leaps in\n\tafter him.\n\n\t\t\t      SECOND WOODSMAN\n\t\t\t\t(subtitled)\n\t\t\tThus time moves on.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 316,
+        "availableBytes": 316,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 316,
+      "availableBytes": 316,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/5c/5c3fd8a7a45016d497af2a511ee251b02330f1f74478e4d6b754e1bf67ba1d6f-0-1.txt.bin",
+      "sha256": "02f883e75d6d756ab6355f03236b03c00f9222074eaa724984105a331ecd147f"
+    }
+  ]
+}

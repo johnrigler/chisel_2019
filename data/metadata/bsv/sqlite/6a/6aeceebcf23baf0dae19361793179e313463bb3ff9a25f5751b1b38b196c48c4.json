@@ -1,0 +1,20 @@
+{
+  "txid": "6aeceebcf23baf0dae19361793179e313463bb3ff9a25f5751b1b38b196c48c4",
+  "height": 568957,
+  "tx_index": 123,
+  "time": 1549737533,
+  "block_hash": "000000000000000007583f94f494a906837fa65572c0a09d711c9f988b2c0dbd",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I will have pragma storage code ready in a couple of days to stream data to a private key, it will help a lot with that.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "78f0642bc0449c54c3045f24bf25d8589f7fdc6d4a9743679ac584f472da121b",
+  "height": 566924,
+  "tx_index": 46,
+  "time": 1548513306,
+  "block_hash": "00000000000000000426d7550b100d84672c9e5dcc22db9971a1509dd035f8c1",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: and add some slash commands that will work from chat rooms like this to /tip $handles and things like that from here, so you can \"IM\" them in a hacky way",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

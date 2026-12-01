@@ -1,0 +1,20 @@
+{
+  "txid": "48118781772a907bf8516b7cc10bbd9b6fdcf9b6f431e9ef07fab0eb99cc0c95",
+  "height": 566715,
+  "tx_index": 54,
+  "time": 1548382489,
+  "block_hash": "000000000000000004b7d5dac18cd3f6c935a50412ccfcdbc0ca47a3861f8801",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 22:47 And while he yet spake, behold a multitude, and he that was called Judas, one of the twelve, went before them, and drew near unto Jesus to kiss him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

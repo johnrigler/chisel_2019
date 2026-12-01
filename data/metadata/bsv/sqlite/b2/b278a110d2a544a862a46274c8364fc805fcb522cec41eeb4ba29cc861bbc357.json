@@ -1,0 +1,20 @@
+{
+  "txid": "b278a110d2a544a862a46274c8364fc805fcb522cec41eeb4ba29cc861bbc357",
+  "height": 568089,
+  "tx_index": 38,
+  "time": 1549214525,
+  "block_hash": "0000000000000000014ad2605c58f4c64fb1269e62f5a9cf469e534fa93a8fc1",
+  "summary": {
+    "transactionBytes": 445,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 2:9 But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "f446c9280e4ad0785fbde638edab9a5e269a2b87b89970d26f54540daec942d1",
+  "height": 566788,
+  "tx_index": 28,
+  "time": 1548433463,
+  "block_hash": "000000000000000002c808b1f8a7c6f7eeced1c1f1812f4a192deb520822216e",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: where it gets smart contracty is if you download something from the chain, it speaks back to the chain in a procotol it also understands",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

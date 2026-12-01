@@ -1,0 +1,48 @@
+{
+  "txid": "90752fe80fa61bf0cd45289fb57b44233313586c91793113784a902109c442a6",
+  "height": 569239,
+  "tx_index": 8,
+  "time": 1549910046,
+  "block_hash": "0000000000000000072357172ae9a889eed512a390352d9520e269b265204400",
+  "summary": {
+    "transactionBytes": 567,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nhtml.replace(/(<[^>]+)/gs, function(m, c) {\n    return c.replace(/\\bb:\\/{2}\\b/g, 'http://d.com/');\n});\napplication/javascript\nutf-8\nbreplacement.js",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/javascript",
+        "mimeSource": "declared",
+        "bytes": 102,
+        "availableBytes": 102,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "breplacement.js"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/javascript",
+      "mimeSource": "declared",
+      "bytes": 102,
+      "availableBytes": 102,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "breplacement.js",
+      "path": "data/artifacts/bsv/90/90752fe80fa61bf0cd45289fb57b44233313586c91793113784a902109c442a6-0-1.js.bin",
+      "sha256": "955660185e2c4b76db9f45581ad53636178feaa5e3a034f112a8c87d44f1ecb8"
+    }
+  ]
+}

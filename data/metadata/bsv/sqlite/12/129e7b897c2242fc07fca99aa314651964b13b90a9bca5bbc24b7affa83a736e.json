@@ -1,0 +1,20 @@
+{
+  "txid": "129e7b897c2242fc07fca99aa314651964b13b90a9bca5bbc24b7affa83a736e",
+  "height": 568104,
+  "tx_index": 19,
+  "time": 1549224530,
+  "block_hash": "0000000000000000062d5c82afd15f708dab32a72936efa0d44e002b0dd6cdaa",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 4:13 But rejoice, inasmuch as ye are partakers of Christ's sufferings; that, when his glory shall be revealed, ye may be glad also with exceeding joy.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

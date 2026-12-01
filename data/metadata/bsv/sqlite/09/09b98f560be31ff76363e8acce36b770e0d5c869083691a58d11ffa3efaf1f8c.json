@@ -1,0 +1,20 @@
+{
+  "txid": "09b98f560be31ff76363e8acce36b770e0d5c869083691a58d11ffa3efaf1f8c",
+  "height": 568090,
+  "tx_index": 15,
+  "time": 1549215307,
+  "block_hash": "000000000000000004938b591a317fc6bb55386d8dfe19eb97905400b2276c13",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 2:14 Or unto governors, as unto them that are sent by him for the punishment of evildoers, and for the praise of them that do well.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

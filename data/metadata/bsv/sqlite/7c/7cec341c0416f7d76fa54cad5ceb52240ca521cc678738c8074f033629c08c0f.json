@@ -1,0 +1,20 @@
+{
+  "txid": "7cec341c0416f7d76fa54cad5ceb52240ca521cc678738c8074f033629c08c0f",
+  "height": 567062,
+  "tx_index": 3,
+  "time": 1548598945,
+  "block_hash": "000000000000000008d97a488d57d14affefc6b5b92919086afc0df54f90be88",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 5:5 And Ananias hearing these words fell down, and gave up the ghost: and great fear came on all them that heard these things.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

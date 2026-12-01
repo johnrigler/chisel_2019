@@ -1,0 +1,20 @@
+{
+  "txid": "628c283a831a22402b5df3dfa0dfb0b621cbab8a0997fb5933eadedd23539d7a",
+  "height": 566548,
+  "tx_index": 200,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: iow this very message is an essential part of this block, nobody can prove this block is this block without these very words",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

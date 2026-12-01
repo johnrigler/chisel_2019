@@ -1,0 +1,20 @@
+{
+  "txid": "f6004e607160898f5f4a06f26673ec1f3f26622ad050c676e1dbac489cb4d3ac",
+  "height": 566785,
+  "tx_index": 123,
+  "time": 1548431661,
+  "block_hash": "0000000000000000001b8eaafebd80ce7e3ddca9971f77ddf2f73d562b4007c5",
+  "summary": {
+    "transactionBytes": 362,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "yeah, I like memo as is. just wondering what people end up doing, \"actions speak louder than words\" and all that. you know?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

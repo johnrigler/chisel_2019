@@ -1,0 +1,48 @@
+{
+  "txid": "71e761aa691278f748394636c97c99b380be155bee7e8f2bd90d2c5a3a2e2bc9",
+  "height": 567471,
+  "tx_index": 10,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 495,
+    "dataBytes": 286,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n15.  INT.  SHERIFF CABLE'S OFFICE - DAY\n\n\tSHERIFF CABLE looks up from his work.\n\n\t\t\t\t   CABLE\n\t\t\tHow the hell did you...\n\n\tDesmond shows his credentials.\n\n\t\t\t\t  DESMOND\n\t\t\tFederal Bureau of Investigation, Special\n\t\t\tAgent Chet Desmond.\n\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 237,
+        "availableBytes": 237,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 237,
+      "availableBytes": 237,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/71/71e761aa691278f748394636c97c99b380be155bee7e8f2bd90d2c5a3a2e2bc9-0-1.txt.bin",
+      "sha256": "fc4140604499a4799e81bfe98706d6cdb35788789c97def98429efb13dedbeb2"
+    }
+  ]
+}

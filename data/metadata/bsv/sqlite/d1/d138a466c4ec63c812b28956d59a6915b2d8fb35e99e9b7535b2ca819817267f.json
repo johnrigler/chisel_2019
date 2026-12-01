@@ -1,0 +1,20 @@
+{
+  "txid": "d138a466c4ec63c812b28956d59a6915b2d8fb35e99e9b7535b2ca819817267f",
+  "height": 567275,
+  "tx_index": 12,
+  "time": 1548723307,
+  "block_hash": "000000000000000006432640052676b157d86b0c7acc4c50464fe672498750fe",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 23:7 And when he had so said, there arose a dissension between the Pharisees and the Sadducees: and the multitude was divided.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

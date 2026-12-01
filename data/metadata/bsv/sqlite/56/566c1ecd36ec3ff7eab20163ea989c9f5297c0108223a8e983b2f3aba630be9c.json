@@ -1,0 +1,48 @@
+{
+  "txid": "566c1ecd36ec3ff7eab20163ea989c9f5297c0108223a8e983b2f3aba630be9c",
+  "height": 567444,
+  "tx_index": 178,
+  "time": 1548830572,
+  "block_hash": "000000000000000006963a184f93f62127da20733b4b92990734092a75caaa03",
+  "summary": {
+    "transactionBytes": 664,
+    "dataBytes": 456,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<title>Tip Arnout</title>\n</head>\n<body>\n\r\n<div class=\"money-button\"\r\n  data-to=\"1560\"\r\n  data-amount=\"0.10\"\r\n  data-currency=\"USD\"\r\n  data-label=\"Donate to Arnout\"\r\n  data-client-identifier=\"0b7a3dec4b11f6f809310d4a37143876\"\r\n  data-button-id=\"1548829591911\"\r\n  data-button-data=\"{}\"\r\n  data-type=\"tip\"\r\n></div>\r\n\n\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n</body>\n</html>\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 413,
+        "availableBytes": 413,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 413,
+      "availableBytes": 413,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/56/566c1ecd36ec3ff7eab20163ea989c9f5297c0108223a8e983b2f3aba630be9c-0-1.html.bin",
+      "sha256": "d1f8bd0b28d167641a5af86426056203d88189eeb4d231998cb8310b7d128172"
+    }
+  ]
+}

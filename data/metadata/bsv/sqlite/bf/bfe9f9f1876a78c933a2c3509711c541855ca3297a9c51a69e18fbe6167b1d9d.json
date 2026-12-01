@@ -1,0 +1,20 @@
+{
+  "txid": "bfe9f9f1876a78c933a2c3509711c541855ca3297a9c51a69e18fbe6167b1d9d",
+  "height": 566861,
+  "tx_index": 40,
+  "time": 1548475369,
+  "block_hash": "00000000000000000190da11eea1019d4e143947a8992edf3371b6f2e58a117d",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "/logout: Instead of making scheduled tasks right now which I don't feel like don't today, I'm going to make some slash commands here anybody can type in,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

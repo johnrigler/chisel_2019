@@ -1,0 +1,21 @@
+{
+  "txid": "c34c63b8bbf10abc206400d1aba4e4a45fbe28cfa599a28df8974c12f43925e4",
+  "height": 567381,
+  "tx_index": 38,
+  "time": 1548790669,
+  "block_hash": "0000000000000000004f9fac54b69e69282c4523d22b56fa045e85a3c2e906ee",
+  "summary": {
+    "transactionBytes": 1357,
+    "dataBytes": 1149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n[0:34.600]We're talking away\n[0:37.100]I don't know what\n[0:39.100]I'm to say, I'll say it anyway\n[0:42.600]Today's another day to find you\n[0:45.900]Shying away\n[0:48.400]I'll be coming for your love, OK?\n[0:51.400]Take on me (take on me)\n[0:57.100]Take me on (take on me)\n[1:02.600]I'll be gone\n[1:07.400]In a day or two\n[1:13.600]So needless to say\n[1:16.600]I'm odds and ends\n[1:18.400]But I'll be stumbling away\n[1:22.400]Slowly learning that life is OK\n[1:25.400]Say after me\n[1:28.400]It's no better to be",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

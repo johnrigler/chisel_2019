@@ -1,0 +1,49 @@
+{
+  "txid": "acff0c84105de7404a58eaead3d11450de4db6c835729ef1a30d5b4037799f78",
+  "height": 567565,
+  "tx_index": 28,
+  "time": 1548900607,
+  "block_hash": "0000000000000000010e804d090ff5f662803b47fb29448c964428a07de3af5d",
+  "summary": {
+    "transactionBytes": 11806,
+    "dataBytes": 11598,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n@font-face{font-family:octicons-link;src:url(data:font/woff;charset=utf-8;base64,d09GRgABAAAAAAZwABAAAAAACFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABEU0lHAAAGaAAAAAgAAAAIAAAAAUdTVUIAAAZcAAAACgAAAAoAAQAAT1MvMgAAAyQAAABJAAAAYFYEU3RjbWFwAAADcAAAAEUAAACAAJThvmN2dCAAAATkAAAABAAAAAQAAAAAZnBnbQAAA7gAAACyAAABCUM+8IhnYXNwAAAGTAAAABAAAAAQABoAI2dseWYAAAFsAAABPAAAAZwcEq9taGVhZAAAAsgAAAA0AAAANgh4a91oaGVhAAADCAAAABoAAAAkCA8DRGhtdHgAAAL8AAAADAAAAAwGAACfbG9jYQAAAsAAAAAIAAAACABiATBtYXhwAAACqAAAABgAAAAgAA8ASm5hbWUAAAToAAABQgAAAlXu73s\ntext/css",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/css",
+        "mimeSource": "declared",
+        "bytes": 11556,
+        "availableBytes": 11556,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/css",
+      "mimeSource": "declared",
+      "bytes": 11556,
+      "availableBytes": 11556,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/ac/acff0c84105de7404a58eaead3d11450de4db6c835729ef1a30d5b4037799f78-0-1.css.bin",
+      "sha256": "89f88ab26c00ed950f48259b76ee9157238ee1dddb6275553f6b4c4cbd3fdedd"
+    }
+  ]
+}

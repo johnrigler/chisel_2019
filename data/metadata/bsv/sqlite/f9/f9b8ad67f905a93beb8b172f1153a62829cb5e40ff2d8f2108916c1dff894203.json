@@ -1,0 +1,20 @@
+{
+  "txid": "f9b8ad67f905a93beb8b172f1153a62829cb5e40ff2d8f2108916c1dff894203",
+  "height": 568962,
+  "tx_index": 120,
+  "time": 1549739241,
+  "block_hash": "000000000000000005dd1601416bc01c8875f596cdceb3b583d3318e900ee50f",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: as your misc. JS functions get organized into automations and UIs, you'll have something pretty nifty and valuable, methinks",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

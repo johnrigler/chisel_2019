@@ -1,0 +1,20 @@
+{
+  "txid": "d3e0675a7a0c4edb0beb4b37296e0776af090ed7690aa5e00deab4a1d8f39716",
+  "height": 566613,
+  "tx_index": 140,
+  "time": 1548334103,
+  "block_hash": "000000000000000007ae092d323ea68ba6e24b31fc8455c547bb33ee9adc9590",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:16 The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

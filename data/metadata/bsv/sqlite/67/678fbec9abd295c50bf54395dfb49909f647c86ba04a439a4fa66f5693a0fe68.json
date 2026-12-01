@@ -1,0 +1,49 @@
+{
+  "txid": "678fbec9abd295c50bf54395dfb49909f647c86ba04a439a4fa66f5693a0fe68",
+  "height": 568887,
+  "tx_index": 36,
+  "time": 1549700926,
+  "block_hash": "00000000000000000218041dabf253c70f07393ce8cdbbe8be14f53074587180",
+  "summary": {
+    "transactionBytes": 33781,
+    "dataBytes": 33536,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\nBitcoin SV test 2019-02-09 ",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 33459,
+        "availableBytes": 33459,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Bitcoin SV test 2019-02-09 "
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 33459,
+      "availableBytes": 33459,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Bitcoin SV test 2019-02-09 ",
+      "path": "data/artifacts/bsv/67/678fbec9abd295c50bf54395dfb49909f647c86ba04a439a4fa66f5693a0fe68-0-1.jpg.bin",
+      "sha256": "ee96b58e6778d68ee1709f9a453d2eaaf1e765951e1e248b33c3736eeb01a247"
+    }
+  ]
+}

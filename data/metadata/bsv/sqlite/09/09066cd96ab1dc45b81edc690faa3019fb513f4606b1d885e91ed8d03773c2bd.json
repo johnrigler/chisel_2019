@@ -1,0 +1,20 @@
+{
+  "txid": "09066cd96ab1dc45b81edc690faa3019fb513f4606b1d885e91ed8d03773c2bd",
+  "height": 569510,
+  "tx_index": 11,
+  "time": 1550066601,
+  "block_hash": "000000000000000003f6c1cf624a0d50baab168e49f40c5ec7c9dcb30384f400",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Venezuela imposes up to 15% tax on cryptocurrency remittances and monthly limits of $600, with Petro up to $3,000. Privacy and fungibility is a necessity when governments start cracking down\nhttps://bit.ly/2SM7HNB",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

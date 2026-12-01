@@ -1,0 +1,20 @@
+{
+  "txid": "2f53700820f0d34d65302095002f7fbc55c7b1d16e027e415bf737b77aba139e",
+  "height": 566631,
+  "tx_index": 47,
+  "time": 1548344001,
+  "block_hash": "000000000000000001f992236100a8f22c05820be435d1699404caea4a951854",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 18:11 The Pharisee stood and prayed thus with himself, God, I thank thee, that I am not as other men are, extortioners, unjust, adulterers, or even as this publican.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

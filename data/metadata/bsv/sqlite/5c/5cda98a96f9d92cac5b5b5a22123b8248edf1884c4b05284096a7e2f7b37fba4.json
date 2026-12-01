@@ -1,0 +1,49 @@
+{
+  "txid": "5cda98a96f9d92cac5b5b5a22123b8248edf1884c4b05284096a7e2f7b37fba4",
+  "height": 568262,
+  "tx_index": 511,
+  "time": 1549325945,
+  "block_hash": "000000000000000001a1e3b24731163bf3803a5d486d9d3e3b910c9e7c12f0f0",
+  "summary": {
+    "transactionBytes": 17473,
+    "dataBytes": 17262,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nhttps://www.bitpaste.app/#/tx/21a5c896f23bea81ae5018dfeb8801ddc68691d0186a7e2d8c011e65e0a396d9\n\nBig data time :) Crash through the looking glass and do some impossible things...\n\n.\n.\n.\n\nOne thing was certain, that the WHITE kitten had had nothing to do with\nit:--it was the black kitten’s fault entirely. For the white kitten had\nbeen having its face washed by the old cat for the last quarter of\nan hour (and bearing it pretty well, considering); so you see that it\nCOULDN’T have had any hand in the mischie\ntext/plain\nutf8\nthe-original-2.txt",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 17196,
+        "availableBytes": 17196,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "the-original-2.txt"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 17196,
+      "availableBytes": 17196,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "the-original-2.txt",
+      "path": "data/artifacts/bsv/5c/5cda98a96f9d92cac5b5b5a22123b8248edf1884c4b05284096a7e2f7b37fba4-0-1.txt.bin",
+      "sha256": "5e58f01c725564d15ced59b866a3bf25610a31fffba417d9d3a3eadc0d7bf097"
+    }
+  ]
+}

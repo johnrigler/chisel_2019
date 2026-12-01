@@ -1,0 +1,49 @@
+{
+  "txid": "adc1101cb97f2f5767bc4ac52f75829e72c8d2db4684bab849b2081e2a383e84",
+  "height": 569225,
+  "tx_index": 3,
+  "time": 1549900965,
+  "block_hash": "00000000000000000469b85e735791cc45365ba8fb7628acfeb6435cdc3c947e",
+  "summary": {
+    "transactionBytes": 38942,
+    "dataBytes": 38549,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\nfig4.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 38492,
+        "availableBytes": 38492,
+        "complete": true,
+        "encoding": "binary",
+        "name": "fig4.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 38492,
+      "availableBytes": 38492,
+      "complete": true,
+      "encoding": "binary",
+      "name": "fig4.png",
+      "path": "data/artifacts/bsv/ad/adc1101cb97f2f5767bc4ac52f75829e72c8d2db4684bab849b2081e2a383e84-0-1.png.bin",
+      "sha256": "ba57e83a2abb399d8dc67c854dc898bdefd6ded4c2c1ffeb99cd62c1673a5445"
+    }
+  ]
+}

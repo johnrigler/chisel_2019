@@ -1,0 +1,21 @@
+{
+  "txid": "7ab78a7ac0ddcf1860fdb260d1ca9ef37b526a9d23c68c3f69f6d63fdd0349ab",
+  "height": 567333,
+  "tx_index": 2,
+  "time": 1548760628,
+  "block_hash": "00000000000000000471b04074298d7b4719789315e8f491c0ca95127505bb9a",
+  "summary": {
+    "transactionBytes": 1989,
+    "dataBytes": 1782,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n## 一种基于MetaNet的Key自动销售系统\r\n\r\n### 原理\r\n\r\n比特币交易（TX）中有一种输出专门用来携带信息，被称为OP_RETRUN输出，可附加在正常交易上。\r\n\r\n比特币的地址则是非对称加密中的公钥（PK），且P2PKH格式转账时也会使用公钥。\r\n\r\n因此，我们可以基于这两点构建自动销售系统。\r\n\r\n其流程如下：\r\n\r\n~~~mermaid\r\nsequenceDiagram\r\nparticipant Buyer\r\nparticipant Seller\r\nparticipant E_Commodity\r\nBuyer->>Seller: P2PkH with ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

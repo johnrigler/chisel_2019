@@ -1,0 +1,20 @@
+{
+  "txid": "8a22ba005d1bd77ce290c58d02be274395aa02637b0c20cf959f78b90b61a2f3",
+  "height": 566605,
+  "tx_index": 81,
+  "time": 1548327776,
+  "block_hash": "0000000000000000088cc2c79f84ed136a69b0e49b594cefcb16b9b5d7e20b23",
+  "summary": {
+    "transactionBytes": 333,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Anon: the cost to double spend are probaly higher than the amount of coins you would need to buy and double spent to make profit",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

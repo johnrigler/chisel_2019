@@ -1,0 +1,20 @@
+{
+  "txid": "0c1ca2303c6ea379388ffa7a67e55f884592e4a41f044a6f82911075d887e706",
+  "height": 567766,
+  "tx_index": 8,
+  "time": 1549013287,
+  "block_hash": "000000000000000005b54e0082fca9e9df76a810ea6de310e6f913ecff4933a0",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Sorry what!???? If you implement checkpoints (so that you can safely stop renting hash power)... you just surrendered the \"hash war\" by royally fucking over the bitcoin protocol... ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

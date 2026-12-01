@@ -1,0 +1,20 @@
+{
+  "txid": "aa0d2d3e5fc44ec65621a82ae2e701001c63532acdd6c81964e833410b1552a5",
+  "height": 566817,
+  "tx_index": 76,
+  "time": 1548450566,
+  "block_hash": "0000000000000000007af4c2ba9334516ee51c1cb95dd99e9e6381eac0134923",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:17 And entered into a ship, and went over the sea toward Capernaum. And it was now dark, and Jesus was not come to them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

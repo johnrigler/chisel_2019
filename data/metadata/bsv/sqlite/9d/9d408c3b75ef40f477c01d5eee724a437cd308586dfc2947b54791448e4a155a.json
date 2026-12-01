@@ -1,0 +1,20 @@
+{
+  "txid": "9d408c3b75ef40f477c01d5eee724a437cd308586dfc2947b54791448e4a155a",
+  "height": 568516,
+  "tx_index": 75,
+  "time": 1549476709,
+  "block_hash": "0000000000000000080e11febcbbdc7dcdb71ee15045a0e6fcb665ac77f50ba4",
+  "summary": {
+    "transactionBytes": 1538,
+    "dataBytes": 54,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "moneybutton.com\nutf8\nGold Membership for the MetaNet.ICU",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

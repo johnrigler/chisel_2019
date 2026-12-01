@@ -1,0 +1,20 @@
+{
+  "txid": "28bf0be6ef6767f1615b06cea71450c5728a2916a002db6e4e6b88f9d7714141",
+  "height": 566606,
+  "tx_index": 80,
+  "time": 1548328752,
+  "block_hash": "0000000000000000017a870e169a003e5be6528f211a93cc6310eb61dd09af7f",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "This is incorrect. BitcoinCash dev teams understand the importance of optimizations.\n\nBitcoinCash devs understand that idiots can be deceived by PR scaling.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

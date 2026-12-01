@@ -1,0 +1,20 @@
+{
+  "txid": "94185111dbd792fa2c5e5501cd45e0cb4531f1698f9f2608ca1cd71e1ec23169",
+  "height": 568966,
+  "tx_index": 378,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 430,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I have private channels code ready to put in, so it'll generate a wallet address for a room you create and things like that, so you can have your history on a private wallet.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a803fae63f3395f51382ca84b350918514c77c3003700156baa127e201e4ec33",
+  "height": 568180,
+  "tx_index": 53,
+  "time": 1549270753,
+  "block_hash": "000000000000000006e09b281e6548ae606d9061eee62262822d1a0fb143cad7",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Jude 1:24 Now unto him that is able to keep you from falling, and to present you faultless before the presence of his glory with exceeding joy,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

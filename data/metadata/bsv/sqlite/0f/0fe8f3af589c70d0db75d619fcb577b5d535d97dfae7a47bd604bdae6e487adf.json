@@ -1,0 +1,20 @@
+{
+  "txid": "0fe8f3af589c70d0db75d619fcb577b5d535d97dfae7a47bd604bdae6e487adf",
+  "height": 568255,
+  "tx_index": 34,
+  "time": 1549318029,
+  "block_hash": "000000000000000002dd49c6564a3a98483edd64b25e4282cdddc3c75ba53a82",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "How about some academic Monday Memos for a change, starting now?\n\nIf you plan on attending university, find a field that interests you and is sought after in the real world. Don't seek degrees just to pad your resume.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

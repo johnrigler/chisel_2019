@@ -1,0 +1,20 @@
+{
+  "txid": "b566f00a15841ba9c8844a5d4668dbef33faa0748ba53c63b0cceaca03636d5b",
+  "height": 567214,
+  "tx_index": 59,
+  "time": 1548680930,
+  "block_hash": "0000000000000000037ac3ac672b09f4896a78cb6cfe468217e7c2b0a933a85d",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BMSG",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

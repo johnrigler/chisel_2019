@@ -1,0 +1,20 @@
+{
+  "txid": "6ccad6b0d7244830c5b13809ff483e56910ebbc347564553466cf6fa5fb3704c",
+  "height": 566636,
+  "tx_index": 100,
+  "time": 1548347412,
+  "block_hash": "00000000000000000764360fe1341bdf8c0ce2e2608e36fd3398116d0d895049",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "When transactions linger in mempool they have a tendency to get double-spent making them invalid.  This has a bad user experience, memo posts disappear, etc.  I will check miner rate.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

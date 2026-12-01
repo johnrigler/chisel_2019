@@ -1,0 +1,49 @@
+{
+  "txid": "93ab629f7291c8cc4710a3222688b3e28538705ea6838a0316e6d2f29db96933",
+  "height": 568038,
+  "tx_index": 21,
+  "time": 1549182557,
+  "block_hash": "000000000000000006406723c2aaf971cb5c8cbf5db37ff90f47000e55370dc0",
+  "summary": {
+    "transactionBytes": 2133,
+    "dataBytes": 1924,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\r\n<head>\r\n<script src='https://unpkg.com/bsv@0.21.1/bsv.min.js'></script>\r\n</head>\r\n<body>\r\n  <iframe id=\"page\" width=\"100%\" height=\"100%\" frameborder=”no” border=”0″ marginwidth=”0″ marginheight=”0″ scrolling=”no” allowtransparency=”yes”></iframe>\r\n  <script>\r\n  var sitePubkey = '03e13b4cfda8b988ad31e95dad77526b3ad9c5250a74b8e5640285922fc08a69cc'\r\n  //arr.filter((entry)=>verifySig(entry.url,entry.sig))\r\n  var verifySig = function(url,sig){\r\n    try{\r\n      var signature = bsv.\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1881,
+        "availableBytes": 1881,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1881,
+      "availableBytes": 1881,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/93/93ab629f7291c8cc4710a3222688b3e28538705ea6838a0316e6d2f29db96933-0-1.html.bin",
+      "sha256": "c48f340b8b23c3890fea239680eefe70700bc27938431dc00a0ba8ac92a52c6a"
+    }
+  ]
+}

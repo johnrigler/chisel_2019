@@ -1,0 +1,20 @@
+{
+  "txid": "7bb74876bf28ce6b7b4a81645d4d348687553bb815bc71fd5d9269e1dbad6722",
+  "height": 569612,
+  "tx_index": 24,
+  "time": 1550132522,
+  "block_hash": "000000000000000001be16846500bcffd9085d0974795e636249f47c628e2548",
+  "summary": {
+    "transactionBytes": 416,
+    "dataBytes": 211,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "bumped it up to 199k.\nNow they apparently are managing to insert bugs even in the parasitic copy&paste \"development\" process.\nNow compare this to the volume sustained by ltc in ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

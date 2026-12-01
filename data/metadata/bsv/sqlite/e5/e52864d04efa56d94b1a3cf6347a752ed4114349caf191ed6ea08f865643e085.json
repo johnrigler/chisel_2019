@@ -1,0 +1,21 @@
+{
+  "txid": "e52864d04efa56d94b1a3cf6347a752ed4114349caf191ed6ea08f865643e085",
+  "height": 567049,
+  "tx_index": 27,
+  "time": 1548593779,
+  "block_hash": "000000000000000005ac763a9a39f3dcbb005959f1dd97f62d6a74b0feef82bb",
+  "summary": {
+    "transactionBytes": 6712,
+    "dataBytes": 6358,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "<!DOCTYPE html>\n<html>\n    <head>\n        <meta charset=\"utf-8\">\n        <title>The case for not having a prefix registry</title>\n        <meta name=\"description\" content=\"Why there is no need for having a prefix registry anymore.\">\n        <style>\n            body {\n              background-color: #ffffe6;\n              font-family: Arial, Helvetica, sans-serif;\n              text-align: left;\n              color: black;\n            }\n\n            h1 {\n              color: maroon;\n            }\n           ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

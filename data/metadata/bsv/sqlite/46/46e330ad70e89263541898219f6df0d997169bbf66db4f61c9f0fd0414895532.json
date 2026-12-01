@@ -1,0 +1,20 @@
+{
+  "txid": "46e330ad70e89263541898219f6df0d997169bbf66db4f61c9f0fd0414895532",
+  "height": 566568,
+  "tx_index": 7,
+  "time": 1548299105,
+  "block_hash": "00000000000000000044e45405de79ca64c6f1209fa8a3d21a7f94376161780a",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 11:50 That the blood of all the prophets, which was shed from the foundation of the world, may be required of this generation;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

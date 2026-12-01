@@ -1,0 +1,20 @@
+{
+  "txid": "0683d6a45221e26c2e5e761bb64e29fbf61132bda96689aa7c42cdc913d221ad",
+  "height": 567929,
+  "tx_index": 11,
+  "time": 1549116023,
+  "block_hash": "00000000000000000726886b330cd80f89f7a6a126b361de5717c0e96541e631",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Tim 4:1 I charge thee therefore before God, and the Lord Jesus Christ, who shall judge the quick and the dead at his appearing and his kingdom;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

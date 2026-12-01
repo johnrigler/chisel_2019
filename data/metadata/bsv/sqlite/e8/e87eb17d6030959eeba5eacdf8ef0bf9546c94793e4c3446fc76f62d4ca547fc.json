@@ -1,0 +1,20 @@
+{
+  "txid": "e87eb17d6030959eeba5eacdf8ef0bf9546c94793e4c3446fc76f62d4ca547fc",
+  "height": 567752,
+  "tx_index": 12,
+  "time": 1549005765,
+  "block_hash": "000000000000000001f6da3ba3fb4e0a3453bfff82cceb3062b6091de65a8e63",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 4:17 This I say therefore, and testify in the Lord, that ye henceforth walk not as other Gentiles walk, in the vanity of their mind,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

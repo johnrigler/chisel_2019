@@ -1,0 +1,49 @@
+{
+  "txid": "e730f696b3d24f89084190dc78ac6de2744c75cb44c23cecb3cf98333f8b624e",
+  "height": 568645,
+  "tx_index": 39,
+  "time": 1549550213,
+  "block_hash": "0000000000000000052a26f3ec1915f4f8c0c9c43688c06642e27b91db4c1630",
+  "summary": {
+    "transactionBytes": 30470,
+    "dataBytes": 30225,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nascii\nDoopiecash.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 30162,
+        "availableBytes": 30162,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "Doopiecash.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 30162,
+      "availableBytes": 30162,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "Doopiecash.jpg",
+      "path": "data/artifacts/bsv/e7/e730f696b3d24f89084190dc78ac6de2744c75cb44c23cecb3cf98333f8b624e-0-1.jpg.bin",
+      "sha256": "e6e5ad8d0431f01f60be13be3c1f18c4e1ba18b0aaaab82ee542f9c9d9ab9e73"
+    }
+  ]
+}

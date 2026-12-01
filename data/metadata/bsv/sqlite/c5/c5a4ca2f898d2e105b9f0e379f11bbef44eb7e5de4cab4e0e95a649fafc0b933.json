@@ -1,0 +1,48 @@
+{
+  "txid": "c5a4ca2f898d2e105b9f0e379f11bbef44eb7e5de4cab4e0e95a649fafc0b933",
+  "height": 567453,
+  "tx_index": 25,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 815,
+    "dataBytes": 605,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDESMOND\n\t\t\tOkay, that's it.  I've had enough of the\n\t\t\twaiting room now.\n\n\t\t\t\t   CLIFF\n\t\t\t      (still smiling)\n\t\t\tOh.\n\n\tDesmond walks towards the door that obviously must go to Sheriff\n\tCable's office.\n\n\tCliff blocks his way with his arm across the doorway, daring him to\n\tdo something.  While they stare eye to eye, Desmond's hand goes up\n\tslowly towards Cliff's face in a slow mesmerizing way.  Cliff tries\n\tto knock Chet's hand away.  Chet counters by grabbing Cliff's nose\n\tand pinches a nerve to its side i\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 556,
+        "availableBytes": 556,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 556,
+      "availableBytes": 556,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/c5/c5a4ca2f898d2e105b9f0e379f11bbef44eb7e5de4cab4e0e95a649fafc0b933-0-1.txt.bin",
+      "sha256": "3a6b2095d96535ce8ff56d02d3060d28e2b09f6d4139eca349921f5ea1786166"
+    }
+  ]
+}

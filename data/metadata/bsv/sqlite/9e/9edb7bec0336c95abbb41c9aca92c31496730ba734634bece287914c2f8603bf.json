@@ -1,0 +1,20 @@
+{
+  "txid": "9edb7bec0336c95abbb41c9aca92c31496730ba734634bece287914c2f8603bf",
+  "height": 567465,
+  "tx_index": 34,
+  "time": 1548841473,
+  "block_hash": "000000000000000000fb84cc92c9202f6b8915d43ddd63157e1bf7fb2b935df4",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "In Denmark there is no minimum wage by law. \nBut the unions agrees on wages for certain professions. However, it is not illegal to hire someone for a lower pay I believe.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

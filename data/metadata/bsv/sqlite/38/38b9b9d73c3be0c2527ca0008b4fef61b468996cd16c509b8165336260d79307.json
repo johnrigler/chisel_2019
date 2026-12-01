@@ -1,0 +1,49 @@
+{
+  "txid": "38b9b9d73c3be0c2527ca0008b4fef61b468996cd16c509b8165336260d79307",
+  "height": 567267,
+  "tx_index": 39,
+  "time": 1548718433,
+  "block_hash": "00000000000000000053ee73bc1f00ea8165962d13938ef7f4698201ca150cca",
+  "summary": {
+    "transactionBytes": 11497,
+    "dataBytes": 11287,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n原创： 王局的自留地  王志安\n1月17号，我发文欢迎百度来告，当天，百度就撤销了对我的投诉。王局再一次想当被告的企图，破产了。\n\n但百度的麻烦并没有结束。\n\n\n一周前，方可成的一篇《搜索引擎百度已死》引发舆论热议。文章中描述：过去半年，用户在使用百度搜索时，百度会将搜索结果频繁引向百度的自家产品，尤其是百家号。而百家号作为一个自媒体平台，其质量参差不齐�\ntext/plain\nutf8\n百度杀死了百度搜索",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 11212,
+        "availableBytes": 11212,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "百度杀死了百度搜索"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 11212,
+      "availableBytes": 11212,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "百度杀死了百度搜索",
+      "path": "data/artifacts/bsv/38/38b9b9d73c3be0c2527ca0008b4fef61b468996cd16c509b8165336260d79307-0-1.txt.bin",
+      "sha256": "8450819fe38a31275d35ab6ab709d91b39259c0840f6a0b7768f6b1d021a68dc"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b6c8be2525ac8f17c07cf131bd72c3bd617cb2785b7f0355795efc6b243bec16",
+  "height": 567248,
+  "tx_index": 26,
+  "time": 1548706789,
+  "block_hash": "000000000000000005048b468d77640aabc6493b53a4f4eccfac664c28572242",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 20:25 And now, behold, I know that ye all, among whom I have gone preaching the kingdom of God, shall see my face no more.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

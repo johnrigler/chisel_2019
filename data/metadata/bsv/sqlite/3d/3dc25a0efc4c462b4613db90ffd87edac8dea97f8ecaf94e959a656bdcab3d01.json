@@ -1,0 +1,49 @@
+{
+  "txid": "3dc25a0efc4c462b4613db90ffd87edac8dea97f8ecaf94e959a656bdcab3d01",
+  "height": 567989,
+  "tx_index": 2,
+  "time": 1549149111,
+  "block_hash": "0000000000000000067a5da7dff17a0f49063a7e712a6226aa26135ecf8390d8",
+  "summary": {
+    "transactionBytes": 14025,
+    "dataBytes": 13778,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\naudio/ogg\nVGhpcyBwcm9jZXNzJ3MgVVVJRDogYTA0Yzg3OTAtNDg0My00YmY0LWIwNDItM2MyOGUyNjQ0ZmZiClBhcmVudCdzIFVVSUQ6IDQyYzNlZWZjLTAyNWQtNGE0My1iYzM1LWM2MWJjMDRhOTk0YwoKCj1vI289byNvPW8jbz1vI289byNvPW8jbz1vI289byNvPW8jbz1vI289byNvPW8jbz1vI289byNvPW8jbz1vI289byNvPQpbW21qXV0gUHVibGljbHkgUnVuIEVsaXNwIEZvciBCaXRjaGF0L0JpdFBhc3RlOiBQbGVhc2UgY2hvb3NlIGEgbmFtZSBmb3IKdGhpcyBwcm9jZXNzIGJ5IHJ1bm5pbmcgdGhpcyBiaXQgb2YgZWxpc3AtLSAocHJvZ24gKGVuZC1vZi1saW5lKQooaW5zZXJ0IChjb25jYXQgIlxuXG49byNvPW8jbz1cbiIgKHJlcGxhY2UtcmVnZXhwLWluLXN0cmluZyAiXG4i\nhiyoooo.ogg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "audio/ogg",
+        "mimeSource": "declared",
+        "bytes": 7096,
+        "availableBytes": 7096,
+        "complete": true,
+        "encoding": "VGhpcyBwcm9jZXNzJ3MgVVVJRDogYTA0Yzg3OTAt",
+        "name": "hiyoooo.ogg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "audio/ogg",
+      "mimeSource": "declared",
+      "bytes": 7096,
+      "availableBytes": 7096,
+      "complete": true,
+      "encoding": "VGhpcyBwcm9jZXNzJ3MgVVVJRDogYTA0Yzg3OTAt",
+      "name": "hiyoooo.ogg",
+      "path": "data/artifacts/bsv/3d/3dc25a0efc4c462b4613db90ffd87edac8dea97f8ecaf94e959a656bdcab3d01-0-1.ogg.bin",
+      "sha256": "ce84bc708b318e215fd68bd3deb7438bd5c1e0e728f9560f631c1638fa806142"
+    }
+  ]
+}

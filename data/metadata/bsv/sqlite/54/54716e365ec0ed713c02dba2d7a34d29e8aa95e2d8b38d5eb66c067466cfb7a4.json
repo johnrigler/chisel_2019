@@ -1,0 +1,20 @@
+{
+  "txid": "54716e365ec0ed713c02dba2d7a34d29e8aa95e2d8b38d5eb66c067466cfb7a4",
+  "height": 569700,
+  "tx_index": 55,
+  "time": 1550179710,
+  "block_hash": "000000000000000007174e072ef0134c7dcf026cb46c5d54a9bf57847caebea4",
+  "summary": {
+    "transactionBytes": 362,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It does not show up here though:\nhttps://github.com/Bitcoin-ABC/bitcoin-abc/commit/db0e07afa96e965c9ec3e70b794009c02be48198",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "6fe79fb8f94fbc3d074debd1bac3d2e860dd4866ce43d73af3453d410d7ec029",
+  "height": 569161,
+  "tx_index": 69,
+  "time": 1549863164,
+  "block_hash": "000000000000000001dd66f05ecd9994b7089012bdd84cee211e1ae8fb0bd7e1",
+  "summary": {
+    "transactionBytes": 578,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nThis is a secondary heading\n---------------------------\n\nThis is some text below\n\n### This is a third heading\n\n*   1\n*   2\ntext/markdown\nutf-8\nThis is a title",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 122,
+        "availableBytes": 122,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "This is a title"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 122,
+      "availableBytes": 122,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "This is a title",
+      "path": "data/artifacts/bsv/6f/6fe79fb8f94fbc3d074debd1bac3d2e860dd4866ce43d73af3453d410d7ec029-0-1.md.bin",
+      "sha256": "db154d265a43d1befec41f4f2708b3c448e2b02fb969355c585716aaf176ed3f"
+    }
+  ]
+}

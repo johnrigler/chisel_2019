@@ -1,0 +1,48 @@
+{
+  "txid": "fa4d5cadc5d3409f21e9e33d5159391246b743f3d22298aaa4e0343c99ff2aaf",
+  "height": 567254,
+  "tx_index": 19,
+  "time": 1548710389,
+  "block_hash": "00000000000000000654696b6657e740580812deec74c5bb7a4d9fc84f17b693",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 206,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nIt would be cool if some onchain protocol existed to add content in the blockchain in ones' favorites/bookmarks as well as to be able to tip/upscore content.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 157,
+        "availableBytes": 157,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 157,
+      "availableBytes": 157,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/fa/fa4d5cadc5d3409f21e9e33d5159391246b743f3d22298aaa4e0343c99ff2aaf-0-1.txt.bin",
+      "sha256": "e04061571c06af99ea0ddfb5586bac12b2d7f6b6046ec696f8995d49a6118da1"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "4e861aa50a88565af22f2a235ce0d916d563f610f0cbad59440d80d5cffa1e61",
+  "height": 567844,
+  "tx_index": 26,
+  "time": 1549069507,
+  "block_hash": "000000000000000006becd74c357b9851ce18a378f570272479a26cf7717403b",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Thess 4:15 For this we say unto you by the word of the Lord, that we which are alive and remain unto the coming of the Lord shall not prevent them which are asleep.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

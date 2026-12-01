@@ -1,0 +1,20 @@
+{
+  "txid": "c2ce979bc53da0af96490306fcd57a3a5fc41a3a6e914899bc699955cb822211",
+  "height": 566856,
+  "tx_index": 142,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:10 When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

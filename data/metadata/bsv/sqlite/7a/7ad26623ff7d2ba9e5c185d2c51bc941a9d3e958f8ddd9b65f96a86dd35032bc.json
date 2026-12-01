@@ -1,0 +1,49 @@
+{
+  "txid": "7ad26623ff7d2ba9e5c185d2c51bc941a9d3e958f8ddd9b65f96a86dd35032bc",
+  "height": 567553,
+  "tx_index": 43,
+  "time": 1548889520,
+  "block_hash": "000000000000000006a98994b8a2ef48e8004351b54b55cb971c4b461e95530a",
+  "summary": {
+    "transactionBytes": 24460,
+    "dataBytes": 24215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\naudio/midi\nascii\nTheme-From-'Twin-Peaks'-2.mid",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "audio/midi",
+        "mimeSource": "declared",
+        "bytes": 24137,
+        "availableBytes": 24137,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "Theme-From-'Twin-Peaks'-2.mid"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "audio/midi",
+      "mimeSource": "declared",
+      "bytes": 24137,
+      "availableBytes": 24137,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "Theme-From-'Twin-Peaks'-2.mid",
+      "path": "data/artifacts/bsv/7a/7ad26623ff7d2ba9e5c185d2c51bc941a9d3e958f8ddd9b65f96a86dd35032bc-0-1.mid.bin",
+      "sha256": "07e237db260c8a61744d0b7708d19f7e29c4fb597ecff73233fcc894b180eb32"
+    }
+  ]
+}

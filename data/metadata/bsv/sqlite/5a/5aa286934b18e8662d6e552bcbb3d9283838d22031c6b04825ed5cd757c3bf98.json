@@ -1,0 +1,49 @@
+{
+  "txid": "5aa286934b18e8662d6e552bcbb3d9283838d22031c6b04825ed5cd757c3bf98",
+  "height": 569132,
+  "tx_index": 8,
+  "time": 1549845768,
+  "block_hash": "000000000000000000de330e6a9dca0c7cea63ab0dcbe4da599bae01098417f1",
+  "summary": {
+    "transactionBytes": 13698,
+    "dataBytes": 13488,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nThere's more work to do on DoS, but I'm doing a quick build of what I have so far in case it's needed, before venturing into more complex ideas.  The build for this is version 0.3.19.\n\n- Added some DoS controls\nAs Gavin and I have said clearly before, the software is not at all resistant to DoS attack.  This is one improvement, but there are still more ways to attack than I can count.  \n\nI'm leaving the -limitfreerelay part as a switch for now and it's there if you need it.\n\n- Removed \"safe mode\" alerts\n\"sa\ntext/markdown\nutf8\nsatoshi",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 13430,
+        "availableBytes": 13430,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "satoshi"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 13430,
+      "availableBytes": 13430,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "satoshi",
+      "path": "data/artifacts/bsv/5a/5aa286934b18e8662d6e552bcbb3d9283838d22031c6b04825ed5cd757c3bf98-0-1.md.bin",
+      "sha256": "fbca7b0698294229aed1ea875a4c764ba90b492961b58f47829fc25f51cf5c83"
+    }
+  ]
+}

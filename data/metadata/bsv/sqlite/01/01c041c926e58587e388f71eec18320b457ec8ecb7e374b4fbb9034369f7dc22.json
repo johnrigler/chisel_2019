@@ -1,0 +1,20 @@
+{
+  "txid": "01c041c926e58587e388f71eec18320b457ec8ecb7e374b4fbb9034369f7dc22",
+  "height": 566795,
+  "tx_index": 15,
+  "time": 1548437115,
+  "block_hash": "0000000000000000051f7ea1f55a922ed73917716587f37c382a2b5472d5848b",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: sticking to the plan is a singular thing, deviating from the plan is a million different directions, sticking to the plan wins",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

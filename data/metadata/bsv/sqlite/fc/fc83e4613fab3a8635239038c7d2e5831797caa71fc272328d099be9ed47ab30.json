@@ -1,0 +1,49 @@
+{
+  "txid": "fc83e4613fab3a8635239038c7d2e5831797caa71fc272328d099be9ed47ab30",
+  "height": 567253,
+  "tx_index": 26,
+  "time": 1548709729,
+  "block_hash": "000000000000000003bc323c55892b7d80747266e78cb46faaaf73aa8d007fdd",
+  "summary": {
+    "transactionBytes": 2762,
+    "dataBytes": 2552,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nBitcoin SV is Bitcoin\n=====================\n\nThere are two forks of Bitcoin that have a stable protocol: Bitcoin Core (BTC) and Bitcoin SV (BSV). Although superficially similar, the nature of the stability of each fork is diametrically opposed. Bitcoin Core has a stable consensus protocol. Bitcoin SV has a stable economic protocol.\n\nIn order to stabilize the consensus protocol, the economic protocol must constantly change. Bitcoin Core has wildly variable and increasingly expensive fees and decreasing room \ntext/markdown\nutf8\nbsv-is-bitcoin.markdown",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 2478,
+        "availableBytes": 2478,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "bsv-is-bitcoin.markdown"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 2478,
+      "availableBytes": 2478,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "bsv-is-bitcoin.markdown",
+      "path": "data/artifacts/bsv/fc/fc83e4613fab3a8635239038c7d2e5831797caa71fc272328d099be9ed47ab30-0-1.md.bin",
+      "sha256": "40a845bf326afec1908c927619b2e2d3e3c0d4ff15dd66f98a3625085af7546c"
+    }
+  ]
+}

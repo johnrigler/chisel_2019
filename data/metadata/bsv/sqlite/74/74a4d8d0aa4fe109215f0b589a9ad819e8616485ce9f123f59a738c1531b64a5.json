@@ -1,0 +1,20 @@
+{
+  "txid": "74a4d8d0aa4fe109215f0b589a9ad819e8616485ce9f123f59a738c1531b64a5",
+  "height": 568009,
+  "tx_index": 31,
+  "time": 1549158966,
+  "block_hash": "0000000000000000015cd3608d5b3a018d1f0fb5b294fb5743af94dc1a117f06",
+  "summary": {
+    "transactionBytes": 362,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nI'm really getting sick of Rober AND Craig, they've been close to the top of my https://memo.cash/posts/top for months. There has to be a better way ;)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

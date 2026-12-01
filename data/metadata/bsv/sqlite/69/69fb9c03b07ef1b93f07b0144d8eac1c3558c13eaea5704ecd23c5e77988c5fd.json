@@ -1,0 +1,20 @@
+{
+  "txid": "69fb9c03b07ef1b93f07b0144d8eac1c3558c13eaea5704ecd23c5e77988c5fd",
+  "height": 566742,
+  "tx_index": 20,
+  "time": 1548401545,
+  "block_hash": "0000000000000000049b95c4dd51c9fcaccf719bc48a309c859fbd2af0d682a3",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:21 But we trusted that it had been he which should have redeemed Israel: and beside all this, to day is the third day since these things were done.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

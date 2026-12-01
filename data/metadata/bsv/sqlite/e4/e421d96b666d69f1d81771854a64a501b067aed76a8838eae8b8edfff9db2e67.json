@@ -1,0 +1,48 @@
+{
+  "txid": "e421d96b666d69f1d81771854a64a501b067aed76a8838eae8b8edfff9db2e67",
+  "height": 567451,
+  "tx_index": 17,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 836,
+    "dataBytes": 626,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\tFADE OUT:\n\n\tFADE IN:\n\n2.    EXT.  FBI OFFICE IN PORTLAND\n\n\tEstablish.\n\n3.    INT.  GORDON COLE'S OFFICE\n\n\tGORDON COLE talks on the speaker phone.\n\n\t\t\t\t   COLE\n\t\t\tGET ME AGENT CHESTER DESMOND IN\n\t\t\tFARGO, NORTH DAKOTA.\n\n4.    EXT.  HIGHWAY, FARGO, NORTH DAKOTA - DAY\n\n\tA school bus.  TWO very buxom PROSTITUTES are being handcuffed by a\n\tplain clothes special agent, CHESTER DESMOND.  Another AGENT has his\n\tgun to the spread eagled BUS DRIVER's head.  The KIDS inside the bus\n\tare screaming.  The phone inside C\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 577,
+        "availableBytes": 577,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 577,
+      "availableBytes": 577,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/e4/e421d96b666d69f1d81771854a64a501b067aed76a8838eae8b8edfff9db2e67-0-1.txt.bin",
+      "sha256": "2226d79d7c1cccc6dd2015b11d80a413a1758fb88d749c80d3c60f3e96cdd3d5"
+    }
+  ]
+}

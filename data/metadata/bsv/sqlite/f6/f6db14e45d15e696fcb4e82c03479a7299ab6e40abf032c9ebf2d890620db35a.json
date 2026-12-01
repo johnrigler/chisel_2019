@@ -1,0 +1,20 @@
+{
+  "txid": "f6db14e45d15e696fcb4e82c03479a7299ab6e40abf032c9ebf2d890620db35a",
+  "height": 566954,
+  "tx_index": 21,
+  "time": 1548535281,
+  "block_hash": "000000000000000004e4ac8f124e0d70b2d0929554ca4db2c40462d32e1f5581",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:19 Now Jesus knew that they were desirous to ask him, and said unto them, Do ye enquire among yourselves of that I said, A little while, and ye shall not see me: and again, a little while, and ye shall see me?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

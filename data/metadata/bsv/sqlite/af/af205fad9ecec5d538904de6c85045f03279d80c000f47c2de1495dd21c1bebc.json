@@ -1,0 +1,49 @@
+{
+  "txid": "af205fad9ecec5d538904de6c85045f03279d80c000f47c2de1495dd21c1bebc",
+  "height": 567568,
+  "tx_index": 19,
+  "time": 1548903829,
+  "block_hash": "000000000000000001cc33b000b6596630dfca949d8186c5b41f361352dd8401",
+  "summary": {
+    "transactionBytes": 3722,
+    "dataBytes": 3513,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nAn h1 header\n============\n\nParagraphs are separated by a blank line.\n\n2nd paragraph. *Italic*, **bold**, and `monospace`. Itemized lists\nlook like:\n\n  * this one\n  * that one\n  * the other one\n\nNote that --- not considering the asterisk --- the actual text\ncontent starts at 4-columns in.\n\n> Block quotes are\n> written like so.\n>\n> They can span multiple paragraphs,\n> if you like.\n\nUse 3 dashes for an em-dash. Use 2 dashes for ranges (ex., \"it's all\nin chapters 12--14\"). Three dots ... will be converted to an\ntext/markdown\nutf8\nabc.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 3456,
+        "availableBytes": 3456,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "abc.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 3456,
+      "availableBytes": 3456,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "abc.md",
+      "path": "data/artifacts/bsv/af/af205fad9ecec5d538904de6c85045f03279d80c000f47c2de1495dd21c1bebc-0-1.md.bin",
+      "sha256": "c1d1d1dd617223847d761236a58433dc801c1c41d7309545869ca8cc7e9df3f2"
+    }
+  ]
+}

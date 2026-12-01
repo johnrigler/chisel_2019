@@ -1,0 +1,20 @@
+{
+  "txid": "34fe55bdbdfdace2ee335b6cfcc859699f42e8a286608dbdf88276edd1d140cf",
+  "height": 567037,
+  "tx_index": 36,
+  "time": 1548586881,
+  "block_hash": "00000000000000000833310d86b2a38bfbdb60b9c0783d59adb79a01878d6046",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 2:46 And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

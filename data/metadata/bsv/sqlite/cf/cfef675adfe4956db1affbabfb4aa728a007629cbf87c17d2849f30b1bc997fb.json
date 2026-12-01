@@ -1,0 +1,20 @@
+{
+  "txid": "cfef675adfe4956db1affbabfb4aa728a007629cbf87c17d2849f30b1bc997fb",
+  "height": 566942,
+  "tx_index": 78,
+  "time": 1548525950,
+  "block_hash": "00000000000000000382ac302c7d269b6889dfc60ccc9d93c21498b9beacb450",
+  "summary": {
+    "transactionBytes": 436,
+    "dataBytes": 200,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:26 But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "244dcde93438125d1e0ce9de477ad16954f3888016ab7d21859d913d7af51e64",
+  "height": 567300,
+  "tx_index": 12,
+  "time": 1548740391,
+  "block_hash": "000000000000000000ada3bd0adde59b4bc58f439d4b8280d7dcbe89e23dde8d",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 26:13 At midday, O king, I saw in the way a light from heaven, above the brightness of the sun, shining round about me and them which journeyed with me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

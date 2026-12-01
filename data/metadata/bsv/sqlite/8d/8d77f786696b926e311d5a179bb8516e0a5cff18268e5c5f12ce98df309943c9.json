@@ -1,0 +1,49 @@
+{
+  "txid": "8d77f786696b926e311d5a179bb8516e0a5cff18268e5c5f12ce98df309943c9",
+  "height": 569147,
+  "tx_index": 12,
+  "time": 1549855971,
+  "block_hash": "00000000000000000448e055c376d1a58b2069fc434b7b37c2c8a45c8b07e1c8",
+  "summary": {
+    "transactionBytes": 11601,
+    "dataBytes": 11391,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=windows-1252\">\n<title>Missile Command</title>\n<style type=\"text/css\">\n#theCanvas {\n\tborder: 1px solid black;\n\theight: 600px;\n\twidth: 800px;\n\tcursor: crosshair;\n\tbackground: #000000\n}\n</style>\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n<script type=\"text/javascript\">\nvar canvas;\nvar ctx;\nvar cities;\nvar missiles;\nvar explosions;\nvar defenders;\nvar spawnRate;\nvar spawnTimer;\nvar updateTimer;\nvar currGun;\nvar paused\ntext/html\nutf8\nmissilecommand.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 11325,
+        "availableBytes": 11325,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "missilecommand.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 11325,
+      "availableBytes": 11325,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "missilecommand.html",
+      "path": "data/artifacts/bsv/8d/8d77f786696b926e311d5a179bb8516e0a5cff18268e5c5f12ce98df309943c9-0-1.html.bin",
+      "sha256": "89ee203b33ae920b22d5effca4799777e32b037ba8a20b3771212f1133d751e2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "9d9696020b558c9f7ac065d5626ef4068dfc84ffb727cbbad4d6c8c584aaa20f",
+  "height": 566515,
+  "tx_index": 15,
+  "time": 1548261289,
+  "block_hash": "000000000000000005b4d5097d8cac869c43547dd43ee0a2322d8fa1901f1cb2",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:3 And Joanna the wife of Chuza Herod's steward, and Susanna, and many others, which ministered unto him of their substance.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

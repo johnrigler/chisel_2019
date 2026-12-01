@@ -1,0 +1,20 @@
+{
+  "txid": "73a90f0e911b6b8f9c0915f9ca48bbd9c95d92296a875546364481e0122576cd",
+  "height": 566492,
+  "tx_index": 52,
+  "time": 1548248044,
+  "block_hash": "000000000000000006cfc5b97a070212957574975f3b03d92fe4e009301b786d",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "package, and thus has the final say on which BIPs are accepted (basically, those that Blockstream wants, like SegWit) and which are rejected (basically, those that Blockstream does not",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

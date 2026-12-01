@@ -1,0 +1,20 @@
+{
+  "txid": "cdcf70ee1500413a7d225cda448507f7d4b718b486fd5536e3749f7cf4160b9b",
+  "height": 567429,
+  "tx_index": 42,
+  "time": 1548821718,
+  "block_hash": "000000000000000004b683321ea2304f67b5cc23714dad9b0b2abae4a544e6db",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 13:13 Let us walk honestly, as in the day; not in rioting and drunkenness, not in chambering and wantonness, not in strife and envying.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

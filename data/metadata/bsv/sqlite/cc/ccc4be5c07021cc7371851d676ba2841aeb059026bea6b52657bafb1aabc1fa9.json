@@ -1,0 +1,20 @@
+{
+  "txid": "ccc4be5c07021cc7371851d676ba2841aeb059026bea6b52657bafb1aabc1fa9",
+  "height": 568144,
+  "tx_index": 48,
+  "time": 1549248367,
+  "block_hash": "000000000000000006b02ccefddd5619f71531a65f9a227920dab21130ba410d",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:1 Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "2cafeed2ff90538a913a4ba388359563c7b3d8de72fc5c75ff70c80872e17b97",
+  "height": 566548,
+  "tx_index": 126,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 362,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: to give people access to sending and receiving money and participating in smart contracts you also have to give them access to unfiltered messages",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

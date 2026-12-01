@@ -1,0 +1,20 @@
+{
+  "txid": "6ac697c3896adea74a99a85d355059d21e502cc28e766a0635b08f80ac153813",
+  "height": 567499,
+  "tx_index": 26,
+  "time": 1548856389,
+  "block_hash": "0000000000000000075b4ca3da54ec8bf117ec3f367f408b7354c1575b4f241f",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 6:4 If then ye have judgments of things pertaining to this life, set them to judge who are least esteemed in the church.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

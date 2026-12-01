@@ -1,0 +1,20 @@
+{
+  "txid": "bc943c57534b5be8933f32abcd5135b4d96c20c3bddbfab8819067829a8d656a",
+  "height": 566783,
+  "tx_index": 175,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: you don't need a stable COIN though, just a token is fine, tokenized is going to have not just theoretically stable coins but simply tokenized fiat, bam",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

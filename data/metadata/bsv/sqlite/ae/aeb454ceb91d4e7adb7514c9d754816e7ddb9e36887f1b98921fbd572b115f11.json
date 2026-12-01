@@ -1,0 +1,20 @@
+{
+  "txid": "aeb454ceb91d4e7adb7514c9d754816e7ddb9e36887f1b98921fbd572b115f11",
+  "height": 567907,
+  "tx_index": 18,
+  "time": 1549101372,
+  "block_hash": "00000000000000000671751eb36620dcb0cdc90359cad648ab018bdc2fa7c8d4",
+  "summary": {
+    "transactionBytes": 565,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "An intrinsic advantage of the bitcoin as a data carrier is that it uses the same blockchain to record both payments and content data. When adding script and stable protocol to the mix you have an #unfuckening.  \n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

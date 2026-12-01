@@ -1,0 +1,20 @@
+{
+  "txid": "e523f9cf35b47f234ec9b070f860801c26b24236ebd7c9f19c4cbd700bc5516d",
+  "height": 566506,
+  "tx_index": 22,
+  "time": 1548254809,
+  "block_hash": "000000000000000006fc54263b7f66f650375e921adfac8964f6c8f6d89d8f06",
+  "summary": {
+    "transactionBytes": 333,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: Amrita: did you use OP_RETURN2 to do this?: https://blockchair.com/bitcoin-sv/address/d-3f5c7cbe8927da73271dba9c1bc1abb4",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

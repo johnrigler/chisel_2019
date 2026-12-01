@@ -1,0 +1,20 @@
+{
+  "txid": "06424f3e50de3de86de586a23d380a33a12d2de7d8416d4c562f3857b1e51d7d",
+  "height": 566591,
+  "tx_index": 173,
+  "time": 1548317329,
+  "block_hash": "0000000000000000025567479925c769d981ce4c1f6705faf0b16a7a7b947698",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 13:31 The same day there came certain of the Pharisees, saying unto him, Get thee out, and depart hence: for Herod will kill thee.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

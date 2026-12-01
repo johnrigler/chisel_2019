@@ -1,0 +1,20 @@
+{
+  "txid": "d0f4e04c26db934bead94fa0cb0877345c1a9a15e49fcdf76bebaee3711c8410",
+  "height": 566673,
+  "tx_index": 52,
+  "time": 1548362389,
+  "block_hash": "000000000000000002846cd7e44f7f860f53bc15a0d730287ebe7d54cf39dfb9",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:18 Whosoever shall fall upon that stone shall be broken; but on whomsoever it shall fall, it will grind him to powder.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

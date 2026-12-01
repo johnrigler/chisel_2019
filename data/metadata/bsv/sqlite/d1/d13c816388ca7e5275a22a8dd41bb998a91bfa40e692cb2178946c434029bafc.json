@@ -1,0 +1,20 @@
+{
+  "txid": "d13c816388ca7e5275a22a8dd41bb998a91bfa40e692cb2178946c434029bafc",
+  "height": 566789,
+  "tx_index": 69,
+  "time": 1548434690,
+  "block_hash": "0000000000000000059478bdee088c6b9707a30ff0b33e0e8a160bc5ce49c4ad",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: \"but the chain bloat! do you really think someone needs to store every time i switch my lightswitch?\" YES AND YOU'LL LOVE IT",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

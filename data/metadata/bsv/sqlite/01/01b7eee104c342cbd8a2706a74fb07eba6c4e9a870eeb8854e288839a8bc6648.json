@@ -1,0 +1,48 @@
+{
+  "txid": "01b7eee104c342cbd8a2706a74fb07eba6c4e9a870eeb8854e288839a8bc6648",
+  "height": 568784,
+  "tx_index": 52,
+  "time": 1549638200,
+  "block_hash": "0000000000000000034757a83f451b1107ffe6d271b7d8bfff7fe436029a0e54",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n我希望家里人都平平安安，而我能够醉心于我的事业。\ntext/plain\nutf8\n国东的新年愿望",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 72,
+        "availableBytes": 72,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "国东的新年愿望"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 72,
+      "availableBytes": 72,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "国东的新年愿望",
+      "path": "data/artifacts/bsv/01/01b7eee104c342cbd8a2706a74fb07eba6c4e9a870eeb8854e288839a8bc6648-0-1.txt.bin",
+      "sha256": "819c4b47a5d15d399916ff4baf0d0476d35c179a8460a3add4b1ca9fa14fa7c8"
+    }
+  ]
+}

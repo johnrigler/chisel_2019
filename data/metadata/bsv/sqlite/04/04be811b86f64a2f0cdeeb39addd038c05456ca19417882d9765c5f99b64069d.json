@@ -1,0 +1,21 @@
+{
+  "txid": "04be811b86f64a2f0cdeeb39addd038c05456ca19417882d9765c5f99b64069d",
+  "height": 567431,
+  "tx_index": 44,
+  "time": 1548824307,
+  "block_hash": "000000000000000007b4c8070adf2ad545cb580a63dddf0d247550a4ee435e6c",
+  "summary": {
+    "transactionBytes": 2033,
+    "dataBytes": 1824,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html><body><pre style=\"word-wrap: break-word; white-space: pre-wrap;\">-----BEGIN PGP PUBLIC KEY BLOCK-----\nVersion: GnuPG v1.4.7 (MingW32)\n\nmQGiBEkJ+qcRBADKDTcZlYDRtP1Q7/ShuzBJzUh9hoVVowogf2W07U6G9BqKW24r\npiOxYmErjMFfvNtozNk+33cd/sq3gi05O1IMmZzg2rbF4ne5t3iplXnNuzNh+j+6\nVxxA16GPhBRprvnng8r9GYALLUpo9Xk17KE429YYKFgVvtTPtEGUlpO1EwCg7FmW\ndBbRp4mn5GfxQNT1hzp9WgkD/3pZ0cB5m4enzfylOHXmRfJKBMF02ZDnsY1GqeHv\n/LjkhCusTp2qz4thLycYOFKGmAddpVnMsE/TYZLgpsxjrJsrEPNSdoXk3IgEStow\nmXjTfr9xNOrB20Qk0ZOO1mipOWMgse4PmIu02X24OapWty\ntext/html UTF-8",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

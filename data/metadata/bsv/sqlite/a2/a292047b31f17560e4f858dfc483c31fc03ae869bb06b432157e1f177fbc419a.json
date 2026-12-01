@@ -1,0 +1,20 @@
+{
+  "txid": "a292047b31f17560e4f858dfc483c31fc03ae869bb06b432157e1f177fbc419a",
+  "height": 569025,
+  "tx_index": 28,
+  "time": 1549776693,
+  "block_hash": "000000000000000002cc43ff3a009c78421204ed12a28ee879193dd56a7daabf",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "moneybutton.com\nutf8\n123chat adam: Craig WRight magic card! https://www.bitpaste.app/tx/c0830af0807253bec9304601d31f5050967a0f6aca816bc857d392413f4747c5",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

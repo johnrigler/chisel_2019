@@ -1,0 +1,20 @@
+{
+  "txid": "ee5d78847b6a57df6a42bd660ae1df67715579acc2071f223f8fafcaa77b8129",
+  "height": 568951,
+  "tx_index": 188,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: We're also on IPv6 and I'll be setting up proper multicasting tomorrow, and this will let us support IoT type stuff for devices.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

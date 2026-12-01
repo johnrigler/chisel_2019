@@ -1,0 +1,48 @@
+{
+  "txid": "0d9ee370f1a0aeab04f22fa266ba7ab4d5e776a1afbdbaa4554ec21c54bb1379",
+  "height": 568372,
+  "tx_index": 39,
+  "time": 1549377049,
+  "block_hash": "000000000000000003d68b157dc6258d22646e6728d68c9cfbda0fb9358215d5",
+  "summary": {
+    "transactionBytes": 447,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nBitcoin is money. Energy resources  are very important.\nBlockchain infrastructure is ready for institution, bussines, people\nBitcoin SV is Bitcoin\nbsv\n\n\ntext/plain\nutf8\nIntro",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 152,
+        "availableBytes": 152,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Intro"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 152,
+      "availableBytes": 152,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Intro",
+      "path": "data/artifacts/bsv/0d/0d9ee370f1a0aeab04f22fa266ba7ab4d5e776a1afbdbaa4554ec21c54bb1379-0-1.txt.bin",
+      "sha256": "7d7d3709d7b2d74b9ca6257734f4b9d8c0fd9ee6e14347bb8fabe9cde18fff44"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "ed27b98209c84746c1c75e51c9cde1707746baccb7345db4bad8c4317be2dc38",
+  "height": 567802,
+  "tx_index": 27,
+  "time": 1549042206,
+  "block_hash": "000000000000000004c99788632c6da552fb2e384fe9b7ddd4bfee24846773cc",
+  "summary": {
+    "transactionBytes": 1983,
+    "dataBytes": 1739,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\napplication/octet-stream\nascii\ntest keepass.kdb",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/octet-stream",
+        "mimeSource": "declared",
+        "bytes": 1660,
+        "availableBytes": 1660,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "test keepass.kdb"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/octet-stream",
+      "mimeSource": "declared",
+      "bytes": 1660,
+      "availableBytes": 1660,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "test keepass.kdb",
+      "path": "data/artifacts/bsv/ed/ed27b98209c84746c1c75e51c9cde1707746baccb7345db4bad8c4317be2dc38-0-1.bin.bin",
+      "sha256": "8bee2e5d7adc62288589f331dfe22f58581a5fbb203358f8dbc8c8bb6d6d9388"
+    }
+  ]
+}

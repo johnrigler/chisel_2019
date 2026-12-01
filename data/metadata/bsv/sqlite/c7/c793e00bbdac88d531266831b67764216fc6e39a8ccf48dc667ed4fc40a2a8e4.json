@@ -1,0 +1,20 @@
+{
+  "txid": "c793e00bbdac88d531266831b67764216fc6e39a8ccf48dc667ed4fc40a2a8e4",
+  "height": 566953,
+  "tx_index": 63,
+  "time": 1548534805,
+  "block_hash": "000000000000000001514483e32183837ac38cda283e0317caa3f52bd3fd9a1d",
+  "summary": {
+    "transactionBytes": 452,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:17 Then said some of his disciples among themselves, What is this that he saith unto us, A little while, and ye shall not see me: and again, a little while, and ye shall see me: and, Because I go to the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "ce752799fb9cfe61698346b528194a7c9c305193b2c1db6e0af95cd05fafcbca",
+  "height": 567226,
+  "tx_index": 113,
+  "time": 1548692483,
+  "block_hash": "000000000000000005cadf953373b9962c19e7003f7f0b5f499bfea7f8d11946",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 18:17 Then all the Greeks took Sosthenes, the chief ruler of the synagogue, and beat him before the judgment seat. And Gallio cared for none of those things.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

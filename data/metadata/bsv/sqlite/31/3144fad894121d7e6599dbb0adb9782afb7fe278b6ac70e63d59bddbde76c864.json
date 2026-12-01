@@ -1,0 +1,49 @@
+{
+  "txid": "3144fad894121d7e6599dbb0adb9782afb7fe278b6ac70e63d59bddbde76c864",
+  "height": 568680,
+  "tx_index": 13,
+  "time": 1549579369,
+  "block_hash": "000000000000000003e7f34ea9f2900dfb77ab41e82b8ebd5543c934f9dcbafa",
+  "summary": {
+    "transactionBytes": 3181,
+    "dataBytes": 2938,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\r\n\r\n\t<style>\r\n\t\tbody {\r\n\t\t\tbackground: #04A1BF;\r\n\t\t\ttext-align: center;\r\n\t\t\tfont-family: 'Open Sans', sans-serif;\r\n\t\t}\r\n\t\t\r\n\t\t.intro {\r\n\t\t\tmargin: 30px 0px;\r\n\t\t\tfont-weight: bold;\r\n\t\t}\r\n\t\t\r\n\t\th1 {\r\n\t\t\tcolor: #ffffff;\r\n\t\t\ttext-transform: uppercase;\r\n\t\t\tfont-weight: 800;\r\n\t\t}\r\n\t\t\r\n\t\tp {\r\n\t\t\tfont-weight: 600;\r\n\t\t}\r\n\t\t\r\n\t\t#first {\r\n\t\t\tmargin-top: 10px;\r\n\t\t\tcolor: #FFCD5D;\r\n\t\t}\r\n\t\t\r\n\t\t#second {\r\n\t\t\tcolor: #51DF70;\r\n\t\t\r\n\t\t}\r\n\t\t\r\n\t\t#third {\r\n\t\t\tcolor: #025F70;\r\n\t\t\tmargin-bottom: 30px;\r\n\t\t}\r\n\t\t\r\n\t\t\r\n\t\t#enter \ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 2895,
+        "availableBytes": 2895,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 2895,
+      "availableBytes": 2895,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/31/3144fad894121d7e6599dbb0adb9782afb7fe278b6ac70e63d59bddbde76c864-0-1.html.bin",
+      "sha256": "589c499e22d9aca5b1f6ead74276c49728f8580fe0cbde928e165470ad299684"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "e4e9bb6bbb7fd380097673e43270d09ea966fb33e15c5d7f8feb040954383aaa",
+  "height": 567451,
+  "tx_index": 24,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 733,
+    "dataBytes": 522,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n\tLIL walks to them from another room.  She goes into a contorted dance.\n\n8.    LIL'S DANCE\n\n\tThings we notice.\n\n\t--  She makes a sour face.\n\n\t--  She walks in place.\n\n\t--  She puts one hand in her pocket and makes a fist with the other.\n\n\t--  While she is doing this, she blinks with both eyes.\n\n\t--  She is wearing a red wig.\n\n\tAt one point during this Cole adds a sentence.\n\n\t\t\t\t   COLE\n\t\t\tSHE'S MY MOTHER'S SISTER'S GIRL.\n\n\tCole holds four fingers in front of his eyes.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 473,
+        "availableBytes": 473,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 473,
+      "availableBytes": 473,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/e4/e4e9bb6bbb7fd380097673e43270d09ea966fb33e15c5d7f8feb040954383aaa-0-1.txt.bin",
+      "sha256": "058f903f5657fac9eb1d4f405b1e31fedc0fb3df478d5073d7539048112e8d3f"
+    }
+  ]
+}

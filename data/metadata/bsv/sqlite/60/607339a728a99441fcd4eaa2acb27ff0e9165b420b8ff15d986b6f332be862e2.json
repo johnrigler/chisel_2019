@@ -1,0 +1,20 @@
+{
+  "txid": "607339a728a99441fcd4eaa2acb27ff0e9165b420b8ff15d986b6f332be862e2",
+  "height": 567423,
+  "tx_index": 18,
+  "time": 1548816201,
+  "block_hash": "00000000000000000654ef3fd9eaa4aa88760732cbe9c0994e322ae9a081ce9f",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "junseth: \"The light that burns twice as bright burns half as long - and you have burned so very, very brightly, Roy.\" - Blade Runner",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

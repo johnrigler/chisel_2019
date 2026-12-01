@@ -1,0 +1,20 @@
+{
+  "txid": "1643aae71662dabd94bb06a353c19fbb064cacf7713124c11ea6465049993fd6",
+  "height": 568151,
+  "tx_index": 16,
+  "time": 1549254566,
+  "block_hash": "00000000000000000186a630dda2d1c7a432791da92c0c1e13f9319ff2a4d48c",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 4:9 In this was manifested the love of God toward us, because that God sent his only begotten Son into the world, that we might live through him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

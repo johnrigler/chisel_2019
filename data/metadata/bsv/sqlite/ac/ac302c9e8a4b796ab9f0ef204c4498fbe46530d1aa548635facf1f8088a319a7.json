@@ -1,0 +1,20 @@
+{
+  "txid": "ac302c9e8a4b796ab9f0ef204c4498fbe46530d1aa548635facf1f8088a319a7",
+  "height": 568583,
+  "tx_index": 14,
+  "time": 1549516129,
+  "block_hash": "0000000000000000062435cc5c3118d507b0f2ed8332cf0f259fc7aef97d5282",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: Hello everyone, I got a new server that I can afford to keep running that will run things well, so this chat should be up from now on thank you all <3",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

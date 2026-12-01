@@ -1,0 +1,49 @@
+{
+  "txid": "d7bac8a0e3adb2d3c2e55cb1c84a177d0269457aa7172a80297daaf5e9488cc5",
+  "height": 568631,
+  "tx_index": 5,
+  "time": 1549543327,
+  "block_hash": "0000000000000000037c13790daac943775779b5fbf6aa197bbeeab8eeb43b43",
+  "summary": {
+    "transactionBytes": 8691,
+    "dataBytes": 8480,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n<head>\n  <meta charset=\"UTF-8\">\n  <script language=\"javascript\" type=\"text/javascript\" src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.0/p5.min.js\"></script>\n  <script language=\"javascript\" type=\"text/javascript\" src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.0/addons/p5.dom.min.js\"></script>\n\n  <script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n\n  <style>\n  body {\n    padding: 50px;\n    font-family: arial;\n    font-size: 12px;\n  }\n\n  </style>\n\n  </head>\n\n  <body>\n<h1>Fl\ntext/html\nutf8\nFlappy Pikachu.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 8414,
+        "availableBytes": 8414,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Flappy Pikachu.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 8414,
+      "availableBytes": 8414,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Flappy Pikachu.html",
+      "path": "data/artifacts/bsv/d7/d7bac8a0e3adb2d3c2e55cb1c84a177d0269457aa7172a80297daaf5e9488cc5-0-1.html.bin",
+      "sha256": "597792586fe96f56d4496ad276a26acdb558c5db9f3ab2cd14d36613fa244801"
+    }
+  ]
+}

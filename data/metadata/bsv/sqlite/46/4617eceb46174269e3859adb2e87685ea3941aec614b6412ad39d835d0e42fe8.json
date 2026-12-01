@@ -1,0 +1,20 @@
+{
+  "txid": "4617eceb46174269e3859adb2e87685ea3941aec614b6412ad39d835d0e42fe8",
+  "height": 566765,
+  "tx_index": 104,
+  "time": 1548417982,
+  "block_hash": "0000000000000000050ee100cddb5d28478c4d36f96bf366f9599dcac911d950",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: handcash and centbee are both kinda beta still, i haven't had any problems but i've heard of some, i'm sure they'd appreciate a report",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

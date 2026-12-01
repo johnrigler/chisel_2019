@@ -1,0 +1,20 @@
+{
+  "txid": "64e3c87f2f198bf10e7d1a6f09af8247387df8b709c0b6002bcf07fc2efcb4e6",
+  "height": 567360,
+  "tx_index": 43,
+  "time": 1548780049,
+  "block_hash": "000000000000000003f623c67bf0e0705356e9c0201fdf92ae8643956bda7ef2",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "This means it was likely manipulation/speculative buying since the theory behind fair value states price and fv should match once all speculation is gone.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

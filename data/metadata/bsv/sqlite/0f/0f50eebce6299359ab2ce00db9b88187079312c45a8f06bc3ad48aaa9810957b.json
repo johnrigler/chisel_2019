@@ -1,0 +1,20 @@
+{
+  "txid": "0f50eebce6299359ab2ce00db9b88187079312c45a8f06bc3ad48aaa9810957b",
+  "height": 567658,
+  "tx_index": 38,
+  "time": 1548954965,
+  "block_hash": "000000000000000006c654abbbec431a49d2244125d9b203e9a5c603369630a5",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "ROI of the largest LN hubs is 0.011%/year \nThe 20 LNBIG Lightning Network nodes have processed 80k payments and collected 5.74 USD in fees in the last month. Extrapolating, thats $68.88 per year\nhttps://bit.ly/2G50frh",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

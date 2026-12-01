@@ -1,0 +1,20 @@
+{
+  "txid": "38eb54dc746e299d109de8c6c8e6141463a213c64063684f1d4a760cdb4363a8",
+  "height": 566511,
+  "tx_index": 42,
+  "time": 1548259466,
+  "block_hash": "000000000000000002fa44fe41d200ed85d98746141896c6680c18754628b9e0",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 7:43 Simon answered and said, I suppose that he, to whom he forgave most. And he said unto him, Thou hast rightly judged.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "ac78d9f758d3208d0e6beaae555d38d20ccf0c6213ff443eaaa4c8c99608d6fc",
+  "height": 566644,
+  "tx_index": 34,
+  "time": 1548349941,
+  "block_hash": "00000000000000000625da6385ba3db1632eab47ee2aac20dedf9263a9538be5",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Dude. The current capacity of BCH is a LOT higher than demand.\n\nWake me up at sustained 1-2MB blocks, and even then it has years of headroom.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

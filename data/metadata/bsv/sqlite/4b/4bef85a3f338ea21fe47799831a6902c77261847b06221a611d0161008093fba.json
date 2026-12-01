@@ -1,0 +1,20 @@
+{
+  "txid": "4bef85a3f338ea21fe47799831a6902c77261847b06221a611d0161008093fba",
+  "height": 568272,
+  "tx_index": 69,
+  "time": 1549329844,
+  "block_hash": "000000000000000008b00e85be7eaf1f93609b883e4d2a25ce970a6687c4dff8",
+  "summary": {
+    "transactionBytes": 441,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 18:21 And a mighty angel took up a stone like a great millstone, and cast it into the sea, saying, Thus with violence shall that great city Babylon be thrown down, and shall be found no more at all.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

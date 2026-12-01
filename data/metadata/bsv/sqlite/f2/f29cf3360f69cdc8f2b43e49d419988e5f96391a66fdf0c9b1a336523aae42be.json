@@ -1,0 +1,48 @@
+{
+  "txid": "f29cf3360f69cdc8f2b43e49d419988e5f96391a66fdf0c9b1a336523aae42be",
+  "height": 568701,
+  "tx_index": 45,
+  "time": 1549586929,
+  "block_hash": "00000000000000000627fa258818a5ad8baa921cba27269b61f7892329ee5762",
+  "summary": {
+    "transactionBytes": 478,
+    "dataBytes": 236,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\r\n<body>\r\n\r\n<h2 title=\"Testing HMTL\">Testing HTML in Bitcoin</h2>\r\n\r\n<p title=\"Testing HTML Mouseover\">\r\nThis sentence should have a mouseover.\r\n</p>\r\n\r\n</body>\r\n</html>\ntext/html\nutf8\nMouseover Test",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 175,
+        "availableBytes": 175,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Mouseover Test"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 175,
+      "availableBytes": 175,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Mouseover Test",
+      "path": "data/artifacts/bsv/f2/f29cf3360f69cdc8f2b43e49d419988e5f96391a66fdf0c9b1a336523aae42be-0-1.html.bin",
+      "sha256": "6cf297d17c097553a64321ec1d2c73c178b18dd1b29455e18198ac99f3b4428d"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "af17332f286b05ab6dfbe927add0771a065782129e81d7bc5d8dc13790eb750f",
+  "height": 567099,
+  "tx_index": 36,
+  "time": 1548619388,
+  "block_hash": "0000000000000000085737672fa26002b31deb394bcb7122f41739b8e9a64d90",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 7:58 And cast him out of the city, and stoned him: and the witnesses laid down their clothes at a young man's feet, whose name was Saul.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "3f2d242b578fd618f47461445f31791943f3723c233217eb4b158edf32138c73",
+  "height": 566953,
+  "tx_index": 61,
+  "time": 1548534805,
+  "block_hash": "000000000000000001514483e32183837ac38cda283e0317caa3f52bd3fd9a1d",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:15 All things that the Father hath are mine: therefore said I, that he shall take of mine, and shall shew it unto you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "e01569f3da5079feeabc9e343070bf3470a336cacde123be4707e64e16bf6020",
+  "height": 568138,
+  "tx_index": 16,
+  "time": 1549241931,
+  "block_hash": "000000000000000007bd3656c360d67f817e70bd692e2e85df80a4aebdce3add",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:1 My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

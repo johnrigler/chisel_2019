@@ -1,0 +1,48 @@
+{
+  "txid": "2b87ad90dfdbf950600efd7bce25105e36d120f9e5d356cce47968fd36223f1e",
+  "height": 567609,
+  "tx_index": 71,
+  "time": 1548922729,
+  "block_hash": "000000000000000001309997684911ec147f0829e36ac7fb83af1bf3c299fe8e",
+  "summary": {
+    "transactionBytes": 808,
+    "dataBytes": 598,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n<a href=\"b://dec1aa767e223bc7767b5a85c281c9a5f5c1dacf2130f63678147611dec2e818.mp3\" title=\"RELAX\" class=\"sm2_button\">Play Link</a>\n\n<!-- This line should go where you want to put your button -->\n<div class=\"money-button\"\n  data-to=\"1774\"\n  data-amount=\"0.001\"\n  data-currency=\"BSV\"\n  data-label=\"\"\n  data-client-identifier=\"33d9de32db7e3abee7dc55b322aebf14\"\n  data-button-id=\"1548921272389\"\n  data-button-data=\"{}\"\n  data-type=\"tip\"\n></div>\n<!-- This line can go anywhere -->\n<script src=\"https://www.mone\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 550,
+        "availableBytes": 550,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 550,
+      "availableBytes": 550,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/2b/2b87ad90dfdbf950600efd7bce25105e36d120f9e5d356cce47968fd36223f1e-0-1.html.bin",
+      "sha256": "5a8632be1572ad6af0a0daffdfd16612c61d238abc18e8fe8b1f8293b7a73833"
+    }
+  ]
+}

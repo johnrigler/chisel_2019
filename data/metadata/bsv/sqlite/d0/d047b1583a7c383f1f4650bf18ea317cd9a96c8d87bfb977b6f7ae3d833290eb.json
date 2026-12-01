@@ -1,0 +1,20 @@
+{
+  "txid": "d047b1583a7c383f1f4650bf18ea317cd9a96c8d87bfb977b6f7ae3d833290eb",
+  "height": 568384,
+  "tx_index": 27,
+  "time": 1549383743,
+  "block_hash": "0000000000000000024fede63b9e0eac9da83b1d97e1904468eeef1083642a21",
+  "summary": {
+    "transactionBytes": 348,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: 2019 01 04 Termination letter.pdf\nSize: 785386 bytes (766 KiB)\nSHA256: 66A7E956803B97F0C8EB9364018F3F747FFCFB4BAF37CC932B0DFE8D7C299DD1\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

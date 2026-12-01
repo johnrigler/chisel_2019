@@ -1,0 +1,20 @@
+{
+  "txid": "c4d944a131152a380612a4e3abdf267ba9601e0cc7de264aa987709f1d24671b",
+  "height": 566862,
+  "tx_index": 21,
+  "time": 1548475757,
+  "block_hash": "00000000000000000634342e7ea436a3cfb83e991c9b7aa6b795a7c8a5e2438e",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:42 Jesus said unto them, If God were your Father, ye would love me: for I proceeded forth and came from God; neither came I of myself, but he sent me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

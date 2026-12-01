@@ -1,0 +1,20 @@
+{
+  "txid": "f81ff9268a5b2c56a470b86d016187b69d7a23f19ecac0c75cd0a7c8fc416742",
+  "height": 568058,
+  "tx_index": 9,
+  "time": 1549197741,
+  "block_hash": "0000000000000000055afecd5bcb477fd3e8595dad2e874a4ef645ce839fe035",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "James 2:18 Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

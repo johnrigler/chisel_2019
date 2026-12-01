@@ -1,0 +1,20 @@
+{
+  "txid": "183e4ec57bdad84668b6b97c43e33e8c7310be2f79ab80781e4f41ea1f8eed9b",
+  "height": 568384,
+  "tx_index": 26,
+  "time": 1549383743,
+  "block_hash": "0000000000000000024fede63b9e0eac9da83b1d97e1904468eeef1083642a21",
+  "summary": {
+    "transactionBytes": 350,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: 2018 01 16 Written Agreement.pdf\nSize: 2464642 bytes (2406 KiB)\nSHA256: B8E6718BDDB0045F700C306069DF0C0D100FA9BE6BA25F0C0ACC166108E9855C\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "eb814d8c67e9361c13da2396c2795be571b92355264e4eaad3d2744cbcc63890",
+  "height": 567235,
+  "tx_index": 18,
+  "time": 1548696416,
+  "block_hash": "0000000000000000035f7f5a965162117b9e37c23858c3bea268a6142c3218e6",
+  "summary": {
+    "transactionBytes": 40409,
+    "dataBytes": 40052,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nvideo/mpeg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "video/mpeg",
+        "mimeSource": "declared",
+        "bytes": 40008,
+        "availableBytes": 40008,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "video/mpeg",
+      "mimeSource": "declared",
+      "bytes": 40008,
+      "availableBytes": 40008,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/eb/eb814d8c67e9361c13da2396c2795be571b92355264e4eaad3d2744cbcc63890-0-1.mpeg.bin",
+      "sha256": "1d5a398faa053ec95946a2d93cf3da7419da397ca482c9507a8da15324d38853"
+    }
+  ]
+}

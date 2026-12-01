@@ -1,0 +1,20 @@
+{
+  "txid": "051ab62df34d4f388f81f2d70903af9174d07d47914dfe6cd4c28fee319accc7",
+  "height": 566626,
+  "tx_index": 123,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: when metta encounters pain it becomes \"karuna\", compassion, the sort of love where you want them not to suffer, you want to save them from suffering",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

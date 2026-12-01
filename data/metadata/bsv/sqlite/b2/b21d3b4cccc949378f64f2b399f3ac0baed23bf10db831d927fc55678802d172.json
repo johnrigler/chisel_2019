@@ -1,0 +1,20 @@
+{
+  "txid": "b21d3b4cccc949378f64f2b399f3ac0baed23bf10db831d927fc55678802d172",
+  "height": 567344,
+  "tx_index": 27,
+  "time": 1548768410,
+  "block_hash": "00000000000000000618302fe09244dfcc2bed68bea41a83b86c3f6c7b9301b8",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 2:21 Thou therefore which teachest another, teachest thou not thyself? thou that preachest a man should not steal, dost thou steal?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

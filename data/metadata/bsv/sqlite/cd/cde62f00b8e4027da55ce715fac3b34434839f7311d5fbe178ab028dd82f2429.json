@@ -1,0 +1,49 @@
+{
+  "txid": "cde62f00b8e4027da55ce715fac3b34434839f7311d5fbe178ab028dd82f2429",
+  "height": 567560,
+  "tx_index": 71,
+  "time": 1548896691,
+  "block_hash": "000000000000000003a91d2b36eb8e21e20f032fac3b9643b796df13b5f02269",
+  "summary": {
+    "transactionBytes": 2152,
+    "dataBytes": 1761,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html><head>\n<title>Money Button</title>\n</head>\n<body>\n<div id=\"generation-div\">Generation <span id=\"generation-span\">3</span></div>\n<div id=\"money-button\"></div>\n<div id=\"results\"></div>\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n<script type=\"text/javascript\">\nfunction buf2hex(buffer) {\n  return Array.prototype.map.call(new Uint8Array(buffer), x => ('00' + x.toString(16)).slice(-2)).join('')\n}\nlet count = parseInt(document.getElementById('generation-span').innerHTML, 10)\nlet html \ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1718,
+        "availableBytes": 1718,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1718,
+      "availableBytes": 1718,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/cd/cde62f00b8e4027da55ce715fac3b34434839f7311d5fbe178ab028dd82f2429-0-1.html.bin",
+      "sha256": "f5a1128a4620bfe91970d53b67f5ec4f73f4b433a806b7f6e55825588105f083"
+    }
+  ]
+}

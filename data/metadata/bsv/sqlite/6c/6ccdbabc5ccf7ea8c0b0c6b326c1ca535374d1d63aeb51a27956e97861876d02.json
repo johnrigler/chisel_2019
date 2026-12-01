@@ -1,0 +1,20 @@
+{
+  "txid": "6ccdbabc5ccf7ea8c0b0c6b326c1ca535374d1d63aeb51a27956e97861876d02",
+  "height": 567226,
+  "tx_index": 128,
+  "time": 1548692483,
+  "block_hash": "000000000000000005cadf953373b9962c19e7003f7f0b5f499bfea7f8d11946",
+  "summary": {
+    "transactionBytes": 355,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: 2019 01 25 AFFIDAVIT OF DOCUMENTS.pdf\nSize: 2178210 bytes (2127 KiB)\nSHA256: 958E5E2BC6600D8565AEACD287DA28AF71013EA769CF70D799C1CA757641326C\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "deb8b6dc66d9ab275dc790fdcff923411725a1c136d908a9c4387874db41d1ac",
+  "height": 568063,
+  "tx_index": 2,
+  "time": 1549198705,
+  "block_hash": "000000000000000001c115246c633d8a36acb33d17e539ae4797bb786add80e8",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "James 3:4 Behold also the ships, which though they be so great, and are driven of fierce winds, yet are they turned about with a very small helm, whithersoever the governor listeth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

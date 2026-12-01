@@ -1,0 +1,20 @@
+{
+  "txid": "5e045ff334195088549e5392a76a49896f274f61c01b9da7170cdc23b8d94a20",
+  "height": 566605,
+  "tx_index": 63,
+  "time": 1548327776,
+  "block_hash": "0000000000000000088cc2c79f84ed136a69b0e49b594cefcb16b9b5d7e20b23",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: look, you're using it right now, and it's not so bad, just a harmless conversation, just a few bytes, i'm very sorry you can't personally afford to store them but i can't solve that",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

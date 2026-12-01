@@ -1,0 +1,20 @@
+{
+  "txid": "1f5c8ac9d3d08d77d045c4c1ee58883abd6773b8fb4ae0375bf1e4efd5675002",
+  "height": 567512,
+  "tx_index": 50,
+  "time": 1548861484,
+  "block_hash": "000000000000000005fc7ed6d15fc88f62bbbaff266c1c7c1f0ccbc43ed59eba",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: as long as most of the hash believes in that pact then minority miners have to keep it, they refuse to build on you unless you follow those \"soft fork\" rules",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

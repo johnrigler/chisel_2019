@@ -1,0 +1,20 @@
+{
+  "txid": "ed7e35902e523e45d29ba89d1c2f4b14c5b42ef1ac249cdfd7432413f2b01cb7",
+  "height": 566805,
+  "tx_index": 99,
+  "time": 1548443510,
+  "block_hash": "00000000000000000563ca0b4d32d5e60dcda8877dcd61016706fca87c50d78f",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:30 I can of mine own self do nothing: as I hear, I judge: and my judgment is just; because I seek not mine own will, but the will of the Father which hath sent me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

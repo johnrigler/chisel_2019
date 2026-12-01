@@ -1,0 +1,20 @@
+{
+  "txid": "050430c8f641bfa06f8d074ea109a6c797763e2f9169189c6792c962fbfeb9ab",
+  "height": 567675,
+  "tx_index": 3,
+  "time": 1548961609,
+  "block_hash": "000000000000000001bf1dea358cf608b7e5dabe9a80823b22265f607784b340",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 13:5 Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

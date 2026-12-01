@@ -1,0 +1,48 @@
+{
+  "txid": "f8fe25e74d030a8b2ad8dbbba83750df44811df914df9257f53b28d7909a38a1",
+  "height": 567555,
+  "tx_index": 10,
+  "time": 1548891529,
+  "block_hash": "0000000000000000059e0b058df18d46199e684deb9988b295e8c20cf690c9ff",
+  "summary": {
+    "transactionBytes": 820,
+    "dataBytes": 609,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n    <HTML>\n    <script type='text/javascript' src='b://20eda52f6bb854d3f9c4d2f4453837c26ddde8fbf5e3f1606955d03a91e579f8'></script>\n        <HEAD>\n          <TITLE>Angelo Badalamenti - Twin Peaks Theme</TITLE>\n        </HEAD>\n        <body bgcolor=\"#FFFF00\" text=\"#FF66CC\">\n        <center>\n        <h2>That coin you like is going to come back in style.</h2>\n        </center>\n            <EMBED SRC=\"https://bico.media/0e39f68b74e0c5b1a320ccbb0876fa0657fab868b74d03a110e65646b124694c.midi\" hidden=true autostart=\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 561,
+        "availableBytes": 561,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 561,
+      "availableBytes": 561,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/f8/f8fe25e74d030a8b2ad8dbbba83750df44811df914df9257f53b28d7909a38a1-0-1.html.bin",
+      "sha256": "414536a04f8ae96390a9b37b139aecc826281b8dee6979c9501a81c14fb66896"
+    }
+  ]
+}

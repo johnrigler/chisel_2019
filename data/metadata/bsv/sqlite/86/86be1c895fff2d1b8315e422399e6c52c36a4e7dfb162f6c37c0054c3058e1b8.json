@@ -1,0 +1,20 @@
+{
+  "txid": "86be1c895fff2d1b8315e422399e6c52c36a4e7dfb162f6c37c0054c3058e1b8",
+  "height": 569443,
+  "tx_index": 25,
+  "time": 1550032171,
+  "block_hash": "000000000000000004a4de55662b079559a67865ffb8abd8127147ebf7ef5c7b",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "StopHunter #bitcoin #trading strategy added to WolfBot.org\na strategy that looks for high volume long-tail candles against the current #market trend (stop-loss hunts) and trades with the trend #btc #bch",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

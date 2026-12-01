@@ -1,0 +1,48 @@
+{
+  "txid": "fb06bc9aa31aee267f1967c110de47f84cc0de98a72cbb3b7639ecacc10d18fb",
+  "height": 567453,
+  "tx_index": 20,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 816,
+    "dataBytes": 605,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDESMOND (continued)\n\t\t\tLil was walking in place which means\n\t\t\tthere's going to be a lot of legwork\n\t\t\tinvolved.\n\n\tWE SEE COLE PUTTING HIS FINGERS IN FRONT OF HIS FACE AND SAYING LIL\n\tIS HIS SISTER'S GIRL.\n\n\t\t\t    DESMOND (continued)\n\t\t\tCole said Lil was \"his mother's sister's\n\t\t\tgirl\".  What is missing in that sentence?\n\t\t\tThe Uncle.\n\n\t\t\t\t  STANLEY\n\t\t\tOh, the uncle is missing.\n\n\t\t\t\t  DESMOND\n\t\t\tNot Cole's Uncle but probably the\n\t\t\tsheriff's uncle in federal prison.\n\n\t\t\t\t  STANLEY\n\t\t\tSo the sheriff had got \ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 556,
+        "availableBytes": 556,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 556,
+      "availableBytes": 556,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/fb/fb06bc9aa31aee267f1967c110de47f84cc0de98a72cbb3b7639ecacc10d18fb-0-1.txt.bin",
+      "sha256": "f6d91a1cb27fc90af2ee8b6c2b52fe42cb2a9d7c6bd64c3cde016f09d1ee710c"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "0356770dee056193d46a46d29730e48b6eec4c1884715ccba9b545b17cf492ba",
+  "height": 568312,
+  "tx_index": 9,
+  "time": 1549351326,
+  "block_hash": "0000000000000000067372a989efab0dcc41a5140de53160e19b00a4b07336ae",
+  "summary": {
+    "transactionBytes": 554,
+    "dataBytes": 312,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nI walked on the reef against the waves while trying not to hurt the corals\nuntil I found the reef edge in front of me. That moment I stopped moving both terrified and excited and zi begun starring at\nthe blue void in front of my eyes. Then I let myself falling into it\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 268,
+        "availableBytes": 268,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 268,
+      "availableBytes": 268,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/03/0356770dee056193d46a46d29730e48b6eec4c1884715ccba9b545b17cf492ba-0-1.txt.bin",
+      "sha256": "829bbd902325b3222c41736da368f61986d88dbf78260dbc0f2d7ba27243d08c"
+    }
+  ]
+}

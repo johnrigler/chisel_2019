@@ -1,0 +1,20 @@
+{
+  "txid": "e47a0c13c35d90d904f6a492641e9fdb73baaa0b69b5480ef9c04384aac8734b",
+  "height": 566547,
+  "tx_index": 286,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:62 And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

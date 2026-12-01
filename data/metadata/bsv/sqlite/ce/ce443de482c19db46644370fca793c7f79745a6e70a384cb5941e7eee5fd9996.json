@@ -1,0 +1,20 @@
+{
+  "txid": "ce443de482c19db46644370fca793c7f79745a6e70a384cb5941e7eee5fd9996",
+  "height": 567214,
+  "tx_index": 92,
+  "time": 1548680930,
+  "block_hash": "0000000000000000037ac3ac672b09f4896a78cb6cfe468217e7c2b0a933a85d",
+  "summary": {
+    "transactionBytes": 735,
+    "dataBytes": 526,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Technically, the road of SegWit and Lightning is conservative: It guarantees the stability of the decentral network of nodes, which constitutes Bitcoin technologically, while building an optional infrastructure which allows high scaling and growth of use. Seen from the side of the ecosystem, Lightning demands the maximum will to self-disrupt. It transforms every economic interactions made with Bitcoin in a way, whose consequences are unpredictable for users, companies and regulators. 7/8",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

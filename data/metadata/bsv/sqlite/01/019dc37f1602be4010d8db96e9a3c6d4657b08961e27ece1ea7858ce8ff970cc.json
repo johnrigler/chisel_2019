@@ -1,0 +1,20 @@
+{
+  "txid": "019dc37f1602be4010d8db96e9a3c6d4657b08961e27ece1ea7858ce8ff970cc",
+  "height": 566548,
+  "tx_index": 175,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 345,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: not a positive or constructive motivation, but it's a motive, the miners don't have to read it to get your fee so they don't care",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "ffc71a75cf7073ac68472ceb53e464ffe95d424b54517d08550e2a042b895433",
+  "height": 566783,
+  "tx_index": 186,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:6 Now Jacob's well was there. Jesus therefore, being wearied with his journey, sat thus on the well: and it was about the sixth hour.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

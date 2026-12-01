@@ -1,0 +1,20 @@
+{
+  "txid": "22eb3d08ee01817e88f469936c9abd6063c791643c08402e6bd920abe6a3ba7a",
+  "height": 566783,
+  "tx_index": 191,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:11 The woman saith unto him, Sir, thou hast nothing to draw with, and the well is deep: from whence then hast thou that living water?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

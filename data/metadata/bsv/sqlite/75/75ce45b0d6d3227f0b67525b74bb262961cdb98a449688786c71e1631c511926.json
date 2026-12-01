@@ -1,0 +1,49 @@
+{
+  "txid": "75ce45b0d6d3227f0b67525b74bb262961cdb98a449688786c71e1631c511926",
+  "height": 567289,
+  "tx_index": 40,
+  "time": 1548733324,
+  "block_hash": "000000000000000004235bf47ed6084cbd76da60a8bba3dc57a2e4ecf7e5ab17",
+  "summary": {
+    "transactionBytes": 6158,
+    "dataBytes": 5949,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n﻿▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓████████▓█████████████▓▓▓▓▓▓▓▓▓▓▓▓▓\r\n▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓\r\n▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓██▓▓▓▓▓▓▓\r\n▓▓▓▓▓�\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 5905,
+        "availableBytes": 5905,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 5905,
+      "availableBytes": 5905,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/75/75ce45b0d6d3227f0b67525b74bb262961cdb98a449688786c71e1631c511926-0-1.txt.bin",
+      "sha256": "512cae8ab3c09ba9667a836e6e27504fcdfce6b06d97bc2f79b3dba93fe3a826"
+    }
+  ]
+}

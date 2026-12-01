@@ -1,0 +1,20 @@
+{
+  "txid": "47c04798456eb88b7ad3d93086ef8bc5521b45f647748573cfe780ec3df238e1",
+  "height": 567826,
+  "tx_index": 16,
+  "time": 1549057069,
+  "block_hash": "0000000000000000022cff9c128d430019220e046a8609a861c83b4e3f75ce65",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 4:10  Aristarchus my fellowprisoner saluteth you, and Marcus, sister's son to Barnabas, (touching whom ye received commandments: if he come unto you, receive him;)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

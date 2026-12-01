@@ -1,0 +1,20 @@
+{
+  "txid": "2959b0d0c04d682d6d0119a6853f31995b98644ba8b7c639156ef647581ce5fb",
+  "height": 568278,
+  "tx_index": 26,
+  "time": 1549333849,
+  "block_hash": "000000000000000001f286b92bc581760e5ee07bb3059e73c5c7795e28dac4b0",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 19:19 And I saw the beast, and the kings of the earth, and their armies, gathered together to make war against him that sat on the horse, and against his army.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

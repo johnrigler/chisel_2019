@@ -1,0 +1,20 @@
+{
+  "txid": "f488b38b7f8eca92b96364780ada828ad47f380f053a5a78a097a343659a254b",
+  "height": 569025,
+  "tx_index": 20,
+  "time": 1549776693,
+  "block_hash": "000000000000000002cc43ff3a009c78421204ed12a28ee879193dd56a7daabf",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: beesv.com is awesome! i just tried writing something to it, it works great! :D i'll mutate an evolproc strain over to there also",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

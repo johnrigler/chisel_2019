@@ -1,0 +1,20 @@
+{
+  "txid": "2f3adf389296dbeced0ea1d62cb766b3458a20953b098895902934aa4000a889",
+  "height": 566985,
+  "tx_index": 2568,
+  "time": 1548561262,
+  "block_hash": "0000000000000000078ecf691bb3c81b63c78941410b09eaf73df4f72dafcaf7",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:25 Now there stood by the cross of Jesus his mother, and his mother's sister, Mary the wife of Cleophas, and Mary Magdalene.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

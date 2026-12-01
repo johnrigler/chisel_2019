@@ -1,0 +1,49 @@
+{
+  "txid": "cc9c128d969737f73a207e4c86805d5e7793f0fda111fd4e28365ae65c1e507d",
+  "height": 567500,
+  "tx_index": 40,
+  "time": 1548857164,
+  "block_hash": "00000000000000000757b1bfb1cddae2182c1ecf432d3f942c2b68139c4db73b",
+  "summary": {
+    "transactionBytes": 19452,
+    "dataBytes": 19244,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n<!-- saved from url=(0186)https://button.bitdb.network/#ewogICJvcFJldHVybiI6ICJIZSBzYWlkOiB7e2JpY28ubWVkaWEvZjUxNjNlY2JkNzNkYTQ0ZDgxMDVhZjgzNGJlMDNmOTJjN2EwNjA4NjVhYTUzYTZjY2JlNGFjOGRkNWY5YjM1Mn19IHRvIG1lLiIKfQ== -->\n<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=windows-1252\"></head><body><div class=\"line-gutter-backdrop\"></div><table><tbody><tr><td class=\"line-number\" value=\"1\"></td><td class=\"line-content\"><span class=\"html-tag\">&lt;html&gt;</span></td></tr><tr><td class=\"line-n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 19201,
+        "availableBytes": 19201,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 19201,
+      "availableBytes": 19201,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/cc/cc9c128d969737f73a207e4c86805d5e7793f0fda111fd4e28365ae65c1e507d-0-1.html.bin",
+      "sha256": "08683a45d0507de0570af93053601764f022613530a36e07ea0532453db3ffdc"
+    }
+  ]
+}

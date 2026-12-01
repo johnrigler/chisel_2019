@@ -1,0 +1,48 @@
+{
+  "txid": "3298a69afb71e3ed4491f2799c25a9c6a05018be3ef8ff49e4c188d4c4738ec8",
+  "height": 567471,
+  "tx_index": 14,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 763,
+    "dataBytes": 552,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDesmond starts to leave.\n\n\t\t\t     CABLE (continued)\n\t\t\tIt's 4:30.  We close at five.\n\n\t\t\t\t  DESMOND\n\t\t\tWe've got our own clock.  We'll lock up.\n\n\tAs Desmond turns to leave he notices on the wall a framed Newspaper\n\tclipping with picture.\n\n\tThe caption reads:\n\n\t\t\t    \"CABLE BENDS STEEL\"\n\n\tThe newspaper shows a picture of Cable in a He-Man pose bending a\n\tsteel BAR into a U shape.  He turns to leave and Stanley seems to\n\thave appeared right on time.  Desmond moves down the hall and Stanley\n\tfollows.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 503,
+        "availableBytes": 503,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 503,
+      "availableBytes": 503,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/32/3298a69afb71e3ed4491f2799c25a9c6a05018be3ef8ff49e4c188d4c4738ec8-0-1.txt.bin",
+      "sha256": "85e1a2885504964fdd968fa27273606ce32982849750c104ef9174b6de6b8a90"
+    }
+  ]
+}

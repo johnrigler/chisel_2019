@@ -1,0 +1,20 @@
+{
+  "txid": "df2919f34d00dfc1642093936c8b507019483db788e32e4fd5f8488af199115f",
+  "height": 568025,
+  "tx_index": 1,
+  "time": 1549174069,
+  "block_hash": "00000000000000000091000202b34716642456aab142932744277da89746270b",
+  "summary": {
+    "transactionBytes": 1548,
+    "dataBytes": 15,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "PayAddress_3161",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

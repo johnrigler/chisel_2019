@@ -1,0 +1,48 @@
+{
+  "txid": "045b6a6c2493f723fb6de2fa8be356a20668da43c2e788e75bececaa18284f3d",
+  "height": 567451,
+  "tx_index": 23,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 554,
+    "dataBytes": 343,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDesmond and Stanley shake.\n\n\t\t\t\t  STANLEY\n\t\t\tIt's a pleasure.  I've heard a lot about \n\t\t\tyou.\n\n\t\t\t\t   COLE\n\t\t\tSAM'S THE MAN WHO CRACKED THE\n\t\t\tWHITEMAN CASE.\n\n\t\t\t\t  DESMOND\n\t\t\tCongratulations.  I heard about that.\n\n\t\t\t\t   COLE\n\t\t\t      (plowing ahead)\n\t\t\tYOUR SURPRISE, CHET.  HER NAME IS LIL.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 294,
+        "availableBytes": 294,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 294,
+      "availableBytes": 294,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/04/045b6a6c2493f723fb6de2fa8be356a20668da43c2e788e75bececaa18284f3d-0-1.txt.bin",
+      "sha256": "12082c9cab99ac3e6a243560caab12f2a7561c5a9c2f77dcf51d28c3ce3824ba"
+    }
+  ]
+}

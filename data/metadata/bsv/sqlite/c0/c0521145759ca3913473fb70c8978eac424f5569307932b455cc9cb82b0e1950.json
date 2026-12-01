@@ -1,0 +1,48 @@
+{
+  "txid": "c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950",
+  "height": 568671,
+  "tx_index": 23,
+  "time": 1549570583,
+  "block_hash": "000000000000000000b22af9995785460a41d374cdd452c1e66e91d1b0357f3d",
+  "summary": {
+    "transactionBytes": 979,
+    "dataBytes": 736,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<body>\n\n<h2>JavaScript Celcius to Fahrenhet</h2>\n\n<p>Insert a number into one of the input fields below:</p>\n\n<p><input id=\"c\" onkeyup=\"convert('C')\"> degrees Celsius</p>\n\n<p><input id=\"f\" onkeyup=\"convert('F')\"> degrees Fahrenheit</p> \n\n<p>Note that the <b>Math.round()</b> method is used, so that the result will be returned as an integer.</p>\n\n<script>\nfunction convert(degree) {\n  var x;\n  if (degree == \"C\") {\n    x = document.getElementById(\"c\").value * 9 / 5 + 32;\n    document.getElementById(\"f\").\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 693,
+        "availableBytes": 693,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 693,
+      "availableBytes": 693,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/c0/c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950-0-1.html.bin",
+      "sha256": "aff9575fbf119cc75f74f090f511702ff0d0d9ec2ffbedea31e197293146a76f"
+    }
+  ]
+}

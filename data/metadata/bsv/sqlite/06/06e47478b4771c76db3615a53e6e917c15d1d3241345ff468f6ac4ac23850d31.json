@@ -1,0 +1,20 @@
+{
+  "txid": "06e47478b4771c76db3615a53e6e917c15d1d3241345ff468f6ac4ac23850d31",
+  "height": 567156,
+  "tx_index": 62,
+  "time": 1548649459,
+  "block_hash": "000000000000000003cee8d77c86fea21e856e79b3bede491dd3712300b13e1f",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 12:3 And because he saw it pleased the Jews, he proceeded further to take Peter also. (Then were the days of unleavened bread.)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

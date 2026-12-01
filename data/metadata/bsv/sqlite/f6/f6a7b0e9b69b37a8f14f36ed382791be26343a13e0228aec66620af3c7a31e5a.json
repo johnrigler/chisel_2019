@@ -1,0 +1,20 @@
+{
+  "txid": "f6a7b0e9b69b37a8f14f36ed382791be26343a13e0228aec66620af3c7a31e5a",
+  "height": 567066,
+  "tx_index": 26,
+  "time": 1548601761,
+  "block_hash": "0000000000000000052667f58b9d9880c3dce5afa0e3559f80ceb5a83c080863",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "nipperman: https://archive.org/details/ShadowsDoNotDwell_ShadowsDoNotDwell/ShadowsDoNotDwell_04_ShadowsDoNotDwell_ambientGlowMix.wav",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

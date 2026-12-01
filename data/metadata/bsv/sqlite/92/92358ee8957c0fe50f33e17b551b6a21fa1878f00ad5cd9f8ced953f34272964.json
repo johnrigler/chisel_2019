@@ -1,0 +1,20 @@
+{
+  "txid": "92358ee8957c0fe50f33e17b551b6a21fa1878f00ad5cd9f8ced953f34272964",
+  "height": 566603,
+  "tx_index": 159,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 350,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: we're going to need a really clever censorship resistance technology... not something we could just pull together on a moment's notice",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

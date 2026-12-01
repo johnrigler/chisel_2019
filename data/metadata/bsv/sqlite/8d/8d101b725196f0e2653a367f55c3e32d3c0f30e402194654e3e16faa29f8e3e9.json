@@ -1,0 +1,49 @@
+{
+  "txid": "8d101b725196f0e2653a367f55c3e32d3c0f30e402194654e3e16faa29f8e3e9",
+  "height": 568017,
+  "tx_index": 345,
+  "time": 1549168147,
+  "block_hash": "000000000000000003ee023ceaf938eda7c98cbfae50af4f7c971fd7e90dd98e",
+  "summary": {
+    "transactionBytes": 30792,
+    "dataBytes": 30582,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nYear\tEvent\nca. 3100 BCE\tCuneiform, one of the earliest known writing systems developed in Sumer (modern day Iraq). Wedge-shaped marks were made on clay tablets by a blunt stylus cut from a reed.\nca. 3000\tPapyrus plant, paper-like material used as a writing surface in Egypt. \nInk from lamp-black made in China.\nca. 500\tAmate, a beaten paper-like material, made in Pre-Columbian Mesoamerica.\nca. 200\tParchment, a material made from processed animal skin, used as a writing surface in Pergamon (Anatolian Greece, A\ntext/plain\nutf8\nhistory-of-printing-timeline.txt",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 30502,
+        "availableBytes": 30502,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "history-of-printing-timeline.txt"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 30502,
+      "availableBytes": 30502,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "history-of-printing-timeline.txt",
+      "path": "data/artifacts/bsv/8d/8d101b725196f0e2653a367f55c3e32d3c0f30e402194654e3e16faa29f8e3e9-0-1.txt.bin",
+      "sha256": "814ee981ace7eb6ed02203858ccd0ced944ce49c9a110374946d23fa97a85398"
+    }
+  ]
+}

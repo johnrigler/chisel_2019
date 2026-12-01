@@ -1,0 +1,49 @@
+{
+  "txid": "ff32e916cd1120205694b59db06ff4e562bedfbc00c198a433f567f8eff1e45a",
+  "height": 567265,
+  "tx_index": 12,
+  "time": 1548716524,
+  "block_hash": "0000000000000000057a3460c26d7bcd53eef74ca485375746b92f07324ad206",
+  "summary": {
+    "transactionBytes": 32873,
+    "dataBytes": 32662,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/gif\nbinary\npeter_griffin_butt_floss_by_deviousbeats-d2zs1fl.gif",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/gif",
+        "mimeSource": "declared",
+        "bytes": 32561,
+        "availableBytes": 32561,
+        "complete": true,
+        "encoding": "binary",
+        "name": "peter_griffin_butt_floss_by_deviousbeats-d2zs1fl.gif"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/gif",
+      "mimeSource": "declared",
+      "bytes": 32561,
+      "availableBytes": 32561,
+      "complete": true,
+      "encoding": "binary",
+      "name": "peter_griffin_butt_floss_by_deviousbeats-d2zs1fl.gif",
+      "path": "data/artifacts/bsv/ff/ff32e916cd1120205694b59db06ff4e562bedfbc00c198a433f567f8eff1e45a-0-1.gif.bin",
+      "sha256": "d31e53d949ac83a520bf6d2bfda1f6147b8a6a0c8ec252ab01ef74ae9cb4db14"
+    }
+  ]
+}

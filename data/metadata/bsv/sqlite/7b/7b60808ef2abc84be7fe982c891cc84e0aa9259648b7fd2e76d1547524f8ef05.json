@@ -1,0 +1,20 @@
+{
+  "txid": "7b60808ef2abc84be7fe982c891cc84e0aa9259648b7fd2e76d1547524f8ef05",
+  "height": 568080,
+  "tx_index": 30,
+  "time": 1549209546,
+  "block_hash": "000000000000000004280ee8c0531b14bd222eaf548d2b78a94275ea4cf71651",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 1:6 Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

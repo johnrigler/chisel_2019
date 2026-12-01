@@ -1,0 +1,20 @@
+{
+  "txid": "12f5ff314850611aefbb00ec9b028745e4e4a460cd4a2a90ad8a5831822b839b",
+  "height": 566573,
+  "tx_index": 15,
+  "time": 1548304335,
+  "block_hash": "000000000000000006c8984b5999f1edbeb3a67340dbf7ba145331361a2cb120",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:24 Consider the ravens: for they neither sow nor reap; which neither have storehouse nor barn; and God feedeth them: how much more are ye better than the fowls?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

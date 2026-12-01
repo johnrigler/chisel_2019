@@ -1,0 +1,20 @@
+{
+  "txid": "c35a11a4db0a716ac835c3267126e1391d1b0d3e9197252a868bcb239d05b52d",
+  "height": 568495,
+  "tx_index": 70,
+  "time": 1549465041,
+  "block_hash": "0000000000000000040b126c550aaff41ad802ed93518d669df6fe2463a77050",
+  "summary": {
+    "transactionBytes": 353,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BTC and BTG might be, but BCH has a fair number of use cases and is way less centralized. \n\nBSV is CP on bitcoin!",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

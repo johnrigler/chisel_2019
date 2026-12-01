@@ -1,0 +1,49 @@
+{
+  "txid": "18030e93b0f76c783b74e60a31f9eb7604ae0238aa6fed22c3a1a427084bb2ca",
+  "height": 569246,
+  "tx_index": 5,
+  "time": 1549912387,
+  "block_hash": "00000000000000000129c4c6319971186911be473fd06839cd70b0e3d57f7739",
+  "summary": {
+    "transactionBytes": 2196,
+    "dataBytes": 1804,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n### 2\\. Transactions\n\n**We define an electronic coin as a chain of digital signatures.** Each owner transfers the coin to the next by digitally signing a hash of the previous transaction and the public key of the next owner and adding these to the end of the coin. A payee can verify the signatures to verify the chain of ownership.\n\n![](https://static.bitcoinfiles.org/de02cea0323b9fb623209d5f77cfae303f6db561cc37e3fc00be3e3eee52a312)\n\nThe problem of course is the payee can't verify that one of the owners did \ntext/markdown\nutf-8\nBitcoin Whitepaper",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 1734,
+        "availableBytes": 1734,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "Bitcoin Whitepaper"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 1734,
+      "availableBytes": 1734,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "Bitcoin Whitepaper",
+      "path": "data/artifacts/bsv/18/18030e93b0f76c783b74e60a31f9eb7604ae0238aa6fed22c3a1a427084bb2ca-0-1.md.bin",
+      "sha256": "081b01faf6eefa23959c9777874b5012f55c447531ba3d21978b3a6bab3328f7"
+    }
+  ]
+}

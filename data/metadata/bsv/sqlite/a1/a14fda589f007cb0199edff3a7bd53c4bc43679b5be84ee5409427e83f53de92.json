@@ -1,0 +1,20 @@
+{
+  "txid": "a14fda589f007cb0199edff3a7bd53c4bc43679b5be84ee5409427e83f53de92",
+  "height": 567455,
+  "tx_index": 13,
+  "time": 1548835942,
+  "block_hash": "000000000000000004d48c47bdbd0014d276d6af263f483c64d29cf13d8a454f",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 16:23 Gaius mine host, and of the whole church, saluteth you. Erastus the chamberlain of the city saluteth you, and Quartus a brother.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

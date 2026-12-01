@@ -1,0 +1,20 @@
+{
+  "txid": "a63bb70276ca0d837c6dba6efb00064aaf0dcb21924ebc5e280d780605b59388",
+  "height": 567355,
+  "tx_index": 56,
+  "time": 1548776065,
+  "block_hash": "000000000000000003daf730723b10815d60b596021af3255d61dfa2394c92d2",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 4:5 But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

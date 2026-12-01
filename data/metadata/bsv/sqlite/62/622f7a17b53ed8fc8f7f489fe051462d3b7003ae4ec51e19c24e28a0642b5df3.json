@@ -1,0 +1,20 @@
+{
+  "txid": "622f7a17b53ed8fc8f7f489fe051462d3b7003ae4ec51e19c24e28a0642b5df3",
+  "height": 566579,
+  "tx_index": 38,
+  "time": 1548306741,
+  "block_hash": "000000000000000005dd5084700b49fbff9d9c51849b2392997636d3752e9d9a",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:38 And if he shall come in the second watch, or come in the third watch, and find them so, blessed are those servants.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

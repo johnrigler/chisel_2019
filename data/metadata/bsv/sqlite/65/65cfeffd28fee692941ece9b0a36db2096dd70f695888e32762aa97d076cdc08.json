@@ -1,0 +1,20 @@
+{
+  "txid": "65cfeffd28fee692941ece9b0a36db2096dd70f695888e32762aa97d076cdc08",
+  "height": 568966,
+  "tx_index": 319,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: Bitchat is just listening to transactions that my API is issueing, bitchat always used my API for transactions so it still points to my API key wallet",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

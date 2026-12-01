@@ -1,0 +1,48 @@
+{
+  "txid": "fbb7a7e72b52b54c9704d15187685d1c9ea389cdf9f9ce924b3cb23c83639fa0",
+  "height": 569334,
+  "tx_index": 24,
+  "time": 1549962102,
+  "block_hash": "000000000000000001b0224534dd78fc08533f635c9f9ca152c650d1bfabaee0",
+  "summary": {
+    "transactionBytes": 551,
+    "dataBytes": 340,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\narrow.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 282,
+        "availableBytes": 282,
+        "complete": true,
+        "encoding": "binary",
+        "name": "arrow.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 282,
+      "availableBytes": 282,
+      "complete": true,
+      "encoding": "binary",
+      "name": "arrow.png",
+      "path": "data/artifacts/bsv/fb/fbb7a7e72b52b54c9704d15187685d1c9ea389cdf9f9ce924b3cb23c83639fa0-0-1.png.bin",
+      "sha256": "bae25a8d4bf5ea396f55c2fa8e4ded78e0e79929d5935efea04119e9b841e323"
+    }
+  ]
+}

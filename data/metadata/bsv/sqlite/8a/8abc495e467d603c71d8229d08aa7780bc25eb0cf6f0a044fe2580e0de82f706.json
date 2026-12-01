@@ -1,0 +1,20 @@
+{
+  "txid": "8abc495e467d603c71d8229d08aa7780bc25eb0cf6f0a044fe2580e0de82f706",
+  "height": 566830,
+  "tx_index": 50,
+  "time": 1548455951,
+  "block_hash": "00000000000000000726e60660bf695bcde43028119acf4d9e3d28ab44989e91",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:53 Then Jesus said unto them, Verily, verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "d1baca147efe6fdd0451c94fdf3b987697a4d5045ff89afcb5897cda6779b3c0",
+  "height": 568570,
+  "tx_index": 39,
+  "time": 1549510748,
+  "block_hash": "000000000000000000e91423af0068f1937c93a4b114d8a998dd61b2958ccaa0",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<script type=\"text/javascript\">\nvar d=new Date();\ndocument.write('Today is ' + d + ' <br> ');\n</script>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 103,
+        "availableBytes": 103,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 103,
+      "availableBytes": 103,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/d1/d1baca147efe6fdd0451c94fdf3b987697a4d5045ff89afcb5897cda6779b3c0-0-1.html.bin",
+      "sha256": "0865a45c0765eb85085287860fdec02bde4d149677d53ca0a6e2a69ce4536729"
+    }
+  ]
+}

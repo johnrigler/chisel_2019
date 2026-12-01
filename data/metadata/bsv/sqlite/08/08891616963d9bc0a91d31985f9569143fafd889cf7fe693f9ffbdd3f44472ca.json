@@ -1,0 +1,20 @@
+{
+  "txid": "08891616963d9bc0a91d31985f9569143fafd889cf7fe693f9ffbdd3f44472ca",
+  "height": 568010,
+  "tx_index": 11,
+  "time": 1549159281,
+  "block_hash": "00000000000000000264115157bbe27ccdd14ed2019184ccb43c6d073025fbaa",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 9:2 For there was a tabernacle made; the first, wherein was the candlestick, and the table, and the shewbread; which is called the sanctuary.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a2619669d7cfd72a1f00213c4192093c0d364c807ce14f4f1eb6a25ffc0b2416",
+  "height": 568951,
+  "tx_index": 190,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet shifted: I know that TOR isn't very popular with the SV crowd, but could you consider allowing TOR connections to chat?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

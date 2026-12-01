@@ -1,0 +1,20 @@
+{
+  "txid": "dbebe0c068a2fdbb5610e328c0b98f68d921f3625aac8408d93fa953d73263cf",
+  "height": 568200,
+  "tx_index": 268,
+  "time": 1549282790,
+  "block_hash": "000000000000000000f702eee76d480319d88eb73e486f47e08cf20faca8a4db",
+  "summary": {
+    "transactionBytes": 353,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Venezuela\nTrump says that it's an option.\nhttps://www.aljazeera.com/news/2019/02/donald-trump-sending-troops-venezuela-option-190203141009682.html",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

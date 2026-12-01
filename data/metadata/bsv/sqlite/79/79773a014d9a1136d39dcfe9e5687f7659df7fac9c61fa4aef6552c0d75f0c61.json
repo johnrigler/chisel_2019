@@ -1,0 +1,20 @@
+{
+  "txid": "79773a014d9a1136d39dcfe9e5687f7659df7fac9c61fa4aef6552c0d75f0c61",
+  "height": 566985,
+  "tx_index": 2563,
+  "time": 1548561262,
+  "block_hash": "0000000000000000078ecf691bb3c81b63c78941410b09eaf73df4f72dafcaf7",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:21 Then said the chief priests of the Jews to Pilate, Write not, The King of the Jews; but that he said, I am King of the Jews.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

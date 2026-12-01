@@ -1,0 +1,48 @@
+{
+  "txid": "ffd1772aefdd4792ed619ef67cb290f989a2537e90d724c588841b194b47bf14",
+  "height": 567853,
+  "tx_index": 10,
+  "time": 1549074318,
+  "block_hash": "00000000000000000409860610fe8987393c18ce592f59c6e32e2cd5443283f4",
+  "summary": {
+    "transactionBytes": 446,
+    "dataBytes": 241,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\ndata:image/jpeg;base64,{{B://2f1501b50a30d50def5dc6b956d86b016bd3626d10d527efce2bc03bb021e64d}}\n{{B://cd48c9dba54f8819affe207a51ff6b9460ec14059674c97398b65835f9f941da}}\" alt=\"lights from heaven\"/>\n\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 197,
+        "availableBytes": 197,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 197,
+      "availableBytes": 197,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/ff/ffd1772aefdd4792ed619ef67cb290f989a2537e90d724c588841b194b47bf14-0-1.txt.bin",
+      "sha256": "ad2a11ed46db6d526de6a50281b62f0524103f00d4679d92d558f0d473f6d70d"
+    }
+  ]
+}

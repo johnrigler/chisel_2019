@@ -1,0 +1,20 @@
+{
+  "txid": "563ffb3cc8701600117c0b25fe1d7c929aa3a922d54843be0af1e8664848ec66",
+  "height": 568133,
+  "tx_index": 3,
+  "time": 1549239229,
+  "block_hash": "000000000000000004cbb92d1370e9fab19ef595b4832083cdb238beda97b7de",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 174,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 1:2 (For the life was manifested, and we have seen it, and bear witness, and shew unto you that eternal life, which was with the Father, and was manifested unto us;)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "bd19aa9607010bc513173f00d2afd62aa52bdad37f479328de866505d4331df4",
+  "height": 567237,
+  "tx_index": 8,
+  "time": 1548697824,
+  "block_hash": "000000000000000006af1092a50dbc7a87567d92881c3c60cbef7a24bbc1b7cc",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "\"I built and end-to-end 'real-time' Selfish Mining simulator in python, and got some interesting results following last year released paper\"\nhttps://bit.ly/2Sfxe1m",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

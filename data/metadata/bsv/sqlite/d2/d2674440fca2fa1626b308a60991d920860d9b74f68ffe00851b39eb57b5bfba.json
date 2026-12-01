@@ -1,0 +1,20 @@
+{
+  "txid": "d2674440fca2fa1626b308a60991d920860d9b74f68ffe00851b39eb57b5bfba",
+  "height": 567117,
+  "tx_index": 67,
+  "time": 1548629689,
+  "block_hash": "0000000000000000059b29241a6c6bcf204474099c8c1615d08718c60b095d06",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 9:13 Then Ananias answered, Lord, I have heard by many of this man, how much evil he hath done to thy saints at Jerusalem:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

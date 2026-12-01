@@ -1,0 +1,20 @@
+{
+  "txid": "c79eefae97f33076cb7b1f2277332d5003f82a516fcee7d74a48f79a54202d21",
+  "height": 566742,
+  "tx_index": 9,
+  "time": 1548401545,
+  "block_hash": "0000000000000000049b95c4dd51c9fcaccf719bc48a309c859fbd2af0d682a3",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:10 It was Mary Magdalene and Joanna, and Mary the mother of James, and other women that were with them, which told these things unto the apostles.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

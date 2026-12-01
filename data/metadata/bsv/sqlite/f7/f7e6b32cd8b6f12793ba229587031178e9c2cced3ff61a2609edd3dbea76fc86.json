@@ -1,0 +1,20 @@
+{
+  "txid": "f7e6b32cd8b6f12793ba229587031178e9c2cced3ff61a2609edd3dbea76fc86",
+  "height": 568134,
+  "tx_index": 4,
+  "time": 1549239529,
+  "block_hash": "0000000000000000029c0d93c84196b19bfbed88046de930197a3dc72d118f90",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 1:3 That which we have seen and heard declare we unto you, that ye also may have fellowship with us: and truly our fellowship is with the Father, and with his Son Jesus Christ.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

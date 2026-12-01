@@ -1,0 +1,20 @@
+{
+  "txid": "a0b266b7ed6d4ce54a610285c9b65fe8e79c6dd003c2645960a821242b8d771e",
+  "height": 566767,
+  "tx_index": 57,
+  "time": 1548419752,
+  "block_hash": "0000000000000000030b5291ee22bb2293d75f2959481096e042ea6dae32c9bd",
+  "summary": {
+    "transactionBytes": 340,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Try TCP/IP rather. It would be stupid if memo would say that. Than you can compare it to windows 95.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

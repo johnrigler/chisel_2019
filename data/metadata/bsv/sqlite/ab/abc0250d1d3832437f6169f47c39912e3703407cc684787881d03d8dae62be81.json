@@ -1,0 +1,20 @@
+{
+  "txid": "abc0250d1d3832437f6169f47c39912e3703407cc684787881d03d8dae62be81",
+  "height": 566603,
+  "tx_index": 117,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: i know what they mean when they explain it but imagining them trying to tell that to a regular person who's only heard a little about bitcoin is so sad :(",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "1d477fc27cf265229aec132bb2fe58ce154a576422c0376009d7f20734d01e05",
+  "height": 566838,
+  "tx_index": 15,
+  "time": 1548459591,
+  "block_hash": "000000000000000004f6e507678f32463706c1bec16b1761be4a023880dad9ae",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:4 For there is no man that doeth any thing in secret, and he himself seeketh to be known openly. If thou do these things, shew thyself to the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

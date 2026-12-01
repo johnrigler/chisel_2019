@@ -1,0 +1,20 @@
+{
+  "txid": "c094704ae01d6b91652bd230475c144ab890bc1a639d62bad82f2a5320033387",
+  "height": 567592,
+  "tx_index": 163,
+  "time": 1548916521,
+  "block_hash": "0000000000000000055d5b27046060a7b44c7091afae7c5d9b7cb275083382ef",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 1:1 Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints which are in all Achaia:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

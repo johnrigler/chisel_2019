@@ -1,0 +1,48 @@
+{
+  "txid": "33e09cc76fc209152f9271d22ed91b4a6142ce354b61bdf91ef61fe0a1196800",
+  "height": 567605,
+  "tx_index": 19,
+  "time": 1548920045,
+  "block_hash": "000000000000000003a36e3b59c9e12aa10f31683b6d36adb1f96601ec95f876",
+  "summary": {
+    "transactionBytes": 719,
+    "dataBytes": 508,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<script type=\"text/javascript\" src=\"b://b15fa9b6cbef394586e5127e1e8684658d5fcc9073e1850ef07cc34600d62d62\"></script>\n<script type=\"text/javascript\" src=\"b://6f25bd175674e9231fed1014bce29e65db6e09a0d05e6ce2e08ce0688baa4e9f\"></script>\n\n$( document ).ready(function() {\n    $(\"#player\").midiPlayer({\n        color: \"red\",\n        onUnpdate: midiUpdate,\n        onStop: midiStop,\n        width: 250\n    });\n    $(\"#player\").midiPlayer.play(song);\n});\n</html>\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 460,
+        "availableBytes": 460,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 460,
+      "availableBytes": 460,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/33/33e09cc76fc209152f9271d22ed91b4a6142ce354b61bdf91ef61fe0a1196800-0-1.html.bin",
+      "sha256": "675986adec0795c5bcac20e5bd3f21eced14f576d743c40937ff5f08e1803357"
+    }
+  ]
+}

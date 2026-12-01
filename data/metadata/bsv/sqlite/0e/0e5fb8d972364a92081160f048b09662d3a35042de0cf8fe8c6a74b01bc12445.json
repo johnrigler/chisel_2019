@@ -1,0 +1,20 @@
+{
+  "txid": "0e5fb8d972364a92081160f048b09662d3a35042de0cf8fe8c6a74b01bc12445",
+  "height": 568182,
+  "tx_index": 24,
+  "time": 1549273466,
+  "block_hash": "00000000000000000035cf39ce5d1ea1e84056ce68219a0b208bbc80605f0ee4",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 1:11 Saying, I am Alpha and Omega, the first and the last: and, What thou seest, write in a book, and send it unto the seven churches which are in Asia; unto Ephesus, and unto Smyrna, and unto Pergamos, and ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

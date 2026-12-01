@@ -1,0 +1,20 @@
+{
+  "txid": "a308e569cc0e07b11155f4ec03c92fb267e7914536a45047f5c88c365ab2cf73",
+  "height": 568957,
+  "tx_index": 131,
+  "time": 1549737533,
+  "block_hash": "000000000000000007583f94f494a906837fa65572c0a09d711c9f988b2c0dbd",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: I have reason to create a bunch of on-chain anchors so I can do rapid uploads of large chunked hypermedia content (50 MB+ files)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

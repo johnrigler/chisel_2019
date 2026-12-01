@@ -1,0 +1,49 @@
+{
+  "txid": "124e1f9bf751a3fa917b7cb49c39fe11c85fa03514c707b15e38302d338a1210",
+  "height": 569092,
+  "tx_index": 7,
+  "time": 1549821648,
+  "block_hash": "00000000000000000556c7c507f357938981375799204a4a610e1312f70cc23f",
+  "summary": {
+    "transactionBytes": 29577,
+    "dataBytes": 29334,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0001\u0000H\u0000H\u0000\u0000��\u0000\"Exif\u0000\u0000MM\u0000*\u0000\u0000\u0000\b\u0000\u0001\u0001\u0012\u0000\u0003\u0000\u0000\u0000\u0001\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000��5/http://ns.adobe.com/xap/1.0/\u0000<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\r\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        \">\r\n\t<rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\r\n\t\t<rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\">\r\n\t\t\t<xmp:CreatorTool>Adobe Fireworks CS5.1 11.1.0.205 Windows</xmp:CreatorTool>\r\n\t\t\t<xmp:CreateDate>2017-02-27T11:0\nimage/jpeg\nbinary",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 29284,
+        "availableBytes": 29284,
+        "complete": true,
+        "encoding": "binary",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 29284,
+      "availableBytes": 29284,
+      "complete": true,
+      "encoding": "binary",
+      "name": "",
+      "path": "data/artifacts/bsv/12/124e1f9bf751a3fa917b7cb49c39fe11c85fa03514c707b15e38302d338a1210-0-1.jpg.bin",
+      "sha256": "277d4186e2bd84eb3a69cd37f96616c167a0bafdd1042b889f6e51f1a2697cb9"
+    }
+  ]
+}

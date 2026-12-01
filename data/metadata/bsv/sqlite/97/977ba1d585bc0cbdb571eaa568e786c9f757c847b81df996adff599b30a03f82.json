@@ -1,0 +1,20 @@
+{
+  "txid": "977ba1d585bc0cbdb571eaa568e786c9f757c847b81df996adff599b30a03f82",
+  "height": 566547,
+  "tx_index": 173,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 357,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: I am trying to get Confetti Ball to work on dual networks with my old keys, so it will spam SV, BCHABC, and multiple other forks simultaneously.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

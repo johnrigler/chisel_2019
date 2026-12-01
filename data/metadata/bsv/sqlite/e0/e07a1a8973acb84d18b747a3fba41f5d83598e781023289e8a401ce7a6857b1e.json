@@ -1,0 +1,20 @@
+{
+  "txid": "e07a1a8973acb84d18b747a3fba41f5d83598e781023289e8a401ce7a6857b1e",
+  "height": 566665,
+  "tx_index": 3,
+  "time": 1548360111,
+  "block_hash": "000000000000000005c9a2be7151d1437c7ac72c05a55c3895152f37f26313ab",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:10 And at the season he sent a servant to the husbandmen, that they should give him of the fruit of the vineyard: but the husbandmen beat him, and sent him away empty.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

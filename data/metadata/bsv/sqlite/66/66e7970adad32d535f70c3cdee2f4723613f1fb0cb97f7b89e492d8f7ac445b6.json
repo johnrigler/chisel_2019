@@ -1,0 +1,20 @@
+{
+  "txid": "66e7970adad32d535f70c3cdee2f4723613f1fb0cb97f7b89e492d8f7ac445b6",
+  "height": 567003,
+  "tx_index": 34,
+  "time": 1548569602,
+  "block_hash": "00000000000000000589b1b930b214840717a11bcb3cffb0106e6c962b7f42ca",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 21:3 Simon Peter saith unto them, I go a fishing. They say unto him, We also go with thee. They went forth, and entered into a ship immediately; and that night they caught nothing.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

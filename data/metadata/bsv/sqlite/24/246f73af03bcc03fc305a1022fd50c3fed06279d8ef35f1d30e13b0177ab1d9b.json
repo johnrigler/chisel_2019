@@ -1,0 +1,20 @@
+{
+  "txid": "246f73af03bcc03fc305a1022fd50c3fed06279d8ef35f1d30e13b0177ab1d9b",
+  "height": 568965,
+  "tx_index": 19,
+  "time": 1549740180,
+  "block_hash": "0000000000000000031b3b44848e65a7c8d36eb57990758653b81c45aff89c39",
+  "summary": {
+    "transactionBytes": 438,
+    "dataBytes": 200,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: Hmm... I wonder if it would be good to send the private channel key more than dust if you put the channel key into rotation and you had it use those outputs as throughput rate anchors",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

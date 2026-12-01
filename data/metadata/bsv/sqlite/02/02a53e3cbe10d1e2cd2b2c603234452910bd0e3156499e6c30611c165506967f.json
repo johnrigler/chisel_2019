@@ -1,0 +1,20 @@
+{
+  "txid": "02a53e3cbe10d1e2cd2b2c603234452910bd0e3156499e6c30611c165506967f",
+  "height": 568951,
+  "tx_index": 191,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: If you open up this URL you'll see this stuff spamming in there on transactions - https://bitchat.bitdb.network/",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

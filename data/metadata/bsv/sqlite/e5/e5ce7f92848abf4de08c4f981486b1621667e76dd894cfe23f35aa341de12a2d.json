@@ -1,0 +1,48 @@
+{
+  "txid": "e5ce7f92848abf4de08c4f981486b1621667e76dd894cfe23f35aa341de12a2d",
+  "height": 567420,
+  "tx_index": 45,
+  "time": 1548813872,
+  "block_hash": "000000000000000002912cf1317ed49e3f6d727c7ecaab581396f6c6a0cc1f36",
+  "summary": {
+    "transactionBytes": 756,
+    "dataBytes": 547,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<title>Tip Ryan</title>\n</head>\n<body>\n<!-- This line should go where you want to put your button -->\n<div class=\"money-button\"\n  data-to=\"6\"\n  data-amount=\"1\"\n  data-currency=\"USD\"\n  data-label=\"Tip Ryan\"\n  data-client-identifier=\"592000f5f286700f42bcfd813c0438d8\"\n  data-button-id=\"1548810668528\"\n  data-button-data=\"{}\"\n  data-type=\"tip\"\n  data-editable=\"true\"\n></div>\n<!-- This line can go anywhere -->\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n</body>\n</html>\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 504,
+        "availableBytes": 504,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 504,
+      "availableBytes": 504,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/e5/e5ce7f92848abf4de08c4f981486b1621667e76dd894cfe23f35aa341de12a2d-0-1.html.bin",
+      "sha256": "d6279ceff99aa3e152e474e131da7fd0dc72a252cbb4ea8a726c8ff44f418fff"
+    }
+  ]
+}

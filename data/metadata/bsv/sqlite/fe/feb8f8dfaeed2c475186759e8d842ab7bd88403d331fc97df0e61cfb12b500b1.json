@@ -1,0 +1,49 @@
+{
+  "txid": "feb8f8dfaeed2c475186759e8d842ab7bd88403d331fc97df0e61cfb12b500b1",
+  "height": 567476,
+  "tx_index": 13,
+  "time": 1548845690,
+  "block_hash": "00000000000000000480a098ef1e42a4dfaf31774a3ab26f6b27bfe8f1cd598d",
+  "summary": {
+    "transactionBytes": 19825,
+    "dataBytes": 19616,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<svg width=\"1400\" height=\"1400\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><defs><path id=\"a\" d=\"M0 0h1400v1400H0z\"/></defs><g fill=\"none\" fill-rule=\"evenodd\"><mask id=\"b\" fill=\"#fff\"><use xlink:href=\"#a\"/></mask><use fill=\"#151A2E\" xlink:href=\"#a\"/><g mask=\"url(#b)\"><g stroke=\"#979797\" stroke-width=\"2.081\"><path d=\"M1211.908 804.04c0 52.865-42.856 95.718-95.723 95.718s-95.723-42.853-95.723-95.718c0-52.863 42.856-95.717 95.723-95.717s95.723 42.854 95.723 95.717M1211.908 59\nimage/svg+xml",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/svg+xml",
+        "mimeSource": "declared",
+        "bytes": 19569,
+        "availableBytes": 19569,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/svg+xml",
+      "mimeSource": "declared",
+      "bytes": 19569,
+      "availableBytes": 19569,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/fe/feb8f8dfaeed2c475186759e8d842ab7bd88403d331fc97df0e61cfb12b500b1-0-1.svg.bin",
+      "sha256": "4447572d323f16fa16930874b1ff2dacc1cadd7952406f05d7c7c27835534f7a"
+    }
+  ]
+}

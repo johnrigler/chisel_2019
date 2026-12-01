@@ -1,0 +1,20 @@
+{
+  "txid": "6df3463965d4575e08b1d5726b85f757611f37bd42c23c77c6f6f3165d45145e",
+  "height": 568168,
+  "tx_index": 5,
+  "time": 1549262694,
+  "block_hash": "00000000000000000678dff4a5dea590629ee13e7d901f5f5cb1b383d8c9eda5",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 John 1:12 Having many things to write unto you, I would not write with paper and ink: but I trust to come unto you, and speak face to face, that our joy may be full.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

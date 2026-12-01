@@ -1,0 +1,20 @@
+{
+  "txid": "2aaa0832074cfdbc4b950b05bffb6fdb9707ebf19fb850ae7dcb0aa8ff9019cc",
+  "height": 567336,
+  "tx_index": 22,
+  "time": 1548763586,
+  "block_hash": "0000000000000000006caf7d69ff01b2b307af8554d47d0f4179e1f90c15330d",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 1:32 Who knowing the judgment of God, that they which commit such things are worthy of death, not only do the same, but have pleasure in them that do them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

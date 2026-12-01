@@ -1,0 +1,20 @@
+{
+  "txid": "bbe0c06458edd527450ec7ee14a76aecb14224955a43b48f29eba2a108c164d5",
+  "height": 566732,
+  "tx_index": 12,
+  "time": 1548395090,
+  "block_hash": "0000000000000000021b10e4cec93436306e1845576476b8095d6dc1d4e51c2b",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:46 And when Jesus had cried with a loud voice, he said, Father, into thy hands I commend my spirit: and having said thus, he gave up the ghost.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "aab68f861ae88acefe4cc4d7152e70380d8117c12d9c02e36082b162292c9d6e",
+  "height": 567800,
+  "tx_index": 13,
+  "time": 1549041862,
+  "block_hash": "000000000000000000df93334deade31cfe9bd7869507be122486a4879e99e03",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "And Segwit (just splitting the signatures from the tx) would make sense. Miners won't share signatures immediately because it will be hard to propagate",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

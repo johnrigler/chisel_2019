@@ -1,0 +1,20 @@
+{
+  "txid": "d43b5ee62bfd6251d54eca02de264d70ece1c928b4402e2d24be95da257a6d33",
+  "height": 566659,
+  "tx_index": 52,
+  "time": 1548357325,
+  "block_hash": "00000000000000000212687f6fec3ea045fa188f0fda17dea21cab8ef44dc07f",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1548356108\nThat also happens to be very friendly with the gov and has publicly stated they plan to enforce on-chain blacklists of transactions they don't personally agree with",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

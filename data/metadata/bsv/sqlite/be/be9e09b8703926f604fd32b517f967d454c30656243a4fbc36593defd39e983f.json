@@ -1,0 +1,20 @@
+{
+  "txid": "be9e09b8703926f604fd32b517f967d454c30656243a4fbc36593defd39e983f",
+  "height": 568492,
+  "tx_index": 113,
+  "time": 1549463751,
+  "block_hash": "0000000000000000052e81bd4b5a6cd2bd7473939835a114520cd18155ff3055",
+  "summary": {
+    "transactionBytes": 664,
+    "dataBytes": 456,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "test",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

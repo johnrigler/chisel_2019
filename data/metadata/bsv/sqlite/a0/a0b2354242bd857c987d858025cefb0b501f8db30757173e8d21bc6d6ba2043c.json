@@ -1,0 +1,20 @@
+{
+  "txid": "a0b2354242bd857c987d858025cefb0b501f8db30757173e8d21bc6d6ba2043c",
+  "height": 566970,
+  "tx_index": 71,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:31 Then said Pilate unto them, Take ye him, and judge him according to your law. The Jews therefore said unto him, It is not lawful for us to put any man to death:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

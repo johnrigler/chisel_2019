@@ -1,0 +1,20 @@
+{
+  "txid": "67fea9cf9f09753ba86d653f1cadcd5e4a80b94f7760ed27382c3124fb072bd1",
+  "height": 568127,
+  "tx_index": 24,
+  "time": 1549237011,
+  "block_hash": "000000000000000007c7154947d75acecfb1ceaf44ffa62316002cf859831b58",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 3:1 This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

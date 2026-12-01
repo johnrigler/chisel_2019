@@ -1,0 +1,20 @@
+{
+  "txid": "305a48b87b4f9b552d18edc270ddb05b5e2edef2634211ac3b9aee37a51dc99a",
+  "height": 567140,
+  "tx_index": 37,
+  "time": 1548639904,
+  "block_hash": "000000000000000004cd56af3bd880954d0ad07210a1c24957f94d3eed35614d",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 10:22 And they said, Cornelius the centurion, a just man, and one that feareth God, and of good report among all the nation of the Jews, was warned from God by an holy angel to send for thee into his house, ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "0e14350feabbaa2299c8480d535c1945520deeb8ed0fc7989f7b5f413ac520ca",
+  "height": 568966,
+  "tx_index": 494,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: And I can just point things to that domain since I can only use like 2 IPs per domain unless I load balance on digitalocean.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

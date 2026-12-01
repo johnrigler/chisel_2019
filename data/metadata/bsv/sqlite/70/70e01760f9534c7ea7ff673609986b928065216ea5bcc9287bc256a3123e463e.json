@@ -1,0 +1,20 @@
+{
+  "txid": "70e01760f9534c7ea7ff673609986b928065216ea5bcc9287bc256a3123e463e",
+  "height": 569688,
+  "tx_index": 28,
+  "time": 1550172267,
+  "block_hash": "0000000000000000060ec00a4b1ae4bcf502e796d605472803dc28078e161655",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "So, would it make the most sense to just leave the money here until we're using just one or the other?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

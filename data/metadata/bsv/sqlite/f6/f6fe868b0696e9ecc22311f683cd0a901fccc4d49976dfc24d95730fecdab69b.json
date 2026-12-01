@@ -1,0 +1,20 @@
+{
+  "txid": "f6fe868b0696e9ecc22311f683cd0a901fccc4d49976dfc24d95730fecdab69b",
+  "height": 566875,
+  "tx_index": 16,
+  "time": 1548480924,
+  "block_hash": "00000000000000000804496274f60e9a20f436073be1b77244caa66d7902e917",
+  "summary": {
+    "transactionBytes": 431,
+    "dataBytes": 194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 9:11 He answered and said, A man that is called Jesus made clay, and anointed mine eyes, and said unto me, Go to the pool of Siloam, and wash: and I went and washed, and I received sight.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

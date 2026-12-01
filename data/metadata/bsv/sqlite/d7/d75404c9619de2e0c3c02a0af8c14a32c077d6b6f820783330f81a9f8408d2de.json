@@ -1,0 +1,20 @@
+{
+  "txid": "d75404c9619de2e0c3c02a0af8c14a32c077d6b6f820783330f81a9f8408d2de",
+  "height": 567070,
+  "tx_index": 23,
+  "time": 1548606290,
+  "block_hash": "0000000000000000097c79d351e16a029998befa64819a612edeaa0f89b023b2",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 6:2 Then the twelve called the multitude of the disciples unto them, and said, It is not reason that we should leave the word of God, and serve tables.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

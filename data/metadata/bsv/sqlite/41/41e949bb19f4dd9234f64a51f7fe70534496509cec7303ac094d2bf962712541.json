@@ -1,0 +1,20 @@
+{
+  "txid": "41e949bb19f4dd9234f64a51f7fe70534496509cec7303ac094d2bf962712541",
+  "height": 567045,
+  "tx_index": 18,
+  "time": 1548590749,
+  "block_hash": "0000000000000000026c0beeaba466f7ae4ac0339f3d3213c36d375d55f7e2da",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 3:23 And it shall come to pass, that every soul, which will not hear that prophet, shall be destroyed from among the people.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

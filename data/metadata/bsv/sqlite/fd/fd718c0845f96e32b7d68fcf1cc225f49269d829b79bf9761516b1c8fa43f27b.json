@@ -1,0 +1,20 @@
+{
+  "txid": "fd718c0845f96e32b7d68fcf1cc225f49269d829b79bf9761516b1c8fa43f27b",
+  "height": 568805,
+  "tx_index": 49,
+  "time": 1549651731,
+  "block_hash": "00000000000000000211fc6cfaf5ec8eacff68606c2ff221df21a7ca1a2f2af1",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 180,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Memo isn't free. We need to pay for txs. So why not a free version of memo powered by ads? Users can choose if they prefer ads or to pay their txs",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "ebabcf592633bdf7b4c45a5bc6eb591781f1ce81054c04101827188411b8c79b",
+  "height": 568256,
+  "tx_index": 62,
+  "time": 1549318612,
+  "block_hash": "00000000000000000009c77efbf93f78b89fa61ac5237e3d66113b27dc28b2dd",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 16:3 And the second angel poured out his vial upon the sea; and it became as the blood of a dead man: and every living soul died in the sea.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "8d29c20fd086ad5aa859037eb9bb25aaf6ebb84706965c4c662bbdb40e9cba02",
+  "height": 567532,
+  "tx_index": 95,
+  "time": 1548874625,
+  "block_hash": "0000000000000000022b22ecdec3e5b808133c706b6828c2123d7fb4a3e52548",
+  "summary": {
+    "transactionBytes": 1091,
+    "dataBytes": 883,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<head>\n  <link href=\"https://vjs.zencdn.net/7.1.0/video-js.css\" rel=\"stylesheet\" />\n  <script src=\"https://vjs.zencdn.net/7.1.0/video.min.js\"></script>\n  <script src=\"https://vjs.zencdn.net/ie8/ie8-version/videojs-ie8.min.js\"></script>\n</head>\n<body>\n  <div\n    style=\"display: block;background-color: #eee;margin-left: auto;margin-right: auto;\"\n  >\n    <video\n      id=\"videojs-mux-player\"\n      class=\"video-js\"\n      controls\n      preload=\"auto\"\n      width=\"640\"\n      height=\"268\"\n      data-setup=\"{}\"\n   \ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 840,
+        "availableBytes": 840,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 840,
+      "availableBytes": 840,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/8d/8d29c20fd086ad5aa859037eb9bb25aaf6ebb84706965c4c662bbdb40e9cba02-0-1.html.bin",
+      "sha256": "118144d9e380d46aa0a4b009be59b3b1151736785840dcae3b2bd840a760e9ff"
+    }
+  ]
+}

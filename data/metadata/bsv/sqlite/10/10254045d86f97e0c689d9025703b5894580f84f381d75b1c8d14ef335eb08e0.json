@@ -1,0 +1,20 @@
+{
+  "txid": "10254045d86f97e0c689d9025703b5894580f84f381d75b1c8d14ef335eb08e0",
+  "height": 566902,
+  "tx_index": 8,
+  "time": 1548494509,
+  "block_hash": "000000000000000001c5c75ded0d2b6fc1a39c54cef05434988a690c6f571a66",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 11:2 (It was that Mary which anointed the Lord with ointment, and wiped his feet with her hair, whose brother Lazarus was sick.)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

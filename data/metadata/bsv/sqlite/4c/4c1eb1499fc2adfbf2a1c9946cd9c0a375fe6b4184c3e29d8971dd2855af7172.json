@@ -1,0 +1,20 @@
+{
+  "txid": "4c1eb1499fc2adfbf2a1c9946cd9c0a375fe6b4184c3e29d8971dd2855af7172",
+  "height": 568966,
+  "tx_index": 268,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I have a new streaming listener socket also so nothing will be using bitsocket or anything like that, it will all be on CDN edge",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,21 @@
+{
+  "txid": "5f94a325c835ac0fcc89370061c6a63b305b2c6cf3d2fe002d264e98dbd44ac2",
+  "height": 569067,
+  "tx_index": 16,
+  "time": 1549808190,
+  "block_hash": "000000000000000001ba71846b438c163b00693472aaef2b3180f0d727cb238c",
+  "summary": {
+    "transactionBytes": 1099,
+    "dataBytes": 890,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "1AKyFQWGGrpj1Nwp6H6uUEercQP213zj3P\nbfile/new\n/**\n * @function    bfile/new\n * @description Initiates a new object following the B:// protocol specification.\n * @param       {buffer}  data      File blob data\n * @param       {string}  type      File media-type\n * @param       {string}  encoding  Optional file encoding\n * @param       {string}  name      Optional file name\n * @return      {object}\n */\nmodule.exports = ({ ctx }, data, type, encoding, name) => {\n  if ( !data ) {\n    throw new Error('Invalid arguments')\n  }\n  const file = {\n    data,\n    t",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

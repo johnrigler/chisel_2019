@@ -1,0 +1,20 @@
+{
+  "txid": "a0bd138ee13da3c47fff927223d29b12592b59398f9d09ee7b36a2815cb61f06",
+  "height": 567646,
+  "tx_index": 17,
+  "time": 1548946434,
+  "block_hash": "000000000000000007c234d7ed880c543f274be1805c774c78ee23dcc8bf4469",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: if you say OP_RETURN then the script is necessarily invalid, cannot be spent no matter what, so no UTXO need be produced",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

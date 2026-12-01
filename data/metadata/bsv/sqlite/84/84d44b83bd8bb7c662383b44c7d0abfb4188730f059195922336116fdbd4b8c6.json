@@ -1,0 +1,20 @@
+{
+  "txid": "84d44b83bd8bb7c662383b44c7d0abfb4188730f059195922336116fdbd4b8c6",
+  "height": 568188,
+  "tx_index": 10,
+  "time": 1549275656,
+  "block_hash": "000000000000000000148f0d014ebe2baa34066718616660d9e2ce47030103c2",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 2:8 And unto the angel of the church in Smyrna write; These things saith the first and the last, which was dead, and is alive;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

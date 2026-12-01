@@ -1,0 +1,20 @@
+{
+  "txid": "cc5bb2889325eb65a156b890e29565feb5e2470169a716691d2ce96b60b46683",
+  "height": 566613,
+  "tx_index": 137,
+  "time": 1548334103,
+  "block_hash": "000000000000000007ae092d323ea68ba6e24b31fc8455c547bb33ee9adc9590",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:13 No servant can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

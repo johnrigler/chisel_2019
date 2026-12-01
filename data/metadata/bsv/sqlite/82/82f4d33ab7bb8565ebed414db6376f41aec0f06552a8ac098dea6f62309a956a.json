@@ -1,0 +1,20 @@
+{
+  "txid": "82f4d33ab7bb8565ebed414db6376f41aec0f06552a8ac098dea6f62309a956a",
+  "height": 568939,
+  "tx_index": 58,
+  "time": 1549726191,
+  "block_hash": "0000000000000000013b0c9d8f9204db2f3dfe4b71bf80b584f46781f914eaf2",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: Trustee Appointment Agreement - Fully Signed (BC).pdf\nSize: 1981929 bytes (1935 KiB)\nSHA256: 223106F63E171280A4E683AD9B5E8953C2862D9EDA0A220F5D75322276F9FA03\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

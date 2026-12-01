@@ -1,0 +1,49 @@
+{
+  "txid": "f830cad9c888f1715b7af7350aeff24676a5c00295928da631a71fb965fb58e8",
+  "height": 568182,
+  "tx_index": 61,
+  "time": 1549273466,
+  "block_hash": "00000000000000000035cf39ce5d1ea1e84056ce68219a0b208bbc80605f0ee4",
+  "summary": {
+    "transactionBytes": 6272,
+    "dataBytes": 6061,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<head>\n<style>\n  .container {\n    margin: 0 auto;\n    text-align: center;\n    width: 380px;\n  }\n\n  input {\n    margin: 5px;\n    padding: 5px;\n  }\n\n  input#rule {\n    width: 6em;\n  }\n\n  p {\n    margin: 6px auto;\n    font-size: 0.9em;\n  }\n\n  a,a:visited{\n    color: #1199cc;\n    text-decoration: none;\n  }\n\n  canvas {\n    margin: 0 auto;\n    display: block;\n    border: 2px solid #ccc;\n  }\n</style>\n</head>\n\n<body onload=\"init();\">\n  <div class=\"container\">\n    <input type=\"text\" id=\"rule\" size=\"3\" type=\"number\" \ntext/html\nutf8\nindex.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 6004,
+        "availableBytes": 6004,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "index.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 6004,
+      "availableBytes": 6004,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "index.html",
+      "path": "data/artifacts/bsv/f8/f830cad9c888f1715b7af7350aeff24676a5c00295928da631a71fb965fb58e8-0-1.html.bin",
+      "sha256": "bdb8602cfaeda52cd517b9cdbeb4977aba21f257bba3a893921af0bc61a49600"
+    }
+  ]
+}

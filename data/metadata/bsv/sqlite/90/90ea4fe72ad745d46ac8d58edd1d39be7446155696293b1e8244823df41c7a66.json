@@ -1,0 +1,20 @@
+{
+  "txid": "90ea4fe72ad745d46ac8d58edd1d39be7446155696293b1e8244823df41c7a66",
+  "height": 566856,
+  "tx_index": 152,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:20 These words spake Jesus in the treasury, as he taught in the temple: and no man laid hands on him; for his hour was not yet come.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

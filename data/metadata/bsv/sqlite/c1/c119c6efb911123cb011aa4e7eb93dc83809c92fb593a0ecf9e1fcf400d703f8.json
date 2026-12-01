@@ -1,0 +1,21 @@
+{
+  "txid": "c119c6efb911123cb011aa4e7eb93dc83809c92fb593a0ecf9e1fcf400d703f8",
+  "height": 567169,
+  "tx_index": 9,
+  "time": 1548656468,
+  "block_hash": "00000000000000000315b734e3b3377ecf2cf1918720ea38147914f3994fa5b3",
+  "summary": {
+    "transactionBytes": 8726,
+    "dataBytes": 8520,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0002\u0000\u0000\u0000\u0002\u0000\b\u0006\u0000\u0000\u0000�x��\u0000\u0000\u0000\u0001sRGB\u0000��\u001c�\u0000\u0000\u0001�iTXtXML:com.adobe.xmp\u0000\u0000\u0000\u0000\u0000<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"XMP Core 5.4.0\">\n   <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n      <rdf:Description rdf:about=\"\"\n            xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n            xmlns:tiff=\"http://ns.adobe.com/tiff/1.0/\">\n         <xmp:CreatorTool>Adobe ImageReady</xmp:CreatorTool>\n         <tiff:Orientation>1</tiff:Orientation>\n      </rdf:Description>\n   </rdf:RDF>\n</x:xmpmeta>",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

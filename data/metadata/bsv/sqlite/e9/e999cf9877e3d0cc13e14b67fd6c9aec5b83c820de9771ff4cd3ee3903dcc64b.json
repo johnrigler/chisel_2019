@@ -1,0 +1,49 @@
+{
+  "txid": "e999cf9877e3d0cc13e14b67fd6c9aec5b83c820de9771ff4cd3ee3903dcc64b",
+  "height": 567443,
+  "tx_index": 5,
+  "time": 1548828892,
+  "block_hash": "0000000000000000077dfc7494fe6dcb65e70d3aae2003c06b8562b687ee499b",
+  "summary": {
+    "transactionBytes": 1301,
+    "dataBytes": 1057,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n#!/usr/bin/python\nimport sys\nfrom blocktools import *\nfrom block import Block, BlockHeader\n\ndef parse(blockchain, blkNo):\n\tprint 'Parsing Block Chain block head, transaction etc.'\n\tcontinueParsing = True\n\tcounter = 0\n\tblockchain.seek(0, 2)\n\tfSize = blockchain.tell() - 80 #Minus last Block header size for partial file\n\tblockchain.seek(0, 0)\n\twhile continueParsing:\t\n\t\tblock = Block(blockchain)\n\t\tcontinueParsing = block.continueParsing\n\t\tif continueParsing:\n\t\t\tblock.toString()\n\t\tcounter+=1\n\t\tprint \"#\"*20+\"Bloc\ntext/x-python\nascii\nsight.py",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/x-python",
+        "mimeSource": "declared",
+        "bytes": 997,
+        "availableBytes": 997,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "sight.py"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/x-python",
+      "mimeSource": "declared",
+      "bytes": 997,
+      "availableBytes": 997,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "sight.py",
+      "path": "data/artifacts/bsv/e9/e999cf9877e3d0cc13e14b67fd6c9aec5b83c820de9771ff4cd3ee3903dcc64b-0-1.py.bin",
+      "sha256": "b87fa5b35078445bd63e8d275ca258044c56f457025a6fea5525ac87bb198504"
+    }
+  ]
+}

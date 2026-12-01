@@ -1,0 +1,20 @@
+{
+  "txid": "b474fbc98542b7175fd5795b054b917d45d631829f01968af370a8bca4b382ad",
+  "height": 567894,
+  "tx_index": 19,
+  "time": 1549094603,
+  "block_hash": "0000000000000000013bcde5645ecbd6fa1043893015a5b6a4479b55aeca9896",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "PSA: Electrum and Electron Cash servers are being Sybiled -- AGAIN!\nMAKE SURE you are running the latest version of Electron Cash. Get it here: https://www.electroncash.org.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

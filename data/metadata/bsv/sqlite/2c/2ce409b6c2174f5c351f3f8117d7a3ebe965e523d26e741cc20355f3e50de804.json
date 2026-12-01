@@ -1,0 +1,20 @@
+{
+  "txid": "2ce409b6c2174f5c351f3f8117d7a3ebe965e523d26e741cc20355f3e50de804",
+  "height": 567095,
+  "tx_index": 26,
+  "time": 1548616729,
+  "block_hash": "000000000000000007321ac377f29cf4e8188e7f27003acece952869249ff237",
+  "summary": {
+    "transactionBytes": 337,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nThe trend line represents market demand for block size & can only be made with data less than the block size limit, naturally.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

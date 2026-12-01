@@ -1,0 +1,20 @@
+{
+  "txid": "45ae77c7f8588c216534896943f4f84fa9a3e0f16820713801cd245f2c4863f4",
+  "height": 566514,
+  "tx_index": 38,
+  "time": 1548260989,
+  "block_hash": "00000000000000000248d41c0228dcdbd6123467877910818c4b1bee5313c6f1",
+  "summary": {
+    "transactionBytes": 338,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "devar: More development in bitcoin (BSV) in the last few months than in the entire time core took control four  years ago. Bring it!!",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

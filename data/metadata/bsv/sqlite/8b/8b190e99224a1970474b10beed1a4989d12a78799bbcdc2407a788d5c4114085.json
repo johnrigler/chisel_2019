@@ -1,0 +1,20 @@
+{
+  "txid": "8b190e99224a1970474b10beed1a4989d12a78799bbcdc2407a788d5c4114085",
+  "height": 566603,
+  "tx_index": 147,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 363,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: and \"channel will be kept open on our side for 30 days\"...\"this service comes at a cost\" https://www.bitrefill.com/thor-lightning-network-channels",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

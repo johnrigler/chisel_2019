@@ -1,0 +1,20 @@
+{
+  "txid": "e10f9f782611b05269d4c322ec1ef64b58e91b4d2c558090ab2f4e27428735cd",
+  "height": 567460,
+  "tx_index": 6,
+  "time": 1548838627,
+  "block_hash": "000000000000000005a18fe201fa1972655557d61b66642b660c952c8ffdedaa",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 1:10 Now I beseech you, brethren, by the name of our Lord Jesus Christ, that ye all speak the same thing, and that there be no divisions among you; but that ye be perfectly joined together in the same mind ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

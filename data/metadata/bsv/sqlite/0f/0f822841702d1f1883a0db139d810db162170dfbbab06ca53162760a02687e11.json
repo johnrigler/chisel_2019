@@ -1,0 +1,20 @@
+{
+  "txid": "0f822841702d1f1883a0db139d810db162170dfbbab06ca53162760a02687e11",
+  "height": 568362,
+  "tx_index": 14,
+  "time": 1549371487,
+  "block_hash": "0000000000000000067bfa81562ff715a5bb57f772203cf04f76f5d43fa8e411",
+  "summary": {
+    "transactionBytes": 1388,
+    "dataBytes": 6,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "Refund",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

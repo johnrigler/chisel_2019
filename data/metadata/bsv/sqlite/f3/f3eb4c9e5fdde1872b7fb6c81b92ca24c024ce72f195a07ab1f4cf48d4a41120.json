@@ -1,0 +1,20 @@
+{
+  "txid": "f3eb4c9e5fdde1872b7fb6c81b92ca24c024ce72f195a07ab1f4cf48d4a41120",
+  "height": 566934,
+  "tx_index": 107,
+  "time": 1548519266,
+  "block_hash": "000000000000000000d96a675d088991ba21f35f4447c01ce1f3971aad7ce4fd",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:26 Jesus answered, He it is, to whom I shall give a sop, when I have dipped it. And when he had dipped the sop, he gave it to Judas Iscariot, the son of Simon.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "dc9d1ddd0cae8e7606280a353f585a79fadbe26d0946d5e5faf3819eb7661594",
+  "height": 567388,
+  "tx_index": 7,
+  "time": 1548793914,
+  "block_hash": "000000000000000002877ff9ec7ac48b0517620ab625506185fd53c21d0b1f74",
+  "summary": {
+    "transactionBytes": 8403,
+    "dataBytes": 8194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n\n<head>\n  <title>BitKaraoke</title>\n\n  <link href=\"https://fonts.googleapis.com/css?family=Montserrat\" rel=\"stylesheet\">\n\n  <style>\n    * {\n      margin: 0;\n      padding: 0;\n      font-family: 'Montserrat', sans-serif;\n      user-select: none;\n    }\n\n    body {\n      text-align: center;\n      box-sizing: border-box;\n      padding: 64px;\n    }\n\n    h1 {\n      font-size: 30px;\n      margin-bottom: 16px;\n    }\n\n    ul {\n      border: 1px solid black;\n      display: inline-block;\n    }\n\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 8151,
+        "availableBytes": 8151,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 8151,
+      "availableBytes": 8151,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/dc/dc9d1ddd0cae8e7606280a353f585a79fadbe26d0946d5e5faf3819eb7661594-0-1.html.bin",
+      "sha256": "08dd118582e3b4f0f08b129c2356da90ccc8deb4c9f6cd454828a2e6c8daebb9"
+    }
+  ]
+}

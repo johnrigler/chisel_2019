@@ -1,0 +1,20 @@
+{
+  "txid": "ae198827543720e1cab8929f1a85ffacf534f63b1fbc73c4823ee251619702bb",
+  "height": 568110,
+  "tx_index": 2,
+  "time": 1549227727,
+  "block_hash": "000000000000000000ecde2a85ef6565fcf7f0234b3c4d7127c259bb4d856dea",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 1:1 Simon Peter, a servant and an apostle of Jesus Christ, to them that have obtained like precious faith with us through the righteousness of God and our Saviour Jesus Christ:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

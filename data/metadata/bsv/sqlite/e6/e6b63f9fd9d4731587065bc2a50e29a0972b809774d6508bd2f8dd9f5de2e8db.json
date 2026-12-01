@@ -1,0 +1,20 @@
+{
+  "txid": "e6b63f9fd9d4731587065bc2a50e29a0972b809774d6508bd2f8dd9f5de2e8db",
+  "height": 566941,
+  "tx_index": 18,
+  "time": 1548524812,
+  "block_hash": "00000000000000000155df482dedaadd316aa3527698485e12169e0d99eb850b",
+  "summary": {
+    "transactionBytes": 426,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:21 He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

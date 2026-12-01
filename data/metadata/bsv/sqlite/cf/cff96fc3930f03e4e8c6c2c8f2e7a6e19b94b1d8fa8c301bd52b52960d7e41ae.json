@@ -1,0 +1,20 @@
+{
+  "txid": "cff96fc3930f03e4e8c6c2c8f2e7a6e19b94b1d8fa8c301bd52b52960d7e41ae",
+  "height": 567333,
+  "tx_index": 6,
+  "time": 1548760628,
+  "block_hash": "00000000000000000471b04074298d7b4719789315e8f491c0ca95127505bb9a",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 1:17 For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

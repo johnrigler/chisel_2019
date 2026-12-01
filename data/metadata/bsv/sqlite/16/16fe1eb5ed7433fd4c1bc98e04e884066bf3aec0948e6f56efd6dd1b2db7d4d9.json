@@ -1,0 +1,48 @@
+{
+  "txid": "16fe1eb5ed7433fd4c1bc98e04e884066bf3aec0948e6f56efd6dd1b2db7d4d9",
+  "height": 567260,
+  "tx_index": 52,
+  "time": 1548714145,
+  "block_hash": "000000000000000003ea2b83206d971a07d380b63e9948475905a54213277295",
+  "summary": {
+    "transactionBytes": 972,
+    "dataBytes": 762,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nAsh Ketchum, known as Satoshi (サトシ) in Japan, is a fictional character in the Pokémon franchise owned by Nintendo. Created by Satoshi Tajiri he is the main protagonist of the Pokémon anime and certain manga series as well as on various merchandise related to the franchise.\n\nTominaga Nakamoto (富永 仲基 Tominaga Nakamoto, 1715–1746) was a Japanese philosopher.[1] He was educated at the Kaitokudō academy founded by members of the mercantile class of Osaka, but was ostracised shortly after the a\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 713,
+        "availableBytes": 713,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 713,
+      "availableBytes": 713,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/16/16fe1eb5ed7433fd4c1bc98e04e884066bf3aec0948e6f56efd6dd1b2db7d4d9-0-1.txt.bin",
+      "sha256": "1b0119bf2137d4d1b9165d9d8d86bd71f4957054470f3be649ef9d9e2fe7b1f5"
+    }
+  ]
+}

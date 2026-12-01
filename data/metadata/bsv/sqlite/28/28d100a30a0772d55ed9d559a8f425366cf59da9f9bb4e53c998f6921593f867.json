@@ -1,0 +1,20 @@
+{
+  "txid": "28d100a30a0772d55ed9d559a8f425366cf59da9f9bb4e53c998f6921593f867",
+  "height": 567020,
+  "tx_index": 6,
+  "time": 1548579145,
+  "block_hash": "000000000000000006fe540bf4e350c2a21e82f2a0dfdec3fbe14d6aea08edf0",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 2:4 And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

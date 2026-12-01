@@ -1,0 +1,20 @@
+{
+  "txid": "aa1d1f1ccfdc5847ecce0cec3a3f05cbc22d99ddc8a092483a74cd66f13738a5",
+  "height": 569676,
+  "tx_index": 27,
+  "time": 1550163602,
+  "block_hash": "000000000000000002f3b7137a2c5ce0df53785c508896bd71d515b1d971f294",
+  "summary": {
+    "transactionBytes": 359,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "If you spend more than 5K and the gov't wants to know! And don't be fooled, the notice threshold is much closer to 1K!\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

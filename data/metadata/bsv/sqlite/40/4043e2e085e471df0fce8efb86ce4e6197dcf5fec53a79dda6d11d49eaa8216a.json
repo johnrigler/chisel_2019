@@ -1,0 +1,48 @@
+{
+  "txid": "4043e2e085e471df0fce8efb86ce4e6197dcf5fec53a79dda6d11d49eaa8216a",
+  "height": 567753,
+  "tx_index": 33,
+  "time": 1549006927,
+  "block_hash": "000000000000000005f7980c240dab18bb63797af8bc4760e1589074cd3bc1bb",
+  "summary": {
+    "transactionBytes": 494,
+    "dataBytes": 285,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{{B://686e79625001b1cb64549b348c043c711ec4bce13040791d1c52e6e424e510ab}}\n\n{{B://8f08fb4a5a8d53b39907451ec342e230c86e4c25431d1a051fbe9c9e8612ea72}}\n\n{{B://6ecdebbedc66c8fa598b671200cd09eb662c6d7c724cc9c20a12f8ffb2f3127a}}\n\ntext/markdown\nutf8\nln matters.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 221,
+        "availableBytes": 221,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "ln matters.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 221,
+      "availableBytes": 221,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "ln matters.md",
+      "path": "data/artifacts/bsv/40/4043e2e085e471df0fce8efb86ce4e6197dcf5fec53a79dda6d11d49eaa8216a-0-1.md.bin",
+      "sha256": "a8421161ea39dd1a8eac351f26006a08c095bdc4c219d7f970061ac521dbb5ee"
+    }
+  ]
+}

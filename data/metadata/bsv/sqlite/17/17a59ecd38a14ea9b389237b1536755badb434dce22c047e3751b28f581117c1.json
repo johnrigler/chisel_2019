@@ -1,0 +1,49 @@
+{
+  "txid": "17a59ecd38a14ea9b389237b1536755badb434dce22c047e3751b28f581117c1",
+  "height": 568768,
+  "tx_index": 20,
+  "time": 1549630159,
+  "block_hash": "0000000000000000072cdb5d52df9c6b468f26818f55b91ba65bcb8145694d79",
+  "summary": {
+    "transactionBytes": 6997,
+    "dataBytes": 6789,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\naudio/wav",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "audio/wav",
+        "mimeSource": "declared",
+        "bytes": 6746,
+        "availableBytes": 6746,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "audio/wav",
+      "mimeSource": "declared",
+      "bytes": 6746,
+      "availableBytes": 6746,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/17/17a59ecd38a14ea9b389237b1536755badb434dce22c047e3751b28f581117c1-0-1.wav.bin",
+      "sha256": "2957b1e1fbe37b9465418169195e54a52b5842609e7964742d9e84ad0dd15b41"
+    }
+  ]
+}

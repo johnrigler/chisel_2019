@@ -1,0 +1,20 @@
+{
+  "txid": "065804dceea1cc8072d60f95e66bf65ab2283c33a84fd8c90ce8d71045195679",
+  "height": 567365,
+  "tx_index": 17,
+  "time": 1548782389,
+  "block_hash": "000000000000000005a03334b79703f6040a65d20178f7436305abac7228bbcd",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 5:18 Therefore as by the offence of one judgment came upon all men to condemnation; even so by the righteousness of one the free gift came upon all men unto justification of life.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

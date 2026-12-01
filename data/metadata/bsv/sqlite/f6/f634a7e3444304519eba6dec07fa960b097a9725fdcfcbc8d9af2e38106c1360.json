@@ -1,0 +1,20 @@
+{
+  "txid": "f634a7e3444304519eba6dec07fa960b097a9725fdcfcbc8d9af2e38106c1360",
+  "height": 567007,
+  "tx_index": 15,
+  "time": 1548573622,
+  "block_hash": "000000000000000008ee9a95b7a84db8b8701b6363ac7369ee550633c1887466",
+  "summary": {
+    "transactionBytes": 444,
+    "dataBytes": 207,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 21:23 Then went this saying abroad among the brethren, that that disciple should not die: yet Jesus said not unto him, He shall not die; but, If I will that he tarry till I come, what is that to thee?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

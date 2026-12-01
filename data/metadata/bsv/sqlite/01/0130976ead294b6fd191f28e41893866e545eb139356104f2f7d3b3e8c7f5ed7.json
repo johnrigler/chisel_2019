@@ -1,0 +1,20 @@
+{
+  "txid": "0130976ead294b6fd191f28e41893866e545eb139356104f2f7d3b3e8c7f5ed7",
+  "height": 567425,
+  "tx_index": 16,
+  "time": 1548818989,
+  "block_hash": "00000000000000000067d45a45281e1efd19f4a970b67962890fca0f8bc75544",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: but people don't really need to understand why they just need to see a bitcoin working and then they'll think \"huh, i guess they didn't ban it\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

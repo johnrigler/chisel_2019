@@ -1,0 +1,20 @@
+{
+  "txid": "8069f920f569e97a2ea1b4f0066e0d1f05d7de7c33101f834a12b642e9963323",
+  "height": 569659,
+  "tx_index": 13,
+  "time": 1550153883,
+  "block_hash": "000000000000000005f1460ad46cecd9b608c170eaf77bfeb14c37d783277f8e",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I see that as its main weakness. This is why the BTC devs are disincentivised from improving the BTC network, and will instead try to push people to LN.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

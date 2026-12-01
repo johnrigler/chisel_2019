@@ -1,0 +1,20 @@
+{
+  "txid": "cb951828267ef3d32ebdf4ae46b1a8e51781731c0f998c9b19f14a1338f3726d",
+  "height": 566867,
+  "tx_index": 43,
+  "time": 1548478129,
+  "block_hash": "000000000000000001c32020c6326c1fe414eb2c26009ad98c0870818d2b33f4",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:54 Jesus answered, If I honour myself, my honour is nothing: it is my Father that honoureth me; of whom ye say, that he is your God:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

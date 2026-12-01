@@ -1,0 +1,20 @@
+{
+  "txid": "c8925f6104a7fa7c473a9e83d481c09fe954c29156686dac0f8f3b0aa0fc7ff7",
+  "height": 568464,
+  "tx_index": 24,
+  "time": 1549437484,
+  "block_hash": "0000000000000000014f2cd6659710ef0ffc2a8e9468af8dafac9c6fb173931a",
+  "summary": {
+    "transactionBytes": 4347,
+    "dataBytes": 14,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "PayAddress_347",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

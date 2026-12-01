@@ -1,0 +1,20 @@
+{
+  "txid": "a94b51148c4e996fe6bd70f097d50b573b0d96ebdb1044cc65a814303a5cce0b",
+  "height": 567468,
+  "tx_index": 23,
+  "time": 1548842488,
+  "block_hash": "000000000000000000261145246b31e774aec00bd19d8a05186cec4104549d49",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 2:1 And I, brethren, when I came to you, came not with excellency of speech or of wisdom, declaring unto you the testimony of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b140a2d270f833df7172bc033b2ffc68d629e5b016f07fc2d5ba6a5051c8943c",
+  "height": 566899,
+  "tx_index": 48,
+  "time": 1548492605,
+  "block_hash": "000000000000000001a008a52a9cf14b9335aafa4b039d9a52dbc7ed4cbc51b6",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 10:24 Then came the Jews round about him, and said unto him, How long dost thou make us to doubt? If thou be the Christ, tell us plainly.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

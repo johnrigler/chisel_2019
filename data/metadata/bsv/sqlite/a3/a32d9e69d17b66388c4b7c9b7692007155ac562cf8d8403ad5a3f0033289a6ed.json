@@ -1,0 +1,49 @@
+{
+  "txid": "a32d9e69d17b66388c4b7c9b7692007155ac562cf8d8403ad5a3f0033289a6ed",
+  "height": 568722,
+  "tx_index": 24,
+  "time": 1549601023,
+  "block_hash": "00000000000000000082518af06117e038da0d5bda147f1f1f92d34de4066d28",
+  "summary": {
+    "transactionBytes": 7473,
+    "dataBytes": 7227,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\"Think on these things\" - A great book by Krishnamurti, summarized for you. (Contain also link to the free edition of the book)\r\n\r\nI got to know Krishnamurti through Youtube videos, where you can listen to many talks and also from other spiritual guides, who often quote him since he is like a pillar of mindfulness.\r\nKrisnhamurti is immediately noticeable different from other Indian gurus, spirtual guides and similar people, due to the \"clean\" western look, he often wear suite, ties, but most of all because \ntext/plain\nutf8\n\"Think on these things\" - A great book by Krishnamurti, summarized for you. (Contain also link to the free edition of the book)",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 7052,
+        "availableBytes": 7052,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\"Think on these things\" - A great book by Krishnamurti, summarized for you. (Contain also link to the free edition of the book)"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 7052,
+      "availableBytes": 7052,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\"Think on these things\" - A great book by Krishnamurti, summarized for you. (Contain also link to the free edition of the book)",
+      "path": "data/artifacts/bsv/a3/a32d9e69d17b66388c4b7c9b7692007155ac562cf8d8403ad5a3f0033289a6ed-0-1.txt.bin",
+      "sha256": "410705e7758a461529b57e9516790850f3f563605c5b075d438cd9edf7457e19"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "f6adc766e09b0f9f8edd53948af83f1a303498630cbabc978906fbb169377372",
+  "height": 568865,
+  "tx_index": 22,
+  "time": 1549683021,
+  "block_hash": "0000000000000000014828619b969d160ca071340053415c30060b88f2c14ca4",
+  "summary": {
+    "transactionBytes": 7939,
+    "dataBytes": 7730,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/**\r\n * Javascript Drum Machine\r\n * @author Sebastian Inman\r\n * @version 1.0.0\r\n * @desc This is a javascript experiment created\r\n * to demonstrate music patterns in the web browser.\r\n * I started this project just for fun and intend on\r\n * adding more to it and keeping this pen updated.\r\n * PUT ON BSV BLOCKCHAIN BY @BRIPASEN\r\n */\r\n\r\n(function(DrummerJS, $, undefined) {\r\n\r\n    'use strict';\r\n\r\n    // ======================================\r\n    // establish public variables and methods\r\n    // ==============\napplication/x-javascript",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/x-javascript",
+        "mimeSource": "declared",
+        "bytes": 7672,
+        "availableBytes": 7672,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/x-javascript",
+      "mimeSource": "declared",
+      "bytes": 7672,
+      "availableBytes": 7672,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/f6/f6adc766e09b0f9f8edd53948af83f1a303498630cbabc978906fbb169377372-0-1.js.bin",
+      "sha256": "b049afd0b182f2c69816a8701a38d024cebd2937889de30e688a9ad37ea0f3fb"
+    }
+  ]
+}

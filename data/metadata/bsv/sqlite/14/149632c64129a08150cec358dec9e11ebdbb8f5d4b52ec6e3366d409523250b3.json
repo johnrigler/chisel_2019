@@ -1,0 +1,20 @@
+{
+  "txid": "149632c64129a08150cec358dec9e11ebdbb8f5d4b52ec6e3366d409523250b3",
+  "height": 568771,
+  "tx_index": 29,
+  "time": 1549631294,
+  "block_hash": "000000000000000000ea7e5e78b19dbf350f6e9ce415a4f61be279ad79feb88c",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "\"With BCH I can send instant payments directly from my hw wallet. Any LN node, for example Blue Wallet, must have a hot key to sign tx's.\nIt is only a matter of time until a large LN node is hacked and all funds lost.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

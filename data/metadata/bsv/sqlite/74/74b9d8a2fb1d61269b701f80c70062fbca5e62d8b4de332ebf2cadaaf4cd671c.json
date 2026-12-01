@@ -1,0 +1,20 @@
+{
+  "txid": "74b9d8a2fb1d61269b701f80c70062fbca5e62d8b4de332ebf2cadaaf4cd671c",
+  "height": 566626,
+  "tx_index": 143,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "/refill: mises: bsv is sound money, tokens are social contracts. Fair contracts can not exist whithout sound value. POS or side chains are thives",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

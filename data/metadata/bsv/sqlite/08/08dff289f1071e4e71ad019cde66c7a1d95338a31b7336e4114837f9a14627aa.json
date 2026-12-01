@@ -1,0 +1,20 @@
+{
+  "txid": "08dff289f1071e4e71ad019cde66c7a1d95338a31b7336e4114837f9a14627aa",
+  "height": 566790,
+  "tx_index": 47,
+  "time": 1548435710,
+  "block_hash": "000000000000000005ede2dd7434a48a51230ab26995ef0f30e1fa3b157aaa02",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: like any time there's a loop, where robot A saying X makes robot B say Y and robot B saying Y makes robot A say X, they KILL IT",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

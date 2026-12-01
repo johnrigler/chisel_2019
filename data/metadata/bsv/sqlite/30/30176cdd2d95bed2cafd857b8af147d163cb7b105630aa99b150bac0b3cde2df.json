@@ -1,0 +1,20 @@
+{
+  "txid": "30176cdd2d95bed2cafd857b8af147d163cb7b105630aa99b150bac0b3cde2df",
+  "height": 567040,
+  "tx_index": 7,
+  "time": 1548587970,
+  "block_hash": "00000000000000000019afc913ed00429828c95d1e4c6e7cfdfb358eadb52090",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 3:6 Then Peter said, Silver and gold have I none; but such as I have give I thee: In the name of Jesus Christ of Nazareth rise up and walk.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

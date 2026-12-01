@@ -1,0 +1,49 @@
+{
+  "txid": "c51c089922ad2147185651f736cf3f07f2bf45e6a40e6577df36c53b5c6af850",
+  "height": 569101,
+  "tx_index": 19,
+  "time": 1549828425,
+  "block_hash": "000000000000000004cf9818088ef05cbb959f2e697d5003b5426f57a0d6a205",
+  "summary": {
+    "transactionBytes": 14162,
+    "dataBytes": 13952,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html lang=\"\">\n  <head>\n    <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Bit Index</title>\n    <!-- Bootstrap CSS -->\n    <link rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css\"\n\n      integrity=\"sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7\"\n\n      crossorigin\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 13904,
+        "availableBytes": 13904,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 13904,
+      "availableBytes": 13904,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/c5/c51c089922ad2147185651f736cf3f07f2bf45e6a40e6577df36c53b5c6af850-0-1.html.bin",
+      "sha256": "d1287dfebbc5b58ba007a7f2631fe0fab3fd47be1f7859ccddfd0b068c6a9a85"
+    }
+  ]
+}

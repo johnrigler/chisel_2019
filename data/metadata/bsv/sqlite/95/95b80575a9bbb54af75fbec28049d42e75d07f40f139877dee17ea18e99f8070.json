@@ -1,0 +1,20 @@
+{
+  "txid": "95b80575a9bbb54af75fbec28049d42e75d07f40f139877dee17ea18e99f8070",
+  "height": 567512,
+  "tx_index": 41,
+  "time": 1548861484,
+  "block_hash": "000000000000000005fc7ed6d15fc88f62bbbaff266c1c7c1f0ccbc43ed59eba",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: so that could be a gradual enough transition, where people just get tiny amounts of BSV at first to facilitate moving fiat and signing things and then gradually move towards BSV itself being the currency",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

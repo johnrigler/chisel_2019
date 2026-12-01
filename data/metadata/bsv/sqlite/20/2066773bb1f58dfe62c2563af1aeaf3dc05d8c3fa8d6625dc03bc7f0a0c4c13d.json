@@ -1,0 +1,49 @@
+{
+  "txid": "2066773bb1f58dfe62c2563af1aeaf3dc05d8c3fa8d6625dc03bc7f0a0c4c13d",
+  "height": 569264,
+  "tx_index": 34,
+  "time": 1549927050,
+  "block_hash": "000000000000000002791969ef65f0cbee0fcb809644b606c4a9a524b1b7e63b",
+  "summary": {
+    "transactionBytes": 2668,
+    "dataBytes": 2424,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nZazoua miboun fi zokko.\n\nCette histoire a commencé quand son père lui a offer une carotte à l'age de 11 ans, depuis il aimé bien les carottes.\n\nUn jour, dans le bois alors qu'il faisait beau, Zazoua trouva un lapin entrain de manger une petite carotte. Plein d'envie et de Nostalgie attrapa le lapin et lui arracha la carotte de sa gueule, en disant:\n\nC'est à moi cette carotte c'est à moi! Fière de sa trouvaille, il parta la carotte dans le fiant en chantant:\n\n\\-----\n\nDans son boudoir la charmante Char\ntext/markdown\nutf-8\nZazoua Miboun Kbir",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 2354,
+        "availableBytes": 2354,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "Zazoua Miboun Kbir"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 2354,
+      "availableBytes": 2354,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "Zazoua Miboun Kbir",
+      "path": "data/artifacts/bsv/20/2066773bb1f58dfe62c2563af1aeaf3dc05d8c3fa8d6625dc03bc7f0a0c4c13d-0-1.md.bin",
+      "sha256": "97ff029d25cb202bdcb7ae522bfa3a03ad950940bf9db75b173f1f2dabfdaa98"
+    }
+  ]
+}

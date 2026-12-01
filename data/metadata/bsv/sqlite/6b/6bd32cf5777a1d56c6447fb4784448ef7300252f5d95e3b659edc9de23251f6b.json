@@ -1,0 +1,20 @@
+{
+  "txid": "6bd32cf5777a1d56c6447fb4784448ef7300252f5d95e3b659edc9de23251f6b",
+  "height": 568787,
+  "tx_index": 18,
+  "time": 1549639900,
+  "block_hash": "00000000000000000426c02170ec5f1a828cfd8f17746b22c03d20bd39e0ccdf",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Zangief: Hmm... Shadaloo has made enemies of everyone... My Great Leader's judgement was sound, after all... I must destroy Shadaloo, for the glory of mother Russia",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

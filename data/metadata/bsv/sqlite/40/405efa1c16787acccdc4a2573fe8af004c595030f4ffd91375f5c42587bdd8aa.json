@@ -1,0 +1,20 @@
+{
+  "txid": "405efa1c16787acccdc4a2573fe8af004c595030f4ffd91375f5c42587bdd8aa",
+  "height": 566661,
+  "tx_index": 37,
+  "time": 1548358325,
+  "block_hash": "00000000000000000579d167060002dfe036f0f9c5688c00f9da5c8d79b3f7eb",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1548358137\nBCH will be able to do 1GB blocks just fine by then BSV will not (unless it is centralized to a single datacenter that can be shut down by gov at any time and is liable for the legality of all trans",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

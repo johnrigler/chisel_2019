@@ -1,0 +1,20 @@
+{
+  "txid": "d825644073b876d52442edd2342c25e68add12540fa75718cbf99c6a538d09fc",
+  "height": 566512,
+  "tx_index": 19,
+  "time": 1548259793,
+  "block_hash": "0000000000000000025cef12ca06911ccbf218cb3e7c5c7d12979f31d3405f03",
+  "summary": {
+    "transactionBytes": 360,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "There are not building services, they are building the architecture so that anyone can build another twitter or anything",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

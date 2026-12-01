@@ -1,0 +1,20 @@
+{
+  "txid": "1b5348f9b1a12be50fd7e0fd827bd62586d49cf431ed10fff7ce1308bcd72f0c",
+  "height": 566535,
+  "tx_index": 15,
+  "time": 1548277494,
+  "block_hash": "000000000000000003c879834e1a9326b1e55073dee861f616961f5a6ecb2107",
+  "summary": {
+    "transactionBytes": 350,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: Also I only load my key array keys with like 0.0001 BSV at a time so if someone compromised one of the keys that is all they could steal.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "cfeecaf89657f62b3892e8c88618aac352d6688cddf4d4b5a0d96ba080ca3d4c",
+  "height": 566867,
+  "tx_index": 41,
+  "time": 1548478129,
+  "block_hash": "000000000000000001c32020c6326c1fe414eb2c26009ad98c0870818d2b33f4",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:52 Then said the Jews unto him, Now we know that thou hast a devil. Abraham is dead, and the prophets; and thou sayest, If a man keep my saying, he shall never taste of death.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

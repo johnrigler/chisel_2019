@@ -1,0 +1,48 @@
+{
+  "txid": "0653046b6a11395881c171e0bccf91f97ad4064f3826dbfbe599f13108bbef10",
+  "height": 568730,
+  "tx_index": 77,
+  "time": 1549605621,
+  "block_hash": "0000000000000000078dc806ced73793ff1a9276fe633fedfac6c4ba37aa80c1",
+  "summary": {
+    "transactionBytes": 539,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n<script type=\"text/javascript\">\n\n    alert(\"hello world\");\n    \n</script>\n</html>\ntext/html\nutf8\nhelloworld.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 89,
+        "availableBytes": 89,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "helloworld.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 89,
+      "availableBytes": 89,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "helloworld.html",
+      "path": "data/artifacts/bsv/06/0653046b6a11395881c171e0bccf91f97ad4064f3826dbfbe599f13108bbef10-0-1.html.bin",
+      "sha256": "04c90289e5e6588bf4547f7a17848107ceecfe162de2d51785f8bf4e443be7be"
+    }
+  ]
+}

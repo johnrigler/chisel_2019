@@ -1,0 +1,20 @@
+{
+  "txid": "f1b245e1e0f2b5c764f66fe4b523623f2a9147e96d9b49ade4d69f09adad5030",
+  "height": 567102,
+  "tx_index": 53,
+  "time": 1548622342,
+  "block_hash": "0000000000000000031b30e911056bbfe059ac8d39337a788fb6950bf25745b3",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 8:14 Now when the apostles which were at Jerusalem heard that Samaria had received the word of God, they sent unto them Peter and John:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

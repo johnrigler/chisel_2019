@@ -1,0 +1,20 @@
+{
+  "txid": "d485c08d722d047001b7084fb72bb33dac359c681219d8e18ca5b4939464bd1b",
+  "height": 567105,
+  "tx_index": 50,
+  "time": 1548624349,
+  "block_hash": "0000000000000000089df2afac5931bc144fee8fb0d8051b8f7148005c0ef6f2",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 8:25 And they, when they had testified and preached the word of the Lord, returned to Jerusalem, and preached the gospel in many villages of the Samaritans.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

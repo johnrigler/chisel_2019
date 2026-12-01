@@ -1,0 +1,20 @@
+{
+  "txid": "776dde4cc1affad642866767c2d03466b15a2061b512219eb2e75a96549c1a02",
+  "height": 566544,
+  "tx_index": 55,
+  "time": 1548280480,
+  "block_hash": "00000000000000000052706b5623b13f95d67d96930eeaeb96d930c34c9e20c7",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:51 And it came to pass, when the time was come that he should be received up, he stedfastly set his face to go to Jerusalem,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

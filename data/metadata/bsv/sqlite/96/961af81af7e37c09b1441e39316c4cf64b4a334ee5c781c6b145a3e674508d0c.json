@@ -1,0 +1,49 @@
+{
+  "txid": "961af81af7e37c09b1441e39316c4cf64b4a334ee5c781c6b145a3e674508d0c",
+  "height": 567202,
+  "tx_index": 22,
+  "time": 1548675072,
+  "block_hash": "000000000000000001ded3d5b4c30be85b12bd9d5995b7038e35bc47c17dcaa3",
+  "summary": {
+    "transactionBytes": 4827,
+    "dataBytes": 4619,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nconst mingo = require(\"mingo\")\nconst _Buffer = require('buffer/')\nconst bitcoin = require('bsv');\nconst explorer = require('bitcore-explorers');\nconst defaults = {\n  rpc: \"https://bchsvexplorer.com\",\n  fee: 400\n}\n// The end goal of 'build' is to create a hex formated transaction object\n// therefore this function must end with _tx() for all cases \n// and return a hex formatted string of either a tranaction or a script\nvar build = function(options, callback) {\n  let script = null;\n  let rpcaddr = (options.pay\ntext/javascript",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 4570,
+        "availableBytes": 4570,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 4570,
+      "availableBytes": 4570,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/96/961af81af7e37c09b1441e39316c4cf64b4a334ee5c781c6b145a3e674508d0c-0-1.js.bin",
+      "sha256": "78c445990e67bb50622788b83897ecb845e6d5221cff86b537b31999d3c7891a"
+    }
+  ]
+}

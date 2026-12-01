@@ -1,0 +1,20 @@
+{
+  "txid": "ff7a207fb4a796e688721286359a5887fab862f234f47bef79a240a861368d2f",
+  "height": 566863,
+  "tx_index": 70,
+  "time": 1548476664,
+  "block_hash": "0000000000000000020d90cee84f2770518707f98361f6c975ca132f9c77f2cc",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:44 Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

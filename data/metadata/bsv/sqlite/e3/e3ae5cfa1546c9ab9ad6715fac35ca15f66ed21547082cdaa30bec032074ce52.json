@@ -1,0 +1,48 @@
+{
+  "txid": "e3ae5cfa1546c9ab9ad6715fac35ca15f66ed21547082cdaa30bec032074ce52",
+  "height": 567453,
+  "tx_index": 24,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 945,
+    "dataBytes": 735,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nCLIFF\n\t\t\tWhy don't you folks have a seat.  Make\n\t\t\tyourself at home.  It's gonna be a while.\n\n\tDesmond stays standing and Stanley sits.  After another long moment,\n\tCliff joins the SECRETARY in a conspiratorial giggle over the long\n\twait they are planning to give the FBI.  In the middle of a giggle\n\n\t\t\t\t  (more)\n\n\t\t\t\t\t\t\t\t(CONTINUED)\n**\n\n\n\tAugust 8, 1991                                                  8.\n\n\n14.     CONTINUED:\n\n\tCliff smiles up at Desmond.\n\n\t\t\t     CLIFF (continued)\n\t\t\tWhy don't you have some\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 686,
+        "availableBytes": 686,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 686,
+      "availableBytes": 686,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/e3/e3ae5cfa1546c9ab9ad6715fac35ca15f66ed21547082cdaa30bec032074ce52-0-1.txt.bin",
+      "sha256": "57b997f4afcb395de81ea8967e309d0b23aa025371b68ae8178a7b411f308cf9"
+    }
+  ]
+}

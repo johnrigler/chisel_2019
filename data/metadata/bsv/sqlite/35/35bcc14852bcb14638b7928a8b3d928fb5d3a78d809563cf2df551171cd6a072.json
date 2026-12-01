@@ -1,0 +1,20 @@
+{
+  "txid": "35bcc14852bcb14638b7928a8b3d928fb5d3a78d809563cf2df551171cd6a072",
+  "height": 566936,
+  "tx_index": 118,
+  "time": 1548521661,
+  "block_hash": "000000000000000000f73df0b1654b0fde28aea3c2aef6c5263ca4d2a1598a9e",
+  "summary": {
+    "transactionBytes": 360,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Visualizing 'b', 'h' and 's' bitdb fields is now available on https://trends.cash. Examples in the \"How to use\" page:  https://trends.cash/pages/howToUse",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

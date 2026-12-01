@@ -1,0 +1,20 @@
+{
+  "txid": "ef8b5b6aba88a9b48415e281491b4c4c73972a4ae1d99fe060ef2d977393e2f0",
+  "height": 567692,
+  "tx_index": 13,
+  "time": 1548970447,
+  "block_hash": "000000000000000007d94003559086c5bcb625d728e9704c4c5268fb04118446",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Hi, I accidently sent BCH to a BTC address in TX :\"fdb3faab5a1aa3f1419b4009ff4a507cab7234c106afc552994ba6b246c268cd\",\n  Block #567430. For reward would you please return it. Thank you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

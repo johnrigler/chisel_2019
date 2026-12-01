@@ -1,0 +1,20 @@
+{
+  "txid": "b3ba1538dec3a0c93babbba06a554e882999e872a7ab574105836ea78121e7d4",
+  "height": 567214,
+  "tx_index": 89,
+  "time": 1548680930,
+  "block_hash": "0000000000000000037ac3ac672b09f4896a78cb6cfe468217e7c2b0a933a85d",
+  "summary": {
+    "transactionBytes": 813,
+    "dataBytes": 605,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "In late 2015 it was announced that the maximum size of the blocks will be doubled from 1 to 2 mb by Segregated Witness (SegWit). In term of technology, this has been achieved: Since Oktober 2017 the software is capable of processing blocks with a size of 2 and more megabyte. However, the ecosystem does not behave in a technologically desired way. Instead of adopting SegWit 100 percent, the share of SegWit transactions is still between 40 and 50 percent – 16 month after its introduction. Therefore, the cap",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

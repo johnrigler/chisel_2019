@@ -1,0 +1,20 @@
+{
+  "txid": "a26f01c96468ebec5b9eeddf8decf1148d49544bc5431d5a0161f6e5cddd0a1f",
+  "height": 566767,
+  "tx_index": 36,
+  "time": 1548419752,
+  "block_hash": "0000000000000000030b5291ee22bb2293d75f2959481096e042ea6dae32c9bd",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 2:15 And when he had made a scourge of small cords, he drove them all out of the temple, and the sheep, and the oxen; and poured out the changers' money, and overthrew the tables;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

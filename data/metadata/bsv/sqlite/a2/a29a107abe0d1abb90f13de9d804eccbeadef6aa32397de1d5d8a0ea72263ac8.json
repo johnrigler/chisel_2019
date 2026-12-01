@@ -1,0 +1,20 @@
+{
+  "txid": "a29a107abe0d1abb90f13de9d804eccbeadef6aa32397de1d5d8a0ea72263ac8",
+  "height": 567142,
+  "tx_index": 52,
+  "time": 1548642068,
+  "block_hash": "00000000000000000506b066b00b142260aa390e1f94d1e44beafc919df2c3f6",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 10:39 And we are witnesses of all things which he did both in the land of the Jews, and in Jerusalem; whom they slew and hanged on a tree:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

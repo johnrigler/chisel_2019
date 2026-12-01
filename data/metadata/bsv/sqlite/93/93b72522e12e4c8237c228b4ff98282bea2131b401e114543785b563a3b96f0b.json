@@ -1,0 +1,20 @@
+{
+  "txid": "93b72522e12e4c8237c228b4ff98282bea2131b401e114543785b563a3b96f0b",
+  "height": 568174,
+  "tx_index": 259,
+  "time": 1549266544,
+  "block_hash": "00000000000000000419c3efeb7cde7103c0f3d0d396440c7bed18d2ea5de5b4",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "3 John 1:12 Demetrius hath good report of all men, and of the truth itself: yea, and we also bear record; and ye know that our record is true.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

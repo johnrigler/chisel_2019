@@ -1,0 +1,20 @@
+{
+  "txid": "a8ec41d3434b9549e2d6ea4ff6cbfa9b2c01e6f83352b8046a9b5318b63f9530",
+  "height": 567347,
+  "tx_index": 24,
+  "time": 1548769609,
+  "block_hash": "000000000000000001ac179cc3325000a200963839be4e2caa0fac3af6ca65a1",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 3:5 But if our unrighteousness commend the righteousness of God, what shall we say? Is God unrighteous who taketh vengeance? (I speak as a man)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

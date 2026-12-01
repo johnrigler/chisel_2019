@@ -1,0 +1,20 @@
+{
+  "txid": "04f5627db45f9a53535cfa0213ea10d06d0c3fdc7d3470313e5a8730b30b0653",
+  "height": 569000,
+  "tx_index": 13,
+  "time": 1549758443,
+  "block_hash": "000000000000000001dd9554a4f16f62624f7e89b91871095c9ed8ac553ca340",
+  "summary": {
+    "transactionBytes": 427,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: yeah if anything the bitcoin design is too good, it not only resists destruction when it's the real main chain, it even resists for a while if it's a shitcoin, amazing",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

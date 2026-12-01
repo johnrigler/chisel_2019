@@ -1,0 +1,20 @@
+{
+  "txid": "21b218f8793b3640d8421089ada1cd429d9896729770f88cfb8e4703ef1046b0",
+  "height": 567520,
+  "tx_index": 45,
+  "time": 1548865465,
+  "block_hash": "000000000000000002aea32ad04d7c60fbd04457b98a5f5fd16c19d5ed65d47b",
+  "summary": {
+    "transactionBytes": 337,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "$\necho\n(...args) => ({ ...this, ...args.reduce((h, a, i) => { if (i % 2 === 0) h[a.s] = args[i + 1].s; return h; }, {}) })\nto\nhandler",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

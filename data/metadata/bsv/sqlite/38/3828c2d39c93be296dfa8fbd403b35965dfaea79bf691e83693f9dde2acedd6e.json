@@ -1,0 +1,20 @@
+{
+  "txid": "3828c2d39c93be296dfa8fbd403b35965dfaea79bf691e83693f9dde2acedd6e",
+  "height": 569249,
+  "tx_index": 7,
+  "time": 1549914006,
+  "block_hash": "0000000000000000020309e0d925262051c026cdefea5b58e95dce3585d3f0bd",
+  "summary": {
+    "transactionBytes": 344,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "My next few days will be spend on understanding scriptSig - https://medium.com/coinmonks/bitcoin-p2pkh-transaction-breakdown-bb663034d6df",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

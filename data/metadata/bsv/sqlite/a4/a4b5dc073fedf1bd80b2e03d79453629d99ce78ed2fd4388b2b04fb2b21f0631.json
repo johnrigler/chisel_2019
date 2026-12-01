@@ -1,0 +1,48 @@
+{
+  "txid": "a4b5dc073fedf1bd80b2e03d79453629d99ce78ed2fd4388b2b04fb2b21f0631",
+  "height": 568703,
+  "tx_index": 15,
+  "time": 1549588161,
+  "block_hash": "00000000000000000808791277a27edfd42f007a05122df5a1d07377200a171a",
+  "summary": {
+    "transactionBytes": 546,
+    "dataBytes": 303,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\r\n<body>\r\n\r\n<h2>What Can JavaScript Do?</h2>\r\n\r\n<p id=\"demo\">JavaScript can change HTML content.</p>\r\n\r\n<button type=\"button\" onclick='document.getElementById(\"demo\").innerHTML = \"Hello JavaScript!\"'>Click Me!</button>\r\n\r\n</body>\r\n</html>\ntext/html\nutf8\nmore testing",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 244,
+        "availableBytes": 244,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "more testing"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 244,
+      "availableBytes": 244,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "more testing",
+      "path": "data/artifacts/bsv/a4/a4b5dc073fedf1bd80b2e03d79453629d99ce78ed2fd4388b2b04fb2b21f0631-0-1.html.bin",
+      "sha256": "972f7f10c59fdd15fca938896a255ceac9c563cdd79b1a902b206a6e6215df23"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "981a544b20cba2cc0bc9dcde0a1bc2d954307b6e1ab021169c32a0ec771cfc68",
+  "height": 567553,
+  "tx_index": 24,
+  "time": 1548889520,
+  "block_hash": "000000000000000006a98994b8a2ef48e8004351b54b55cb971c4b461e95530a",
+  "summary": {
+    "transactionBytes": 765,
+    "dataBytes": 554,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<HTML>\n<script type='text/javascript' src='b://1c70baabfa68cd863b00a5717151eb4ade7591f06cdaff0ad50f271c4ce3d328'></script>\n    <HEAD>\n      <TITLE>Angelo Badalamenti - Twin Peaks Theme</TITLE>\n    </HEAD>\n    <body bgcolor=\"#FFFF00\" text=\"#FF66CC\">\n    <center>\n    <h2>That coin you like is going to come back in style.</h2>\n    </center>\n        <EMBED SRC=\"b://0e39f68b74e0c5b1a320ccbb0876fa0657fab868b74d03a110e65646b124694c\" hidden=true autostart=true loop=1>\n    </body>\n    </HTML>\n\n\ntext/html\nutf8\nFire Walk With Me",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 490,
+        "availableBytes": 490,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Fire Walk With Me"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 490,
+      "availableBytes": 490,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Fire Walk With Me",
+      "path": "data/artifacts/bsv/98/981a544b20cba2cc0bc9dcde0a1bc2d954307b6e1ab021169c32a0ec771cfc68-0-1.html.bin",
+      "sha256": "75b4dd003d591d597bd62137f1feef913935b9fcafda1b12f3ef145b776e8f80"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "e701a8d3e70f0542ace1503b1a660aa0a685dfad9151f5fecc82d9a919bf5603",
+  "height": 569022,
+  "tx_index": 10,
+  "time": 1549774126,
+  "block_hash": "000000000000000001fb97445b8234948d36ffc860fd6972675b0bd6bbfddb19",
+  "summary": {
+    "transactionBytes": 3781,
+    "dataBytes": 3571,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<img src='https://i.imgur.com/hRbJgzD.png' height='230'>\n<head>\n\n<!-- Upload chat  thru bitdb -->\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n\n<script>\nvar username = 'Default-username'\n  username = localStorage.getItem('username')\n// The query we constructed from step 2.\nvar query = {\n  \"v\": 3,\n  \"q\": {\n    \"find\": {\n            \"$text\": { \"$search\": \"123chat\" }\n    }\n  },\n  \"r\": {\n    \"f\": \"[ .[] | {msg: .out[0].s3} ]\"\n  }\n}\n\n\n// Turn the query into base64 encoded string.\n// This is\ntext/html\nutf8\nindex.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 3514,
+        "availableBytes": 3514,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "index.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 3514,
+      "availableBytes": 3514,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "index.html",
+      "path": "data/artifacts/bsv/e7/e701a8d3e70f0542ace1503b1a660aa0a685dfad9151f5fecc82d9a919bf5603-0-1.html.bin",
+      "sha256": "5886ff96f0cf61e7c36a08911698ebf86ce0f32417daac015ce3c8e8dfd51039"
+    }
+  ]
+}

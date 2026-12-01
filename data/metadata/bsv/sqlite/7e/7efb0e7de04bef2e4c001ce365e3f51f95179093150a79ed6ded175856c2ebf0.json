@@ -1,0 +1,20 @@
+{
+  "txid": "7efb0e7de04bef2e4c001ce365e3f51f95179093150a79ed6ded175856c2ebf0",
+  "height": 566951,
+  "tx_index": 103,
+  "time": 1548533931,
+  "block_hash": "000000000000000005346c4945593df66b53048874c506f1b5a0ec22218d2349",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:2 They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

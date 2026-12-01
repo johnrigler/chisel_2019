@@ -1,0 +1,20 @@
+{
+  "txid": "346aca7cc9c0c3514ebb940df4f6cc8146f0dcee442b0b001d03ca4e26585418",
+  "height": 567102,
+  "tx_index": 66,
+  "time": 1548622342,
+  "block_hash": "0000000000000000031b30e911056bbfe059ac8d39337a788fb6950bf25745b3",
+  "summary": {
+    "transactionBytes": 347,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\npersonally I'd like to be able to post reddit sized posts. though this can be done by linking txs. so idk the benefit of a larger OP_RET",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

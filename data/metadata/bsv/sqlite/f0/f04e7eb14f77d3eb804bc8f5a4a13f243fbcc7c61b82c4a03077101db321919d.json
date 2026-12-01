@@ -1,0 +1,20 @@
+{
+  "txid": "f04e7eb14f77d3eb804bc8f5a4a13f243fbcc7c61b82c4a03077101db321919d",
+  "height": 566683,
+  "tx_index": 12,
+  "time": 1548366890,
+  "block_hash": "0000000000000000084a3aad3b1c3275ee02b896eb6b4641e656f2fcdf5cab3d",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:46 Beware of the scribes, which desire to walk in long robes, and love greetings in the markets, and the highest seats in the synagogues, and the chief rooms at feasts;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "e8bb016bb419cd90d6ceb5d99893b87909ab168b99228bd9716bb2b2534942f4",
+  "height": 568951,
+  "tx_index": 222,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: mostly a matter of paying the fees etc and fine tuning that so we don't waste coins on fees if we don't have to for bigger files",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

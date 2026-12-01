@@ -1,0 +1,48 @@
+{
+  "txid": "ce21dcd025aedfcdeef0d0c4909b029dc10541281f6615972f9348617f29b765",
+  "height": 567430,
+  "tx_index": 49,
+  "time": 1548823189,
+  "block_hash": "000000000000000004913adda942b88d346a0800c64f713358e6e676b769b314",
+  "summary": {
+    "transactionBytes": 804,
+    "dataBytes": 595,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<title>Tip Raah</title>\n</head>\n<body>\n<!-- This line should go where you want to put your button -->\n<!-- This line should go where you want to put your button -->\n<div class=\"money-button\"\n  data-to=\"683\"\n  data-amount=\"0.05\"\n  data-currency=\"USD\"\n  data-label=\"Tip to Raah\"\n  data-client-identifier=\"7fe1142bb457bffd0c7a49391a574ddf\"\n  data-button-id=\"1548821864528\"\n  data-button-data=\"{}\"\n  data-type=\"tip\"\n></div>\n<!-- This line can go anywhere -->\n<script src=\"https://www.moneybutton.com/mo\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 552,
+        "availableBytes": 552,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 552,
+      "availableBytes": 552,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/ce/ce21dcd025aedfcdeef0d0c4909b029dc10541281f6615972f9348617f29b765-0-1.html.bin",
+      "sha256": "5bcec0dcb6e3b6ee80c7d6a4944ff48eb3818d0eaafd767e6e468883e0e13e83"
+    }
+  ]
+}

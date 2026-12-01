@@ -1,0 +1,20 @@
+{
+  "txid": "ae0f380c9eca7182be07da1005ee1ad9d4fb80212460b8be6479c5daaba76be0",
+  "height": 566625,
+  "tx_index": 97,
+  "time": 1548339054,
+  "block_hash": "000000000000000007bf8c514f8e5d79bf0e2e5fc0759468cb5073b8b6e7489c",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 17:20 And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

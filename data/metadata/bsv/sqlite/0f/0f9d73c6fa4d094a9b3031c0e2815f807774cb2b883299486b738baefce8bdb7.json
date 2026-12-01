@@ -1,0 +1,20 @@
+{
+  "txid": "0f9d73c6fa4d094a9b3031c0e2815f807774cb2b883299486b738baefce8bdb7",
+  "height": 566626,
+  "tx_index": 103,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: it doesn't have to be that you sell the memberships for lots of money, you could just make a thousand and give them out for free and still it'd be limited and prevent spam/trolls/etc",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

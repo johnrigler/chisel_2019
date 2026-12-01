@@ -1,0 +1,49 @@
+{
+  "txid": "27775352c10ef501a712f00227379780597e132cecda2083044ac31ff8e1c49a",
+  "height": 567984,
+  "tx_index": 36,
+  "time": 1549147328,
+  "block_hash": "00000000000000000673e6bc2dbd5937694efef27123e24747abf3f16ffe4fcb",
+  "summary": {
+    "transactionBytes": 5272,
+    "dataBytes": 5062,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nThis process's UUID: a04c8790-4843-4bf4-b042-3c28e2644ffb\nParent's UUID: 42c3eefc-025d-4a43-bc35-c61bc04a994c\n\n\n=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=o#o=\n[[mj]] Publicly Run Elisp For Bitchat/BitPaste: Please choose a name for\nthis process by running this bit of elisp-- (progn (end-of-line)\n(insert (concat \"\\n\\n=o#o=o#o=\\n\" (replace-regexp-in-string \"\\n\" \" \"\n(shell-command-to-string (concat \"shuf -n 1 \"\n(file-name-sans-extension buffer-file-name)\n\"/genome/name-word-list.txt\"))) (\ntext/plain\nutf8\na04c8790-4843-4bf4-b042-3c28e2644ffb.evolproc",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 4969,
+        "availableBytes": 4969,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "a04c8790-4843-4bf4-b042-3c28e2644ffb.evolproc"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 4969,
+      "availableBytes": 4969,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "a04c8790-4843-4bf4-b042-3c28e2644ffb.evolproc",
+      "path": "data/artifacts/bsv/27/27775352c10ef501a712f00227379780597e132cecda2083044ac31ff8e1c49a-0-1.txt.bin",
+      "sha256": "9f3c8faa90f2456fbde4aa1dbf31d6774652374e54d11133cd95957f63312515"
+    }
+  ]
+}

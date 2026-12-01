@@ -1,0 +1,49 @@
+{
+  "txid": "1c70baabfa68cd863b00a5717151eb4ade7591f06cdaff0ad50f271c4ce3d328",
+  "height": 567552,
+  "tx_index": 23,
+  "time": 1548887569,
+  "block_hash": "0000000000000000035d5494ab07f28d68216c45b3f33d2c380218bb8820437c",
+  "summary": {
+    "transactionBytes": 9135,
+    "dataBytes": 8925,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n!function(e){function n(){var e,n,t,r=navigator.userAgent,o=navigator.appName,a=\"\"+parseFloat(navigator.appVersion),i=parseInt(navigator.appVersion,10);(n=r.indexOf(\"Opera\"))!=-1?(o=\"Opera\",a=r.substring(n+6),(n=r.indexOf(\"Version\"))!=-1&&(a=r.substring(n+8))):(n=r.indexOf(\"MSIE\"))!=-1?(o=\"Microsoft Internet Explorer\",a=r.substring(n+5)):(n=r.indexOf(\"Trident\"))!=-1?(o=\"Microsoft Internet Explorer\",a=(n=r.indexOf(\"rv:\"))!=-1?r.substring(n+3):\"0.0\"):(n=r.indexOf(\"Chrome\"))!=-1?(o=\"Chrome\",a=r.substring(n+7))\ntext/javascript\nutf8\nMIDIjs",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 8866,
+        "availableBytes": 8866,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "MIDIjs"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 8866,
+      "availableBytes": 8866,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "MIDIjs",
+      "path": "data/artifacts/bsv/1c/1c70baabfa68cd863b00a5717151eb4ade7591f06cdaff0ad50f271c4ce3d328-0-1.js.bin",
+      "sha256": "fa66d15f7a4278e70ea5260962cca876847d542f145995deae89395274e0e85b"
+    }
+  ]
+}

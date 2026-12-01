@@ -1,0 +1,49 @@
+{
+  "txid": "b7c257640c840c35dc77ea1363b514c27e7d3c48dbff6a02ba2dd13631cdf0b9",
+  "height": 568446,
+  "tx_index": 38,
+  "time": 1549425966,
+  "block_hash": "000000000000000003857cbce751e204957a57073902229ec12a4220989f2ab9",
+  "summary": {
+    "transactionBytes": 46491,
+    "dataBytes": 46282,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nvideo/webm",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "video/webm",
+        "mimeSource": "declared",
+        "bytes": 46238,
+        "availableBytes": 46238,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "video/webm",
+      "mimeSource": "declared",
+      "bytes": 46238,
+      "availableBytes": 46238,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/b7/b7c257640c840c35dc77ea1363b514c27e7d3c48dbff6a02ba2dd13631cdf0b9-0-1.webm.bin",
+      "sha256": "6d9c68118da0a39a8d30f725f9f1f8dd5f73114c137c4adf87e295e0f8d92c3d"
+    }
+  ]
+}

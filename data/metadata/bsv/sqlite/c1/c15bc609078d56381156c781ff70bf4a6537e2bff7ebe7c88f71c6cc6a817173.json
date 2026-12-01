@@ -1,0 +1,20 @@
+{
+  "txid": "c15bc609078d56381156c781ff70bf4a6537e2bff7ebe7c88f71c6cc6a817173",
+  "height": 566934,
+  "tx_index": 99,
+  "time": 1548519266,
+  "block_hash": "000000000000000000d96a675d088991ba21f35f4447c01ce1f3971aad7ce4fd",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:18 I speak not of you all: I know whom I have chosen: but that the scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b0be60bcc37317e9e7ef1c8ae671cac67ba970efa8a285002f434766d5322e25",
+  "height": 566958,
+  "tx_index": 77,
+  "time": 1548539569,
+  "block_hash": "000000000000000004d5185721a691c85969e840a940ca6632f65a55117b6246",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:33 These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

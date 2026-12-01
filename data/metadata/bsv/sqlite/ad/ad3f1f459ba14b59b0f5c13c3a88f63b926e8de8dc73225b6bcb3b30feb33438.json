@@ -1,0 +1,20 @@
+{
+  "txid": "ad3f1f459ba14b59b0f5c13c3a88f63b926e8de8dc73225b6bcb3b30feb33438",
+  "height": 568772,
+  "tx_index": 14,
+  "time": 1549631963,
+  "block_hash": "000000000000000000cbbcd296a850451bf04804620e530820cff5a8d2727412",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Banks have a lot of money in \"hot wallet\" too. It's not different, and they don't get hacked\nMoreover with LN I'm pretty sure you can hide behind tor",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

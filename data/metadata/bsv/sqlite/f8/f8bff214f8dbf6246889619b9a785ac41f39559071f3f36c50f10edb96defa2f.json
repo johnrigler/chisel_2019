@@ -1,0 +1,20 @@
+{
+  "txid": "f8bff214f8dbf6246889619b9a785ac41f39559071f3f36c50f10edb96defa2f",
+  "height": 566613,
+  "tx_index": 175,
+  "time": 1548334103,
+  "block_hash": "000000000000000007ae092d323ea68ba6e24b31fc8455c547bb33ee9adc9590",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Why not just remove the memo limit and let us wait to see longer message? I’m ok with that! And I think Shadders stated larger number of miners accepting now ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

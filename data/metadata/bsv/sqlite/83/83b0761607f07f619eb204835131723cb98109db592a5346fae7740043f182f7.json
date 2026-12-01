@@ -1,0 +1,20 @@
+{
+  "txid": "83b0761607f07f619eb204835131723cb98109db592a5346fae7740043f182f7",
+  "height": 567008,
+  "tx_index": 10,
+  "time": 1548574264,
+  "block_hash": "000000000000000001f962f3443e11b1defb4fb4e92d79e08cc8a889d144330a",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 1:4 And, being assembled together with them, commanded them that they should not depart from Jerusalem, but wait for the promise of the Father, which, saith he, ye have heard of me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

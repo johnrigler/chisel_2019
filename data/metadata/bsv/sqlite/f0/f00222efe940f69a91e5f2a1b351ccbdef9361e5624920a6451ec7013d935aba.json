@@ -1,0 +1,20 @@
+{
+  "txid": "f00222efe940f69a91e5f2a1b351ccbdef9361e5624920a6451ec7013d935aba",
+  "height": 566719,
+  "tx_index": 47,
+  "time": 1548385493,
+  "block_hash": "000000000000000003b28e83ce3f93b87d6b6f41cc408883a03ad0f4d5b790dd",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: I am working on using some of your donations to me to get open SMS working to send from our network, so you can send texts to cell networks from bitcoin for free.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

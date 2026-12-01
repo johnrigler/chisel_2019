@@ -1,0 +1,20 @@
+{
+  "txid": "6f50bd43dede498ba5e1961979d1b8d5af8b03277d3795c464c69dbc62f27abf",
+  "height": 568220,
+  "tx_index": 55,
+  "time": 1549297507,
+  "block_hash": "0000000000000000035b3d03c2d3120076c33a38664de9385bc280b8ad42cf24",
+  "summary": {
+    "transactionBytes": 454,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 8:12 And the fourth angel sounded, and the third part of the sun was smitten, and the third part of the moon, and the third part of the stars; so as the third part of them was darkened, and the day shone not ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

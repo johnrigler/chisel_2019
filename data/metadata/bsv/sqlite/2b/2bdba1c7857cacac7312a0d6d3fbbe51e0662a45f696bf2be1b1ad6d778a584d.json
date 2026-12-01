@@ -1,0 +1,20 @@
+{
+  "txid": "2bdba1c7857cacac7312a0d6d3fbbe51e0662a45f696bf2be1b1ad6d778a584d",
+  "height": 568151,
+  "tx_index": 17,
+  "time": 1549254566,
+  "block_hash": "00000000000000000186a630dda2d1c7a432791da92c0c1e13f9319ff2a4d48c",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 4:10 Herein is love, not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

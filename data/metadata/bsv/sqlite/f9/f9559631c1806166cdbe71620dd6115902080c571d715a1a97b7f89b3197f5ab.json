@@ -1,0 +1,20 @@
+{
+  "txid": "f9559631c1806166cdbe71620dd6115902080c571d715a1a97b7f89b3197f5ab",
+  "height": 567160,
+  "tx_index": 36,
+  "time": 1548652549,
+  "block_hash": "0000000000000000044a6560f8a23cd9f8f913029be072b395667686e1059cf7",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Bitcoin System is P2P Electronic Cash System but is one that's meant to function as outlined in the Bitcoin white paper. CTOR, DSV, Avalance, centralised checkpoints are not part of it",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

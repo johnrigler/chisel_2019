@@ -1,0 +1,49 @@
+{
+  "txid": "df8541baebf8b3bb5e15b451174e13d322b40392c1bf66ef5eda8d1d34968ca4",
+  "height": 567802,
+  "tx_index": 25,
+  "time": 1549042206,
+  "block_hash": "000000000000000004c99788632c6da552fb2e384fe9b7ddd4bfee24846773cc",
+  "summary": {
+    "transactionBytes": 12415,
+    "dataBytes": 12205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\nbreign.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 12146,
+        "availableBytes": 12146,
+        "complete": true,
+        "encoding": "binary",
+        "name": "breign.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 12146,
+      "availableBytes": 12146,
+      "complete": true,
+      "encoding": "binary",
+      "name": "breign.png",
+      "path": "data/artifacts/bsv/df/df8541baebf8b3bb5e15b451174e13d322b40392c1bf66ef5eda8d1d34968ca4-0-1.png.bin",
+      "sha256": "43aa889f6b415a22b6c4593962b9951fe53db04f8d61e3d2759004418e12a728"
+    }
+  ]
+}

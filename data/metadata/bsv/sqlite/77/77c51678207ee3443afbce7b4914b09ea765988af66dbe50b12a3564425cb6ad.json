@@ -1,0 +1,20 @@
+{
+  "txid": "77c51678207ee3443afbce7b4914b09ea765988af66dbe50b12a3564425cb6ad",
+  "height": 567426,
+  "tx_index": 22,
+  "time": 1548820071,
+  "block_hash": "000000000000000007b7f189239adbbc0111dd7ae675eac3bb979c4924bf51c7",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 13:2 Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

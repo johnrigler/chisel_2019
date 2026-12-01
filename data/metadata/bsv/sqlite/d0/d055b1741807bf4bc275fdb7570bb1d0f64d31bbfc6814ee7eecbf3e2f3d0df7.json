@@ -1,0 +1,48 @@
+{
+  "txid": "d055b1741807bf4bc275fdb7570bb1d0f64d31bbfc6814ee7eecbf3e2f3d0df7",
+  "height": 567543,
+  "tx_index": 41,
+  "time": 1548881286,
+  "block_hash": "000000000000000006c911602e8c50a0750fdc7b95e31e3351a6da7e25737c5e",
+  "summary": {
+    "transactionBytes": 604,
+    "dataBytes": 395,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title></title>\n    <script>\n      console.log(\"hello world!\")\n      alert(\"hello world!\")\n    </script>\n  </head>\n  <body>\n    <h1>test</h1>\n    <audio src=\"b://a709ea4264466252c1704cb74e1c5537f229954a6a4b77b1db4325b9c510ee1e\n    \" controls></audio>\n  </body>\n</html>\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 352,
+        "availableBytes": 352,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 352,
+      "availableBytes": 352,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/d0/d055b1741807bf4bc275fdb7570bb1d0f64d31bbfc6814ee7eecbf3e2f3d0df7-0-1.html.bin",
+      "sha256": "dda2022c9febed2e6cc78a14fe216862308a6b6049730a45f2a0e02addf9c9d9"
+    }
+  ]
+}

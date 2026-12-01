@@ -1,0 +1,20 @@
+{
+  "txid": "9cb697308ac68a61b3acd366f5f6d7013abc36548da7245fa1b6dd6d8bd12131",
+  "height": 567425,
+  "tx_index": 20,
+  "time": 1548818989,
+  "block_hash": "00000000000000000067d45a45281e1efd19f4a970b67962890fca0f8bc75544",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 12:19 Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

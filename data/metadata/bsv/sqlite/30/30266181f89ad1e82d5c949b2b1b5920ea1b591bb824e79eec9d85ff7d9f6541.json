@@ -1,0 +1,20 @@
+{
+  "txid": "30266181f89ad1e82d5c949b2b1b5920ea1b591bb824e79eec9d85ff7d9f6541",
+  "height": 566856,
+  "tx_index": 153,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:21 Then said Jesus again unto them, I go my way, and ye shall seek me, and shall die in your sins: whither I go, ye cannot come.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

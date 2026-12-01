@@ -1,0 +1,20 @@
+{
+  "txid": "df96e7ba8424ba762f6d7b87f3bd74883e84725929c646570411de6a1371da54",
+  "height": 567295,
+  "tx_index": 56,
+  "time": 1548738589,
+  "block_hash": "0000000000000000067ae8921115b240a2c4e9234a1cf3abc6318551114e7296",
+  "summary": {
+    "transactionBytes": 391,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:25 But when I found that he had committed nothing worthy of death, and that he himself hath appealed to Augustus, I have determined to send him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

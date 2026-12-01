@@ -1,0 +1,20 @@
+{
+  "txid": "4a3af86d70fd008befea0aa1bab7510309641c3d62e85b7a5336de48dad40bf1",
+  "height": 567117,
+  "tx_index": 64,
+  "time": 1548629689,
+  "block_hash": "0000000000000000059b29241a6c6bcf204474099c8c1615d08718c60b095d06",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 9:10 And there was a certain disciple at Damascus, named Ananias; and to him said the Lord in a vision, Ananias. And he said, Behold, I am here, Lord.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

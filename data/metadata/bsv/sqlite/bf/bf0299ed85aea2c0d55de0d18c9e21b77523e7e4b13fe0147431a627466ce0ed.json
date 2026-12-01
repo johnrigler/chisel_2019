@@ -1,0 +1,49 @@
+{
+  "txid": "bf0299ed85aea2c0d55de0d18c9e21b77523e7e4b13fe0147431a627466ce0ed",
+  "height": 567326,
+  "tx_index": 17,
+  "time": 1548756881,
+  "block_hash": "000000000000000007354d4ca9e060b7ccdc7da7f35420e37a40e32ece574868",
+  "summary": {
+    "transactionBytes": 11216,
+    "dataBytes": 10859,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<meta content=\"width=device-width,initial-scale=1\"name=viewport><meta content=summary_large_image name=twitter:card><meta content=@_unwriter name=twitter:creator><meta content=B name=twitter:title><meta content=\"Bitcoin Simple Storage Protocol\"name=twitter:description><meta content=https://b.bitdb.network/store.png name=twitter:image><meta content=https://b.bitdb.network property=og:url><meta content=website property=og:type><meta content=B property=og:title><meta content=\"Bitcoin Simple Storage Protocol\"pr\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 10816,
+        "availableBytes": 10816,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 10816,
+      "availableBytes": 10816,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/bf/bf0299ed85aea2c0d55de0d18c9e21b77523e7e4b13fe0147431a627466ce0ed-0-1.html.bin",
+      "sha256": "30403ae27dad86bf7b5ad7668af38014a30639d4895ca5294a4c123a69f5bf48"
+    }
+  ]
+}

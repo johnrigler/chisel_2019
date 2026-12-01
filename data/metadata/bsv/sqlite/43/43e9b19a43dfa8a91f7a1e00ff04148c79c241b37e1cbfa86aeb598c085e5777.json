@@ -1,0 +1,20 @@
+{
+  "txid": "43e9b19a43dfa8a91f7a1e00ff04148c79c241b37e1cbfa86aeb598c085e5777",
+  "height": 567291,
+  "tx_index": 59,
+  "time": 1548735364,
+  "block_hash": "00000000000000000161b5dc51e4f75c2e4af221ebd49652880bd56bfed26d98",
+  "summary": {
+    "transactionBytes": 783,
+    "dataBytes": 575,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "moneybutton.com\nutf8\n{\n  \"aliceblue\": [240, 248, 255, 1],\n  \"antiquewhite\": [250, 235, 215, 1],\n  \"aqua\": [0, 255, 255, 1],\n  \"aquamarine\": [127, 255, 212, 1],\n  \"azure\": [240, 255, 255, 1],\n  \"beige\": [245, 245, 220, 1],\n  \"bisque\": [255, 228, 196, 1],\n  \"black\": [0, 0, 0, 1],\n  \"blanchedalmond\": [255, 235, 205, 1],\n  \"blue\": [0, 0, 255, 1],\n  \"blueviolet\": [138, 43, 226, 1],\n  \"brown\": [165, 42, 42, 1],\n  \"burlywood\": [222, 184, 135, 1],\n  \"cadetblue\": [95, 158, 160, 1],\n  \"chartreuse\": [127, 255, 0, 1],\n  \"chocolate\": [210, ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

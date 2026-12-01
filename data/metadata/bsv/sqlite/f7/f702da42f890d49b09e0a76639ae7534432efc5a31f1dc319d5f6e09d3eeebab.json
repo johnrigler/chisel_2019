@@ -1,0 +1,20 @@
+{
+  "txid": "f702da42f890d49b09e0a76639ae7534432efc5a31f1dc319d5f6e09d3eeebab",
+  "height": 567059,
+  "tx_index": 42,
+  "time": 1548597445,
+  "block_hash": "000000000000000004a6862ff9fe5bb1296cb75716b6c9dd05c83c6bac2833c0",
+  "summary": {
+    "transactionBytes": 437,
+    "dataBytes": 200,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 4:32 And the multitude of them that believed were of one heart and of one soul: neither said any of them that ought of the things which he possessed was his own; but they had all things common.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

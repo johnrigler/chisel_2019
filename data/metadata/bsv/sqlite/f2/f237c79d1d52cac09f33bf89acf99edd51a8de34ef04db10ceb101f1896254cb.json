@@ -1,0 +1,20 @@
+{
+  "txid": "f237c79d1d52cac09f33bf89acf99edd51a8de34ef04db10ceb101f1896254cb",
+  "height": 567411,
+  "tx_index": 17,
+  "time": 1548806123,
+  "block_hash": "0000000000000000058f769b50c8a93b0fddfc8cd47d2c99c2cb2a1aacb5362d",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 10:3 For they being ignorant of God's righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "8883b37725ba2459b842f5636e880878b91fe8c7e7422ea0c9f46b0cf0682589",
+  "height": 567228,
+  "tx_index": 38,
+  "time": 1548693771,
+  "block_hash": "00000000000000000495660868408e0fa79e4384fe1b90f14ad8bfc0e3ac695f",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 18:24 And a certain Jew named Apollos, born at Alexandria, an eloquent man, and mighty in the scriptures, came to Ephesus.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

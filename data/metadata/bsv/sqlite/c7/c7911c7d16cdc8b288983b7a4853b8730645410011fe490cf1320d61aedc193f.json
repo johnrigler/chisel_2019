@@ -1,0 +1,20 @@
+{
+  "txid": "c7911c7d16cdc8b288983b7a4853b8730645410011fe490cf1320d61aedc193f",
+  "height": 567568,
+  "tx_index": 16,
+  "time": 1548903829,
+  "block_hash": "000000000000000001cc33b000b6596630dfca949d8186c5b41f361352dd8401",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 15:12 Now if Christ be preached that he rose from the dead, how say some among you that there is no resurrection of the dead?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

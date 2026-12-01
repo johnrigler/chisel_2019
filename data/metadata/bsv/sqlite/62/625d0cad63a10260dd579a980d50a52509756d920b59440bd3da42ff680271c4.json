@@ -1,0 +1,49 @@
+{
+  "txid": "625d0cad63a10260dd579a980d50a52509756d920b59440bd3da42ff680271c4",
+  "height": 567294,
+  "tx_index": 3,
+  "time": 1548736445,
+  "block_hash": "00000000000000000113ebf24eb924de9b0badd3a7d1c384d77bb45dcd654674",
+  "summary": {
+    "transactionBytes": 38271,
+    "dataBytes": 38061,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\nbitcoin sv b.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 37995,
+        "availableBytes": 37995,
+        "complete": true,
+        "encoding": "binary",
+        "name": "bitcoin sv b.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 37995,
+      "availableBytes": 37995,
+      "complete": true,
+      "encoding": "binary",
+      "name": "bitcoin sv b.png",
+      "path": "data/artifacts/bsv/62/625d0cad63a10260dd579a980d50a52509756d920b59440bd3da42ff680271c4-0-1.jpg.bin",
+      "sha256": "043aba7a76b615b823379053e1ac124176a5a07d0817d197ebb2c42137fc51fa"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "f7be7b93d4a3248f041f5a6144d1778d7348a4bc43640545a0f17bbdb372e56c",
+  "height": 569226,
+  "tx_index": 23,
+  "time": 1549901689,
+  "block_hash": "0000000000000000081c9071d9326c461661d2f00e653a9e66045dc327062e85",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 181,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: OP_RETURN means, return false, return error, no, does not compute, does not work, so if the program does that then it's definitely invalid, so it can't be spent",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

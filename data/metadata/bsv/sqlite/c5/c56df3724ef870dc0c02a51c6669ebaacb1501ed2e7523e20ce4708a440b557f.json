@@ -1,0 +1,20 @@
+{
+  "txid": "c56df3724ef870dc0c02a51c6669ebaacb1501ed2e7523e20ce4708a440b557f",
+  "height": 566613,
+  "tx_index": 142,
+  "time": 1548334103,
+  "block_hash": "000000000000000007ae092d323ea68ba6e24b31fc8455c547bb33ee9adc9590",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:18 Whosoever putteth away his wife, and marrieth another, committeth adultery: and whosoever marrieth her that is put away from her husband committeth adultery.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

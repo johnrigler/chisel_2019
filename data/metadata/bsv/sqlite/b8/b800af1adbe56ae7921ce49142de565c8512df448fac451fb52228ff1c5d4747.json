@@ -1,0 +1,48 @@
+{
+  "txid": "b800af1adbe56ae7921ce49142de565c8512df448fac451fb52228ff1c5d4747",
+  "height": 567453,
+  "tx_index": 23,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 825,
+    "dataBytes": 615,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDISSOLVE TO:\n\n13.  EXT.  DEER MEADOW SHERIFF'S STATION - AFTERNOON\n\n\tDesmond and Stanley arrive.  The Sheriff's Station is in a sorry\n\tstate outside...  They walk up to the old steps and enter.\n\n14.  INT.  DEER MEADOW SHERIFF'S STATION, RECEPTION AREA - DAY\n\n\tAgent Desmond and Stanley walk into a very small reception area.  At\n\tthe counter Desmond shows his badge to CLIFF HOWARD, the Deputy.\n\n\t\t\t\t  DESMOND\n\t\t\tGood afternoon, Federal Bureau of\n\t\t\tInvestigation, Special Agent Chet\n\t\t\tDesmond.  I'd like to see\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 566,
+        "availableBytes": 566,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 566,
+      "availableBytes": 566,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/b8/b800af1adbe56ae7921ce49142de565c8512df448fac451fb52228ff1c5d4747-0-1.txt.bin",
+      "sha256": "cf5fb21be4164fcdab16046f9bcab1ed8da1da448c22b2f216f689c147f71cce"
+    }
+  ]
+}

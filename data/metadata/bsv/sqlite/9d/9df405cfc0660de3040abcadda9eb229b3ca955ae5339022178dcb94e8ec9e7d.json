@@ -1,0 +1,20 @@
+{
+  "txid": "9df405cfc0660de3040abcadda9eb229b3ca955ae5339022178dcb94e8ec9e7d",
+  "height": 567007,
+  "tx_index": 11,
+  "time": 1548573622,
+  "block_hash": "000000000000000008ee9a95b7a84db8b8701b6363ac7369ee550633c1887466",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 21:19 This spake he, signifying by what death he should glorify God. And when he had spoken this, he saith unto him, Follow me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

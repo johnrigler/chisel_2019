@@ -1,0 +1,20 @@
+{
+  "txid": "792756c46e038c8bf65628cfd496200f5f538384e0f88665a25b7f072c431ace",
+  "height": 566637,
+  "tx_index": 36,
+  "time": 1548348049,
+  "block_hash": "000000000000000003b054219e5cf4f4bc05de98255680eeed19ffa33aa2de98",
+  "summary": {
+    "transactionBytes": 943,
+    "dataBytes": 734,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "What is needed is an electronic payment system based on cryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted third party. Transactions that are computationally impractical to reverse would protect sellers from fraud, and routine escrow mechanisms could easily be implemented to protect buyers. In this paper, we propose a solution to the double-spending problem using a peer-to-peer distributed timestamp server to generate co",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

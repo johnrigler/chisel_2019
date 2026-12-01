@@ -1,0 +1,20 @@
+{
+  "txid": "edebe5a562a2bccfda6f9a5743f6153fb06ed4f08d603184233d0961dbf26c87",
+  "height": 568143,
+  "tx_index": 6,
+  "time": 1549245170,
+  "block_hash": "000000000000000001ea50cbfa3e7f65b16cfe535ac95a78e4c6934e5199b67f",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:22 Who is a liar but he that denieth that Jesus is the Christ? He is antichrist, that denieth the Father and the Son.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

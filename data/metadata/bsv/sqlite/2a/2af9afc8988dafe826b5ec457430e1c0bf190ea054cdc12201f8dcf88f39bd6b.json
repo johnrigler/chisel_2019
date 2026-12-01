@@ -1,0 +1,20 @@
+{
+  "txid": "2af9afc8988dafe826b5ec457430e1c0bf190ea054cdc12201f8dcf88f39bd6b",
+  "height": 567602,
+  "tx_index": 4,
+  "time": 1548918864,
+  "block_hash": "00000000000000000379f0ff9de1de49f1971f5236d0528be53ee6f0a79ba755",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 1:14 As also ye have acknowledged us in part, that we are your rejoicing, even as ye also are our's in the day of the Lord Jesus.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

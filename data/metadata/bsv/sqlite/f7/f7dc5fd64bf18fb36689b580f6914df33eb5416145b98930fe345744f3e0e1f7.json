@@ -1,0 +1,48 @@
+{
+  "txid": "f7dc5fd64bf18fb36689b580f6914df33eb5416145b98930fe345744f3e0e1f7",
+  "height": 567471,
+  "tx_index": 17,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 959,
+    "dataBytes": 749,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n17.     CONTINUED:\n\n\tAs Desmond is doing this, Stanley takes out his SPECIAL MACHINE.\n\tDesmond looks up from his work and notices.\n\n\t\t\t\t  STANLEY\n\t\t\tSolved the Whiteman Case with this.\n\n\t\t\t\t  DESMOND\n\t\t\tThat's what I heard.\n\n\t\t\t\t  STANLEY\n\t\t\tNo one could find those splinters\n\t\t\twithout a machine like this.  And no one\n\t\t\thad a machine like this.\n\n\t\t\t\t  DESMOND\n\t\t\tThat's good.\n\n\t\t\t\t  STANLEY\n\t\t\tYes, it is good.\n\t\t\t      (looks around)\n\t\t\tWhat do you think is in these other\n\t\t\tdrawers?\n\n\t\t\t\t  DESMOND\n\t\t\tI don\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 700,
+        "availableBytes": 700,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 700,
+      "availableBytes": 700,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/f7/f7dc5fd64bf18fb36689b580f6914df33eb5416145b98930fe345744f3e0e1f7-0-1.txt.bin",
+      "sha256": "1d869ff41ecc37adb652f842961e55ac3b2dc8fa3861a546f53acf1f8e9246f1"
+    }
+  ]
+}

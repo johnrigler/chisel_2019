@@ -1,0 +1,20 @@
+{
+  "txid": "9b835df4077cecbd77ef126f16d898be39004b464608b84ed288818e5bef5d99",
+  "height": 566573,
+  "tx_index": 12,
+  "time": 1548304335,
+  "block_hash": "000000000000000006c8984b5999f1edbeb3a67340dbf7ba145331361a2cb120",
+  "summary": {
+    "transactionBytes": 346,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the best we can do in the protocol is freedom as in no limits, to create practical freedom in people's lives will take IRL action",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

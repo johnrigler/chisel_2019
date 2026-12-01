@@ -1,0 +1,20 @@
+{
+  "txid": "f130447d6cee0320d3929013ceb51f785a17b784b126a9cb00eb0aab6924b869",
+  "height": 567415,
+  "tx_index": 16,
+  "time": 1548809031,
+  "block_hash": "0000000000000000052228d91eb00850eb5b4dfe0811415cef56604792a239f4",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 11:1 I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

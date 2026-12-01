@@ -1,0 +1,20 @@
+{
+  "txid": "1be10dc8e54844f488696c9799ac3e42aa7f357d71bafb424937604f85a8d257",
+  "height": 567102,
+  "tx_index": 44,
+  "time": 1548622342,
+  "block_hash": "0000000000000000031b30e911056bbfe059ac8d39337a788fb6950bf25745b3",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: reddit's down, i guess i'll check the reddit data through some other server.. oh no wait, it's not the metanet, it's just DOWN down :(",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

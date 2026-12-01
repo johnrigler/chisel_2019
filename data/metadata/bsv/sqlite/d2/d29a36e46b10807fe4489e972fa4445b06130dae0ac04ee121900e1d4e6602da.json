@@ -1,0 +1,20 @@
+{
+  "txid": "d29a36e46b10807fe4489e972fa4445b06130dae0ac04ee121900e1d4e6602da",
+  "height": 566612,
+  "tx_index": 11,
+  "time": 1548330710,
+  "block_hash": "000000000000000007493ed0887547f87c46e9e1a3cb9d5959075ca5c532e8dc",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:7 Then said he to another, And how much owest thou? And he said, An hundred measures of wheat. And he said unto him, Take thy bill, and write fourscore.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

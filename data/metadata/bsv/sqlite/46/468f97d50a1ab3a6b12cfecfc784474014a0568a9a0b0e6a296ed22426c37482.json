@@ -1,0 +1,20 @@
+{
+  "txid": "468f97d50a1ab3a6b12cfecfc784474014a0568a9a0b0e6a296ed22426c37482",
+  "height": 569690,
+  "tx_index": 11,
+  "time": 1550172919,
+  "block_hash": "0000000000000000017f4af555549c05e7f8a9cda449c4e6add480f90ec9f74f",
+  "summary": {
+    "transactionBytes": 339,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "probably involving tether and Bitfinex. https://twitter.com/Cheirut/status/1095293319855378432?s=19",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

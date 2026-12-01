@@ -1,0 +1,49 @@
+{
+  "txid": "232ff69943be274c93bf61d57dfbb551d9e72213b0f4a4311e6e9cc3411a6513",
+  "height": 569017,
+  "tx_index": 13,
+  "time": 1549770526,
+  "block_hash": "0000000000000000010c7d30ca6c985a39681a85d810ad7d2b9e057bc1ea3db4",
+  "summary": {
+    "transactionBytes": 11833,
+    "dataBytes": 11588,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\nThe money button logo",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 11518,
+        "availableBytes": 11518,
+        "complete": true,
+        "encoding": "binary",
+        "name": "The money button logo"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 11518,
+      "availableBytes": 11518,
+      "complete": true,
+      "encoding": "binary",
+      "name": "The money button logo",
+      "path": "data/artifacts/bsv/23/232ff69943be274c93bf61d57dfbb551d9e72213b0f4a4311e6e9cc3411a6513-0-1.png.bin",
+      "sha256": "b63d21d6d435659cb2908ea4d3d788a707098a591c4ee18314992d61af70814e"
+    }
+  ]
+}

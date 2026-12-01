@@ -1,0 +1,20 @@
+{
+  "txid": "4eda2800c0fccd438fd57f79bf803896d5753b3ed87798063aa435c06448592b",
+  "height": 567217,
+  "tx_index": 200,
+  "time": 1548684529,
+  "block_hash": "00000000000000000273caac939cc1ebfa72e3a3304def36b685a3d2150b75ce",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 17:1 Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

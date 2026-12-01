@@ -1,0 +1,49 @@
+{
+  "txid": "c13b2ea73f73c106bb9b57a20be6326ff445462163f1e4125fcd4afcde1d1f88",
+  "height": 569101,
+  "tx_index": 21,
+  "time": 1549828425,
+  "block_hash": "000000000000000004cf9818088ef05cbb959f2e697d5003b5426f57a0d6a205",
+  "summary": {
+    "transactionBytes": 41982,
+    "dataBytes": 41772,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<script language=\"javascript\">\n<!--\n// source code :) //\ndocument.write(unescape('%3C%21%44%4F%43%54%59%50%45%20%68%74%6D%6C%3E%0A%3C%68%74%6D%6C%20%6C%61%6E%67%3D%22%22%3E%0A%20%20%3C%68%65%61%64%3E%0A%20%20%20%20%3C%6D%65%74%61%20%68%74%74%70%2D%65%71%75%69%76%3D%22%63%6F%6E%74%65%6E%74%2D%74%79%70%65%22%20%63%6F%6E%74%65%6E%74%3D%22%74%65%78%74%2F%68%74%6D%6C%3B%20%63%68%61%72%73%65%74%3D%75%74%66%2D%38%22%3E%0A%20%20%20%20%3C%6D%65%74%61%20%68%74%74%70%2D%65%71%75%69%76%3D%22%58%2D%55%41%2D%43%6F%6D%70%\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 41724,
+        "availableBytes": 41724,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 41724,
+      "availableBytes": 41724,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/c1/c13b2ea73f73c106bb9b57a20be6326ff445462163f1e4125fcd4afcde1d1f88-0-1.html.bin",
+      "sha256": "bfdbd6f3350f507eb489776582ed5d59d6a905c1af6c6807069cca90c0221e98"
+    }
+  ]
+}

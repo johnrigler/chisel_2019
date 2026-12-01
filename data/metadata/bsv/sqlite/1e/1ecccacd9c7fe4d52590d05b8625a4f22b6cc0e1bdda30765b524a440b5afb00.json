@@ -1,0 +1,20 @@
+{
+  "txid": "1ecccacd9c7fe4d52590d05b8625a4f22b6cc0e1bdda30765b524a440b5afb00",
+  "height": 567173,
+  "tx_index": 17,
+  "time": 1548660143,
+  "block_hash": "000000000000000005ea00c73ae8e85fba53f40f8a92faf4a631ce34d3dd0b0f",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:36 For David, after he had served his own generation by the will of God, fell on sleep, and was laid unto his fathers, and saw corruption:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

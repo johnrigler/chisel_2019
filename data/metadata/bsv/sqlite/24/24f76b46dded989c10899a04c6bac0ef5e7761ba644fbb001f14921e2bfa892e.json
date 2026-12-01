@@ -1,0 +1,20 @@
+{
+  "txid": "24f76b46dded989c10899a04c6bac0ef5e7761ba644fbb001f14921e2bfa892e",
+  "height": 568203,
+  "tx_index": 18,
+  "time": 1549285087,
+  "block_hash": "0000000000000000068e218d5b66d25976cb9e89ca056c035a367ab544d192c2",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 4:7 And the first beast was like a lion, and the second beast like a calf, and the third beast had a face as a man, and the fourth beast was like a flying eagle.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

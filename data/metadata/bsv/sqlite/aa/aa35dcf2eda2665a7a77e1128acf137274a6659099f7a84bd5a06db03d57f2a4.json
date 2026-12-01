@@ -1,0 +1,20 @@
+{
+  "txid": "aa35dcf2eda2665a7a77e1128acf137274a6659099f7a84bd5a06db03d57f2a4",
+  "height": 567636,
+  "tx_index": 7,
+  "time": 1548939905,
+  "block_hash": "000000000000000002aff1b9dc300d9f5c3d964e10ec3c9cfa08da06183aefd5",
+  "summary": {
+    "transactionBytes": 445,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 7:12 Wherefore, though I wrote unto you, I did it not for his cause that had done the wrong, nor for his cause that suffered wrong, but that our care for you in the sight of God might appear unto you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

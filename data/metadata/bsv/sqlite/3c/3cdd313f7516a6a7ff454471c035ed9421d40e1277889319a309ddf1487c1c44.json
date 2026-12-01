@@ -1,0 +1,20 @@
+{
+  "txid": "3cdd313f7516a6a7ff454471c035ed9421d40e1277889319a309ddf1487c1c44",
+  "height": 566586,
+  "tx_index": 125,
+  "time": 1548314181,
+  "block_hash": "0000000000000000044a19b4d9cc89b8bfe5121c51e20e7cac9cd9d16e5eae17",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 13:14 And the ruler of the synagogue answered with indignation, because that Jesus had healed on the sabbath day, and said unto the people, There are six days in which men ought to work: in them therefore ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

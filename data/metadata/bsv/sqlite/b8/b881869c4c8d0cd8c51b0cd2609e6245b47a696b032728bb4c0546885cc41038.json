@@ -1,0 +1,20 @@
+{
+  "txid": "b881869c4c8d0cd8c51b0cd2609e6245b47a696b032728bb4c0546885cc41038",
+  "height": 568084,
+  "tx_index": 6,
+  "time": 1549211751,
+  "block_hash": "0000000000000000067b8fcde551dbd206a91dc3ad3a83ca8220609d98777650",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 1:18 Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold, from your vain conversation received by tradition from your fathers;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

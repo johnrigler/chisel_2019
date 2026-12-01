@@ -1,0 +1,20 @@
+{
+  "txid": "227510ae676d6094aac1ff5a45efb6270246cfc26feffbf85cb00696b12ae004",
+  "height": 568405,
+  "tx_index": 52,
+  "time": 1549397072,
+  "block_hash": "0000000000000000029ec21bed097f0601dadaef10ee1864de96300037a50931",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Lol the implication was that Calvin controls the grand majority of nodes. Of course it's easy to broadcast changes to SV, just call Centralized Calvin. https://sv.coin.dance/nodes",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

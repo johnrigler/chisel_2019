@@ -1,0 +1,20 @@
+{
+  "txid": "74f7b0ce9c3c7026fb90050ae892344cd55f97c4bd90758f33c21e31b21c85a4",
+  "height": 568154,
+  "tx_index": 22,
+  "time": 1549257651,
+  "block_hash": "000000000000000001a2ae47cc78adefb094212eecdc50b36e1768a4ba5e2411",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:6 This is he that came by water and blood, even Jesus Christ; not by water only, but by water and blood. And it is the Spirit that beareth witness, because the Spirit is truth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

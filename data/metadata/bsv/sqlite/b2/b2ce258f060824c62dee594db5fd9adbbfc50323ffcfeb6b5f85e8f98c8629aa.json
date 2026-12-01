@@ -1,0 +1,20 @@
+{
+  "txid": "b2ce258f060824c62dee594db5fd9adbbfc50323ffcfeb6b5f85e8f98c8629aa",
+  "height": 567359,
+  "tx_index": 77,
+  "time": 1548779093,
+  "block_hash": "0000000000000000033215129c876a35b980141db6fc30a12d882a410cee5ee5",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "variables that are all gathered from on chain data which is the actual economic participants of each chain This is harder to manipulate and fake since these chains are decentralized",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

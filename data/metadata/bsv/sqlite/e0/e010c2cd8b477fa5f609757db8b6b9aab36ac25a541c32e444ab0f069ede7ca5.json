@@ -1,0 +1,20 @@
+{
+  "txid": "e010c2cd8b477fa5f609757db8b6b9aab36ac25a541c32e444ab0f069ede7ca5",
+  "height": 566519,
+  "tx_index": 60,
+  "time": 1548266193,
+  "block_hash": "000000000000000002fabbcf855f89725bfdf7f1f91b68bb807ed92e51520bd9",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:29 (For he had commanded the unclean spirit to come out of the man. For oftentimes it had caught him: and he was kept bound with chains and in fetters; and he brake the bands, and was driven of the devil ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

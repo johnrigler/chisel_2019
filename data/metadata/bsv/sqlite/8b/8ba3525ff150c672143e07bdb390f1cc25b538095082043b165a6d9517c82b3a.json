@@ -1,0 +1,49 @@
+{
+  "txid": "8ba3525ff150c672143e07bdb390f1cc25b538095082043b165a6d9517c82b3a",
+  "height": 567430,
+  "tx_index": 78,
+  "time": 1548823189,
+  "block_hash": "000000000000000004913adda942b88d346a0800c64f713358e6e676b769b314",
+  "summary": {
+    "transactionBytes": 28441,
+    "dataBytes": 28199,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html><head>\n<title>Money Button</title>\n<style>@media print {#ghostery-purple-box {display:none !important}}</style><style>@media print {#ghostery-purple-box {display:none !important}}</style></head>\n<body>\n<div id=\"generation-div\">Generation <span id=\"generation-span\">3</span></div>\n<div id=\"money-button\"></div>\n<div id=\"results\"></div>\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script><div id=\"ghostery-purple-box\" class=\"ghostery-bottom ghostery-right ghostery-none ghostery-collapsed\"><di\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 28156,
+        "availableBytes": 28156,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 28156,
+      "availableBytes": 28156,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/8b/8ba3525ff150c672143e07bdb390f1cc25b538095082043b165a6d9517c82b3a-0-1.html.bin",
+      "sha256": "3aaddb8ecc2742de228e7ab911fcffac2f181c8a63f285f174e8317b8f187085"
+    }
+  ]
+}

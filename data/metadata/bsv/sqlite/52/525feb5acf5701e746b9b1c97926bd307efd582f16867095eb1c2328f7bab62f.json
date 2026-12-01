@@ -1,0 +1,20 @@
+{
+  "txid": "525feb5acf5701e746b9b1c97926bd307efd582f16867095eb1c2328f7bab62f",
+  "height": 567430,
+  "tx_index": 26,
+  "time": 1548823189,
+  "block_hash": "000000000000000004913adda942b88d346a0800c64f713358e6e676b769b314",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 14:5 One man esteemeth one day above another: another esteemeth every day alike. Let every man be fully persuaded in his own mind.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

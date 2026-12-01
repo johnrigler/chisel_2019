@@ -1,0 +1,20 @@
+{
+  "txid": "177fe1c66518c9f2766ff183a254dccce8f65cf8631b155ca47884f853768325",
+  "height": 566547,
+  "tx_index": 141,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Doge: @what is this I think it matters who you are paying. In a poison block attack you are paying another miner where as in a 51 percent attack you are paying yourself.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

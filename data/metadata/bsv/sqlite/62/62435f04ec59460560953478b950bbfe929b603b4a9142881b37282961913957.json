@@ -1,0 +1,20 @@
+{
+  "txid": "62435f04ec59460560953478b950bbfe929b603b4a9142881b37282961913957",
+  "height": 568064,
+  "tx_index": 39,
+  "time": 1549200428,
+  "block_hash": "00000000000000000067ea23193ef1efe3e8b2dfbabdb8040f0150499be0f22f",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Difference of data flow. Others: User -> Web -> DB. Memo: User -> DB(Blockchain) -> Web. Because the DB is running on p2p network, anybody can recover memo from blkchain.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

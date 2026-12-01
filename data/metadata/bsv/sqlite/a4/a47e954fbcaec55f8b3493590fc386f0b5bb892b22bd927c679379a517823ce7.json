@@ -1,0 +1,20 @@
+{
+  "txid": "a47e954fbcaec55f8b3493590fc386f0b5bb892b22bd927c679379a517823ce7",
+  "height": 569025,
+  "tx_index": 27,
+  "time": 1549776693,
+  "block_hash": "000000000000000002cc43ff3a009c78421204ed12a28ee879193dd56a7daabf",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "moneybutton.com\nutf8\n123chat adam: matrix rain https://www.pagereturn.com/cb9530cb380c95f1eaead5863f776e3ee4b57ed748c1302e4678231159a571c9",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

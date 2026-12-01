@@ -1,0 +1,20 @@
+{
+  "txid": "3ad8550bff7ef2bf84d3f881012b9aae3e372a63601505c12ad51d8213fa8ea6",
+  "height": 567011,
+  "tx_index": 8,
+  "time": 1548575242,
+  "block_hash": "00000000000000000840f667fd644e65bb0aac26737c6ac8aa0145a0f4eaa7d4",
+  "summary": {
+    "transactionBytes": 441,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 1:11 Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

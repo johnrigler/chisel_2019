@@ -1,0 +1,20 @@
+{
+  "txid": "30683c9bf2500c5e7c5883f867ca061e9e12502e1180e141ef7185c135b8a0c5",
+  "height": 567966,
+  "tx_index": 7,
+  "time": 1549138130,
+  "block_hash": "000000000000000003abbef823b0a8be275e067a82022f5839adb9e9b514a6ee",
+  "summary": {
+    "transactionBytes": 752,
+    "dataBytes": 544,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{{B://8d1d2f84565df7f493fd23096beb9ec7fca44f7c6308b466917cd5d69b38e29a}}\n{{B://2a56e1a96aecacd15b96714601cf7918197b6e5543ad71620e492754d4130529}}\n{{B://53fb8aff8d9abd7e08dfaf9d77150ca147ce7494b0cfa1f7f256895b2eb04df2}}\n{{B://5ba7fb5ca40d3067d20e36351e84c3fc19f2a3267d61d3493d2ddb8008b1061b}}\n{{B://c8cbfdae512fb7ba63130ce131bce5a8e60199ca1b79caa9fc1516f6dffeedfd}}\n{{B://b5a89542c7e84dda4f5f3c2cc2e14d38de00e613ec87eebc1f2c5177bba73de9}}\n{{B://52a191b32a198203667b63a70ccaa88b7e8336fa2991cd2058002b8e15f4339f}}",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

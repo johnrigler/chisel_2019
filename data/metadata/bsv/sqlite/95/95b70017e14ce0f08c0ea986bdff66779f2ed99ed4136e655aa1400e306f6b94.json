@@ -1,0 +1,20 @@
+{
+  "txid": "95b70017e14ce0f08c0ea986bdff66779f2ed99ed4136e655aa1400e306f6b94",
+  "height": 566925,
+  "tx_index": 14,
+  "time": 1548513649,
+  "block_hash": "000000000000000000f695a36b54d53818ac39cb3867b64b116f56b877469c2c",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:48 He that rejecteth me, and receiveth not my words, hath one that judgeth him: the word that I have spoken, the same shall judge him in the last day.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

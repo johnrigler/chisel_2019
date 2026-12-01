@@ -1,0 +1,20 @@
+{
+  "txid": "986499b82ba9c70c07a6585c859ed3785aa496007553c04ea9462390a196ac07",
+  "height": 567003,
+  "tx_index": 31,
+  "time": 1548569602,
+  "block_hash": "00000000000000000589b1b930b214840717a11bcb3cffb0106e6c962b7f42ca",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:31 But these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

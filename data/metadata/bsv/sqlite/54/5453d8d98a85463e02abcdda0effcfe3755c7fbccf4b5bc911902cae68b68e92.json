@@ -1,0 +1,49 @@
+{
+  "txid": "5453d8d98a85463e02abcdda0effcfe3755c7fbccf4b5bc911902cae68b68e92",
+  "height": 567391,
+  "tx_index": 38,
+  "time": 1548795470,
+  "block_hash": "0000000000000000035d48ad531072c3a8e9799ad7e61fb5d1cabf05552ac7ca",
+  "summary": {
+    "transactionBytes": 2901,
+    "dataBytes": 2690,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nUnderstanding the Laws of Thermodynamics\n========================================\n*by H G Wells*\n\nChapter 1: The Wringler affect\n==============================\n\nInteresting complexities occur many times throughout the day, but to uncover\none's self becomes almost an unbearable task.  Firstly one must look at himself\nand think, what could have been, if I had done A rather than B. Cumbersome\nthought process some may believe, however, considering the dynamic of the\nunderlying concept of morality, one doesn't h\ntext/markdown\nutf8\nUnderstanding the Laws of Thermodynamics",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 2599,
+        "availableBytes": 2599,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Understanding the Laws of Thermodynamics"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 2599,
+      "availableBytes": 2599,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Understanding the Laws of Thermodynamics",
+      "path": "data/artifacts/bsv/54/5453d8d98a85463e02abcdda0effcfe3755c7fbccf4b5bc911902cae68b68e92-0-1.md.bin",
+      "sha256": "28937669614d6bb56c4c59159df7724f1a3ceed569211c00b413a7ea7242fae4"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "59fc86cbde81201ba9cbda192e45e077795af2305c5ab143c2de202b838398c1",
+  "height": 566663,
+  "tx_index": 48,
+  "time": 1548359989,
+  "block_hash": "000000000000000000555d09d01ccbab5f32e607c20c3f480e846f8ab35b1143",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mboyd1: Bob - pagereturn doesn't render it yet but I bet it will get an update https://www.pagereturn.com/edda3c1dac914008512461edb3ac57204912481bae8d920531997cc84a8fb339",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

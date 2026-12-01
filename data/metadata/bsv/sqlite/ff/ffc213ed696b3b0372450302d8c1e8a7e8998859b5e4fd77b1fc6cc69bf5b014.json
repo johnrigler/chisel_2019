@@ -1,0 +1,49 @@
+{
+  "txid": "ffc213ed696b3b0372450302d8c1e8a7e8998859b5e4fd77b1fc6cc69bf5b014",
+  "height": 567408,
+  "tx_index": 27,
+  "time": 1548803449,
+  "block_hash": "000000000000000000315d0243ba51708c78e76b26cedc68e8f17f64a7a5d044",
+  "summary": {
+    "transactionBytes": 2959,
+    "dataBytes": 2749,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n <html>\n<head><title>Solution to the problem of inmates with one cell and a light</title></head>\n<body><h4>\nLight is turned off.<br>\nThere are 25 inmates.<br>\nwarders are transporting them to the cell with the light at random.<br>\ninmate_A is the one that turns the light on.<br>\ninmates B, C, D, ... , are only turning the light off, but only the first time they come to the cell.</h4><br><br><hr>\n\n<?php\n\n$time_start = microtime(true);\n$i = 0;\n$luc = 0;\n$stevec_prizigov = 0;\n\n$Inmatei = array (1=> \"inmate_A\",\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 2700,
+        "availableBytes": 2700,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 2700,
+      "availableBytes": 2700,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/ff/ffc213ed696b3b0372450302d8c1e8a7e8998859b5e4fd77b1fc6cc69bf5b014-0-1.txt.bin",
+      "sha256": "3da67f14c1a6e12f1dfc740c93c3a203843e6455626299ad10148965d6763c6e"
+    }
+  ]
+}

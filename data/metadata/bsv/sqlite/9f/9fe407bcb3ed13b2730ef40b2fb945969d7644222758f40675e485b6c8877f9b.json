@@ -1,0 +1,20 @@
+{
+  "txid": "9fe407bcb3ed13b2730ef40b2fb945969d7644222758f40675e485b6c8877f9b",
+  "height": 567733,
+  "tx_index": 16,
+  "time": 1548991732,
+  "block_hash": "000000000000000003ded9df0c654ecabe172ff28da93a8b24c3416391a5eea1",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 1:4 According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

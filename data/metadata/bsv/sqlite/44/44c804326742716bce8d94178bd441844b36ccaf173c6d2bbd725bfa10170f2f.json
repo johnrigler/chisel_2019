@@ -1,0 +1,20 @@
+{
+  "txid": "44c804326742716bce8d94178bd441844b36ccaf173c6d2bbd725bfa10170f2f",
+  "height": 566790,
+  "tx_index": 52,
+  "time": 1548435710,
+  "block_hash": "000000000000000005ede2dd7434a48a51230ab26995ef0f30e1fa3b157aaa02",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: why on earth would we believe you that happened if you're not pointing to a particular record in a particular block so we can all read along",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

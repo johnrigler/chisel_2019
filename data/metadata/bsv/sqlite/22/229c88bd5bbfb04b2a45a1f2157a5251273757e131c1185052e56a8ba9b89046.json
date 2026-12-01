@@ -1,0 +1,20 @@
+{
+  "txid": "229c88bd5bbfb04b2a45a1f2157a5251273757e131c1185052e56a8ba9b89046",
+  "height": 566618,
+  "tx_index": 22,
+  "time": 1548336314,
+  "block_hash": "000000000000000004443effbf3f104af1175e13fe2f40245dd23b3b5515c54b",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 17:7 But which of you, having a servant plowing or feeding cattle, will say unto him by and by, when he is come from the field, Go and sit down to meat?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "864601aeeb108fc36086a2f9369cdd08a8588f354e1d82c4234b10ef8be07501",
+  "height": 567289,
+  "tx_index": 26,
+  "time": 1548733324,
+  "block_hash": "000000000000000004235bf47ed6084cbd76da60a8bba3dc57a2e4ecf7e5ab17",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 24:23 And he commanded a centurion to keep Paul, and to let him have liberty, and that he should forbid none of his acquaintance to minister or come unto him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "1290ba8a298a28f31a87f74835b1282accfb47da1391eb9b21d62d9d860b6177",
+  "height": 567759,
+  "tx_index": 44,
+  "time": 1549011022,
+  "block_hash": "000000000000000004741f9f1beb3a976062a54631380d4fd7bcd9fe1b1dbef1",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BSV want to get as close to the protocol as initially described and released by Satoshi. Removing unnecessary changes and limits added later by core. ABC wants further constant changes",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

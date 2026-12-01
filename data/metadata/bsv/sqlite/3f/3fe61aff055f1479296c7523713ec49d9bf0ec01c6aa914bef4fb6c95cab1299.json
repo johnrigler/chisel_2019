@@ -1,0 +1,20 @@
+{
+  "txid": "3fe61aff055f1479296c7523713ec49d9bf0ec01c6aa914bef4fb6c95cab1299",
+  "height": 567760,
+  "tx_index": 68,
+  "time": 1549011862,
+  "block_hash": "0000000000000000050608678c9bac9b56116871b136037237eefb2a6006b2d4",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 180,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I wrote a bit about sustainability of bitcoins security model and why opening doors to second layer may not be the best idea in the long term.\n\nhttps://link.medium.com/GPlhGx8RWT",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

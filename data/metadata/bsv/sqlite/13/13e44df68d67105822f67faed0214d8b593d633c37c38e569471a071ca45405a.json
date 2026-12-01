@@ -1,0 +1,20 @@
+{
+  "txid": "13e44df68d67105822f67faed0214d8b593d633c37c38e569471a071ca45405a",
+  "height": 566592,
+  "tx_index": 32,
+  "time": 1548318531,
+  "block_hash": "00000000000000000721b24e4ab87c9dc4c5c53406b05ab09efa5195f2f90ec1",
+  "summary": {
+    "transactionBytes": 339,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "hello world: Are OP_RETURN transactions free or do they have a cost, if so... does the cost vary based on the length of the submission?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "8ca9aaa4ebf526cc5b7a3d9a99a91818221385d7fc2257eba076f8e356835b67",
+  "height": 566673,
+  "tx_index": 55,
+  "time": 1548362389,
+  "block_hash": "000000000000000002846cd7e44f7f860f53bc15a0d730287ebe7d54cf39dfb9",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:21 And they asked him, saying, Master, we know that thou sayest and teachest rightly, neither acceptest thou the person of any, but teachest the way of God truly:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "2f0f5c12bcc86edce82577b80b5868ed342b84551740f82bedf35fb918364d34",
+  "height": 567242,
+  "tx_index": 18,
+  "time": 1548703670,
+  "block_hash": "00000000000000000334529302027b5aa895369d40c2b309ece2f093e0d003f3",
+  "summary": {
+    "transactionBytes": 889,
+    "dataBytes": 681,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<title>OnChain Serverless Webpage</title>\n\n<body>\n<center>\n\t\n\ttest simple serverless website\n\t<br>\n\t\n\t<img src='b://eec09dc90e86fe03eeb9222595c910d508e9380401605fe80cb973bcd0ea0c17'>\n\t\n\t<!-- This line should go where you want to put your button -->\n<div class=\"money-button\"\n  data-to=\"706\"\n  data-amount=\".50\"\n  data-currency=\"USD\"\n  data-label=\"Tip\"\n  data-client-identifier=\"066f434d69de9157a398c978054e9185\"\n  data-button-id=\"1548700131578\"\n  data-button-data=\"{}\"\n  data-type=\"tip\"\n></div>\n<!-\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 638,
+        "availableBytes": 638,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 638,
+      "availableBytes": 638,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/2f/2f0f5c12bcc86edce82577b80b5868ed342b84551740f82bedf35fb918364d34-0-1.html.bin",
+      "sha256": "5f9486979ce831e214801ba9e42e05ebe60986a768dc22ae4dee324250280b1d"
+    }
+  ]
+}

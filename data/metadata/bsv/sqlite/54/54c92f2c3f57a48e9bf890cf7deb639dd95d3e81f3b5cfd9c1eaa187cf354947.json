@@ -1,0 +1,20 @@
+{
+  "txid": "54c92f2c3f57a48e9bf890cf7deb639dd95d3e81f3b5cfd9c1eaa187cf354947",
+  "height": 568960,
+  "tx_index": 16,
+  "time": 1549737832,
+  "block_hash": "0000000000000000079159eab6d36c99e49e0d82b319d24ef5a4f893dbe961c4",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: I think that's a really cool feature of private channels on Bitchat, participants need to fund the private channel so long as dust limits exist.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

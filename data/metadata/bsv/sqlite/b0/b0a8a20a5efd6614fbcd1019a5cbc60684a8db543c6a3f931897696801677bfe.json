@@ -1,0 +1,20 @@
+{
+  "txid": "b0a8a20a5efd6614fbcd1019a5cbc60684a8db543c6a3f931897696801677bfe",
+  "height": 566519,
+  "tx_index": 59,
+  "time": 1548266193,
+  "block_hash": "000000000000000002fabbcf855f89725bfdf7f1f91b68bb807ed92e51520bd9",
+  "summary": {
+    "transactionBytes": 430,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:28 When he saw Jesus, he cried out, and fell down before him, and with a loud voice said, What have I to do with thee, Jesus, thou Son of God most high? I beseech thee, torment me not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "80013d5359d9c6bfecb9a731f52915916610a97da63b94c9066ce75ede59da21",
+  "height": 566551,
+  "tx_index": 195,
+  "time": 1548291024,
+  "block_hash": "00000000000000000372455c97769cb80d5adf588c95a548f83b0aadc5e95b63",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 11:1 And it came to pass, that, as he was praying in a certain place, when he ceased, one of his disciples said unto him, Lord, teach us to pray, as John also taught his disciples.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

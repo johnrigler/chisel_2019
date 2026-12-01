@@ -1,0 +1,20 @@
+{
+  "txid": "a3a7d4273b187248269b9b9a78af7732ba761b774c6a95fee21a7df4038c2a20",
+  "height": 567937,
+  "tx_index": 38,
+  "time": 1549121689,
+  "block_hash": "000000000000000003f9943e20fcb2f7337242a49d661234d5c628d478b832db",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Titus 1:5 For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

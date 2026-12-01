@@ -1,0 +1,20 @@
+{
+  "txid": "3eb70d63b6460e31040c7239d0f5bc9f1f271fe1694a9b8f2777601a6c77b054",
+  "height": 566548,
+  "tx_index": 166,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 340,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "KEK: Adolf Hitler was a nice man. He loved his people and his country more than himself. He paid the ultimate price for them, his life.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

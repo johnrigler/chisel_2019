@@ -1,0 +1,20 @@
+{
+  "txid": "916cb0d9ca1c900c761bea637f2f90c08bc53f56687ffe4cad6bb454153417f5",
+  "height": 567696,
+  "tx_index": 4,
+  "time": 1548971491,
+  "block_hash": "000000000000000002b8ce668409fe467f58b93fc609fd84bed69999c563d325",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Gal 2:20 I am crucified with Christ: neverthless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

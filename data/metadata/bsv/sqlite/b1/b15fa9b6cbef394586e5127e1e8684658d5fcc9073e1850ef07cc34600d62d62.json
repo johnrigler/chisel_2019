@@ -1,0 +1,49 @@
+{
+  "txid": "b15fa9b6cbef394586e5127e1e8684658d5fcc9073e1850ef07cc34600d62d62",
+  "height": 567605,
+  "tx_index": 18,
+  "time": 1548920045,
+  "block_hash": "000000000000000003a36e3b59c9e12aa10f31683b6d36adb1f96601ec95f876",
+  "summary": {
+    "transactionBytes": 13931,
+    "dataBytes": 13721,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/************************************************************************\n * Circular Web Audio Buffer Queue\n */\nfunction CircularAudioBuffer(slots) {\n    slots = slots || 24;\n    // number of buffers\n    this.slots = slots;\n    this.buffers = new Array(slots);\n    \n    this.reset();\n    \n    for (var i = 0; i < this.slots; i++) {\n        var buffer = audioCtx.createBuffer(channels, BUFFER, SAMPLE_RATE);\n        this.buffers[i] = buffer;\n    }\n}\n\n// pseudo empty all buffers\nCircularAudioBuffer.prototype.res\ntext/javascript\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 13667,
+        "availableBytes": 13667,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 13667,
+      "availableBytes": 13667,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/b1/b15fa9b6cbef394586e5127e1e8684658d5fcc9073e1850ef07cc34600d62d62-0-1.js.bin",
+      "sha256": "9392595bb6de85ff79bbc45b1e58226d04dcc6b6e419dc47c7b562fe3aae010e"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "af633506f7485e9caf138b5748a3a1dca2ef061160d05bc5fd1ebd9d6c04b784",
+  "height": 567352,
+  "tx_index": 24,
+  "time": 1548772521,
+  "block_hash": "000000000000000005affc3b1e4a4fef562af29be8d29d3d3fddb239de2a44b2",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 3:20 Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

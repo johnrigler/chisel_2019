@@ -1,0 +1,20 @@
+{
+  "txid": "9e57c613a30d37ab4bb22116c5ba0f54bdea519b611e9f896f9b1f6e8d167cb2",
+  "height": 569452,
+  "tx_index": 90,
+  "time": 1550036068,
+  "block_hash": "00000000000000000154f6e48ed6978501a534de31e755963f633aa14c607679",
+  "summary": {
+    "transactionBytes": 357,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Withdraw from LN to get BTC ? Or withdraw from BTC to get fiat ? It's not surprising that you need KYC to get BTC ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

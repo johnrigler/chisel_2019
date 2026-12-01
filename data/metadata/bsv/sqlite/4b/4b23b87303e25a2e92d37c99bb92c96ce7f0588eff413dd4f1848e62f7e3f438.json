@@ -1,0 +1,49 @@
+{
+  "txid": "4b23b87303e25a2e92d37c99bb92c96ce7f0588eff413dd4f1848e62f7e3f438",
+  "height": 568017,
+  "tx_index": 344,
+  "time": 1549168147,
+  "block_hash": "000000000000000003ee023ceaf938eda7c98cbfae50af4f7c971fd7e90dd98e",
+  "summary": {
+    "transactionBytes": 5825,
+    "dataBytes": 5614,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nSybil and Satoshi\nGo to the profile of Alex Fauvel\nAlex Fauvel\nJun 8, 2018\nIn 2012 Microsoft mathematicians wrote a paper called “On Bitcoin and Red Balloons”. In this paper they proved that any network architecture that requires 3 or more hops can be Sybil attacked.\n\nIn this article I will be breaking down how Microsoft determined these results and what exactly they mean. But first things first, let’s make sure we are all working on the same block.\n\nNomenclature\nSybil Attack: An attack by which an at\ntext/plain\nutf8\nalex-fauvel-sybil-and-satoshi.txt",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 5533,
+        "availableBytes": 5533,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "alex-fauvel-sybil-and-satoshi.txt"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 5533,
+      "availableBytes": 5533,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "alex-fauvel-sybil-and-satoshi.txt",
+      "path": "data/artifacts/bsv/4b/4b23b87303e25a2e92d37c99bb92c96ce7f0588eff413dd4f1848e62f7e3f438-0-1.txt.bin",
+      "sha256": "2912263b5e3d6fea88ca55c128d3993843f6315c746c4036f209cfa9b3c30e01"
+    }
+  ]
+}

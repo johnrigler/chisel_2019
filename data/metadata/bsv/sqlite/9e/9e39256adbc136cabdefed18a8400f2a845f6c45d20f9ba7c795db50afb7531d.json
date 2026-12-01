@@ -1,0 +1,20 @@
+{
+  "txid": "9e39256adbc136cabdefed18a8400f2a845f6c45d20f9ba7c795db50afb7531d",
+  "height": 566532,
+  "tx_index": 75,
+  "time": 1548274766,
+  "block_hash": "00000000000000000127ce1a69c6cf58229826c536bb5899927c487771b2ce1d",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:19 They answering said, John the Baptist; but some say, Elias; and others say, that one of the old prophets is risen again.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

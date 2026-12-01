@@ -1,0 +1,20 @@
+{
+  "txid": "d7b4cb9ba1770b3ec8d25942926ac47f180721d6421a67e429836795bc533320",
+  "height": 566530,
+  "tx_index": 45,
+  "time": 1548273305,
+  "block_hash": "0000000000000000073955614591ce1a75ae3a20c8c4a22756a79420f675b187",
+  "summary": {
+    "transactionBytes": 337,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: I have 2 of them currently I can rotate between, this is actually just to transport transactions reliably over this network.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

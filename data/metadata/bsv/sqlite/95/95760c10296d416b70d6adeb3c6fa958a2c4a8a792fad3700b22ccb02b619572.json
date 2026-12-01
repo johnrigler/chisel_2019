@@ -1,0 +1,20 @@
+{
+  "txid": "95760c10296d416b70d6adeb3c6fa958a2c4a8a792fad3700b22ccb02b619572",
+  "height": 567434,
+  "tx_index": 17,
+  "time": 1548825529,
+  "block_hash": "0000000000000000046a8edce04519f68317b2837a7b12b01d587727125942c5",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 14:21 It is good neither to eat flesh, nor to drink wine, nor any thing whereby thy brother stumbleth, or is offended, or is made weak.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

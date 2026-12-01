@@ -1,0 +1,20 @@
+{
+  "txid": "e6627fe914f0b0b3aae48512ef7dc06c4f150249d7610d7d03a69f18942c6df8",
+  "height": 566849,
+  "tx_index": 52,
+  "time": 1548467542,
+  "block_hash": "00000000000000000136a3397862b36a64569cf5c877ee6a8f359b7f91686283",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It essentially helps 0-conf transactions by protecting against double spends, and will likely help block propagation and scaling. I think it also might prevent some other problems.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

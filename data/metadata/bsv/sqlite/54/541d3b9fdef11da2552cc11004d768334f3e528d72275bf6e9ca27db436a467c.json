@@ -1,0 +1,20 @@
+{
+  "txid": "541d3b9fdef11da2552cc11004d768334f3e528d72275bf6e9ca27db436a467c",
+  "height": 566785,
+  "tx_index": 124,
+  "time": 1548431661,
+  "block_hash": "0000000000000000001b8eaafebd80ce7e3ddca9971f77ddf2f73d562b4007c5",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 171,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Sent you 100,000 satoshis BSV tip but you can only see in the Memo SV version. Enjoy! idk what other wallet would allow importing funds. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

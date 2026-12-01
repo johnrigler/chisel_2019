@@ -1,0 +1,20 @@
+{
+  "txid": "3596d124a184a3e17c85bebc77097c3f67afc077c066c4771025e5c3ccaffdd1",
+  "height": 568956,
+  "tx_index": 38,
+  "time": 1549736784,
+  "block_hash": "0000000000000000010321394482580422b2d7218dbd66e79df01e1d624b732b",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: Once I fix simulcasting I will open up the server to outside IRC networks and get the MUD hooked up on a channel for us.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

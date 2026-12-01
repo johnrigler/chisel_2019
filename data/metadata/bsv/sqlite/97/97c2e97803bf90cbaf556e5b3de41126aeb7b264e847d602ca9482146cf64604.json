@@ -1,0 +1,20 @@
+{
+  "txid": "97c2e97803bf90cbaf556e5b3de41126aeb7b264e847d602ca9482146cf64604",
+  "height": 566874,
+  "tx_index": 24,
+  "time": 1548480666,
+  "block_hash": "000000000000000006f4613fa3e1166f63b0f3e3228ac72e67be302d12bec737",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 9:7 And said unto him, Go, wash in the pool of Siloam, (which is by interpretation, Sent.) He went his way therefore, and washed, and came seeing.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

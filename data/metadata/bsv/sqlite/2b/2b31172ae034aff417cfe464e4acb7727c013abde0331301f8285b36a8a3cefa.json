@@ -1,0 +1,20 @@
+{
+  "txid": "2b31172ae034aff417cfe464e4acb7727c013abde0331301f8285b36a8a3cefa",
+  "height": 566499,
+  "tx_index": 12,
+  "time": 1548251601,
+  "block_hash": "00000000000000000415dc7bf5754d4a9021552aaf9e772617a27f91a5e4e804",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:49 But he that heareth, and doeth not, is like a man that without a foundation built an house upon the earth; against which the stream did beat vehemently, and immediately it fell; and the ruin of that ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

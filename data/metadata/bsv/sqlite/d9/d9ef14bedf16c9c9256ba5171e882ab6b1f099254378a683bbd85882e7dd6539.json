@@ -1,0 +1,20 @@
+{
+  "txid": "d9ef14bedf16c9c9256ba5171e882ab6b1f099254378a683bbd85882e7dd6539",
+  "height": 567060,
+  "tx_index": 60,
+  "time": 1548598447,
+  "block_hash": "000000000000000004339d3adef377c9750de5ce0a1f994a023418b76a9bc87e",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 4:36 And Joses, who by the apostles was surnamed Barnabas, (which is, being interpreted, The son of consolation,) a Levite, and of the country of Cyprus,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

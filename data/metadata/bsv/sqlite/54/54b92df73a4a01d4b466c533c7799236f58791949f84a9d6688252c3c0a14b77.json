@@ -1,0 +1,20 @@
+{
+  "txid": "54b92df73a4a01d4b466c533c7799236f58791949f84a9d6688252c3c0a14b77",
+  "height": 566521,
+  "tx_index": 43,
+  "time": 1548267954,
+  "block_hash": "00000000000000000485bfd21d7084c29bd129dfd868064282855442941221fc",
+  "summary": {
+    "transactionBytes": 443,
+    "dataBytes": 206,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:37 Then the whole multitude of the country of the Gadarenes round about besought him to depart from them; for they were taken with great fear: and he went up into the ship, and returned back again.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

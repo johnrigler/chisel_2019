@@ -1,0 +1,20 @@
+{
+  "txid": "b5b55c76f74be90ca67abe9c56fbdb513846f87b6c1e5a13be2b7c32581b0737",
+  "height": 568048,
+  "tx_index": 12,
+  "time": 1549189025,
+  "block_hash": "000000000000000006fecc07cc35e3a74c035fdf4e7a518f2a28443ea94e9da9",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "you don't lose the followers you have accumulated, when you switch to using a different social network that uses memo's protocol",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

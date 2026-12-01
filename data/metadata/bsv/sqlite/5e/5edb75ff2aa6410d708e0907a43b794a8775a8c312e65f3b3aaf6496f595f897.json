@@ -1,0 +1,20 @@
+{
+  "txid": "5edb75ff2aa6410d708e0907a43b794a8775a8c312e65f3b3aaf6496f595f897",
+  "height": 567937,
+  "tx_index": 34,
+  "time": 1549121689,
+  "block_hash": "000000000000000003f9943e20fcb2f7337242a49d661234d5c628d478b832db",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Titus 1:1 Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God's elect, and the acknowledging of the truth which is after godliness;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

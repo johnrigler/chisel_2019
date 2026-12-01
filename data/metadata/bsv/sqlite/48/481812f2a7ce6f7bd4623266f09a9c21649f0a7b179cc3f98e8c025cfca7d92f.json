@@ -1,0 +1,20 @@
+{
+  "txid": "481812f2a7ce6f7bd4623266f09a9c21649f0a7b179cc3f98e8c025cfca7d92f",
+  "height": 569676,
+  "tx_index": 23,
+  "time": 1550163602,
+  "block_hash": "000000000000000002f3b7137a2c5ce0df53785c508896bd71d515b1d971f294",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I don't think decentralization matters much for wallets and apps. The bitcoin.com wallet is centralized, but it's a great wallet. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "728a13b2d28cdbc95875a82f284daa10b9b7a3a0d281b0e5691e5ae2d36857c4",
+  "height": 566734,
+  "tx_index": 7,
+  "time": 1548395511,
+  "block_hash": "000000000000000002eec8edc229f92bcc9758aae397fad8d4878f047ae5d407",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:48 And all the people that came together to that sight, beholding the things which were done, smote their breasts, and returned.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

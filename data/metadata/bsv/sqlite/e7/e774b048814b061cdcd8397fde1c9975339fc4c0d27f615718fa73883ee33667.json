@@ -1,0 +1,20 @@
+{
+  "txid": "e774b048814b061cdcd8397fde1c9975339fc4c0d27f615718fa73883ee33667",
+  "height": 567178,
+  "tx_index": 28,
+  "time": 1548662363,
+  "block_hash": "00000000000000000449fcd2d6d34b0e7f3145226232447e223fde02ef137226",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:46 Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

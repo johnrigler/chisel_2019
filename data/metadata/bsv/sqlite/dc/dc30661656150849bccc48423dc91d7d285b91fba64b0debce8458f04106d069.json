@@ -1,0 +1,20 @@
+{
+  "txid": "dc30661656150849bccc48423dc91d7d285b91fba64b0debce8458f04106d069",
+  "height": 566870,
+  "tx_index": 18,
+  "time": 1548478867,
+  "block_hash": "000000000000000001adfc762d3f379ca480ad29ec61425ef4ef74ca31262816",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Not by definition but I suspect it quickly degenerates into PoS. How else can you trust the Avalanche data for anything? Not surprisingly, AVA coin is PoS",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

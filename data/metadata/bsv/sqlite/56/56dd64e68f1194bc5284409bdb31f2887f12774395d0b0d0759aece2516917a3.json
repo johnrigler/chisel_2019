@@ -1,0 +1,20 @@
+{
+  "txid": "56dd64e68f1194bc5284409bdb31f2887f12774395d0b0d0759aece2516917a3",
+  "height": 567267,
+  "tx_index": 24,
+  "time": 1548718433,
+  "block_hash": "00000000000000000053ee73bc1f00ea8165962d13938ef7f4698201ca150cca",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 22:10 And I said, What shall I do, LORD? And the Lord said unto me, Arise, and go into Damascus; and there it shall be told thee of all things which are appointed for thee to do.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

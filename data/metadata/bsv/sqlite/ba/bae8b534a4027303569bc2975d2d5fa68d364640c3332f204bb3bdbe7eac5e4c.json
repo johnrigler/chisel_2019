@@ -1,0 +1,20 @@
+{
+  "txid": "bae8b534a4027303569bc2975d2d5fa68d364640c3332f204bb3bdbe7eac5e4c",
+  "height": 567074,
+  "tx_index": 22,
+  "time": 1548608331,
+  "block_hash": "0000000000000000097c2fdc3642aeaacfd38e2a4d9624546360f4700d434e2e",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 6:13 And set up false witnesses, which said, This man ceaseth not to speak blasphemous words against this holy place, and the law:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

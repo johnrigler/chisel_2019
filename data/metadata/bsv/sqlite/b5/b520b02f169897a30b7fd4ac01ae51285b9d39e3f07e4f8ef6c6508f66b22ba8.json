@@ -1,0 +1,20 @@
+{
+  "txid": "b520b02f169897a30b7fd4ac01ae51285b9d39e3f07e4f8ef6c6508f66b22ba8",
+  "height": 567197,
+  "tx_index": 21,
+  "time": 1548672742,
+  "block_hash": "0000000000000000050872e320773ebb6e1075aba9cd8f26d5fb3c09329ec6c6",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:25 It seemed good unto us, being assembled with one accord, to send chosen men unto you with our beloved Barnabas and Paul,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "90a6d1f940d95970ea2b1f7ee0eecba84e45616cf0771f4875696e2455453782",
+  "height": 567471,
+  "tx_index": 20,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 630,
+    "dataBytes": 420,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDESMOND\n\t\t\tAccidental?\n\n\t\t\t\t  STANLEY\n\t\t\tAgent Desmond, would you hold the\n\t\t\tfinger for me.  There's something up\n\t\t\tthere.\n\n\tHe gets whatever it is with a long set of tweezers.\n\n\t\t\t\t  DESMOND\n\t\t\tWhat is it?\n\n\t\t\t\t  STANLEY\n\t\t\tIt is a piece of paper with the letter \"T\"\n\t\t\timprinted on it.  Take a look.\n\n\tDesmond comes around and takes a look.\n\n\tINSERT: THE LETTER \"T\".\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 371,
+        "availableBytes": 371,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 371,
+      "availableBytes": 371,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/90/90a6d1f940d95970ea2b1f7ee0eecba84e45616cf0771f4875696e2455453782-0-1.txt.bin",
+      "sha256": "d26f7388892d41242dacb6d6e315aa9f4a1f3506dce0a661a0184496ad624dc1"
+    }
+  ]
+}

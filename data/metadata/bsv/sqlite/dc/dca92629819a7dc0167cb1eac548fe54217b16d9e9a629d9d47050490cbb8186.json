@@ -1,0 +1,20 @@
+{
+  "txid": "dca92629819a7dc0167cb1eac548fe54217b16d9e9a629d9d47050490cbb8186",
+  "height": 568298,
+  "tx_index": 21,
+  "time": 1549343886,
+  "block_hash": "0000000000000000022517e1ada89ef5509293c4c26106d51fdb655a950b0d19",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 22:14 Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

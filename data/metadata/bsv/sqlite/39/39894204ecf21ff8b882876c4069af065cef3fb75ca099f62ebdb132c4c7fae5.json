@@ -1,0 +1,20 @@
+{
+  "txid": "39894204ecf21ff8b882876c4069af065cef3fb75ca099f62ebdb132c4c7fae5",
+  "height": 567485,
+  "tx_index": 2,
+  "time": 1548850369,
+  "block_hash": "00000000000000000052a42fe6c3e0ddc518f2e831918a223b9ba263a04fedbb",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 4:6 And these things, brethren, I have in a figure transferred to myself and to Apollos for your sakes; that ye might learn in us not to think of men above that which is written, that no one of you be puffed ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "58f44548f37483fc576ab86835f5454ed78656a0f8ea9d2efe572f70e9e99e46",
+  "height": 569037,
+  "tx_index": 17,
+  "time": 1549786615,
+  "block_hash": "000000000000000005d4f9718efc26a5ba4d404c70ba53c253b72974fc0d3df8",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "\"LN is a whole lot of obfuscation and hocus pocus to accomplish in an overly complex way what bitcoin can do on-chain and at scale, as proven by tests with larger blocks. ... it is attempting to be forced onto users.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

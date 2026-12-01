@@ -1,0 +1,20 @@
+{
+  "txid": "bf3f0d6b532b0b49c148eb6abcd951f842d2ccdf7fda9ea3c061fa3f711b4e9a",
+  "height": 567130,
+  "tx_index": 20,
+  "time": 1548635783,
+  "block_hash": "000000000000000003d38b9ce08444c86ce447464ee7aafa7261ef3f734178c0",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: i've gotten a lot of people responding about all the data saying, \"but op_return can be trimmed\"-- iow, \"i don't believe it, they'll take it away again i'm sure\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

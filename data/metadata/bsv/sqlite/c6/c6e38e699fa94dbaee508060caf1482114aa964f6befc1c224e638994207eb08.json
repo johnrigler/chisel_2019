@@ -1,0 +1,20 @@
+{
+  "txid": "c6e38e699fa94dbaee508060caf1482114aa964f6befc1c224e638994207eb08",
+  "height": 566572,
+  "tx_index": 72,
+  "time": 1548304069,
+  "block_hash": "00000000000000000225af3917111498babcdbb3cfa0977cb2e9e878120e6bcc",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "score1more: so you're argument is that you will only use the daemon wallet?  and you need to download and validate the entire blockchain?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

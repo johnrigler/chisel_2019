@@ -1,0 +1,20 @@
+{
+  "txid": "a0db5e03981deb8c7e8787e19903e773490bad52b25035c3c6cbdc8eef621597",
+  "height": 566603,
+  "tx_index": 143,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the actual plan with LN is that \"Fee is 1%%22 https://medium.com/@ACINQ/strike-our-stripe-like-api-for-lightning-is-live-cd1dce76ce2e",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "8bf26261f7ebeec67b0ac5232a2d1ded77a1ddc67e0b422d2958f669ac8740d3",
+  "height": 567292,
+  "tx_index": 10,
+  "time": 1548735928,
+  "block_hash": "0000000000000000052bdd604232fc5b4476a9009274220e9d0b941f4f036f93",
+  "summary": {
+    "transactionBytes": 452,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:16 To whom I answered, It is not the manner of the Romans to deliver any man to die, before that he which is accused have the accusers face to face, and have licence to answer for himself concerning the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

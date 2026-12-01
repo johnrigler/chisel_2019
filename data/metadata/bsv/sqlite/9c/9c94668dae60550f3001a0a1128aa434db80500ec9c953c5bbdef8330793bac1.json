@@ -1,0 +1,49 @@
+{
+  "txid": "9c94668dae60550f3001a0a1128aa434db80500ec9c953c5bbdef8330793bac1",
+  "height": 567354,
+  "tx_index": 43,
+  "time": 1548773989,
+  "block_hash": "0000000000000000004b4a84bef517658d8f672ce93e29f39b49fcd4973dae42",
+  "summary": {
+    "transactionBytes": 5459,
+    "dataBytes": 5248,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nPutting Domain Names and Email On the Blockchain\n================================================\n\nIt would be cool if we could send money to a name instead of to a random-looking address. One way to do this is to invent a new protocol for names on the blockchain. Another way is to bootstrap DNS (domain names) on the blockchain. The latter is far superior due to the network effects of the existing DNS system.\n\nDomain names are a bit cumbersome for ordinary people to acquire, so a naming system for end-users\ntext/markdown\nutf8\ndomain-names-and-email-on-chain.markdown",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 5157,
+        "availableBytes": 5157,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "domain-names-and-email-on-chain.markdown"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 5157,
+      "availableBytes": 5157,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "domain-names-and-email-on-chain.markdown",
+      "path": "data/artifacts/bsv/9c/9c94668dae60550f3001a0a1128aa434db80500ec9c953c5bbdef8330793bac1-0-1.md.bin",
+      "sha256": "1284a920c5d44d931910a6f77d0ce2d43e0fcfcfa437b6b85bbe70790ac0023a"
+    }
+  ]
+}

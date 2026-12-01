@@ -1,0 +1,48 @@
+{
+  "txid": "40d04647b3a2e240a5e57ac549dbb61f6c78f6150c13d4db9d7bcc4cffc134d0",
+  "height": 567471,
+  "tx_index": 16,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 823,
+    "dataBytes": 613,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n17.  INT.  TINY MORGUE - DAY\n\n\tTeresa's body is on the platform in the middle of the room,  Stanley\n\thangs his recorder on the hooks at the end of the autopsy table and\n\tputs on rubber gloves.  Desmond opens Teresa Banks file.\n\n\t\t\t\t  DESMOND\n\t\t\t\t (reading)\n\t\t\tTeresa Banks lived at the Canyon\n\t\t\tTrailer Park for a month.  We'll check\n\t\t\tthat.  And worked as a waitress at Hap's\n\t\t\tTruck Stop.  Worked the Night Shift.\n\t\t\tGood place for dinner when we're thru\n\t\t\there, Sam.\n\t\t\t  (flips to another page)\n\t\t\tNo one\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 564,
+        "availableBytes": 564,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 564,
+      "availableBytes": 564,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/40/40d04647b3a2e240a5e57ac549dbb61f6c78f6150c13d4db9d7bcc4cffc134d0-0-1.txt.bin",
+      "sha256": "49a870e6244626839222d7da269cf301cf43a45eb125f48aecca996d4833f5b7"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "ccf052a6f4d79d7a3cf5e7b3058046dc8ef112af3efb394d7f4b65e123571814",
+  "height": 567413,
+  "tx_index": 33,
+  "time": 1548807713,
+  "block_hash": "000000000000000007e42d80440f4534fc64736f11c3884a7660c7b6024b5b47",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 10:12 For there is no difference between the Jew and the Greek: for the same Lord over all is rich unto all that call upon him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

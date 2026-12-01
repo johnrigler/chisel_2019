@@ -1,0 +1,20 @@
+{
+  "txid": "3b7c6637eb01bf8d0f8f79ddf8653241ec604ea3dabf6af0b2aef33798a456b1",
+  "height": 566930,
+  "tx_index": 19,
+  "time": 1548515749,
+  "block_hash": "000000000000000004eef297164cc643f1482af72967570efe4a78f8fb147731",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:8 Peter saith unto him, Thou shalt never wash my feet. Jesus answered him, If I wash thee not, thou hast no part with me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

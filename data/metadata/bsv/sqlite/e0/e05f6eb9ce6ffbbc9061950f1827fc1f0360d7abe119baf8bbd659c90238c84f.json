@@ -1,0 +1,20 @@
+{
+  "txid": "e05f6eb9ce6ffbbc9061950f1827fc1f0360d7abe119baf8bbd659c90238c84f",
+  "height": 566849,
+  "tx_index": 35,
+  "time": 1548467542,
+  "block_hash": "00000000000000000136a3397862b36a64569cf5c877ee6a8f359b7f91686283",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:42 Hath not the scripture said, That Christ cometh of the seed of David, and out of the town of Bethlehem, where David was?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

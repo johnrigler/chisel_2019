@@ -1,0 +1,20 @@
+{
+  "txid": "87efefe6628b66e900650e0f3ef908e1e6ed3efcd9f3878067024608c25b6c01",
+  "height": 568150,
+  "tx_index": 26,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:23 And this is his commandment, That we should believe on the name of his Son Jesus Christ, and love one another, as he gave us commandment.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

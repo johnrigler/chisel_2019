@@ -1,0 +1,20 @@
+{
+  "txid": "b42649aa7633c1825247b4ad199a3ebf2bcfe0456be0a87ae78f702406406b67",
+  "height": 566783,
+  "tx_index": 152,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 212,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: if we have something where you can start and fund private chats and invite people in who don't have bsv, that's great, because then they have to get bsv to get that power so they'll scramble for it XD",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

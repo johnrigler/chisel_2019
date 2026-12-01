@@ -1,0 +1,20 @@
+{
+  "txid": "9f6071797e1b7b96eb1fb5a52bc05c19d08b4260a6a7518f1827bb04cd89f7ed",
+  "height": 568052,
+  "tx_index": 26,
+  "time": 1549191169,
+  "block_hash": "000000000000000001ad716a656204a0ea56f8b459632cfadcca390471769a9e",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "James 1:12 Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

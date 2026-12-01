@@ -1,0 +1,48 @@
+{
+  "txid": "b632bcb933e22c8092a6900ebde4a7e780a898ba085c8da5b92edd036f194e97",
+  "height": 569663,
+  "tx_index": 19,
+  "time": 1550157485,
+  "block_hash": "000000000000000001302b9da22fcd629652dde61717c8220be836446f27e261",
+  "summary": {
+    "transactionBytes": 599,
+    "dataBytes": 389,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nascii\nbicomedia-favicon.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 320,
+        "availableBytes": 320,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "bicomedia-favicon.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 320,
+      "availableBytes": 320,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "bicomedia-favicon.png",
+      "path": "data/artifacts/bsv/b6/b632bcb933e22c8092a6900ebde4a7e780a898ba085c8da5b92edd036f194e97-0-1.png.bin",
+      "sha256": "be3daf3ef23d4a9349901cc406ee96ad23b748c9f2a26e9bb75f51e7d0e830e8"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "6e5f1e5dc2f0325c37ef0cf99a21c16aec4ee10583079b51408ac497c69da05f",
+  "height": 568680,
+  "tx_index": 6,
+  "time": 1549579369,
+  "block_hash": "000000000000000003e7f34ea9f2900dfb77ab41e82b8ebd5543c934f9dcbafa",
+  "summary": {
+    "transactionBytes": 1027,
+    "dataBytes": 783,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nIntroduction to A Course In Miracles\n\nThis is a course in miracles. It is a required course. Only the time you take it is voluntary.\nFree will does not mean that you can establish the curriculum. \nIt means only that you can elect what you want to take at a given time. \nThe course does not aim at teaching the meaning of love, for that is beyond what can be taught.\nIt does aim, however, at removing the blocks to the awareness of loves presence, \nwhich is your natural inheritance. The opposite of love is fear,\ntext/html\nutf8\nA Course In Miracles",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 716,
+        "availableBytes": 716,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "A Course In Miracles"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 716,
+      "availableBytes": 716,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "A Course In Miracles",
+      "path": "data/artifacts/bsv/6e/6e5f1e5dc2f0325c37ef0cf99a21c16aec4ee10583079b51408ac497c69da05f-0-1.html.bin",
+      "sha256": "b29b66df1a90bc7bdf6e89c9838b27912475afaccc3c8292c035473726f1657c"
+    }
+  ]
+}

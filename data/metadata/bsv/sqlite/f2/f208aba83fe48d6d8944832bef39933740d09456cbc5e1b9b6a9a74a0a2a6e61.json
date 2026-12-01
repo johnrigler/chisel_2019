@@ -1,0 +1,20 @@
+{
+  "txid": "f208aba83fe48d6d8944832bef39933740d09456cbc5e1b9b6a9a74a0a2a6e61",
+  "height": 566970,
+  "tx_index": 62,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:22 And when he had thus spoken, one of the officers which stood by struck Jesus with the palm of his hand, saying, Answerest thou the high priest so?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

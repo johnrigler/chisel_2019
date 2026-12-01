@@ -1,0 +1,20 @@
+{
+  "txid": "a1186a774651767fadd9610108414cd973cad740b010d3809aec85e1db79fadc",
+  "height": 567260,
+  "tx_index": 50,
+  "time": 1548714145,
+  "block_hash": "000000000000000003ea2b83206d971a07d380b63e9948475905a54213277295",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Monday Memo!\n\nMake sure to maintain a healthy work-life balance and adapt it to your needs every now and then. Work is fine if you enjoy doing it, but as in all good things in life, you should practice moderation.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

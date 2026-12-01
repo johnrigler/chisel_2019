@@ -1,0 +1,21 @@
+{
+  "txid": "edf39207927c3d6ce5d79221deed9064090f101e99e6a1c62d75866ea5ef676f",
+  "height": 569206,
+  "tx_index": 8,
+  "time": 1549883868,
+  "block_hash": "0000000000000000046d26b9fae32c15b649caafe518b8278fbe6683a955cc33",
+  "summary": {
+    "transactionBytes": 1973,
+    "dataBytes": 1767,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "[[学习笔记] 比特币钱包](https://aaron67.cc/2019/01/22/bitcoin-wallet/)节选\n\n# 总结\n\n使用“钱包”软件，能方便的收发比特币\n\n早期的钱包都是离散私钥钱包，包含在全节点软件中\n\n- 离散钱包中的私钥之间彼此毫无关联，备份和使用时有诸多不便\n- 全节点软件会同步所有的区块数据，这是一个十分耗时的操作，对钱包来说，也并不需要全部的区块数据\n\n确定性钱包从一个种子衍生出钱包内的所有�",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

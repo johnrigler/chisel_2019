@@ -1,0 +1,20 @@
+{
+  "txid": "5a219434d76f4d1d6c045e107285f422e95756ac638c83204bd100a6521679bc",
+  "height": 567285,
+  "tx_index": 23,
+  "time": 1548730327,
+  "block_hash": "000000000000000007500d7718aa971293bdee8f483759f04e544314513aace1",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 24:12 And they neither found me in the temple disputing with any man, neither raising up the people, neither in the synagogues, nor in the city:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

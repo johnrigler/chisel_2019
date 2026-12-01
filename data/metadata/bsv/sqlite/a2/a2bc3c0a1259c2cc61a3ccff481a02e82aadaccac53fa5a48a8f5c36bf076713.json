@@ -1,0 +1,20 @@
+{
+  "txid": "a2bc3c0a1259c2cc61a3ccff481a02e82aadaccac53fa5a48a8f5c36bf076713",
+  "height": 567241,
+  "tx_index": 67,
+  "time": 1548703464,
+  "block_hash": "0000000000000000006e8b8b87b7d87ede146111dcf55425d05031966ade1c72",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": ".. of LN is easy.\nI guess you are refering to that outdated paper https://lightning.network/lightning-network-paper.pdf where they explain clearly how it will works. The average Joe ..",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

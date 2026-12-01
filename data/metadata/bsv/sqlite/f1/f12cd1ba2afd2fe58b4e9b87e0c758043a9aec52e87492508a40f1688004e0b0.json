@@ -1,0 +1,20 @@
+{
+  "txid": "f12cd1ba2afd2fe58b4e9b87e0c758043a9aec52e87492508a40f1688004e0b0",
+  "height": 568150,
+  "tx_index": 19,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:16 Hereby perceive we the love of God, because he laid down his life for us: and we ought to lay down our lives for the brethren.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

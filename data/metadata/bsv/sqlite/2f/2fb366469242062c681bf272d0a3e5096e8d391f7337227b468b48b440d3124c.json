@@ -1,0 +1,48 @@
+{
+  "txid": "2fb366469242062c681bf272d0a3e5096e8d391f7337227b468b48b440d3124c",
+  "height": 567609,
+  "tx_index": 68,
+  "time": 1548922729,
+  "block_hash": "000000000000000001309997684911ec147f0829e36ac7fb83af1bf3c299fe8e",
+  "summary": {
+    "transactionBytes": 507,
+    "dataBytes": 298,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<script src='https://bico.media/981b5c35ddee1e2682c0e9ccd95174780b2075b8d0dd33a0f0fe63869909d233.js'></script>\n<script>MIDI.js.play('https://bico.media/6f25bd175674e9231fed1014bce29e65db6e09a0d05e6ce2e08ce0688baa4e9f.midi');\n</script>\n</html>\n\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 250,
+        "availableBytes": 250,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 250,
+      "availableBytes": 250,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/2f/2fb366469242062c681bf272d0a3e5096e8d391f7337227b468b48b440d3124c-0-1.html.bin",
+      "sha256": "bde9ab7303c2c9482d86a0950630a1494d620a524418acaa4487d4d709b2a2d1"
+    }
+  ]
+}

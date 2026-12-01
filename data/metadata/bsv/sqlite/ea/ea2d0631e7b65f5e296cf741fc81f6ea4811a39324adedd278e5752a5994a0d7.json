@@ -1,0 +1,20 @@
+{
+  "txid": "ea2d0631e7b65f5e296cf741fc81f6ea4811a39324adedd278e5752a5994a0d7",
+  "height": 568144,
+  "tx_index": 46,
+  "time": 1549248367,
+  "block_hash": "000000000000000006b02ccefddd5619f71531a65f9a227920dab21130ba410d",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:28 And now, little children, abide in him; that, when he shall appear, we may have confidence, and not be ashamed before him at his coming.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

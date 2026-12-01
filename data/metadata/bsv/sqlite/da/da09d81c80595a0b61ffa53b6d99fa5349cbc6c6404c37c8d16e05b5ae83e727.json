@@ -1,0 +1,48 @@
+{
+  "txid": "da09d81c80595a0b61ffa53b6d99fa5349cbc6c6404c37c8d16e05b5ae83e727",
+  "height": 569161,
+  "tx_index": 67,
+  "time": 1549863164,
+  "block_hash": "000000000000000001dd66f05ecd9994b7089012bdd84cee211e1ae8fb0bd7e1",
+  "summary": {
+    "transactionBytes": 760,
+    "dataBytes": 225,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<h1 id=\"asfasdf\">asfasdf</h1>\n<p>assd</p>\n<p><strong>asdf</strong></p>\n<h3 id=\"asdfsdfasdf-fd\">asdfsdfasdf fd</h3>\n<p><a href=\"https://www.nintendo.com\">MEDIUMFOOOOOO NEW</a></p>\ntext/markdown",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 178,
+        "availableBytes": 178,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 178,
+      "availableBytes": 178,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/da/da09d81c80595a0b61ffa53b6d99fa5349cbc6c6404c37c8d16e05b5ae83e727-0-1.md.bin",
+      "sha256": "667be0e409ffbcfefab1319ab621faccfad2581e408aa1bfc3108ff85cd88ef3"
+    }
+  ]
+}

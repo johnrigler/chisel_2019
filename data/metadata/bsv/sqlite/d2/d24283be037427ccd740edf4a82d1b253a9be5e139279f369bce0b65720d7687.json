@@ -1,0 +1,20 @@
+{
+  "txid": "d24283be037427ccd740edf4a82d1b253a9be5e139279f369bce0b65720d7687",
+  "height": 567289,
+  "tx_index": 30,
+  "time": 1548733324,
+  "block_hash": "000000000000000004235bf47ed6084cbd76da60a8bba3dc57a2e4ecf7e5ab17",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 24:27 But after two years Porcius Festus came into Felix' room: and Felix, willing to shew the Jews a pleasure, left Paul bound.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "9800bc58b666cade13302df809557f4fabe937759a6d7c59e482d31bcfc95f63",
+  "height": 568052,
+  "tx_index": 27,
+  "time": 1549191169,
+  "block_hash": "000000000000000001ad716a656204a0ea56f8b459632cfadcca390471769a9e",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "James 1:13 Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

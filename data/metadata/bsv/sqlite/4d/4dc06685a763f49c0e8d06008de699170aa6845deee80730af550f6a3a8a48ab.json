@@ -1,0 +1,20 @@
+{
+  "txid": "4dc06685a763f49c0e8d06008de699170aa6845deee80730af550f6a3a8a48ab",
+  "height": 567506,
+  "tx_index": 5,
+  "time": 1548858965,
+  "block_hash": "00000000000000000513845bc6b5dbce6a98cc832361777af5c1b2ad8ecf4130",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 6:19 What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

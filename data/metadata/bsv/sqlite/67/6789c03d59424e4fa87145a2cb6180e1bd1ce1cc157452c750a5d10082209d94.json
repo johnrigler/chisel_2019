@@ -1,0 +1,20 @@
+{
+  "txid": "6789c03d59424e4fa87145a2cb6180e1bd1ce1cc157452c750a5d10082209d94",
+  "height": 567538,
+  "tx_index": 50,
+  "time": 1548879050,
+  "block_hash": "0000000000000000078537c98d6e06f923ec2db45154ce280d2443140772029c",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 10:23 All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

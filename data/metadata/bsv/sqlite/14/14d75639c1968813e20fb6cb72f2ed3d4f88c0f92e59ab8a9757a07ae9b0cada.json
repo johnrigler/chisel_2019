@@ -1,0 +1,20 @@
+{
+  "txid": "14d75639c1968813e20fb6cb72f2ed3d4f88c0f92e59ab8a9757a07ae9b0cada",
+  "height": 567461,
+  "tx_index": 22,
+  "time": 1548839151,
+  "block_hash": "00000000000000000869f0f1e74186a9415c913253db68fc9d09a2fb6672bf2e",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It may be more efficient than torrent. A quick upload time (send it to a datacenter, the miners), quick download (same), hopefully near free, and being able to earn money from that",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

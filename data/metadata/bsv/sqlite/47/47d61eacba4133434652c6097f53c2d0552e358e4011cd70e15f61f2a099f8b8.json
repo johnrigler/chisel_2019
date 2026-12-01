@@ -1,0 +1,20 @@
+{
+  "txid": "47d61eacba4133434652c6097f53c2d0552e358e4011cd70e15f61f2a099f8b8",
+  "height": 568954,
+  "tx_index": 103,
+  "time": 1549736504,
+  "block_hash": "00000000000000000768deccf7fd75ec69e5a1aaa88c3b76dd8c3fd8c9b05b38",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The first exchange who uses BCH as pricing currency. Hosted by ViaBTC, which is the pool who hard forked BCH.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

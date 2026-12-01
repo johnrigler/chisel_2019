@@ -1,0 +1,20 @@
+{
+  "txid": "b6b40a198c93f7ba01e128c4a6155ecd09955becef9144df5ff298496df28938",
+  "height": 567238,
+  "tx_index": 16,
+  "time": 1548698605,
+  "block_hash": "000000000000000003de9f3af19766d0038de653b98312edc483a37d8a58c60f",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 19:22 So he sent into Macedonia two of them that ministered unto him, Timotheus and Erastus; but he himself stayed in Asia for a season.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

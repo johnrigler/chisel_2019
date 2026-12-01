@@ -1,0 +1,20 @@
+{
+  "txid": "5e7a40c1a66486ebfcdad08760608fa699839b108f3b1b1dcc2755e8607d6656",
+  "height": 567061,
+  "tx_index": 14,
+  "time": 1548598885,
+  "block_hash": "000000000000000002faa683129ff63eff90c7265cd4e9879df4c00228480e65",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 5:3 But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

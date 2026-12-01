@@ -1,0 +1,20 @@
+{
+  "txid": "f9aaf06ad41a3b4ac3882dc0bcb3c91c35b44ae670c38e34ea7b41fd19ab989b",
+  "height": 568966,
+  "tx_index": 426,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: hmm... you might be the first to do a nulldata-only TX ... one input that goes entirely to fees, and one and only one output being the op_return",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

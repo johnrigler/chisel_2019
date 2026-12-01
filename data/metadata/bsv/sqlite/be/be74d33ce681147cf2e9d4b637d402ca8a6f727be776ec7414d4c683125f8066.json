@@ -1,0 +1,20 @@
+{
+  "txid": "be74d33ce681147cf2e9d4b637d402ca8a6f727be776ec7414d4c683125f8066",
+  "height": 567220,
+  "tx_index": 70,
+  "time": 1548685999,
+  "block_hash": "00000000000000000430b3072be112353cf5fa72bab620898e5d3414044943f2",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Censorship\nhttps://youtube.googleblog.com/2019/01/continuing-our-work-to-improve.html youtube will filter videos such as claiming the earth is flat, or making false claims about historic events like 9/11.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

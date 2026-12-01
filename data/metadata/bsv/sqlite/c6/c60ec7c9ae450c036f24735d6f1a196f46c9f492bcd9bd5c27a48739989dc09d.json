@@ -1,0 +1,20 @@
+{
+  "txid": "c60ec7c9ae450c036f24735d6f1a196f46c9f492bcd9bd5c27a48739989dc09d",
+  "height": 567273,
+  "tx_index": 2,
+  "time": 1548721789,
+  "block_hash": "00000000000000000535c58f233f7fb791e060e74abc827d709e440d3a2a92e4",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 23:1 And Paul, earnestly beholding the council, said, Men and brethren, I have lived in all good conscience before God until this day.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "859e85184f78d623943e5deb8d3f3a53762549a2e8f8e9306ad7a98f4002dfa2",
+  "height": 567430,
+  "tx_index": 76,
+  "time": 1548823189,
+  "block_hash": "000000000000000004913adda942b88d346a0800c64f713358e6e676b769b314",
+  "summary": {
+    "transactionBytes": 2182,
+    "dataBytes": 1939,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html><iframe class=\"cleanslate hidden\" src=\"moz-extension://b6412fd9-1d89-e74b-b552-eda3d6c9f45b/static/commandline.html\" id=\"cmdline_iframe\" style=\"height: 0px !important;\"></iframe><head>\n<title>Money Button</title>\n</head>\n<body>\n<div id=\"generation-div\">Generation <span id=\"generation-span\">2</span></div>\n<div id=\"money-button\"></div>\n<div id=\"results\"></div>\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n<script type=\"text/javascript\">\nfunction buf2hex(buffer) {\n  return Array.prot\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1896,
+        "availableBytes": 1896,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1896,
+      "availableBytes": 1896,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/85/859e85184f78d623943e5deb8d3f3a53762549a2e8f8e9306ad7a98f4002dfa2-0-1.html.bin",
+      "sha256": "f95bce3bf881c9fbe4c1d40eb0044dee5aeff4065fda5a41c5b10b3d5e2aad21"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "5f0a86509cfb2ed63f07f07aa7c38cc2da29621449bb7f9e20f113b1ecbabb43",
+  "height": 567202,
+  "tx_index": 19,
+  "time": 1548675072,
+  "block_hash": "000000000000000001ded3d5b4c30be85b12bd9d5995b7038e35bc47c17dcaa3",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:38 But Paul thought not good to take him with them, who departed from them from Pamphylia, and went not with them to the work.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

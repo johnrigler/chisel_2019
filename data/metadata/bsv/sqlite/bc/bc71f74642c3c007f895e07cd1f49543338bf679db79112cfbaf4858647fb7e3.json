@@ -1,0 +1,20 @@
+{
+  "txid": "bc71f74642c3c007f895e07cd1f49543338bf679db79112cfbaf4858647fb7e3",
+  "height": 566684,
+  "tx_index": 24,
+  "time": 1548367369,
+  "block_hash": "00000000000000000014736ff62ddafa19cdec01e5c4d05456d9f4e7fce3f5d9",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "obviously avalanche is a piece in a puzzle; question is: what is the shape of the bigger picture? PoS imo is a good guess when considering amaury's miner distrust & not mining himself",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "33a67a9036ba022c69ab58c019376f85eda781d2e97a2e0e8cdaedf619fc00c6",
+  "height": 568165,
+  "tx_index": 12,
+  "time": 1549261012,
+  "block_hash": "000000000000000001d0429d0a3b37902daf0989e21ed888446d4dc125740852",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 John 1:3 Grace be with you, mercy, and peace, from God the Father, and from the Lord Jesus Christ, the Son of the Father, in truth and love.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

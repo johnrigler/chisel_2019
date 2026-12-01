@@ -1,0 +1,20 @@
+{
+  "txid": "d6079501f425c4515c5ca1e0adbe98753fb37bac3bc2cbda2e6e59376f671dc8",
+  "height": 566697,
+  "tx_index": 38,
+  "time": 1548373369,
+  "block_hash": "000000000000000007f9fa0d27d88798f3c79c837f0820d1a517569eaf9621fe",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Isn't the point of Butcoin to not have to trust the miners? There doesn't seem to be any reason to believe PoS is coming to BCH. It really seems like the source was simple FUD.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

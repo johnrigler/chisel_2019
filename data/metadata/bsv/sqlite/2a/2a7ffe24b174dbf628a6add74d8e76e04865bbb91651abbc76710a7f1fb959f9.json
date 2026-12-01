@@ -1,0 +1,49 @@
+{
+  "txid": "2a7ffe24b174dbf628a6add74d8e76e04865bbb91651abbc76710a7f1fb959f9",
+  "height": 568813,
+  "tx_index": 29,
+  "time": 1549656465,
+  "block_hash": "000000000000000003582b316594d8343e62a6a0422ddd0fe5237d6241aef05a",
+  "summary": {
+    "transactionBytes": 1752,
+    "dataBytes": 1510,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<style>\na:link, a:visited {\n  background-color: #22B14C;\n  color: White;\n  padding: 10px 25px;\n  text-align: center;\n  text-decoration: none;\n  display: inline-block;\n}\na:hover, a:active {\n  background-color: Green;\n}\nbody {\n text-align: center;\n}\n</style>\n</head>\n\n<body>\n\n<img src=\"https://bico.media/3e61720c526f3422ef86ded7db104688ad30092e1568ffa643b8625fe29bad85\">\n<p></p>\n\n<a href=\"https://bico.media/c0521145759ca3913473fb70c8978eac424f5569307932b455cc9cb82b0e1950\">Celcius to Fahrenheit</a>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1467,
+        "availableBytes": 1467,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1467,
+      "availableBytes": 1467,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/2a/2a7ffe24b174dbf628a6add74d8e76e04865bbb91651abbc76710a7f1fb959f9-0-1.html.bin",
+      "sha256": "aebe9b3e037da988b0b0d3eaa565ec9e37aa6806956fb41e0da61a74e1475c52"
+    }
+  ]
+}

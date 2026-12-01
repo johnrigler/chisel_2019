@@ -1,0 +1,48 @@
+{
+  "txid": "ef9cbc0a8847bb61eb8ffcdadd8a429308ec568d165f3a93129319fbb6d95ce3",
+  "height": 568798,
+  "tx_index": 81,
+  "time": 1549647169,
+  "block_hash": "0000000000000000019b3e6714f257d597d1929e79d0930d3ecdf58f0d1b89fc",
+  "summary": {
+    "transactionBytes": 565,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n<Body>\n\n<h1> Hello Paul </h1>\n\n<script type=\"text/javascript\">\n alert('Hello Paul!');\n</script>\n</body>\n</html>\ntext/html\nutf8\nhello.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 119,
+        "availableBytes": 119,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "hello.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 119,
+      "availableBytes": 119,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "hello.html",
+      "path": "data/artifacts/bsv/ef/ef9cbc0a8847bb61eb8ffcdadd8a429308ec568d165f3a93129319fbb6d95ce3-0-1.html.bin",
+      "sha256": "70cb640b8e9630c261c8ba2cb40d3adb271441d8033965547eb5472ba16596e8"
+    }
+  ]
+}

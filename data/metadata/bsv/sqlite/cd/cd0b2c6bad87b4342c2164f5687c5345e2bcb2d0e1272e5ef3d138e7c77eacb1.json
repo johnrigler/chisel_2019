@@ -1,0 +1,20 @@
+{
+  "txid": "cd0b2c6bad87b4342c2164f5687c5345e2bcb2d0e1272e5ef3d138e7c77eacb1",
+  "height": 566594,
+  "tx_index": 37,
+  "time": 1548319703,
+  "block_hash": "0000000000000000044f3aeca81eb8418d558de17426a14e618ac63340db0581",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 14:14 And thou shalt be blessed; for they cannot recompense thee: for thou shalt be recompensed at the resurrection of the just.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

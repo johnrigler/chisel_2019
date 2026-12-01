@@ -1,0 +1,20 @@
+{
+  "txid": "7d4a8888d6fd1451dc40d22c366e31acc3c005ea161810a8207c9f8c9a665833",
+  "height": 566572,
+  "tx_index": 121,
+  "time": 1548304069,
+  "block_hash": "00000000000000000225af3917111498babcdbb3cfa0977cb2e9e878120e6bcc",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:18 And he said, This will I do: I will pull down my barns, and build greater; and there will I bestow all my fruits and my goods.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

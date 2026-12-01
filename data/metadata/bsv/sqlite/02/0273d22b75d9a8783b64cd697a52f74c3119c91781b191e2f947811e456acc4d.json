@@ -1,0 +1,20 @@
+{
+  "txid": "0273d22b75d9a8783b64cd697a52f74c3119c91781b191e2f947811e456acc4d",
+  "height": 568153,
+  "tx_index": 24,
+  "time": 1549256850,
+  "block_hash": "000000000000000008a5a95a9be37b3afee54800b234dec8991781d8087c96c8",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 4:17 Herein is our love made perfect, that we may have boldness in the day of judgment: because as he is, so are we in this world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

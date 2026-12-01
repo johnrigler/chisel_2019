@@ -1,0 +1,20 @@
+{
+  "txid": "fb68fe421b7420dc97749dfd3ee455bf3d589463ae8257e576e7598d546ab4e5",
+  "height": 568807,
+  "tx_index": 24,
+  "time": 1549652729,
+  "block_hash": "000000000000000002ebda2fcef2b0c54c279220f1862c5c34585c51bf48e953",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "@jack Dorsey Twitter CEO, censor and #LightningLabs investor suspended my twitter account ( @a3456gf ) because I used it to inform people about the #LightningNetwork and his conflict of interest.\n\n#Twitter #Bitcoin",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

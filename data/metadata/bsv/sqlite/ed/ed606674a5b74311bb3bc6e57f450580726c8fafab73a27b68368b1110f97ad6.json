@@ -1,0 +1,20 @@
+{
+  "txid": "ed606674a5b74311bb3bc6e57f450580726c8fafab73a27b68368b1110f97ad6",
+  "height": 567437,
+  "tx_index": 6,
+  "time": 1548826369,
+  "block_hash": "00000000000000000096b8325743181c3393532f1fa15fc33b881c9bb1bf7889",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: computers are supposed to be \"a bicycle for our minds\", but they make them instead into an eighteen wheeler with \"FUCK U N00B\" mudflaps",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

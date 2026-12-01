@@ -1,0 +1,20 @@
+{
+  "txid": "138c9eb315fed136bbe7937f5ef53ff0150486f837269de4fc43eebc920d1122",
+  "height": 567673,
+  "tx_index": 6,
+  "time": 1548961251,
+  "block_hash": "0000000000000000030d79c280df17d5cbfb88f0293e3069cb98520c32046404",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 13:2 I told you before, and foretell you, as if I were present, the second time; and being absent now I write to them which heretofore have sinned, and to all other, that, if I come again, I will not spare:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

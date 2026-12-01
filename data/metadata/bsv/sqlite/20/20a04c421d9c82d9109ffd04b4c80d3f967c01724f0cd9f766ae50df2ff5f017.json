@@ -1,0 +1,49 @@
+{
+  "txid": "20a04c421d9c82d9109ffd04b4c80d3f967c01724f0cd9f766ae50df2ff5f017",
+  "height": 568867,
+  "tx_index": 55,
+  "time": 1549685145,
+  "block_hash": "000000000000000006723e5e62002d834e02ad74cb93875bfbe7a49127693946",
+  "summary": {
+    "transactionBytes": 1635,
+    "dataBytes": 1426,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<header>\r\n  <button id=\"play-pause\" data-playing=\"false\"><i class=\"fa fa-play\"></i></button>\r\n  <label>This is a javascript experiment created by <a href=\"http://www.sebastianinman.com\" target=\"new\">Sebastian Inman</a> and edited by @bripasen</label>\r\n</header>\r\n<link rel=\"stylesheet\" href=\"https://bico.media/23f4491aa9196e516973436efe2a9603615c6638f59b2d6312edfda7df4702fd.css\">\r\n   <body>\r\n      <script type = \"text/javascript\" src = \"b://f6adc766e09b0f9f8edd53948af83f1a303498630cbabc978906fbb169377372.js\"\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1383,
+        "availableBytes": 1383,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1383,
+      "availableBytes": 1383,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/20/20a04c421d9c82d9109ffd04b4c80d3f967c01724f0cd9f766ae50df2ff5f017-0-1.html.bin",
+      "sha256": "ccad55cbe8c301cc0124b41f88cdeff4da7cf94ebe81bfb82b9b3649b023eccb"
+    }
+  ]
+}

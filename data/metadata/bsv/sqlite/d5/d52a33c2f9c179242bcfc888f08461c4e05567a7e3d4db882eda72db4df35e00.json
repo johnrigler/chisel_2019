@@ -1,0 +1,49 @@
+{
+  "txid": "d52a33c2f9c179242bcfc888f08461c4e05567a7e3d4db882eda72db4df35e00",
+  "height": 569459,
+  "tx_index": 26,
+  "time": 1550042012,
+  "block_hash": "000000000000000005664f4ec56be9ff6697421eeef2d666205dc830515dcdeb",
+  "summary": {
+    "transactionBytes": 42830,
+    "dataBytes": 42585,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n<!DOCTYPE html>\n<html data-n-head-ssr data-n-head=\"\">\n  <head>\n    <meta data-n-head=\"true\" charset=\"utf-8\"/><meta data-n-head=\"true\" name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta data-n-head=\"true\" charset=\"utf-8\"/><meta data-n-head=\"true\" name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, target-densitydpi=device-dpi\"/><meta data-n-head=\"true\" name=\"keywords\" content=\"IFWallet,区块链,数字货币,钱包,BTC,BCH\ntext/html\nutf-8\nifwallet_website",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 42521,
+        "availableBytes": 42521,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "ifwallet_website"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 42521,
+      "availableBytes": 42521,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "ifwallet_website",
+      "path": "data/artifacts/bsv/d5/d52a33c2f9c179242bcfc888f08461c4e05567a7e3d4db882eda72db4df35e00-0-1.html.bin",
+      "sha256": "c5971bafe491ec478dbc0b9996a0339029fe609322738219969f0b015e3be7db"
+    }
+  ]
+}

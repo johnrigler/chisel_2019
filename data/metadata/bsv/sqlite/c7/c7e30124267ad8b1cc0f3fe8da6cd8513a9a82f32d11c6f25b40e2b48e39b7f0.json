@@ -1,0 +1,20 @@
+{
+  "txid": "c7e30124267ad8b1cc0f3fe8da6cd8513a9a82f32d11c6f25b40e2b48e39b7f0",
+  "height": 569067,
+  "tx_index": 19,
+  "time": 1549808190,
+  "block_hash": "000000000000000001ba71846b438c163b00693472aaef2b3180f0d727cb238c",
+  "summary": {
+    "transactionBytes": 973,
+    "dataBytes": 764,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1AKyFQWGGrpj1Nwp6H6uUEercQP213zj3P\nobject/put\n/**\n * @function    object/put\n * @description Puts the given key in the context object, with the given args value.\n * @param       {string}    key   Object key\n * @param       {...string} args  Any number of arguments\n * @return      {object}\n */\nmodule.exports = ({ ctx }, key, ...args) => {\n  if ( !key || !key.length ) {\n    throw new Error('Invalid arguments');\n  }\n\n  let val;\n  ctx = { ...ctx };\n\n  if (args.length === 1) {\n    val = args[0].toString();\n  } else {\n    val = args.reduce((obj, arg, i) => {",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

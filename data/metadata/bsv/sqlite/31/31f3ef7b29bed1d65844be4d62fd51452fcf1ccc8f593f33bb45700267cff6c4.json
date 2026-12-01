@@ -1,0 +1,20 @@
+{
+  "txid": "31f3ef7b29bed1d65844be4d62fd51452fcf1ccc8f593f33bb45700267cff6c4",
+  "height": 567452,
+  "tx_index": 36,
+  "time": 1548834621,
+  "block_hash": "000000000000000004066cc5b2763038671b22197d06814de8546c4992516fe4",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 195,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "You can now upload files to BSV blockchain using a file on the BSV blockchain!!!\n\nhttps://www.pagereturn.com/\nhttps://bico.media/ba8114313109d15a781d9f623e2a7f690775c25c1ae538b98b1c1e51edf43138",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

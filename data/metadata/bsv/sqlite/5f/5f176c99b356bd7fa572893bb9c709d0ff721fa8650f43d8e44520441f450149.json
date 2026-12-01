@@ -1,0 +1,20 @@
+{
+  "txid": "5f176c99b356bd7fa572893bb9c709d0ff721fa8650f43d8e44520441f450149",
+  "height": 566566,
+  "tx_index": 26,
+  "time": 1548297496,
+  "block_hash": "000000000000000007befe866520ddec10f583ab25bf33c691001865aaf7cded",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 11:39 And the Lord said unto him, Now do ye Pharisees make clean the outside of the cup and the platter; but your inward part is full of ravening and wickedness.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "38c12a1509478182694bdff6de58c0f1bf466326cd66b5e96b0b1678dcd4bc11",
+  "height": 569037,
+  "tx_index": 16,
+  "time": 1549786615,
+  "block_hash": "000000000000000005d4f9718efc26a5ba4d404c70ba53c253b72974fc0d3df8",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": " Scaling on-chain was not allowed, Let me ask you: why wasn’t it allowed to be an option for scaling, and also do some modest blocksize increases?\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

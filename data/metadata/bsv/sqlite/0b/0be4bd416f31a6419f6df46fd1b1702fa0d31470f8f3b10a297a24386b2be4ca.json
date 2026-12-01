@@ -1,0 +1,20 @@
+{
+  "txid": "0be4bd416f31a6419f6df46fd1b1702fa0d31470f8f3b10a297a24386b2be4ca",
+  "height": 566789,
+  "tx_index": 93,
+  "time": 1548434690,
+  "block_hash": "0000000000000000059478bdee088c6b9707a30ff0b33e0e8a160bc5ce49c4ad",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "true, we'll just have to wait 😒lol. I would like to post like <=10 memos as one (like reddit length). but that can be done with a string of transactions without increasing OP_RETURN",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

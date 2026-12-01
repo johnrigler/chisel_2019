@@ -1,0 +1,20 @@
+{
+  "txid": "7e62701bf7b9846919731a2a858659cf4fa23272d3340109c5b035c14af3964e",
+  "height": 567268,
+  "tx_index": 56,
+  "time": 1548720666,
+  "block_hash": "0000000000000000061439ab8e2e02890c32eaf8fbe6034875331168d4768f80",
+  "summary": {
+    "transactionBytes": 505,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Before noticing the chain split protection setting I had tried to send my balance to my personal wallet, and then back.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

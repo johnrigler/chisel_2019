@@ -1,0 +1,48 @@
+{
+  "txid": "869676adf89743daf24e8d37629095e0c87a38b1b748ce09242b2b0c6e2efd29",
+  "height": 569707,
+  "tx_index": 275,
+  "time": 1550189220,
+  "block_hash": "0000000000000000020e63095013f7c2736534d103ab3635dec2d7448246daa6",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nIf you see Stealth choppers in Wyoming, Kentucky, Florida, and NY know that SHTF and it's happening already. \ntext/plain\nutf8\nNo.203203666",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 109,
+        "availableBytes": 109,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "No.203203666"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 109,
+      "availableBytes": 109,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "No.203203666",
+      "path": "data/artifacts/bsv/86/869676adf89743daf24e8d37629095e0c87a38b1b748ce09242b2b0c6e2efd29-0-1.txt.bin",
+      "sha256": "fbf93b98c82160d1b1a5cdc75300b6398c2db7192c7054c442aa668383a00c68"
+    }
+  ]
+}

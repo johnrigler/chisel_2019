@@ -1,0 +1,20 @@
+{
+  "txid": "e62e0d6952c8d97e5c6b6b350822450efd8b61f452e37c66b21c7b05aee4401b",
+  "height": 568221,
+  "tx_index": 20,
+  "time": 1549298047,
+  "block_hash": "00000000000000000353041a4356d790a63f2dee9c46a1431b0f7b336bd153cc",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 9:6 And in those days shall men seek death, and shall not find it; and shall desire to die, and death shall flee from them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

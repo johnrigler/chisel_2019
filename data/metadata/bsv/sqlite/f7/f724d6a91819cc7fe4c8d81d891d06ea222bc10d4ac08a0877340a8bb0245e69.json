@@ -1,0 +1,20 @@
+{
+  "txid": "f724d6a91819cc7fe4c8d81d891d06ea222bc10d4ac08a0877340a8bb0245e69",
+  "height": 567261,
+  "tx_index": 16,
+  "time": 1548714530,
+  "block_hash": "0000000000000000013c178ce5196f2bf47111e444481c9c8d02346e8f542555",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 21:31 And as they went about to kill him, tidings came unto the chief captain of the band, that all Jerusalem was in an uproar.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

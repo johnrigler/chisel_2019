@@ -1,0 +1,20 @@
+{
+  "txid": "4b2a0f637a4d7437e02c24b1ca13a708b47084c713b8fc8cfc78062ef698942b",
+  "height": 567318,
+  "tx_index": 19,
+  "time": 1548751609,
+  "block_hash": "000000000000000002fec9b6dbef1e235b5d5a71e0401952df693c5b5d5e05fe",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "nig nog: seems like extra wasted data to add us onto transactions, but i my understanding is most of the computation is wasted, so why not use it to hold something? idk",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

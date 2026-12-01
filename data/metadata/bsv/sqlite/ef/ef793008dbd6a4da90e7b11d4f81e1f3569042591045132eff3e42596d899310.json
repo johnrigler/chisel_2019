@@ -1,0 +1,20 @@
+{
+  "txid": "ef793008dbd6a4da90e7b11d4f81e1f3569042591045132eff3e42596d899310",
+  "height": 568626,
+  "tx_index": 40,
+  "time": 1549540325,
+  "block_hash": "0000000000000000078618d250b9aeec8ec91859efdc0736a78c5468a2d6b185",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 199,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Miners mine what is profitable. They care not to suck a chain dry on the short term. But their investments are aligned with long term sustainability of the network. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

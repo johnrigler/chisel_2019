@@ -1,0 +1,21 @@
+{
+  "txid": "28673606a5316b438fa95f97c1c8b4e5bc2e4e4cb68c7b169466bf849af75bc4",
+  "height": 566675,
+  "tx_index": 49,
+  "time": 1548363366,
+  "block_hash": "000000000000000007fceb9cdd557b6f68c1687fd901e2c8f59e21714be0fe06",
+  "summary": {
+    "transactionBytes": 4521,
+    "dataBytes": 4314,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "Diffusion\nDiffusion describes how the information spreads in a network. We have broadly touched on this topic already, but it’s interesting to note a couple of things in this section. Miners are clearly incentivized to rapidly spread signals across nodes in the network. However, there are other second-class citizens within the Bitcoin network. Normally, we would care about how diffusion reaches 100% of the nodes in the network. However, in Bitcoin the incentive for non-miners to search for information fro",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

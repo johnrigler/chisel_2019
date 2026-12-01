@@ -1,0 +1,20 @@
+{
+  "txid": "4679af65539b6a175d5da9555253880d2165414be055f81a851fcbd9d32b2431",
+  "height": 566842,
+  "tx_index": 42,
+  "time": 1548462289,
+  "block_hash": "00000000000000000658e4ccedf2f78603023c9e3ba03d5f10704b8e63a21e30",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: You can build() a rawtx for large op_returns with @_unwriter's Datapay API and the latest version of @ryanxcharles' bsv: https://github.com/unwriter/datapay @_opreturn",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

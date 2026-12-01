@@ -1,0 +1,49 @@
+{
+  "txid": "b78ac97d0a77f7cd0d68420fb3dcf3ba2e78a3e9911580cb70c4f8ddf042a648",
+  "height": 569334,
+  "tx_index": 25,
+  "time": 1549962102,
+  "block_hash": "000000000000000001b0224534dd78fc08533f635c9f9ca152c650d1bfabaee0",
+  "summary": {
+    "transactionBytes": 1095,
+    "dataBytes": 884,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <style>body{font-family:helvetica,\"droid sans\",verdana;font-size:1.2em;padding:10% 20%;color:#333;background:#fefefe; a,a:visited,a:hover{color:#a0b1da}.xs{font-size: 0.75em}</style>\n  </head>\n  <body>\n{{mustache=B://}}\n{{intro=B://9b2542900e789935e2810e04838de81ade72b883d66ab68a1ead91fad66ec9fb}}\n{{foobar=B://9c2619fae7b5cbe8b510c1a771606a55cdf6a352e8febc936ed7de78fee4fba5}}\n\n<h3>{{intro}}</h3>\n\n<ul>\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 836,
+        "availableBytes": 836,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 836,
+      "availableBytes": 836,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/b7/b78ac97d0a77f7cd0d68420fb3dcf3ba2e78a3e9911580cb70c4f8ddf042a648-0-1.html.bin",
+      "sha256": "e428591a73487abae481643995972eeb90c8919f8bc4780a4981d684c9a09160"
+    }
+  ]
+}

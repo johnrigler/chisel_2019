@@ -1,0 +1,20 @@
+{
+  "txid": "c83e56f395bbf97233a8cbb95b4daf7d98da8ff267ad0cac4ec036a0b9beac91",
+  "height": 566728,
+  "tx_index": 12,
+  "time": 1548391585,
+  "block_hash": "000000000000000001f0f1f07c74027037afdde77b2ac91509991bddd40616c6",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:26 And as they led him away, they laid hold upon one Simon, a Cyrenian, coming out of the country, and on him they laid the cross, that he might bear it after Jesus.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

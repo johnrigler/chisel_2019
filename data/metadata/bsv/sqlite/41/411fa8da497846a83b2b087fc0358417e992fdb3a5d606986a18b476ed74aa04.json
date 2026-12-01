@@ -1,0 +1,20 @@
+{
+  "txid": "411fa8da497846a83b2b087fc0358417e992fdb3a5d606986a18b476ed74aa04",
+  "height": 567197,
+  "tx_index": 20,
+  "time": 1548672742,
+  "block_hash": "0000000000000000050872e320773ebb6e1075aba9cd8f26d5fb3c09329ec6c6",
+  "summary": {
+    "transactionBytes": 452,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:24 Forasmuch as we have heard, that certain which went out from us have troubled you with words, subverting your souls, saying, Ye must be circumcised, and keep the law: to whom we gave no such commandment:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

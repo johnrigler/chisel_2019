@@ -1,0 +1,20 @@
+{
+  "txid": "b9f4d856228c83e426cb7ade3f28bb46bfeed4cbb72c67dd3a26e81eef195f7c",
+  "height": 567810,
+  "tx_index": 13,
+  "time": 1549048823,
+  "block_hash": "000000000000000006e01a28219c16b5f265a606c0d40debb1b8807d2ce61387",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 1:25  Whereof I am made a minister, according to the dispensation of God which is given to me for you, to fulfil the word of God;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

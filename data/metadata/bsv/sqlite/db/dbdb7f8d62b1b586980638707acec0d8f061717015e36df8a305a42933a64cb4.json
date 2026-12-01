@@ -1,0 +1,21 @@
+{
+  "txid": "dbdb7f8d62b1b586980638707acec0d8f061717015e36df8a305a42933a64cb4",
+  "height": 567401,
+  "tx_index": 5,
+  "time": 1548799739,
+  "block_hash": "0000000000000000042c92f76fcd473eac9a7559b1ebcb5c4f0312a0c2d243de",
+  "summary": {
+    "transactionBytes": 3030,
+    "dataBytes": 2822,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\r\n<head><title>Solution to the problem of inmates with one cell and a light</title></head>\r\n<body><h4>\r\nLight is turned off.<br>\r\nThere are 25 inmates.<br>\r\nwarders are transporting them to the cell with the light at random.<br>\r\ninmate_A is the one that turns the light on.<br>\r\ninmates B, C, D, ... , are only turning the light off, but only the first time they come to the cell.</h4><br><br><hr>\r\n\r\n<?php\r\n\r\n$time_start = microtime(true);\r\n$i = 0;\r\n$luc = 0;\r\n$stevec_prizigov = 0;\r\n\r\n$Inmatei = array (",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

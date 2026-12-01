@@ -1,0 +1,20 @@
+{
+  "txid": "b90bcbdd5a206180aea53c571de9138414e3e6937681e01062337fe2d71752c2",
+  "height": 567852,
+  "tx_index": 54,
+  "time": 1549074201,
+  "block_hash": "000000000000000007085165a448e80a249edc2fa092c5c8788d9cad142a71fd",
+  "summary": {
+    "transactionBytes": 353,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "PSA: Twitter suspended the old Fivebucks page 1 week ago, this is our new profile in case you were following us 💡https://twitter.com/fivebucksC ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

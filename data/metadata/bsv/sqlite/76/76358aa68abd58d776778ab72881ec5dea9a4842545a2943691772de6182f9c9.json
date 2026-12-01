@@ -1,0 +1,20 @@
+{
+  "txid": "76358aa68abd58d776778ab72881ec5dea9a4842545a2943691772de6182f9c9",
+  "height": 566831,
+  "tx_index": 5,
+  "time": 1548456385,
+  "block_hash": "000000000000000006487d064470bcdfbc09770223feebc9ec39a4a414efcc84",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:58 This is that bread which came down from heaven: not as your fathers did eat manna, and are dead: he that eateth of this bread shall live for ever.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

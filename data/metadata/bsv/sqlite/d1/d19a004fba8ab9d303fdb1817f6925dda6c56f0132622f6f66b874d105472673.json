@@ -1,0 +1,49 @@
+{
+  "txid": "d19a004fba8ab9d303fdb1817f6925dda6c56f0132622f6f66b874d105472673",
+  "height": 569174,
+  "tx_index": 3,
+  "time": 1549869680,
+  "block_hash": "00000000000000000227ac25f5ec1c997cbe39b68b9ef892aa48889b89829ee5",
+  "summary": {
+    "transactionBytes": 11725,
+    "dataBytes": 11514,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<head>\n  <script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n    <title>Tetris SV</title>\n        <h2>Tetris SV</h2>\n\n    <style>\n        body {\n            background: #202028;\n            color: #fff;\n            font-family: sans-serif;\n            font-size: 2em;\n            text-align: center;\n        }\n        canvas {\n            border: solid .2em #fff;\n            height: 65vh;\n        }\n    </style>\n\t<meta charset=\"utf-8\" />\n</head>\n<body>\n    <div id=\"score\">\ntext/html\nutf8\ntetris.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 11456,
+        "availableBytes": 11456,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "tetris.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 11456,
+      "availableBytes": 11456,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "tetris.html",
+      "path": "data/artifacts/bsv/d1/d19a004fba8ab9d303fdb1817f6925dda6c56f0132622f6f66b874d105472673-0-1.html.bin",
+      "sha256": "7d9f28076218997913e470a628740c16bf1a37a597c669774a06b06a1406617d"
+    }
+  ]
+}

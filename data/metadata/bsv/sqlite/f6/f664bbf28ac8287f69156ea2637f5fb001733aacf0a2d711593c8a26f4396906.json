@@ -1,0 +1,20 @@
+{
+  "txid": "f664bbf28ac8287f69156ea2637f5fb001733aacf0a2d711593c8a26f4396906",
+  "height": 567256,
+  "tx_index": 28,
+  "time": 1548712129,
+  "block_hash": "000000000000000002eaa17a17c367d101ca4c3586bb80df979bb0d4d2d50547",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 21:16 There went with us also certain of the disciples of Caesarea, and brought with them one Mnason of Cyprus, an old disciple, with whom we should lodge.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

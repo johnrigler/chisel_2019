@@ -1,0 +1,20 @@
+{
+  "txid": "4b03c1f3b00d40a2dbfe2aa81687f904d1e9d3f5a58d8a094138bc3512d38e53",
+  "height": 567972,
+  "tx_index": 20,
+  "time": 1549140710,
+  "block_hash": "000000000000000004b7035b3fe4eff9263e13f13f863822daf26c9026129353",
+  "summary": {
+    "transactionBytes": 351,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Doesn't work for you? I've had moments where memo seemed to not work, and then a minute later things work fine.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

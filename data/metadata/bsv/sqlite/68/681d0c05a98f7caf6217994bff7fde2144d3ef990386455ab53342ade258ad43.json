@@ -1,0 +1,20 @@
+{
+  "txid": "681d0c05a98f7caf6217994bff7fde2144d3ef990386455ab53342ade258ad43",
+  "height": 566957,
+  "tx_index": 28,
+  "time": 1548537381,
+  "block_hash": "00000000000000000402eeb91f7e908390e6ff4718bcab2355243e7f4904d208",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:32 Behold, the hour cometh, yea, is now come, that ye shall be scattered, every man to his own, and shall leave me alone: and yet I am not alone, because the Father is with me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

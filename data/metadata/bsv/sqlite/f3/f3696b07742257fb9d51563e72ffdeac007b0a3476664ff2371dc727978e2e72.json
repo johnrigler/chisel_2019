@@ -1,0 +1,20 @@
+{
+  "txid": "f3696b07742257fb9d51563e72ffdeac007b0a3476664ff2371dc727978e2e72",
+  "height": 568140,
+  "tx_index": 20,
+  "time": 1549243429,
+  "block_hash": "00000000000000000639c4609e7280bd9130e29af413cb66f7bf3308c0afd1a6",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:15 Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

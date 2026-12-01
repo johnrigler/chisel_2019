@@ -1,0 +1,20 @@
+{
+  "txid": "6192ecc702417a4e4433b37b7be7d53431cda4939bc66d550124a3ace0ed6f47",
+  "height": 568962,
+  "tx_index": 143,
+  "time": 1549739241,
+  "block_hash": "000000000000000005dd1601416bc01c8875f596cdceb3b583d3318e900ee50f",
+  "summary": {
+    "transactionBytes": 428,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: fee per byte should be getting unfucked eventually, so that large data transfers to BSV have downward price pressure to drive costs closer to market rates for cloud storage",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

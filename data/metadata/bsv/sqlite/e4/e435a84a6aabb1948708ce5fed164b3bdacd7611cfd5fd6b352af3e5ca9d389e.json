@@ -1,0 +1,20 @@
+{
+  "txid": "e435a84a6aabb1948708ce5fed164b3bdacd7611cfd5fd6b352af3e5ca9d389e",
+  "height": 568017,
+  "tx_index": 315,
+  "time": 1549168147,
+  "block_hash": "000000000000000003ee023ceaf938eda7c98cbfae50af4f7c971fd7e90dd98e",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 10:16 This is the covenant that I will make with them after those days, saith the Lord, I will put my laws into their hearts, and in their minds will I write them;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

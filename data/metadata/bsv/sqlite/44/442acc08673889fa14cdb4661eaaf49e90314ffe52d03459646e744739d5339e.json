@@ -1,0 +1,20 @@
+{
+  "txid": "442acc08673889fa14cdb4661eaaf49e90314ffe52d03459646e744739d5339e",
+  "height": 566794,
+  "tx_index": 13,
+  "time": 1548436686,
+  "block_hash": "0000000000000000035f818d6a34332b6cbaeef88de4343d65ed2e29d03254ec",
+  "summary": {
+    "transactionBytes": 430,
+    "dataBytes": 192,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the important thing though is that it's very clearly signaled, you can't just be making stuff up as you go along, if it's just agreed ahead of time then everyone can work from that",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

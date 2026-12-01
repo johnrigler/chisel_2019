@@ -1,0 +1,20 @@
+{
+  "txid": "2981d072fa059e0db838169f5db5186ff07e13d0417e0bcaeeb26045b81fb461",
+  "height": 566756,
+  "tx_index": 104,
+  "time": 1548412036,
+  "block_hash": "000000000000000005f3d8830fe3919ba73caee92b3d749de7e9ad6cea73f583",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:15 John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

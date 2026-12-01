@@ -1,0 +1,20 @@
+{
+  "txid": "eeb1d35a093ad13aeca6502f588343ede2744cbc49aef6720638b1b68f90ce60",
+  "height": 568135,
+  "tx_index": 10,
+  "time": 1549240309,
+  "block_hash": "000000000000000007e0077fcdf78a07c2b50034df446332b8d2b3d8c6f1df6e",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 1:7 But if we walk in the light, as he is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

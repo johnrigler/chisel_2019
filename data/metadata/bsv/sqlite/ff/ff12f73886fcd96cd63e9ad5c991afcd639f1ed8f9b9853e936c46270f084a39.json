@@ -1,0 +1,20 @@
+{
+  "txid": "ff12f73886fcd96cd63e9ad5c991afcd639f1ed8f9b9853e936c46270f084a39",
+  "height": 566856,
+  "tx_index": 146,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 433,
+    "dataBytes": 197,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:14 Jesus answered and said unto them, Though I bear record of myself, yet my record is true: for I know whence I came, and whither I go; but ye cannot tell whence I come, and whither I go.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

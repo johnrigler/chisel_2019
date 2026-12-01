@@ -1,0 +1,20 @@
+{
+  "txid": "346c9ad78f149edb9ae487c4fa750791903738a1bb7d30aefeef4ce8e237d46d",
+  "height": 566603,
+  "tx_index": 253,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "That's fine. Now please list all the BSV projects which do not have financial ties to nchain/coingeek.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

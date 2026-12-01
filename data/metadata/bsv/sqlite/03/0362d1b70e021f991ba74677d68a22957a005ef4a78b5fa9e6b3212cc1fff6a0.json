@@ -1,0 +1,20 @@
+{
+  "txid": "0362d1b70e021f991ba74677d68a22957a005ef4a78b5fa9e6b3212cc1fff6a0",
+  "height": 566626,
+  "tx_index": 98,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: like there could be 1000 tokens, each represents membership in the chat, you can sell/give memberships to people, the chat just checks if you have a current token to see if it should let you in",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

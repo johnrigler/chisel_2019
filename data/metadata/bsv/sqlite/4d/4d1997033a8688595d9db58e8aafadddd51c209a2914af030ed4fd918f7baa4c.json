@@ -1,0 +1,20 @@
+{
+  "txid": "4d1997033a8688595d9db58e8aafadddd51c209a2914af030ed4fd918f7baa4c",
+  "height": 566879,
+  "tx_index": 2,
+  "time": 1548481609,
+  "block_hash": "00000000000000000599fc4b17bd1490c97fe02d35b353c178a3a9c7d0c6ac3e",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 9:15 Then again the Pharisees also asked him how he had received his sight. He said unto them, He put clay upon mine eyes, and I washed, and do see.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

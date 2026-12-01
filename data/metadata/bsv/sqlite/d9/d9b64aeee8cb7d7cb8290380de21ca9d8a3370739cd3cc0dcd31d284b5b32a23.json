@@ -1,0 +1,20 @@
+{
+  "txid": "d9b64aeee8cb7d7cb8290380de21ca9d8a3370739cd3cc0dcd31d284b5b32a23",
+  "height": 568153,
+  "tx_index": 25,
+  "time": 1549256850,
+  "block_hash": "000000000000000008a5a95a9be37b3afee54800b234dec8991781d8087c96c8",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 4:18 There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

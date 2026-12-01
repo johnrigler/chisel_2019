@@ -1,0 +1,20 @@
+{
+  "txid": "bc62e7420a74f5178e7842d61ce0afc9427709b4122d1008afd4dfa571a5ac7d",
+  "height": 568550,
+  "tx_index": 16,
+  "time": 1549496499,
+  "block_hash": "0000000000000000004cef98167a8d6566ba050f4cbebef36220d5a9409df746",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It is because those transactions are invalid on BCH and will split your coins if you are using unsplit coins.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

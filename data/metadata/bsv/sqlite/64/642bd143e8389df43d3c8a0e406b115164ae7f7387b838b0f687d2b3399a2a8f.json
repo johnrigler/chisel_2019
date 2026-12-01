@@ -1,0 +1,48 @@
+{
+  "txid": "642bd143e8389df43d3c8a0e406b115164ae7f7387b838b0f687d2b3399a2a8f",
+  "height": 567280,
+  "tx_index": 57,
+  "time": 1548727011,
+  "block_hash": "00000000000000000651a41b1a58cef378390dc55ee3c784a7890b28cd90f977",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n</head>\n<body>\n\t<h1>krags</h1>\n</body>\n</html>\n\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 150,
+        "availableBytes": 150,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 150,
+      "availableBytes": 150,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/64/642bd143e8389df43d3c8a0e406b115164ae7f7387b838b0f687d2b3399a2a8f-0-1.html.bin",
+      "sha256": "f4791009cebef51d296a919a0a2ddf0eff452b636b32616663e7dd30ea9660c3"
+    }
+  ]
+}

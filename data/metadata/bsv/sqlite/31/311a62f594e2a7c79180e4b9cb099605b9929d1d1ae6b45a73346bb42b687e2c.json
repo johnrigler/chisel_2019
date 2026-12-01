@@ -1,0 +1,48 @@
+{
+  "txid": "311a62f594e2a7c79180e4b9cb099605b9929d1d1ae6b45a73346bb42b687e2c",
+  "height": 567376,
+  "tx_index": 58,
+  "time": 1548788209,
+  "block_hash": "000000000000000001760ed38220de2288222a55e95f1819f443f0c8d5079b23",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n#!/bin/sh\n\nrate=$(curl -sf https://api.binance.com/api/v3/ticker/price?symbol=BCHSVBTC | jq -r \".price\")\nrate=$(LANG=C printf \"%.5f\" \"$rate\")\n\necho \"BSV $rate\"\n\napplication/x-shellscript",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/x-shellscript",
+        "mimeSource": "declared",
+        "bytes": 160,
+        "availableBytes": 160,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/x-shellscript",
+      "mimeSource": "declared",
+      "bytes": 160,
+      "availableBytes": 160,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/31/311a62f594e2a7c79180e4b9cb099605b9929d1d1ae6b45a73346bb42b687e2c-0-1.sh.bin",
+      "sha256": "8dd42fd61b37a08cfe278090f51e91d9ecdebdfcc6f8aab97ac2b611a0c1747d"
+    }
+  ]
+}

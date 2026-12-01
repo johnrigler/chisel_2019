@@ -1,0 +1,20 @@
+{
+  "txid": "88ebe49006ad4f99dbec38a161ddb0765d174bea439701147015cef0aa14da32",
+  "height": 566861,
+  "tx_index": 48,
+  "time": 1548475369,
+  "block_hash": "00000000000000000190da11eea1019d4e143947a8992edf3371b6f2e58a117d",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:39 They answered and said unto him, Abraham is our father. Jesus saith unto them, If ye were Abraham's children, ye would do the works of Abraham.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

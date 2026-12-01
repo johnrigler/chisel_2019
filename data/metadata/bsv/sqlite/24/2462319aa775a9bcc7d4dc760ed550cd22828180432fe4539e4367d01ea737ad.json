@@ -1,0 +1,20 @@
+{
+  "txid": "2462319aa775a9bcc7d4dc760ed550cd22828180432fe4539e4367d01ea737ad",
+  "height": 566918,
+  "tx_index": 656,
+  "time": 1548509846,
+  "block_hash": "0000000000000000037528b5b6c19321ff8d03c0dfd459fdada60d78df367eeb",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:24 Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

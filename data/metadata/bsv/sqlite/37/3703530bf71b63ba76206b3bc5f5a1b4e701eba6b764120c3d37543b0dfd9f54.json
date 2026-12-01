@@ -1,0 +1,48 @@
+{
+  "txid": "3703530bf71b63ba76206b3bc5f5a1b4e701eba6b764120c3d37543b0dfd9f54",
+  "height": 567637,
+  "tx_index": 35,
+  "time": 1548941046,
+  "block_hash": "000000000000000007ccce733b5dbbf28c9c82c9f95168785607daeddfc6fd1e",
+  "summary": {
+    "transactionBytes": 465,
+    "dataBytes": 255,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# B:// on the chain\n\nPlease member:\n\n> ![Wise words](B://66a6e1eb5ebecca707a03740069461a6b8fa9cca3753d00009f49d1d68a15d25)\n\n_(If you can see an image with some wise words you know B:// URLs are working)_\ntext/markdown\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 203,
+        "availableBytes": 203,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 203,
+      "availableBytes": 203,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/37/3703530bf71b63ba76206b3bc5f5a1b4e701eba6b764120c3d37543b0dfd9f54-0-1.md.bin",
+      "sha256": "6f40179eda6a10c1f1627f43c341740c5c63f8d16d078d877ccff04603bc3f7a"
+    }
+  ]
+}

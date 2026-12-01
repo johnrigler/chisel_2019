@@ -1,0 +1,20 @@
+{
+  "txid": "7e9a37f188d0063a52ddfbc6b99f29a2160151f8059143d24557eff9d8f171d2",
+  "height": 566843,
+  "tx_index": 24,
+  "time": 1548463309,
+  "block_hash": "0000000000000000018e28ea5ca0bafb96e7b95dac02aed32e74886740a5778b",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:23 If a man on the sabbath day receive circumcision, that the law of Moses should not be broken; are ye angry at me, because I have made a man every whit whole on the sabbath day?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

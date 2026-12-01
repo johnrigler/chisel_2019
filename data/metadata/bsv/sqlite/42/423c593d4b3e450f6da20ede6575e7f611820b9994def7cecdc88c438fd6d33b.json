@@ -1,0 +1,20 @@
+{
+  "txid": "423c593d4b3e450f6da20ede6575e7f611820b9994def7cecdc88c438fd6d33b",
+  "height": 569498,
+  "tx_index": 66,
+  "time": 1550058140,
+  "block_hash": "000000000000000003bdb32f3a8b1724c1ed719eb9a1635a4438be162d52d1d4",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 212,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Wait is it?\nWhat kind of wallet? BSV? BCH? Both?\nWhat kind of wallet does memo use?\nI thought it's using both simultaneously?\nWhat kind of wallet outside of memo could I send to?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

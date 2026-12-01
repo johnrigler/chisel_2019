@@ -1,0 +1,20 @@
+{
+  "txid": "ed8cf78358bc6dc087e293486edb2c2e10bdcc42be55d2c70012adc2fb67d698",
+  "height": 566848,
+  "tx_index": 17,
+  "time": 1548465921,
+  "block_hash": "000000000000000007361b28df01034ac070f5fea33c468101d271e87541ac30",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:39 (But this spake he of the Spirit, which they that believe on him should receive: for the Holy Ghost was not yet given; because that Jesus was not yet glorified.)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

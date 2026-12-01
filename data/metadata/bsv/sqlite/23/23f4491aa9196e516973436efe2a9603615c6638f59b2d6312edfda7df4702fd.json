@@ -1,0 +1,49 @@
+{
+  "txid": "23f4491aa9196e516973436efe2a9603615c6638f59b2d6312edfda7df4702fd",
+  "height": 568865,
+  "tx_index": 21,
+  "time": 1549683021,
+  "block_hash": "0000000000000000014828619b969d160ca071340053415c30060b88f2c14ca4",
+  "summary": {
+    "transactionBytes": 5434,
+    "dataBytes": 5226,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n*, *::before, *::after {\r\n\r\n  -webkit-box-sizing: border-box;\r\n  box-sizing: border-box;\r\n\r\n}\r\n\r\n*:before, *:after {\r\n\r\n  content: '';\r\n\r\n}\r\n\r\nhtml, body {\r\n\r\n  margin: 0px;\r\n  padding: 0px;\r\n\r\n}\r\n\r\nbody {\r\n\r\n  background: #16181C;\r\n  font-family: 'Open Sans', sans-serif;\r\n\r\n}\r\n\r\ndiv {\r\n\r\n  display: block;\r\n  position: relative;\r\n\r\n}\r\n\r\nheader {\r\n\r\n  width: 1300px;\r\n  height: auto;\r\n  padding: 50px 0px;\r\n  margin: 0px auto;\r\n  position: relative;\r\n\r\n}\r\n\r\nheader label {\r\n  \r\n  color: white;\r\n  font-size: 12p\ntext/css",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/css",
+        "mimeSource": "declared",
+        "bytes": 5184,
+        "availableBytes": 5184,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/css",
+      "mimeSource": "declared",
+      "bytes": 5184,
+      "availableBytes": 5184,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/23/23f4491aa9196e516973436efe2a9603615c6638f59b2d6312edfda7df4702fd-0-1.css.bin",
+      "sha256": "f4299d681e88623b594f0a291d85f83fb59576021a65aca5c038215c7dba4f7a"
+    }
+  ]
+}

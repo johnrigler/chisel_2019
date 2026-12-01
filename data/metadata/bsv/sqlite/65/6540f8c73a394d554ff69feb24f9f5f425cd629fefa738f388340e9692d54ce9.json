@@ -1,0 +1,21 @@
+{
+  "txid": "6540f8c73a394d554ff69feb24f9f5f425cd629fefa738f388340e9692d54ce9",
+  "height": 566836,
+  "tx_index": 26,
+  "time": 1548458993,
+  "block_hash": "000000000000000001a69abe22f17fe989f571d24f8edba37031288c1faa4fe9",
+  "summary": {
+    "transactionBytes": 1325,
+    "dataBytes": 1119,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "Abstract. A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution. Digital signatures provide part of the solution, but the mainbenefits are lost if a trusted third party is still required to prevent double-spending.We propose a solution to the double-spending problem using a peer-to-peer network.The network timestamps transactions by hashing them into an ongoing chain ofhash-based proof-of-work,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

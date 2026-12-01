@@ -1,0 +1,20 @@
+{
+  "txid": "a5e24dd9341598b81134afd6487bec1671810c473ae39d95c7a55b0794f866aa",
+  "height": 567260,
+  "tx_index": 33,
+  "time": 1548714145,
+  "block_hash": "000000000000000003ea2b83206d971a07d380b63e9948475905a54213277295",
+  "summary": {
+    "transactionBytes": 446,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 21:25 As touching the Gentiles which believe, we have written and concluded that they observe no such thing, save only that they keep themselves from things offered to idols, and from blood, and from ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "e69c01bb2b75222cfc075e89abff0998f84e59832beb384ed69c25f6f6630e98",
+  "height": 567002,
+  "tx_index": 12,
+  "time": 1548568194,
+  "block_hash": "0000000000000000068b85b6aec610a50544528a2dfa5f4904ef795c5a561d65",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:27 Then saith he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

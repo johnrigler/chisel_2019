@@ -1,0 +1,20 @@
+{
+  "txid": "6fba39b59ab41265408f57aa07d1a6926652b78e977af7b3b219fd6a339e895e",
+  "height": 568109,
+  "tx_index": 1,
+  "time": 1549227485,
+  "block_hash": "00000000000000000265df282e6f3628bffe7910bdc670bc63105e42796943ac",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "☠️☠️[1549227458] - WARNING - Bad IP - [198.245.62.200] - Unauthorised [401] - Brute force attacker [ns508897.ip-198-245-62.net]",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

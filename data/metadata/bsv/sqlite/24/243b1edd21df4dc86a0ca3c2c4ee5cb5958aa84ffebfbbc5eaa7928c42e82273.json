@@ -1,0 +1,20 @@
+{
+  "txid": "243b1edd21df4dc86a0ca3c2c4ee5cb5958aa84ffebfbbc5eaa7928c42e82273",
+  "height": 566768,
+  "tx_index": 49,
+  "time": 1548421146,
+  "block_hash": "000000000000000000cfd7d7ad8a1cc6146a2ae676898a2add37507f0e051410",
+  "summary": {
+    "transactionBytes": 427,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:2 The same came to Jesus by night, and said unto him, Rabbi, we know that thou art a teacher come from God: for no man can do these miracles that thou doest, except God be with him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

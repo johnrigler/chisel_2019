@@ -1,0 +1,20 @@
+{
+  "txid": "e8e0c7bceb993ead9deb4c88229da95b4c563ca9e6328071946bbe7c378ec888",
+  "height": 567876,
+  "tx_index": 20,
+  "time": 1549087688,
+  "block_hash": "00000000000000000736ee18263ccaea69630608a9a00d1fadbe18c6e8c350f1",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 1:18 This charge I commit unto thee, son Timothy, according to the prophecies which went before on thee, that thou by them mightest war a good warfare;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

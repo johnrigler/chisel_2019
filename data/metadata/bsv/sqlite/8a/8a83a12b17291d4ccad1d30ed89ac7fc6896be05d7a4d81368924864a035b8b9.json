@@ -1,0 +1,20 @@
+{
+  "txid": "8a83a12b17291d4ccad1d30ed89ac7fc6896be05d7a4d81368924864a035b8b9",
+  "height": 566911,
+  "tx_index": 19,
+  "time": 1548500373,
+  "block_hash": "000000000000000001459ebbbc1957c9310ac711bce4775942561eae6e2474c4",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 11:33 When Jesus therefore saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

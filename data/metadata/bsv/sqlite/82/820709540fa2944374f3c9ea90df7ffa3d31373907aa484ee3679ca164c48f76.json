@@ -1,0 +1,21 @@
+{
+  "txid": "820709540fa2944374f3c9ea90df7ffa3d31373907aa484ee3679ca164c48f76",
+  "height": 569430,
+  "tx_index": 7,
+  "time": 1550022031,
+  "block_hash": "000000000000000007b70b6593e87bd83a132ea01021a5fde4bacc2f5e2e3cdc",
+  "summary": {
+    "transactionBytes": 67509,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n<!doctype html>\n<html lang=\"ko\" ng-app=\"albumTokenApp\">\n<head>\n<meta charset=\"utf-8\">\n<title>무제 문서</title>\n<style type=\"text/css\">\n\t#wrap { width:426px; margin:50px auto; }\n\t.form-group { width:150px; margin:50px auto 0 auto; }\n\tinput.form-control { padding:0 35px 3px 15px; width:100%; height:34px; font-size:16px; color:#6e768e; line-height:31px; text-align:center; vertical-align:middle; border:1px solid #989da0; outline:none; -webkit-border-radius:5px; border-radius:5px; background:#ffffff; -webki",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

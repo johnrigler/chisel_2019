@@ -1,0 +1,20 @@
+{
+  "txid": "3c27ecaa3bcabb57ecaf3b9de6910320c3d1ab6caef10608e8da4d026a653619",
+  "height": 568150,
+  "tx_index": 13,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:10 In this the children of God are manifest, and the children of the devil: whosoever doeth not righteousness is not of God, neither he that loveth not his brother.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

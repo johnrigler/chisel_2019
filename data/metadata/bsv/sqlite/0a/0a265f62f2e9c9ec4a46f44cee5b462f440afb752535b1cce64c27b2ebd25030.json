@@ -1,0 +1,49 @@
+{
+  "txid": "0a265f62f2e9c9ec4a46f44cee5b462f440afb752535b1cce64c27b2ebd25030",
+  "height": 568718,
+  "tx_index": 62,
+  "time": 1549598625,
+  "block_hash": "000000000000000005bf7712cd5feacd00d8aec9bd85d61a17bd32bc2b9485fa",
+  "summary": {
+    "transactionBytes": 3682,
+    "dataBytes": 3440,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<style>\n* {\n  box-sizing: border-box;\n}\n\na:link, a:visited {\n  background-color: #36b7f4;\n  color: White;\n  padding: 10px 25px;\n  text-align: center;\n  text-decoration: none;\n  display: inline-block;\n}\n\na:hover, a:active {\n  background-color: Blue;\n}\nbody {\n  font-family: Arial;\n  padding: 20px;\n  background: #f1f1f1;\n}\n.header {\n  padding: 30px;\n  font-size: 40px;\n  text-align: center;\n  background: white;\n}\n.leftcolumn {   \ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 3397,
+        "availableBytes": 3397,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 3397,
+      "availableBytes": 3397,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/0a/0a265f62f2e9c9ec4a46f44cee5b462f440afb752535b1cce64c27b2ebd25030-0-1.html.bin",
+      "sha256": "52ae4f6bfe86a0d54bfdcdc85f98f43e824f18ae3e80ff2c5191c648c707e7c0"
+    }
+  ]
+}

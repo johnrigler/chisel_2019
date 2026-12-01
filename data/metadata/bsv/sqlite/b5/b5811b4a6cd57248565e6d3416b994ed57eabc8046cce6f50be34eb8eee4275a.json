@@ -1,0 +1,20 @@
+{
+  "txid": "b5811b4a6cd57248565e6d3416b994ed57eabc8046cce6f50be34eb8eee4275a",
+  "height": 568122,
+  "tx_index": 21,
+  "time": 1549232032,
+  "block_hash": "000000000000000004ce7b882df3c8743ed51eb43b3daf7b4ab76bbd91d600c8",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 1:21 For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

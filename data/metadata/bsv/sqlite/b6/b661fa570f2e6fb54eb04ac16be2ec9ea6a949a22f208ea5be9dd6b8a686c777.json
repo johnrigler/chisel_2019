@@ -1,0 +1,48 @@
+{
+  "txid": "b661fa570f2e6fb54eb04ac16be2ec9ea6a949a22f208ea5be9dd6b8a686c777",
+  "height": 568563,
+  "tx_index": 4,
+  "time": 1549507824,
+  "block_hash": "000000000000000004fe37de56eae209633bb2d82e10ef09af0483e63a1a76db",
+  "summary": {
+    "transactionBytes": 562,
+    "dataBytes": 320,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n <div class=\"w3-container w3-teal\">\n  <h1>My Header</h1>\n</div>\n\n<img src=\"img_car.jpg\" alt=\"Car\">\n\n<div class=\"w3-container\">\n  <p>A car is a wheeled, self-powered motor vehicle used for transportation.</p>\n</div>\n\n<div class=\"w3-container w3-teal\">\n  <p>My Footer</p>\n</div> \ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 277,
+        "availableBytes": 277,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 277,
+      "availableBytes": 277,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/b6/b661fa570f2e6fb54eb04ac16be2ec9ea6a949a22f208ea5be9dd6b8a686c777-0-1.html.bin",
+      "sha256": "9a34f5e4e7615acd146fa5cd9535360d5948bc89b1f1ddf3d32f60d017c118f1"
+    }
+  ]
+}

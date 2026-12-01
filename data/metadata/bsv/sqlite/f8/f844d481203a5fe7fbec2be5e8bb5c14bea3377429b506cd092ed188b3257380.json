@@ -1,0 +1,20 @@
+{
+  "txid": "f844d481203a5fe7fbec2be5e8bb5c14bea3377429b506cd092ed188b3257380",
+  "height": 567285,
+  "tx_index": 22,
+  "time": 1548730327,
+  "block_hash": "000000000000000007500d7718aa971293bdee8f483759f04e544314513aace1",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 24:11 Because that thou mayest understand, that there are yet but twelve days since I went up to Jerusalem for to worship.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

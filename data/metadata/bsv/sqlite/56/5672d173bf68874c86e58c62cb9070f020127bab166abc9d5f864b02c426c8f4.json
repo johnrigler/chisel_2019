@@ -1,0 +1,20 @@
+{
+  "txid": "5672d173bf68874c86e58c62cb9070f020127bab166abc9d5f864b02c426c8f4",
+  "height": 567615,
+  "tx_index": 91,
+  "time": 1548929044,
+  "block_hash": "0000000000000000028792da5361342488095033e9512c84fdc534574f9d54ce",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Frankly bmap is a usability disaster. Initial load with animation is too slow. I have to press Cmd+scroll to zoom-in. Map is not in English. Places don't have addresses or phones..",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

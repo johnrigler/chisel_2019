@@ -1,0 +1,20 @@
+{
+  "txid": "73b7930768d8899e33caea3be4c41af975e5ec320cb1092815cb85fa2c4e5e05",
+  "height": 566818,
+  "tx_index": 6,
+  "time": 1548450892,
+  "block_hash": "0000000000000000019109dd692ded5aa51ac741dbf68f6ca9ef13cef84fc2e1",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:24 When the people therefore saw that Jesus was not there, neither his disciples, they also took shipping, and came to Capernaum, seeking for Jesus.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

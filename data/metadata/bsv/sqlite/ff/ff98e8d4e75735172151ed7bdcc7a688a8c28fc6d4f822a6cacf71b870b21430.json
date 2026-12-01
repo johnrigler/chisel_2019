@@ -1,0 +1,20 @@
+{
+  "txid": "ff98e8d4e75735172151ed7bdcc7a688a8c28fc6d4f822a6cacf71b870b21430",
+  "height": 567004,
+  "tx_index": 60,
+  "time": 1548572331,
+  "block_hash": "000000000000000003c9a6a76d0d8aeaa93f3703d2a74db30b1c971a723c207c",
+  "summary": {
+    "transactionBytes": 449,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: if there was a standard virtual file system way to refer to a file on chain then we could just plug those filenames into ordinary tracker files maybe?? don't want to be ad hoc if we could be general",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

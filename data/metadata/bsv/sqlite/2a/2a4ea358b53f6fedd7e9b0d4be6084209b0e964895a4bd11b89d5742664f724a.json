@@ -1,0 +1,20 @@
+{
+  "txid": "2a4ea358b53f6fedd7e9b0d4be6084209b0e964895a4bd11b89d5742664f724a",
+  "height": 566767,
+  "tx_index": 59,
+  "time": 1548419752,
+  "block_hash": "0000000000000000030b5291ee22bb2293d75f2959481096e042ea6dae32c9bd",
+  "summary": {
+    "transactionBytes": 333,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "PSA: It's called Bitcoin Cash, not \"Bitcoin Cash ABC\".\n\nAlso, there is no \"Bitcoin Cash SV\" - they call themselves Bitcoin SV.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

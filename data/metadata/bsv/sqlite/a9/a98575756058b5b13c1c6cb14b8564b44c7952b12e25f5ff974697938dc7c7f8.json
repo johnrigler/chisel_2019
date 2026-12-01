@@ -1,0 +1,20 @@
+{
+  "txid": "a98575756058b5b13c1c6cb14b8564b44c7952b12e25f5ff974697938dc7c7f8",
+  "height": 566856,
+  "tx_index": 182,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 356,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "imo the sliding-checkpoints make BCH more fragile and further chip away at miner-control. BCH is on a slippery slope.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

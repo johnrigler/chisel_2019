@@ -1,0 +1,49 @@
+{
+  "txid": "3a8d9ddae06ee627c7a538e4a248e1a8403e579fb630f573710416d20eeca1b3",
+  "height": 567260,
+  "tx_index": 54,
+  "time": 1548714145,
+  "block_hash": "000000000000000003ea2b83206d971a07d380b63e9948475905a54213277295",
+  "summary": {
+    "transactionBytes": 10424,
+    "dataBytes": 10215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nThe following content is stored on and served to you from an immutable commodity ledger (blockchain):\n\nTHE 4TH INDUSTRIAL REVOLUTION\nWith distributed ledger technologies and mobile augmented and virtual reality devices approaching an inflection point for mainstream adoption, the future seems closer than ever. We seem at the cusp of the next great human era: the fourth industrial revolution. And powering it, a new computing paradigm and technology stack (that some call Web3.0), enabling for the first time, n\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 10171,
+        "availableBytes": 10171,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 10171,
+      "availableBytes": 10171,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/3a/3a8d9ddae06ee627c7a538e4a248e1a8403e579fb630f573710416d20eeca1b3-0-1.txt.bin",
+      "sha256": "88761e65ed507a6a605a382ec946659e7eb5c5ed37e7cafbb8acd46b9c168e12"
+    }
+  ]
+}

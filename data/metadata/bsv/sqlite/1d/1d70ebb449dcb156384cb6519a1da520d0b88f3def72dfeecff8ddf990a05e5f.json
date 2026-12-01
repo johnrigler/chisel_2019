@@ -1,0 +1,20 @@
+{
+  "txid": "1d70ebb449dcb156384cb6519a1da520d0b88f3def72dfeecff8ddf990a05e5f",
+  "height": 566746,
+  "tx_index": 80,
+  "time": 1548404593,
+  "block_hash": "0000000000000000046be5c12f0ef3e6161282bd6118c9ab0a233b8ef8ff1fc0",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:39 Behold my hands and my feet, that it is I myself: handle me, and see; for a spirit hath not flesh and bones, as ye see me have.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

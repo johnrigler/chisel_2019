@@ -1,0 +1,20 @@
+{
+  "txid": "d3af609133f9b9dc61709b4e3c5d8aba0d3b58b95cafd97898da084563d16b2f",
+  "height": 566972,
+  "tx_index": 1063,
+  "time": 1548554273,
+  "block_hash": "000000000000000005bc2d4048f1da4d68680f155a80ccbd2163ca886fdff7e2",
+  "summary": {
+    "transactionBytes": 434,
+    "dataBytes": 198,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:6 When the chief priests therefore and officers saw him, they cried out, saying, Crucify him, crucify him. Pilate saith unto them, Take ye him, and crucify him: for I find no fault in him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

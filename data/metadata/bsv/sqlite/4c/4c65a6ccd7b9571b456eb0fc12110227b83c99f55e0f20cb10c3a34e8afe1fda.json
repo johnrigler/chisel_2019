@@ -1,0 +1,49 @@
+{
+  "txid": "4c65a6ccd7b9571b456eb0fc12110227b83c99f55e0f20cb10c3a34e8afe1fda",
+  "height": 567796,
+  "tx_index": 45,
+  "time": 1549033145,
+  "block_hash": "000000000000000002c39308a1aa65ad4b287b04d521ec5c4b75252bd3121818",
+  "summary": {
+    "transactionBytes": 27532,
+    "dataBytes": 27322,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\naudio/mp3\nbinary\noh_no.mp3",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "audio/mp3",
+        "mimeSource": "declared",
+        "bytes": 27264,
+        "availableBytes": 27264,
+        "complete": true,
+        "encoding": "binary",
+        "name": "oh_no.mp3"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "audio/mp3",
+      "mimeSource": "declared",
+      "bytes": 27264,
+      "availableBytes": 27264,
+      "complete": true,
+      "encoding": "binary",
+      "name": "oh_no.mp3",
+      "path": "data/artifacts/bsv/4c/4c65a6ccd7b9571b456eb0fc12110227b83c99f55e0f20cb10c3a34e8afe1fda-0-1.mp3.bin",
+      "sha256": "0ba516524dd760646d47c328f1c6bde77ae54d2c7c3d1a1d8633877c73272223"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "8a13ef835e8e9c2e879d4a0636da771254872801832fecd14b2716e94b1eae1a",
+  "height": 566634,
+  "tx_index": 31,
+  "time": 1548345201,
+  "block_hash": "000000000000000005eefb1c2429d51e9ec4b19be8ce48d013e754a1e64fa376",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "noob: how to run my own node wihout beeing a miner. just instal bitcoin sv sofware? do i need to stay online or can i download what i missed whenever i go online?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

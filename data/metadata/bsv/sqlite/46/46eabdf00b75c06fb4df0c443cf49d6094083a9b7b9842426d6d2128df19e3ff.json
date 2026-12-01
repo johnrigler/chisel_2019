@@ -1,0 +1,20 @@
+{
+  "txid": "46eabdf00b75c06fb4df0c443cf49d6094083a9b7b9842426d6d2128df19e3ff",
+  "height": 566759,
+  "tx_index": 19,
+  "time": 1548414203,
+  "block_hash": "0000000000000000077a227d8927c5fd534d0e4240784890e82917803db31bbd",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:39 He saith unto them, Come and see. They came and saw where he dwelt, and abode with him that day: for it was about the tenth hour.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

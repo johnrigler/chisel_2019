@@ -1,0 +1,20 @@
+{
+  "txid": "a8c007cbbb4de70b6f686b064191082da7783bae4be867d0092b1f00b104736e",
+  "height": 567168,
+  "tx_index": 10,
+  "time": 1548656302,
+  "block_hash": "00000000000000000599cfc35f11fc33053e6bc629d80b859355be779ea4c18d",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:14 But when they departed from Perga, they came to Antioch in Pisidia, and went into the synagogue on the sabbath day, and sat down.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

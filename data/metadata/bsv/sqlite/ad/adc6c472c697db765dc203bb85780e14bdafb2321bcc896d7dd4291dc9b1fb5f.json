@@ -1,0 +1,20 @@
+{
+  "txid": "adc6c472c697db765dc203bb85780e14bdafb2321bcc896d7dd4291dc9b1fb5f",
+  "height": 567851,
+  "tx_index": 11,
+  "time": 1549072746,
+  "block_hash": "00000000000000000374d7e5c9500196fc771e9aed927ce20b513eda8b7843d0",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Thess 5:14 Now we exhort you, brethren, warn them that are unruly, comfort the feebleminded, support the weak, be patient toward all men.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

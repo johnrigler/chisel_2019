@@ -1,0 +1,20 @@
+{
+  "txid": "ee59af53c7b7032302dc3bab656b84509512b9247eb4eaada1ad727caf189804",
+  "height": 567004,
+  "tx_index": 64,
+  "time": 1548572331,
+  "block_hash": "000000000000000003c9a6a76d0d8aeaa93f3703d2a74db30b1c971a723c207c",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: in general we need a standard way to say, pull this data from these various transactions and put it together like this",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

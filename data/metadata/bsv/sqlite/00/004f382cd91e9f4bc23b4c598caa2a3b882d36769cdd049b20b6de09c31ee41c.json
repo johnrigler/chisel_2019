@@ -1,0 +1,20 @@
+{
+  "txid": "004f382cd91e9f4bc23b4c598caa2a3b882d36769cdd049b20b6de09c31ee41c",
+  "height": 566773,
+  "tx_index": 78,
+  "time": 1548424522,
+  "block_hash": "0000000000000000053772da5a03442eac95939afc06cf89229921df7f4d578f",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "A larger OP_RETURN is welcomed for BCH. Some country can ban specific websites by firewalls, but they cannot ban P2P databases. A larger capacity is important for freedom of speech",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

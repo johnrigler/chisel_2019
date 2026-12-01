@@ -1,0 +1,49 @@
+{
+  "txid": "7885dd3ab01b6122dd1bc8a759ea83fc3a80dff240b367edb41cae304d288fbd",
+  "height": 567565,
+  "tx_index": 29,
+  "time": 1548900607,
+  "block_hash": "0000000000000000010e804d090ff5f662803b47fb29448c964428a07de3af5d",
+  "summary": {
+    "transactionBytes": 35948,
+    "dataBytes": 35704,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nascii\nScreen Shot 2019-01-30 at 8.00.10 PM.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 35615,
+        "availableBytes": 35615,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "Screen Shot 2019-01-30 at 8.00.10 PM.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 35615,
+      "availableBytes": 35615,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "Screen Shot 2019-01-30 at 8.00.10 PM.jpg",
+      "path": "data/artifacts/bsv/78/7885dd3ab01b6122dd1bc8a759ea83fc3a80dff240b367edb41cae304d288fbd-0-1.jpg.bin",
+      "sha256": "52045dac2484a8c143488962c1e1f551cd6f5c7d35feafb3543a7a8ad5720f35"
+    }
+  ]
+}

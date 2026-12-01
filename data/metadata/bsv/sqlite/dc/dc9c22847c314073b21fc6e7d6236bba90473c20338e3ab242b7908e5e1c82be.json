@@ -1,0 +1,20 @@
+{
+  "txid": "dc9c22847c314073b21fc6e7d6236bba90473c20338e3ab242b7908e5e1c82be",
+  "height": 566634,
+  "tx_index": 37,
+  "time": 1548345201,
+  "block_hash": "000000000000000005eefb1c2429d51e9ec4b19be8ce48d013e754a1e64fa376",
+  "summary": {
+    "transactionBytes": 348,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "CosmosStag: Well _unwriter told me that the best thing I could do to help with what he's doing was to create reasons to look at the blockchain.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

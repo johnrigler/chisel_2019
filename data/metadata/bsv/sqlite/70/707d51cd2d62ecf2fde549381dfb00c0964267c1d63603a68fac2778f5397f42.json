@@ -1,0 +1,20 @@
+{
+  "txid": "707d51cd2d62ecf2fde549381dfb00c0964267c1d63603a68fac2778f5397f42",
+  "height": 569248,
+  "tx_index": 8,
+  "time": 1549913734,
+  "block_hash": "000000000000000001bead31a9eac6b18cfa4604ca872ab431fcfe4542b11186",
+  "summary": {
+    "transactionBytes": 353,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I only care where the value is. Personality is a value signal, but it should not be the sole signal you evaluate.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

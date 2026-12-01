@@ -1,0 +1,20 @@
+{
+  "txid": "cc496dd3518238a9d2afe01789f511b98fb0be2374097664207dcb6011f2e4fd",
+  "height": 567084,
+  "tx_index": 12,
+  "time": 1548614351,
+  "block_hash": "0000000000000000005540690a2c46af1bdcf421fc71677fcfe4459c8974b27d",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 7:16 And were carried over into Sychem, and laid in the sepulchre that Abraham bought for a sum of money of the sons of Emmor the father of Sychem.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

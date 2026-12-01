@@ -1,0 +1,20 @@
+{
+  "txid": "afc2e76ddc1d8d01b39a32132ea6067a692706741922a1aeb6e50d7293eecad1",
+  "height": 566571,
+  "tx_index": 12,
+  "time": 1548302394,
+  "block_hash": "00000000000000000019a5f39ee49e49a5cd46293a15d3a896a8e3417163bd28",
+  "summary": {
+    "transactionBytes": 350,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: here's the data URL version for easy viewing: https://whatsonchain.com/tx/2da78778fd328306e3d0aba1111873000d7c284fc72ed82e7cb8973894bc0b81",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

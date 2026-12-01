@@ -1,0 +1,49 @@
+{
+  "txid": "ed3e56e8051d6db2b18d9f6815e75effe3ebe57e2cff079e1a77eba30c83c70d",
+  "height": 568340,
+  "tx_index": 18,
+  "time": 1549363729,
+  "block_hash": "000000000000000000f5ef90d27947ec2bdef448f21fcf2243d241fcc2a64907",
+  "summary": {
+    "transactionBytes": 12747,
+    "dataBytes": 12536,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nvar Duck = Base();\n\n//Visibility handling\nDuck.prototype.visible = true;\nDuck.prototype.hide = function() { this.visible = false; };\nDuck.prototype.show = function() { this.visible = true; };\n\n// Duck Properties\nDuck.prototype.color = 'black'; // Possible values : \"black\", \"blue\", \"red\"\nDuck.prototype.action = 'fly'; // Possibles values : \"fly\", \"die\", \"leave\"\nDuck.prototype.x = false;\nDuck.prototype.y = false;\nDuck.prototype.width = 34;\nDuck.prototype.height = 32;\nDuck.prototype.currentMovement = false; //\ntext/javascript\nbinary\nDuck.js",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 12474,
+        "availableBytes": 12474,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Duck.js"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 12474,
+      "availableBytes": 12474,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Duck.js",
+      "path": "data/artifacts/bsv/ed/ed3e56e8051d6db2b18d9f6815e75effe3ebe57e2cff079e1a77eba30c83c70d-0-1.js.bin",
+      "sha256": "25964e98d4b638726b2fb6d899d41f23cc9e01e98221239fbc3e23f8a2457896"
+    }
+  ]
+}

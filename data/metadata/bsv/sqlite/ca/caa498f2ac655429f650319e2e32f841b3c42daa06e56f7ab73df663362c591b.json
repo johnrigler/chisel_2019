@@ -1,0 +1,20 @@
+{
+  "txid": "caa498f2ac655429f650319e2e32f841b3c42daa06e56f7ab73df663362c591b",
+  "height": 567226,
+  "tx_index": 126,
+  "time": 1548692483,
+  "block_hash": "000000000000000005cadf953373b9962c19e7003f7f0b5f499bfea7f8d11946",
+  "summary": {
+    "transactionBytes": 342,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: 2019 01 24 APPLICATION.pdf\nSize: 16271794 bytes (15 MiB)\nSHA256: 8EDE11B33EA421F679430B7441786A7CE14535651D7E663830FD35037B90C8FD\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

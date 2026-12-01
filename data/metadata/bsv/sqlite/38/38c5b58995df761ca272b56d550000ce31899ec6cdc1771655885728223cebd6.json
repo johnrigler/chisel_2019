@@ -1,0 +1,20 @@
+{
+  "txid": "38c5b58995df761ca272b56d550000ce31899ec6cdc1771655885728223cebd6",
+  "height": 568140,
+  "tx_index": 18,
+  "time": 1549243429,
+  "block_hash": "00000000000000000639c4609e7280bd9130e29af413cb66f7bf3308c0afd1a6",
+  "summary": {
+    "transactionBytes": 448,
+    "dataBytes": 212,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:14 I have written unto you, fathers, because ye have known him that is from the beginning. I have written unto you, young men, because ye are strong, and the word of God abideth in you, and ye have ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

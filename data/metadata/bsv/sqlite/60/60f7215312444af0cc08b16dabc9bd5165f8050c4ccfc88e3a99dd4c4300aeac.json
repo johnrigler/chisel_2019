@@ -1,0 +1,20 @@
+{
+  "txid": "60f7215312444af0cc08b16dabc9bd5165f8050c4ccfc88e3a99dd4c4300aeac",
+  "height": 567118,
+  "tx_index": 9,
+  "time": 1548629906,
+  "block_hash": "000000000000000000531e8a9e610ba606736241d6ca9967a61dfac08420f199",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 9:17 And Ananias went his way, and entered into the house; and putting his hands on him said, Brother Saul, the Lord, even Jesus, that appeared unto thee in the way as thou camest, hath sent me, that thou ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

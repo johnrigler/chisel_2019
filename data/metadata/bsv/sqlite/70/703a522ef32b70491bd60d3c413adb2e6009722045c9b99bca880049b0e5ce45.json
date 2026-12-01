@@ -1,0 +1,20 @@
+{
+  "txid": "703a522ef32b70491bd60d3c413adb2e6009722045c9b99bca880049b0e5ce45",
+  "height": 568018,
+  "tx_index": 126,
+  "time": 1549169661,
+  "block_hash": "000000000000000004f42d8604e15170eb22ba50ceaed41dcfe02fc5ea4ca304",
+  "summary": {
+    "transactionBytes": 362,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The Bubble(s?) of 2013 took less time to inflate than the Bubble of 2017, and therefore likely also deflated more quickly.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

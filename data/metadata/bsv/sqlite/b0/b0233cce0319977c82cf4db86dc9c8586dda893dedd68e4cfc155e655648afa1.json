@@ -1,0 +1,20 @@
+{
+  "txid": "b0233cce0319977c82cf4db86dc9c8586dda893dedd68e4cfc155e655648afa1",
+  "height": 567047,
+  "tx_index": 62,
+  "time": 1548592070,
+  "block_hash": "0000000000000000050b61cc460e0a986216102befe04135afdf9121dff963ba",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 3:25 Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

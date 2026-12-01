@@ -1,0 +1,20 @@
+{
+  "txid": "42efaa2bb3b42c34d677747ca285e10db3ce1956cc2803f5aa424b05036df870",
+  "height": 568232,
+  "tx_index": 11,
+  "time": 1549305068,
+  "block_hash": "000000000000000005afdbdf524bfcecd560052b0572e11b7a1aea3570e1d1aa",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 11:12 And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

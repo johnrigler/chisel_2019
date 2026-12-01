@@ -1,0 +1,20 @@
+{
+  "txid": "7d43ad31d23fbbda09d5732e41b147b026ab3736bf41120ac7eef03838fec97e",
+  "height": 567753,
+  "tx_index": 24,
+  "time": 1549006927,
+  "block_hash": "000000000000000005f7980c240dab18bb63797af8bc4760e1589074cd3bc1bb",
+  "summary": {
+    "transactionBytes": 683,
+    "dataBytes": 474,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "sv.memo.cash uses SV blockchain/protocol and now has 65000 characters limit, because the BSV guys who want to remove all artificial limits, started doing so already, and this is one of them (I think its called OP_Return limit, I think they increased it to 100KB), while the memo.cash still uses the BCH blockchain/protocol which has much smaller character limit (I can't remember now, but I think its 256 characters or something like that).",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "d0b50bb483f70340917c41e6a49f231a49fc349dbab4fd963606aa95210a702b",
+  "height": 568006,
+  "tx_index": 27,
+  "time": 1549156549,
+  "block_hash": "0000000000000000027fd3bc9ff6212610ce722fc94d0954c1eea74172bc098f",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 180,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 7:27 Who needeth not daily, as those high priests, to offer up sacrifice, first for his own sins, and then for the people's: for this he did once, when he offered up himself.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "26af51505f8e8343cad7cdced2b49661836d4cd2a2c3e11b87e0a9c7fdaccd29",
+  "height": 566533,
+  "tx_index": 67,
+  "time": 1548276624,
+  "block_hash": "0000000000000000071b7cfe345a48b3ebc27100192a394b87094314cd681097",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:28 And it came to pass about an eight days after these sayings, he took Peter and John and James, and went up into a mountain to pray.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

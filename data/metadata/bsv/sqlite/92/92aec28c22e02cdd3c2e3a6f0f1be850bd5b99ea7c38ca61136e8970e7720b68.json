@@ -1,0 +1,20 @@
+{
+  "txid": "92aec28c22e02cdd3c2e3a6f0f1be850bd5b99ea7c38ca61136e8970e7720b68",
+  "height": 567095,
+  "tx_index": 24,
+  "time": 1548616729,
+  "block_hash": "000000000000000007321ac377f29cf4e8188e7f27003acece952869249ff237",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nAll I was suggesting is that, like the block size limit, to know the market demand for OP_RETURN data the limit must be far above the average OP_RETURN size demanded.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

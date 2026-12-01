@@ -1,0 +1,20 @@
+{
+  "txid": "d79c6d0ce5e34b643539cf2450794b18d280b2318e9b3f9bd45c66956655e502",
+  "height": 569228,
+  "tx_index": 16,
+  "time": 1549902621,
+  "block_hash": "000000000000000003c20ac23f87215859b354de3a81942cf6ebc6d1c7deda7a",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: think of it how people set up computers to mine so hard for the chance to get blocks, they can also save up chain data to profit from it",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

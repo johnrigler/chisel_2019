@@ -1,0 +1,20 @@
+{
+  "txid": "7ff8b672d724c56aca5950c0b1ea33d9df3e83312bff2924479b7e6722c59f59",
+  "height": 566618,
+  "tx_index": 19,
+  "time": 1548336314,
+  "block_hash": "000000000000000004443effbf3f104af1175e13fe2f40245dd23b3b5515c54b",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 17:4 And if he trespass against thee seven times in a day, and seven times in a day turn again to thee, saying, I repent; thou shalt forgive him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "31458dca01911a3d25121285c6aa7bd038d43c231102107e5ef32800cd45cc3a",
+  "height": 567142,
+  "tx_index": 54,
+  "time": 1548642068,
+  "block_hash": "00000000000000000506b066b00b142260aa390e1f94d1e44beafc919df2c3f6",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 10:41 Not to all the people, but unto witnesses chosen before God, even to us, who did eat and drink with him after he rose from the dead.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

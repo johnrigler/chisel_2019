@@ -1,0 +1,20 @@
+{
+  "txid": "15eabfc3a38cf958b3620f392b1c342eee3939c9d9cb1481fa1abbb9a3565eca",
+  "height": 567512,
+  "tx_index": 48,
+  "time": 1548861484,
+  "block_hash": "000000000000000005fc7ed6d15fc88f62bbbaff266c1c7c1f0ccbc43ed59eba",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: but as far as i know if you have majority hash there's nothing stopping you from just playing by the old rules and taking all of them",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

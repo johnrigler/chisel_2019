@@ -1,0 +1,49 @@
+{
+  "txid": "b711470b6217a272aac679b20f2534f5aa0cc5b3536e2cc2d1bece1b2463a983",
+  "height": 567448,
+  "tx_index": 23,
+  "time": 1548832073,
+  "block_hash": "0000000000000000065bcaba01dfc9d6f844aa3e69a7be943fd07397d6742ce2",
+  "summary": {
+    "transactionBytes": 30536,
+    "dataBytes": 30291,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nascii\nohmy.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 30235,
+        "availableBytes": 30235,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "ohmy.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 30235,
+      "availableBytes": 30235,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "ohmy.png",
+      "path": "data/artifacts/bsv/b7/b711470b6217a272aac679b20f2534f5aa0cc5b3536e2cc2d1bece1b2463a983-0-1.png.bin",
+      "sha256": "6cb06f53e3d56fca79c824ca60376b45e51661c6e01e1b93eef9845e49afdc42"
+    }
+  ]
+}

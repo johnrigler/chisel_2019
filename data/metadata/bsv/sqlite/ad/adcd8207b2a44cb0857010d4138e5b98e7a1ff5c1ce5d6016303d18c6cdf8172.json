@@ -1,0 +1,20 @@
+{
+  "txid": "adcd8207b2a44cb0857010d4138e5b98e7a1ff5c1ce5d6016303d18c6cdf8172",
+  "height": 567945,
+  "tx_index": 51,
+  "time": 1549127543,
+  "block_hash": "00000000000000000136dd096dd19249a9439709cdd8bfca37eb7fc77f1c3bee",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Titus 3:3 For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "c4dcbc0bd9487ed7940a615b611acb49d00eacb5038073949534a97b922847fb",
+  "height": 567626,
+  "tx_index": 18,
+  "time": 1548934609,
+  "block_hash": "000000000000000003712da01b8fbe027f9ff6f76a416b5861e283de488b465c",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 171,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: there are many reasons why keeping the bsv opcodes stable makes sense, but one i find most compelling is that if they're stable you can create an asic for them",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

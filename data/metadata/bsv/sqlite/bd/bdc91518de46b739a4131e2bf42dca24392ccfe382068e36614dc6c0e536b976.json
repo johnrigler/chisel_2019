@@ -1,0 +1,20 @@
+{
+  "txid": "bdc91518de46b739a4131e2bf42dca24392ccfe382068e36614dc6c0e536b976",
+  "height": 568492,
+  "tx_index": 305,
+  "time": 1549463751,
+  "block_hash": "0000000000000000052e81bd4b5a6cd2bd7473939835a114520cd18155ff3055",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\n Yesterday 324142-323856=286 memo transactions. Number of transactions📈38.8%|abc(324137-323851=286,📈38.8%),sv(716554-716364=190,📉62%) | prev counting was wrong(accidentally sent)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

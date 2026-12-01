@@ -1,0 +1,20 @@
+{
+  "txid": "cfeb7050ae25e891896fd7af87567a33787b4b404ef3277408684be72949ad6a",
+  "height": 566626,
+  "tx_index": 114,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: having miners check **** like op_group and etc just because you want them to is like having them check spelling for us, vaguely useful but bizarrely out of place",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

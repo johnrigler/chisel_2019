@@ -1,0 +1,20 @@
+{
+  "txid": "98ab7565861fe156fd46337ed637a6d3d12900a33b659b3b7500afb70ce4f55d",
+  "height": 569703,
+  "tx_index": 77,
+  "time": 1550184605,
+  "block_hash": "0000000000000000014bdc2430ed7d5cd5cf98ec65bcd98c0dfe6984d99d247a",
+  "summary": {
+    "transactionBytes": 361,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Instead of unnatural/human solutions (CO2 scrubbing, blocking sunlight) that might have even more negative externalities.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

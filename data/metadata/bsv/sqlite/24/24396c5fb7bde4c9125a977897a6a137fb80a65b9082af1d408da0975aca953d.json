@@ -1,0 +1,20 @@
+{
+  "txid": "24396c5fb7bde4c9125a977897a6a137fb80a65b9082af1d408da0975aca953d",
+  "height": 566918,
+  "tx_index": 648,
+  "time": 1548509846,
+  "block_hash": "0000000000000000037528b5b6c19321ff8d03c0dfd459fdada60d78df367eeb",
+  "summary": {
+    "transactionBytes": 440,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:16 These things understood not his disciples at the first: but when Jesus was glorified, then remembered they that these things were written of him, and that they had done these things unto him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

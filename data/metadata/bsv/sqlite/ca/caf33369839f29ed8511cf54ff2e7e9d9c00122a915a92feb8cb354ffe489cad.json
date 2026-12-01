@@ -1,0 +1,49 @@
+{
+  "txid": "caf33369839f29ed8511cf54ff2e7e9d9c00122a915a92feb8cb354ffe489cad",
+  "height": 567256,
+  "tx_index": 41,
+  "time": 1548712129,
+  "block_hash": "000000000000000002eaa17a17c367d101ca4c3586bb80df979bb0d4d2d50547",
+  "summary": {
+    "transactionBytes": 41268,
+    "dataBytes": 41058,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\napplication/x-nes-rom\nbinary\nSuper_Mario_Bros..nes",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/x-nes-rom",
+        "mimeSource": "declared",
+        "bytes": 40976,
+        "availableBytes": 40976,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Super_Mario_Bros..nes"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/x-nes-rom",
+      "mimeSource": "declared",
+      "bytes": 40976,
+      "availableBytes": 40976,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Super_Mario_Bros..nes",
+      "path": "data/artifacts/bsv/ca/caf33369839f29ed8511cf54ff2e7e9d9c00122a915a92feb8cb354ffe489cad-0-1.nes.bin",
+      "sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de"
+    }
+  ]
+}

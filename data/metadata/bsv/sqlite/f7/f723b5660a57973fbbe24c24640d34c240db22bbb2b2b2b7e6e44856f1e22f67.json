@@ -1,0 +1,48 @@
+{
+  "txid": "f723b5660a57973fbbe24c24640d34c240db22bbb2b2b2b7e6e44856f1e22f67",
+  "height": 568297,
+  "tx_index": 64,
+  "time": 1549343030,
+  "block_hash": "000000000000000005291e15210c07089cd3067f8fc0a960c35583fb1b8a5c52",
+  "summary": {
+    "transactionBytes": 628,
+    "dataBytes": 383,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n## Buy the best Bitcoin BCHSV here: [Binance](https://www.binance.com/?ref=11272100)\n## Short the fake Bitcoin BTC here: [Bitmex](https://www.bitmex.com/register/VO8Ndb)\n\n#### To learn more about BCHSV check out [What Is BCHSV?](https://www.bitcoinfiles.org/2ca85c61d968540446cdc6b9a1ad74c853c253244d477391b0f468e1b880e007)\ntext/markdown\nutf8\nBitcoinSV",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 323,
+        "availableBytes": 323,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "BitcoinSV"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 323,
+      "availableBytes": 323,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "BitcoinSV",
+      "path": "data/artifacts/bsv/f7/f723b5660a57973fbbe24c24640d34c240db22bbb2b2b2b7e6e44856f1e22f67-0-1.md.bin",
+      "sha256": "7ce471caf0f3aeea55cd504c099c4f12cd650485714a3ec62d5dde94fa4b8f01"
+    }
+  ]
+}

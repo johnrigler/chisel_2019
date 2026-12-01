@@ -1,0 +1,20 @@
+{
+  "txid": "b8f42a1ccc1584739d9d675019ba18568c257aa34a9b98a93d889461cb75a8a3",
+  "height": 566919,
+  "tx_index": 25,
+  "time": 1548510473,
+  "block_hash": "00000000000000000694832605a4e32f40c5e922b2277c383d8821eac5f15383",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:28 Father, glorify thy name. Then came there a voice from heaven, saying, I have both glorified it, and will glorify it again.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

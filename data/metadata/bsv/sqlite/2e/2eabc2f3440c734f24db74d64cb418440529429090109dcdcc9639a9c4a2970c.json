@@ -1,0 +1,49 @@
+{
+  "txid": "2eabc2f3440c734f24db74d64cb418440529429090109dcdcc9639a9c4a2970c",
+  "height": 567985,
+  "tx_index": 15,
+  "time": 1549147795,
+  "block_hash": "0000000000000000060fe0d9417f39b91a79401bbf39cffc53b3e971b3a7ee7e",
+  "summary": {
+    "transactionBytes": 7367,
+    "dataBytes": 7156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\naudio/ogg\nbinary\nhiyoooo.ogg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "audio/ogg",
+        "mimeSource": "declared",
+        "bytes": 7096,
+        "availableBytes": 7096,
+        "complete": true,
+        "encoding": "binary",
+        "name": "hiyoooo.ogg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "audio/ogg",
+      "mimeSource": "declared",
+      "bytes": 7096,
+      "availableBytes": 7096,
+      "complete": true,
+      "encoding": "binary",
+      "name": "hiyoooo.ogg",
+      "path": "data/artifacts/bsv/2e/2eabc2f3440c734f24db74d64cb418440529429090109dcdcc9639a9c4a2970c-0-1.ogg.bin",
+      "sha256": "ce84bc708b318e215fd68bd3deb7438bd5c1e0e728f9560f631c1638fa806142"
+    }
+  ]
+}

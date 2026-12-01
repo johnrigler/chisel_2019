@@ -1,0 +1,20 @@
+{
+  "txid": "a666a1dbdaa82af4a643988a7db880e79ae2039bcedb6a346306ef845db88daf",
+  "height": 567785,
+  "tx_index": 57,
+  "time": 1549024205,
+  "block_hash": "0000000000000000068f67f23af08e8992180b6c1d38c1c22d9350bffb9d06e5",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Because miners revenue is still driven by subsidies. But like every subsidy, it creates markets distortion. As a speculators node, it will have no power when the price is decoupled. ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b61009b145bacf2b2b75e0ac277be893ce3b301fd141866a7b9bc8576e1dc214",
+  "height": 568406,
+  "tx_index": 42,
+  "time": 1549398606,
+  "block_hash": "0000000000000000065dc4cb683e4af429135cfe6323b3229a8832945c2534f1",
+  "summary": {
+    "transactionBytes": 354,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: Contingency Agreement - Signed 01.pdf\nSize: 2071949 bytes (2023 KiB)\nSHA256: 1E5210CD222A3377FCE0DBB68E1F654D3B9F7CF29293248344EECB4A7B8FF733\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

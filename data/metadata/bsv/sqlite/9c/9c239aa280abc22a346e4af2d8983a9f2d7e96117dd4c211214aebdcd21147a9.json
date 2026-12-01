@@ -1,0 +1,49 @@
+{
+  "txid": "9c239aa280abc22a346e4af2d8983a9f2d7e96117dd4c211214aebdcd21147a9",
+  "height": 569071,
+  "tx_index": 13,
+  "time": 1549812225,
+  "block_hash": "0000000000000000031c163c4bc5b5914307165924f477de2b6ba1d4e0172ad5",
+  "summary": {
+    "transactionBytes": 6877,
+    "dataBytes": 6487,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">\n    <title>vueMediumEditor</title>\n    <meta name=\"description\" content=\"Medium.com WYSIWYG editor clone. Uses contenteditable API to implement a rich text solution.\">\n\n    <link rel=\"stylesheet\" href=\"//maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css\">\n    <link rel=\"stylesheet\" href=\"//cdnjs.cloudflare.com/ajax/libs/github-fork-ribbon-css/0.1.1/gh-fork-ri\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 6444,
+        "availableBytes": 6444,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 6444,
+      "availableBytes": 6444,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/9c/9c239aa280abc22a346e4af2d8983a9f2d7e96117dd4c211214aebdcd21147a9-0-1.html.bin",
+      "sha256": "5961d0a1a1d8a19991c77085800be153b8bc12cbbe621f7bd8f0df276aaa0080"
+    }
+  ]
+}

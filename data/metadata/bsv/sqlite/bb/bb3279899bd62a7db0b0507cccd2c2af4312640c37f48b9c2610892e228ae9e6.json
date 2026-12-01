@@ -1,0 +1,20 @@
+{
+  "txid": "bb3279899bd62a7db0b0507cccd2c2af4312640c37f48b9c2610892e228ae9e6",
+  "height": 567222,
+  "tx_index": 32,
+  "time": 1548688069,
+  "block_hash": "000000000000000006459d1608ee10d1a6c5769656f82e3efb4a5683c08893a0",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 174,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Great explanation why Lightning is a dangerous experiment that threatens the future of Bitcoin\nhttps://www.yours.org/content/bubbles--technocrats-and-lightning-6809f9f37c6f",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

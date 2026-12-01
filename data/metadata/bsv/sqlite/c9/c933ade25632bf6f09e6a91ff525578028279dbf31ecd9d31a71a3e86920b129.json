@@ -1,0 +1,20 @@
+{
+  "txid": "c933ade25632bf6f09e6a91ff525578028279dbf31ecd9d31a71a3e86920b129",
+  "height": 568233,
+  "tx_index": 30,
+  "time": 1549306249,
+  "block_hash": "0000000000000000059265627009f1fc8feb4654fcc4f046f857f1fc4717f405",
+  "summary": {
+    "transactionBytes": 447,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 11:15 And the seventh angel sounded; and there were great voices in heaven, saying, The kingdoms of this world are become the kingdoms of our Lord, and of his Christ; and he shall reign for ever and ever.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

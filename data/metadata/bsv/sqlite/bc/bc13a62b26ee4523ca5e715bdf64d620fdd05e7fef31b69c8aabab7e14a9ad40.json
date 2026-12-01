@@ -1,0 +1,20 @@
+{
+  "txid": "bc13a62b26ee4523ca5e715bdf64d620fdd05e7fef31b69c8aabab7e14a9ad40",
+  "height": 566783,
+  "tx_index": 194,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 430,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:14 But whosoever drinketh of the water that I shall give him shall never thirst; but the water that I shall give him shall be in him a well of water springing up into everlasting life.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

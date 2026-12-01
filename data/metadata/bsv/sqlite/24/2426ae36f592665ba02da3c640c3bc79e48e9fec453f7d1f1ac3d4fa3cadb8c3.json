@@ -1,0 +1,49 @@
+{
+  "txid": "2426ae36f592665ba02da3c640c3bc79e48e9fec453f7d1f1ac3d4fa3cadb8c3",
+  "height": 568680,
+  "tx_index": 7,
+  "time": 1549579369,
+  "block_hash": "000000000000000003e7f34ea9f2900dfb77ab41e82b8ebd5543c934f9dcbafa",
+  "summary": {
+    "transactionBytes": 1095,
+    "dataBytes": 852,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<h1>A Course In Miracles</h1>\n<p>Introduction to A Course In Miracles</p>\n<p>This is a course in miracles. It is a required course. <br>\nOnly the time you take it is voluntary.<br>\nFree will does not mean that you can establish the curriculum.<br>\nIt means only that you can elect what you want to take at a given time.<br>\nThe course does not aim at teaching the meaning of love,<br>\nfor that is beyond what can be taught.<br>\nIt does aim, however, at removing the blocks to the awareness of loves presence,<br>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 809,
+        "availableBytes": 809,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 809,
+      "availableBytes": 809,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/24/2426ae36f592665ba02da3c640c3bc79e48e9fec453f7d1f1ac3d4fa3cadb8c3-0-1.html.bin",
+      "sha256": "b766ec54b694d3c54d8699ea90fd61b0770c6703ebd58fd4bb6cb083a0fcc9da"
+    }
+  ]
+}

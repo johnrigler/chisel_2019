@@ -1,0 +1,20 @@
+{
+  "txid": "42b455f0cd475bd87e509a960a4bb98c9c1b4672114138d64ce3230ceff8a7e6",
+  "height": 566999,
+  "tx_index": 16,
+  "time": 1548566835,
+  "block_hash": "0000000000000000014a5d218b2c7e875e733de7cb95acec200d103c0400a254",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:20 And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the LORD.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

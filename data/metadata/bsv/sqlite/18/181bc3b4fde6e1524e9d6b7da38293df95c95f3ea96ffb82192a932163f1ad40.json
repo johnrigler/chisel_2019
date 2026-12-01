@@ -1,0 +1,20 @@
+{
+  "txid": "181bc3b4fde6e1524e9d6b7da38293df95c95f3ea96ffb82192a932163f1ad40",
+  "height": 566858,
+  "tx_index": 48,
+  "time": 1548473271,
+  "block_hash": "000000000000000000634704e2650bb4657a95564c8b52356856b0983a774035",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:24 I said therefore unto you, that ye shall die in your sins: for if ye believe not that I am he, ye shall die in your sins.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

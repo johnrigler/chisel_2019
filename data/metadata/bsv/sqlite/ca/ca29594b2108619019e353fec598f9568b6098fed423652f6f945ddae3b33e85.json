@@ -1,0 +1,20 @@
+{
+  "txid": "ca29594b2108619019e353fec598f9568b6098fed423652f6f945ddae3b33e85",
+  "height": 566572,
+  "tx_index": 125,
+  "time": 1548304069,
+  "block_hash": "00000000000000000225af3917111498babcdbb3cfa0977cb2e9e878120e6bcc",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:22 And he said unto his disciples, Therefore I say unto you, Take no thought for your life, what ye shall eat; neither for the body, what ye shall put on.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

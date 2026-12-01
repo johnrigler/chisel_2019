@@ -1,0 +1,20 @@
+{
+  "txid": "ca143c9ca2102d05ff987dda0b865b85fe090782ae19b6e7e8f207610d5debde",
+  "height": 566984,
+  "tx_index": 12,
+  "time": 1548561116,
+  "block_hash": "0000000000000000029b6cdb5a872d801a0f7179f30570584e7b59ec17e11067",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "bitdb\nbitdb.network was fine yesterday. today i'm consistently getting this message \"request timed out. try to construct a more efficient query\"   Is it just me?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

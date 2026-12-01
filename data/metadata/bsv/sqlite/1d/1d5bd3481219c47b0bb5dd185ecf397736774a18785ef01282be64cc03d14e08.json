@@ -1,0 +1,20 @@
+{
+  "txid": "1d5bd3481219c47b0bb5dd185ecf397736774a18785ef01282be64cc03d14e08",
+  "height": 566521,
+  "tx_index": 45,
+  "time": 1548267954,
+  "block_hash": "00000000000000000485bfd21d7084c29bd129dfd868064282855442941221fc",
+  "summary": {
+    "transactionBytes": 429,
+    "dataBytes": 192,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:39 Return to thine own house, and shew how great things God hath done unto thee. And he went his way, and published throughout the whole city how great things Jesus had done unto him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

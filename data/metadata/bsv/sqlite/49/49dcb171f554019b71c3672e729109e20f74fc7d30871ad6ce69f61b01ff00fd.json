@@ -1,0 +1,20 @@
+{
+  "txid": "49dcb171f554019b71c3672e729109e20f74fc7d30871ad6ce69f61b01ff00fd",
+  "height": 566675,
+  "tx_index": 39,
+  "time": 1548363366,
+  "block_hash": "000000000000000007fceb9cdd557b6f68c1687fd901e2c8f59e21714be0fe06",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:26 And they could not take hold of his words before the people: and they marvelled at his answer, and held their peace.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

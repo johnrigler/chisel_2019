@@ -1,0 +1,20 @@
+{
+  "txid": "f2e24fa636a5bac3ae3a2ad2ffb8e24fb1cb61aedcfdc1c451754f7b246d2489",
+  "height": 566551,
+  "tx_index": 192,
+  "time": 1548291024,
+  "block_hash": "00000000000000000372455c97769cb80d5adf588c95a548f83b0aadc5e95b63",
+  "summary": {
+    "transactionBytes": 426,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:40 But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone?  bid her therefore that she help me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

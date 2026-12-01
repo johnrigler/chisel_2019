@@ -1,0 +1,48 @@
+{
+  "txid": "e9bbea5a4b16343ce6c72b96666380fa2e21e45a866dc3fd15192b5de4508679",
+  "height": 567471,
+  "tx_index": 12,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 690,
+    "dataBytes": 479,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nDESMOND\n\t\t\tYour behavior is not funny and is\n\t\t\twasting the time of the Federal\n\t\t\tGovernment.\n\n\t\t\t\t   CABLE\n\t\t\tYou're lucky I am not wasting you.\n\n\t\t\t\t  DESMOND\n\t\t\tWell, little fella, let me put it this way.\n\t\t\tThe operative word here would be\n\t\t\t\"Federal\".  With or without the\n\t\t\tsemantics of all this, I am now ordering\n\t\t\tyou to release all pertinent information\n\t\t\tconcerning Teresa Banks, both while\n\t\t\tliving and deceased.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 430,
+        "availableBytes": 430,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 430,
+      "availableBytes": 430,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/e9/e9bbea5a4b16343ce6c72b96666380fa2e21e45a866dc3fd15192b5de4508679-0-1.txt.bin",
+      "sha256": "5a8f8717a4a4a4bdcd09c5ae0c896bbe7129bab1c2420c8195f07cdb68776d0c"
+    }
+  ]
+}

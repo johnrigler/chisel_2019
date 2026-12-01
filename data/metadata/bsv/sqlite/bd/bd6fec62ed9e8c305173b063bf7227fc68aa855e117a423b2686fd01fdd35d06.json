@@ -1,0 +1,20 @@
+{
+  "txid": "bd6fec62ed9e8c305173b063bf7227fc68aa855e117a423b2686fd01fdd35d06",
+  "height": 567049,
+  "tx_index": 37,
+  "time": 1548593779,
+  "block_hash": "000000000000000005ac763a9a39f3dcbb005959f1dd97f62d6a74b0feef82bb",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 4:12 Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

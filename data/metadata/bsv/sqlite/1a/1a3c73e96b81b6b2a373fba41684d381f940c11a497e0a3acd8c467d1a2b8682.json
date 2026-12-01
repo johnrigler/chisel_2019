@@ -1,0 +1,20 @@
+{
+  "txid": "1a3c73e96b81b6b2a373fba41684d381f940c11a497e0a3acd8c467d1a2b8682",
+  "height": 567082,
+  "tx_index": 98,
+  "time": 1548612244,
+  "block_hash": "00000000000000000419e44d7ce96c5fba7b8ab67200ca6592aaacc798f2c2ae",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 7:11 Now there came a dearth over all the land of Egypt and Chanaan, and great affliction: and our fathers found no sustenance.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

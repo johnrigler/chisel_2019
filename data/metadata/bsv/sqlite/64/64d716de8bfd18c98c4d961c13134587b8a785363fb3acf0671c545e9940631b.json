@@ -1,0 +1,20 @@
+{
+  "txid": "64d716de8bfd18c98c4d961c13134587b8a785363fb3acf0671c545e9940631b",
+  "height": 566856,
+  "tx_index": 139,
+  "time": 1548472283,
+  "block_hash": "000000000000000006cedcfc9ea30b3f43a2730c933ec6e3029b5696955c9ad5",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:7 So when they continued asking him, he lifted up himself, and said unto them, He that is without sin among you, let him first cast a stone at her.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

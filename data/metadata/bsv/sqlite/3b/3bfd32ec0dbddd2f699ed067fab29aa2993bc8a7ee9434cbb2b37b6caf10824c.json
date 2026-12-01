@@ -1,0 +1,20 @@
+{
+  "txid": "3bfd32ec0dbddd2f699ed067fab29aa2993bc8a7ee9434cbb2b37b6caf10824c",
+  "height": 567839,
+  "tx_index": 37,
+  "time": 1549063776,
+  "block_hash": "000000000000000004ff5827452e430d7ca6c35ecf12098f3e2c6c936ef4a011",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Thess 2:19 For what is our hope, or joy, or crown of rejoicing? Are not even ye in the presence of our Lord Jesus Christ at his coming?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

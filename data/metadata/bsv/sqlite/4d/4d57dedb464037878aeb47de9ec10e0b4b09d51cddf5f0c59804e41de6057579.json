@@ -1,0 +1,20 @@
+{
+  "txid": "4d57dedb464037878aeb47de9ec10e0b4b09d51cddf5f0c59804e41de6057579",
+  "height": 568159,
+  "tx_index": 10,
+  "time": 1549259585,
+  "block_hash": "000000000000000004b96591aac8d4d66a746040e8c73b0e7b58731f34cb7894",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:18 We know that whosoever is born of God sinneth not; but he that is begotten of God keepeth himself, and that wicked one toucheth him not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

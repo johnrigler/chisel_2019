@@ -1,0 +1,48 @@
+{
+  "txid": "fb39a6a88c96f85af19c30e63eafbecb282ef05153085c619f94f2fb18c0c47d",
+  "height": 567558,
+  "tx_index": 58,
+  "time": 1548893509,
+  "block_hash": "00000000000000000334c4b8a5bdfa222bb83b36351960ca966350d7d15f2c86",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 195,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<p>Testing XSS sanitizing</p>\n<p><a href=\"javascript:alert('xss')\">Click here</a></p>\n<script type=\"text/javascript>\n  console.log('xss')\n</script>\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 147,
+        "availableBytes": 147,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 147,
+      "availableBytes": 147,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/fb/fb39a6a88c96f85af19c30e63eafbecb282ef05153085c619f94f2fb18c0c47d-0-1.html.bin",
+      "sha256": "e8e55261aeb57e91eee639298c98e8c2951146633bb9c11af12082032c47dc05"
+    }
+  ]
+}

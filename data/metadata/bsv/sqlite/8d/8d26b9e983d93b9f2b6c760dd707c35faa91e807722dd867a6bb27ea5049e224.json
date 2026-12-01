@@ -1,0 +1,20 @@
+{
+  "txid": "8d26b9e983d93b9f2b6c760dd707c35faa91e807722dd867a6bb27ea5049e224",
+  "height": 567037,
+  "tx_index": 14,
+  "time": 1548586881,
+  "block_hash": "00000000000000000833310d86b2a38bfbdb60b9c0783d59adb79a01878d6046",
+  "summary": {
+    "transactionBytes": 342,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BCH Czech Republic\nKdyby vás tu nebavilo poslouchat to mrtvo, přijďte pokecat třeba na Telegram: 💬 https://t.me/kryptomenycz 💬",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

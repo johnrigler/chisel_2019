@@ -1,0 +1,20 @@
+{
+  "txid": "a4078ee40811781a245056fd2691c039a9e13ea51682c67b1120c1019630de60",
+  "height": 567216,
+  "tx_index": 76,
+  "time": 1548682310,
+  "block_hash": "0000000000000000013807a86cc2b35196cff9f44b170f951952053f92abd30d",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 16:37 But Paul said unto them, They have beaten us openly uncondemned, being Romans, and have cast us into prison; and now do they thrust us out privily? nay verily; but let them come themselves and fetch us out.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

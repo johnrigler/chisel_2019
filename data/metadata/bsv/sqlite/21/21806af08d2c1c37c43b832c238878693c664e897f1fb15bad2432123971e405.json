@@ -1,0 +1,20 @@
+{
+  "txid": "21806af08d2c1c37c43b832c238878693c664e897f1fb15bad2432123971e405",
+  "height": 566788,
+  "tx_index": 27,
+  "time": 1548433463,
+  "block_hash": "000000000000000002c808b1f8a7c6f7eeced1c1f1812f4a192deb520822216e",
+  "summary": {
+    "transactionBytes": 427,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: so everyone has the same understanding of what the statements on the chain mean, because they're all running the same code from the chain, so they have a consensus on something",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

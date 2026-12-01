@@ -1,0 +1,48 @@
+{
+  "txid": "474dffb464a548926e1eee6a88f64a228b315b71e0061ed3ff6a22c0e3c76e5e",
+  "height": 569295,
+  "tx_index": 19,
+  "time": 1549943132,
+  "block_hash": "000000000000000006611f7562dea8a0c30a2d911c9d74e59dc158f3d14d24f1",
+  "summary": {
+    "transactionBytes": 549,
+    "dataBytes": 339,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n{{mustache=B://}}\n{{intro=B://9b2542900e789935e2810e04838de81ade72b883d66ab68a1ead91fad66ec9fb}}\n{{foobar=B://9c2619fae7b5cbe8b510c1a771606a55cdf6a352e8febc936ed7de78fee4fba5}}\n\n<h3>{{intro}}</h3>\n\n<ul>\n{{#foobar.products}}\n<li>{{name}} - price: {{price}}\n{{/foobar.products}}\n</ul>\ntext/html\nutf8\nBeard.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 282,
+        "availableBytes": 282,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Beard.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 282,
+      "availableBytes": 282,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Beard.html",
+      "path": "data/artifacts/bsv/47/474dffb464a548926e1eee6a88f64a228b315b71e0061ed3ff6a22c0e3c76e5e-0-1.html.bin",
+      "sha256": "34d4d45aae99601eb9ce5aac3fd1f7badc9eb178c7dde910f7865947b18d272f"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "dd26196c55229fd3d3543f7fd4fade9822957de01f656875d6c78b4305f66f75",
+  "height": 568735,
+  "tx_index": 57,
+  "time": 1549608443,
+  "block_hash": "0000000000000000033fdacc9932740e82d6daa895409c83671ae276363a45b7",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Most people don't give a fuck about censorship until they get censored.\n\nWhen it happens to them then it's too late.\n\nThis common intellectual flaw contributed to the fall of BitcoinCore.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

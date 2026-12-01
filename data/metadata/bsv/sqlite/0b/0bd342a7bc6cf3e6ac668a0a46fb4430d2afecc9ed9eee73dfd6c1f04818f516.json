@@ -1,0 +1,21 @@
+{
+  "txid": "0bd342a7bc6cf3e6ac668a0a46fb4430d2afecc9ed9eee73dfd6c1f04818f516",
+  "height": 566874,
+  "tx_index": 29,
+  "time": 1548480666,
+  "block_hash": "000000000000000006f4613fa3e1166f63b0f3e3228ac72e67be302d12bec737",
+  "summary": {
+    "transactionBytes": 64893,
+    "dataBytes": 49995,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "377a bcaf 271c 0004 7355 e64f 1085 0000\n0000 0000 3800 0000 0000 0000 c675 0a80\n9d6a 93c5 6a5c c552 1b94 fbd5 2d3c acea\n9ab0 6969 7d34 caca 721b e10b 7a1e 91d5\nf5ff bce1 a794 fe4e d678 0bfc 6dd0 5164\nbc15 7ddd 55be debf 1db1 e831 5f05 85e1\nd25f 1685 bcb3 c94f 0396 3e24 3785 2df9\n3af2 1190 2609 4a97 bfa5 b8b8 d80f 8266\ncc69 a9fb eb20 4750 dab1 23b1 5dbe c44e\n067f c042 8fe5 bdc0 df61 e10b edfb 81df\n3e1b 0fa3 5894 8dd8 2eaf 5c49 40ec ee02\ne4cc 3b45 b710 a251 d749 cac4 c5a2 59a3\nd1f2 2636 6bbb 1942 d46d 1f16 3d",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

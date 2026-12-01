@@ -1,0 +1,20 @@
+{
+  "txid": "e87da7996635d01fa3552eaac6c49b03b29c90914c3907b81481a29a29c9e593",
+  "height": 566562,
+  "tx_index": 180,
+  "time": 1548295446,
+  "block_hash": "0000000000000000013d918ac2589015a90032c79e50278fdfe1ad5428a68a79",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 201,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Science\nThe general trends I see are data is getting cheaper to collect and store & more open to the public to use. & where data is not open (23andMe) it is being researched by the owners of the data.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

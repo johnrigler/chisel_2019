@@ -1,0 +1,20 @@
+{
+  "txid": "9b8e5a7f57539729f5c708a64673107982a648902a758694d457671a24872ed0",
+  "height": 568756,
+  "tx_index": 277,
+  "time": 1549624401,
+  "block_hash": "00000000000000000036355b30a59fdc936191f3f80c7833cb9bfec437e919aa",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "\"Buying Bitcoin (BTC) is essentially making a bet that you think that the majority of current and future users will be willing to endure a less user friendly experience, just so that a number of early adopters and ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

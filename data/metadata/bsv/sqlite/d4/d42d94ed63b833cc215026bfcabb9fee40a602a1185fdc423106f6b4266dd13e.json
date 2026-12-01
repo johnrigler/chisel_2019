@@ -1,0 +1,20 @@
+{
+  "txid": "d42d94ed63b833cc215026bfcabb9fee40a602a1185fdc423106f6b4266dd13e",
+  "height": 569252,
+  "tx_index": 25,
+  "time": 1549917271,
+  "block_hash": "000000000000000006d6e0f964e20dd206f96094f122e3b60fc373d287768fe0",
+  "summary": {
+    "transactionBytes": 338,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "That's not exactly right: they don't let anything, we just don't need their permission to fork off.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "56e2f276966807ef2778561169cc2450e2acff4ddcb7e67804084dfcbd131688",
+  "height": 566995,
+  "tx_index": 20,
+  "time": 1548564381,
+  "block_hash": "00000000000000000145632a1e5f473edcd1374b5d7a297a984da31cf4f3ed88",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:7 And the napkin, that was about his head, not lying with the linen clothes, but wrapped together in a place by itself.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

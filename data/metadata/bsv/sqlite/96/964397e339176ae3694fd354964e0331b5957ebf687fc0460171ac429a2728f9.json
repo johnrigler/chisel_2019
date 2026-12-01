@@ -1,0 +1,20 @@
+{
+  "txid": "964397e339176ae3694fd354964e0331b5957ebf687fc0460171ac429a2728f9",
+  "height": 568957,
+  "tx_index": 133,
+  "time": 1549737533,
+  "block_hash": "000000000000000007583f94f494a906837fa65572c0a09d711c9f988b2c0dbd",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I'm going to write a javascript call that will clean and sort your wallet from the unspent outputs, it ruins my wallets too lol",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

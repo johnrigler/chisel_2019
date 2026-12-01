@@ -1,0 +1,49 @@
+{
+  "txid": "e54a5c271e28b8adfe8ac9bb9f971f478aa878bbfcfefb5a61ba69e3728d55f9",
+  "height": 567408,
+  "tx_index": 28,
+  "time": 1548803449,
+  "block_hash": "000000000000000000315d0243ba51708c78e76b26cedc68e8f17f64a7a5d044",
+  "summary": {
+    "transactionBytes": 8917,
+    "dataBytes": 8708,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\napplication/pdf",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/pdf",
+        "mimeSource": "declared",
+        "bytes": 8659,
+        "availableBytes": 8659,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/pdf",
+      "mimeSource": "declared",
+      "bytes": 8659,
+      "availableBytes": 8659,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/e5/e54a5c271e28b8adfe8ac9bb9f971f478aa878bbfcfefb5a61ba69e3728d55f9-0-1.pdf.bin",
+      "sha256": "0afb2e7fbf473df9bbfbbdd0c9da1853d0a617ad22fbede51b49c0554c0a7e1f"
+    }
+  ]
+}

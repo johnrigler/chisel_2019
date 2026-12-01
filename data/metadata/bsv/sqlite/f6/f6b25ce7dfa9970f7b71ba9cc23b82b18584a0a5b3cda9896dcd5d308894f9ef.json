@@ -1,0 +1,20 @@
+{
+  "txid": "f6b25ce7dfa9970f7b71ba9cc23b82b18584a0a5b3cda9896dcd5d308894f9ef",
+  "height": 566527,
+  "tx_index": 6,
+  "time": 1548271250,
+  "block_hash": "000000000000000000d1a430e4a03545684c8e41d9315e785d9224869015d7e8",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Using encryption you can communicate with others privately. Additionally, for sending money, you can communicate addresses privately so it's not associated with your memo address.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

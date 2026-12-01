@@ -1,0 +1,20 @@
+{
+  "txid": "b6962cce47c83559e4d99c5168a895bb9d561a36576ba6ad74075e244ee70120",
+  "height": 567226,
+  "tx_index": 125,
+  "time": 1548692483,
+  "block_hash": "000000000000000005cadf953373b9962c19e7003f7f0b5f499bfea7f8d11946",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Trade-offs. Freedom usually means more responsibilities.\nI'm afraid we reached a point where majority would willingly sacrifice their freedom just to remove the burden of thinking.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

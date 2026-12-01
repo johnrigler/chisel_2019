@@ -1,0 +1,20 @@
+{
+  "txid": "7017d7f5db2d620e5be4601a552832de1f4342f38107f7686b820bddb674fe93",
+  "height": 566532,
+  "tx_index": 26,
+  "time": 1548274766,
+  "block_hash": "00000000000000000127ce1a69c6cf58229826c536bb5899927c487771b2ce1d",
+  "summary": {
+    "transactionBytes": 354,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: I don't know but we should bake in heuristic-recognition of our handcash handles so the bots know what to see when the singularity happens XD",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

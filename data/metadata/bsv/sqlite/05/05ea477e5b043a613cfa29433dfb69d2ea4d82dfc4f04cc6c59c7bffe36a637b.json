@@ -1,0 +1,20 @@
+{
+  "txid": "05ea477e5b043a613cfa29433dfb69d2ea4d82dfc4f04cc6c59c7bffe36a637b",
+  "height": 566766,
+  "tx_index": 33,
+  "time": 1548418730,
+  "block_hash": "000000000000000006cb9f9252de5dec20e1882380499e08a2f564092f9d1b99",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 2:12 After this he went down to Capernaum, he, and his mother, and his brethren, and his disciples: and they continued there not many days.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

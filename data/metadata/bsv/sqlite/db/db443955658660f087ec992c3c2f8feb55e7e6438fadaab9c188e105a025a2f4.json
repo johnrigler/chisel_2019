@@ -1,0 +1,20 @@
+{
+  "txid": "db443955658660f087ec992c3c2f8feb55e7e6438fadaab9c188e105a025a2f4",
+  "height": 568143,
+  "tx_index": 5,
+  "time": 1549245170,
+  "block_hash": "000000000000000001ea50cbfa3e7f65b16cfe535ac95a78e4c6934e5199b67f",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:21 I have not written unto you because ye know not the truth, but because ye know it, and that no lie is of the truth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

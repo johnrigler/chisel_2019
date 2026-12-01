@@ -1,0 +1,20 @@
+{
+  "txid": "a185d46debe3ed95f6fe04223998fb92f9b671a26ff85e08c026529ff53ea4db",
+  "height": 569177,
+  "tx_index": 8,
+  "time": 1549872323,
+  "block_hash": "000000000000000007245cd7612ec9e336107a001f1f2896ce259c86f46649ff",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Is there a more specific name?\nhttps://en.wikipedia.org/wiki/Ethics_of_care\nhttps://www.iep.utm.edu/care-eth/\nhttps://www.britannica.com/topic/ethics-of-care",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

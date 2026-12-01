@@ -1,0 +1,20 @@
+{
+  "txid": "f825236a1eda338980f130b2954883d20853f93e22cccda4851377005778b90b",
+  "height": 566896,
+  "tx_index": 19,
+  "time": 1548488484,
+  "block_hash": "000000000000000004ffceacb7a1c9ead5e3424b9f87cb6c6ad9a925b1f20e1e",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 10:10 The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

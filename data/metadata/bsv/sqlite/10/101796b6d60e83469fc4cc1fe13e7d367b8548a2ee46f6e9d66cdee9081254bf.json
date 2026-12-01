@@ -1,0 +1,20 @@
+{
+  "txid": "101796b6d60e83469fc4cc1fe13e7d367b8548a2ee46f6e9d66cdee9081254bf",
+  "height": 568166,
+  "tx_index": 9,
+  "time": 1549261284,
+  "block_hash": "00000000000000000267a8c3bd6d2783fa94efa1ee27fb2c0197d0efcba3662d",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 John 1:5 And now I beseech thee, lady, not as though I wrote a new commandment unto thee, but that which we had from the beginning, that we love one another.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "432bbb1efb83bf9ea51c09517f6e04ebff0c33283e6e37794808fe09ab180684",
+  "height": 568563,
+  "tx_index": 6,
+  "time": 1549507824,
+  "block_hash": "000000000000000004fe37de56eae209633bb2d82e10ef09af0483e63a1a76db",
+  "summary": {
+    "transactionBytes": 848,
+    "dataBytes": 606,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<form method=\"get\" action=\"http://www.google.com/search\">\n\n<div style=\"border:2px dotted black;padding:4px;width:15em;\">\n<table border=\"0\" align=\"center\" cellpadding=\"0\">\n<tr><td>\n<input type=\"text\"   name=\"q\" size=\"25\" style=\"color:#808080;\"\nmaxlength=\"255\" value=\"Google site search\"\nonfocus=\"if(this.value==this.defaultValue)this.value=''; this.style.color='black';\" onblur=\"if(this.value=='')this.value=this.defaultValue; \"/>\n<input type=\"submit\" value=\"Go!\" />\n<input type=\"hidden\" name=\"sitesearch\" value=\"\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 563,
+        "availableBytes": 563,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 563,
+      "availableBytes": 563,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/43/432bbb1efb83bf9ea51c09517f6e04ebff0c33283e6e37794808fe09ab180684-0-1.html.bin",
+      "sha256": "354c8468edaee84ee61048e89f30425970e02d1e9ca3be4ad55eea89ab4b9c47"
+    }
+  ]
+}

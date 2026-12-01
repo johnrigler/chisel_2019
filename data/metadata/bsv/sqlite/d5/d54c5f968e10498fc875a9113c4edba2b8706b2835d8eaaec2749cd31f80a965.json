@@ -1,0 +1,49 @@
+{
+  "txid": "d54c5f968e10498fc875a9113c4edba2b8706b2835d8eaaec2749cd31f80a965",
+  "height": 568680,
+  "tx_index": 14,
+  "time": 1549579369,
+  "block_hash": "000000000000000003e7f34ea9f2900dfb77ab41e82b8ebd5543c934f9dcbafa",
+  "summary": {
+    "transactionBytes": 4197,
+    "dataBytes": 3986,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nBuilding a Moral Blockchain\n\nhttps://blog.moneybutton.com/2019/02/07/building-a-moral-blockchain/\n\nWe would like to publicly thank the BBC for writing about the events of last week. We are saddened that criminals have used the blockchain. We believe these events present us with an opportunity to take a stand in favor of basic human decency, moral behavior, and law, and against criminality.\n\nThe blockchain was invented in 2009 by a pseudonymous individual named Satoshi Nakamoto. Since Day 1, everything on th\ntext/plain\nutf8\nbuilding-a-moral-blockchain.txt",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 3907,
+        "availableBytes": 3907,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "building-a-moral-blockchain.txt"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 3907,
+      "availableBytes": 3907,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "building-a-moral-blockchain.txt",
+      "path": "data/artifacts/bsv/d5/d54c5f968e10498fc875a9113c4edba2b8706b2835d8eaaec2749cd31f80a965-0-1.txt.bin",
+      "sha256": "88ec258c6558c681c667bbdf51f86eb754c686b677fb392c5e5dbe6b6b6969dc"
+    }
+  ]
+}

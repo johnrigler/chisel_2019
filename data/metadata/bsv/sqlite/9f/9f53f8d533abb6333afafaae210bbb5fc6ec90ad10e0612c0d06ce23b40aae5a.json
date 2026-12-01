@@ -1,0 +1,49 @@
+{
+  "txid": "9f53f8d533abb6333afafaae210bbb5fc6ec90ad10e0612c0d06ce23b40aae5a",
+  "height": 567802,
+  "tx_index": 20,
+  "time": 1549042206,
+  "block_hash": "000000000000000004c99788632c6da552fb2e384fe9b7ddd4bfee24846773cc",
+  "summary": {
+    "transactionBytes": 3319,
+    "dataBytes": 3109,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000J\u0000\u0000\u0000J\b\u0006\u0000\u0000\u0000\u001c��q\u0000\u0000\u0000\u0019tEXtSoftware\u0000Adobe ImageReadyq�e<\u0000\u0000\u0003(iTXtXML:com.adobe.xmp\u0000\u0000\u0000\u0000\u0000<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 5.5-c021 79.155772, 2014/01/13-19:44:00        \"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\" xmp:\nimage/png\nbinary\nsocial.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 3050,
+        "availableBytes": 3050,
+        "complete": true,
+        "encoding": "binary",
+        "name": "social.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 3050,
+      "availableBytes": 3050,
+      "complete": true,
+      "encoding": "binary",
+      "name": "social.png",
+      "path": "data/artifacts/bsv/9f/9f53f8d533abb6333afafaae210bbb5fc6ec90ad10e0612c0d06ce23b40aae5a-0-1.png.bin",
+      "sha256": "40bd98481e1998941884245db58b606be7ba619360f3e298590619d91f0869ef"
+    }
+  ]
+}

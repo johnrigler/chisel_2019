@@ -1,0 +1,21 @@
+{
+  "txid": "b9539f8b7c81e2444271da7c715a273ba0cb62479d32a5e92429bdb5f2300880",
+  "height": 566756,
+  "tx_index": 78,
+  "time": 1548412036,
+  "block_hash": "000000000000000005f3d8830fe3919ba73caee92b3d749de7e9ad6cea73f583",
+  "summary": {
+    "transactionBytes": 6514,
+    "dataBytes": 6307,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Der Wolf und die sieben jungen Geißlein</title>\n  </head>\n  <body>\n    <h1>Der Wolf und die sieben jungen Geißlein</h1>\n    <h3>Ein Märchen der Brüder Grimm</h3>\n    <img src=\"https://www.grimmstories.com/images/sprookjes/image005.jpg\">\n    <p>Es war einmal eine alte Geiß, die hatte sieben junge Geißlein, und hatte sie lieb, wie eine Mutter ihre Kinder lieb hat. Eines Tages wollte sie in den Wald gehen und Futter",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

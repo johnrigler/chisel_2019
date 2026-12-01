@@ -1,0 +1,20 @@
+{
+  "txid": "01358a3cd30b8d0eac6fb2807574b38e156661fa2654681abefed0a5ccc1816e",
+  "height": 566570,
+  "tx_index": 100,
+  "time": 1548302091,
+  "block_hash": "00000000000000000607e825ee7c9c52735b71e0df8bc619cf757d5c60ca3021",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:5 But I will forewarn you whom ye shall fear: Fear him, which after he hath killed hath power to cast into hell; yea, I say unto you, Fear him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

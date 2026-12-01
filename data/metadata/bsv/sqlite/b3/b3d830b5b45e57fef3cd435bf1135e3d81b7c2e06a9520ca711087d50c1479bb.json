@@ -1,0 +1,20 @@
+{
+  "txid": "b3d830b5b45e57fef3cd435bf1135e3d81b7c2e06a9520ca711087d50c1479bb",
+  "height": 567387,
+  "tx_index": 10,
+  "time": 1548793823,
+  "block_hash": "00000000000000000277e8ed676d24fbabd04000d80a38b1002046a4bd5af974",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 8:13 For if ye live after the flesh, ye shall die: but if ye through the Spirit do mortify the deeds of the body, ye shall live.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

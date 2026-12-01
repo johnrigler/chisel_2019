@@ -1,0 +1,20 @@
+{
+  "txid": "3b4aff04e0557b6033d3b54c3079c82702f0d6e2bccb20a6882aa496e9c22923",
+  "height": 567454,
+  "tx_index": 5,
+  "time": 1548835373,
+  "block_hash": "000000000000000006a23942382e0d2fad2b5b1ce2772b35516e5c647ffde7db",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: to answer my own question, someone is apparently giving us the screenplay to Twin Peaks: Fire Walk With Me, whatever that is",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "0bffa0aa6a277223feb3667f57a68473d8eeb07b9e9611c9e7707bc9d2c895f2",
+  "height": 567646,
+  "tx_index": 19,
+  "time": 1548946434,
+  "block_hash": "000000000000000007c234d7ed880c543f274be1805c774c78ee23dcc8bf4469",
+  "summary": {
+    "transactionBytes": 391,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: storing UTXOs is one of the more expensive parts of validation-- though it must be said that this has been wildly exaggerated in the btc camp",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

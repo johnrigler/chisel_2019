@@ -1,0 +1,20 @@
+{
+  "txid": "e42a45171a2391a14c0189a0939a00650ee1399bb68aa0149dc3f136cd1c18e4",
+  "height": 566547,
+  "tx_index": 241,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 334,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mohrt: the benevolent hydra is rearing its head, and the pundits are scoffing it by use of these tools that directly support it ;)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

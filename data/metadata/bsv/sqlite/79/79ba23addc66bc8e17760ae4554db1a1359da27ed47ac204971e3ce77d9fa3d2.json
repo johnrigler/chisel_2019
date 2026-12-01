@@ -1,0 +1,20 @@
+{
+  "txid": "79ba23addc66bc8e17760ae4554db1a1359da27ed47ac204971e3ce77d9fa3d2",
+  "height": 566804,
+  "tx_index": 16,
+  "time": 1548440811,
+  "block_hash": "000000000000000000d0d9b2f1f2ff2fe00537ff2a27cba39e8bba97c207afd2",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:19 Then answered Jesus and said unto them, Verily, verily, I say unto you, The Son can do nothing of himself, but what he seeth the Father do: for what things soever he doeth, these also doeth the Son likewise.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "cca45ea845e281573e9b39bb88274a25eb1266d251f3063e7e2c22cd56a14f08",
+  "height": 567007,
+  "tx_index": 12,
+  "time": 1548573622,
+  "block_hash": "000000000000000008ee9a95b7a84db8b8701b6363ac7369ee550633c1887466",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 21:20 Then Peter, turning about, seeth the disciple whom Jesus loved following; which also leaned on his breast at supper, and said, Lord, which is he that betrayeth thee?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

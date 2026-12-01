@@ -1,0 +1,20 @@
+{
+  "txid": "d7d86b707dba0d02fc7d754c414dde0e9e34b9381b2161c08428719a0aff112a",
+  "height": 568647,
+  "tx_index": 123,
+  "time": 1549554710,
+  "block_hash": "0000000000000000013ace662d3eeb727752e1218defbf9925d76dba45053464",
+  "summary": {
+    "transactionBytes": 542,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "No, that would be you. One example, Coingeek had around 1.000PH for 6 months and before fork they brought another 1.000PH, right now they use 250PH on BSV.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

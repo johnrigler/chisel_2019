@@ -1,0 +1,20 @@
+{
+  "txid": "16e44637e82ba7d53b2f62429d23b6166286d08bfd42fcbedb79ab710c997e7a",
+  "height": 566817,
+  "tx_index": 95,
+  "time": 1548450566,
+  "block_hash": "0000000000000000007af4c2ba9334516ee51c1cb95dd99e9e6381eac0134923",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "We are Crypto-Armory! We sell ammunition, knives, and stun guns for cryptocurrency, and run a blog about freedom-promoting technologies.\nhttps://www.crypto-armory.com/\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

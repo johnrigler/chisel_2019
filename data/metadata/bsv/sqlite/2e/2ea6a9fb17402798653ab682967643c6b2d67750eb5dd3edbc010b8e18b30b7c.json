@@ -1,0 +1,20 @@
+{
+  "txid": "2ea6a9fb17402798653ab682967643c6b2d67750eb5dd3edbc010b8e18b30b7c",
+  "height": 566548,
+  "tx_index": 229,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 333,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: in 100 years they'll understand everything about it, in just 20 years they can ask their robot assistants to explain",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

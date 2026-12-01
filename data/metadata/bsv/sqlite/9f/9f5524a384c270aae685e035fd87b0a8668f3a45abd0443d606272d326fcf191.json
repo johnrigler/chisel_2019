@@ -1,0 +1,20 @@
+{
+  "txid": "9f5524a384c270aae685e035fd87b0a8668f3a45abd0443d606272d326fcf191",
+  "height": 566551,
+  "tx_index": 187,
+  "time": 1548291024,
+  "block_hash": "00000000000000000372455c97769cb80d5adf588c95a548f83b0aadc5e95b63",
+  "summary": {
+    "transactionBytes": 445,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:35 And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatsoever thou spendest more, when I come again, I will repay thee.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

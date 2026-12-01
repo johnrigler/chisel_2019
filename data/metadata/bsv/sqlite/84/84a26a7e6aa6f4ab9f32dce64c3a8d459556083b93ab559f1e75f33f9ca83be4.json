@@ -1,0 +1,20 @@
+{
+  "txid": "84a26a7e6aa6f4ab9f32dce64c3a8d459556083b93ab559f1e75f33f9ca83be4",
+  "height": 568140,
+  "tx_index": 14,
+  "time": 1549243429,
+  "block_hash": "00000000000000000639c4609e7280bd9130e29af413cb66f7bf3308c0afd1a6",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:11 But he that hateth his brother is in darkness, and walketh in darkness, and knoweth not whither he goeth, because that darkness hath blinded his eyes.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

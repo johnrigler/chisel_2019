@@ -1,0 +1,20 @@
+{
+  "txid": "534732b685063894a7f90bfc9cd65484548c2339bc669e85a0cba364c013d655",
+  "height": 567052,
+  "tx_index": 9,
+  "time": 1548594664,
+  "block_hash": "00000000000000000968a1172ae77ff2b2cc140d9f7d0d918bed2b1e0dca474f",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The case for not using a prefix registry\nOr: How I've learned to stop worrying and love the Bitcoin address space\n\nhttps://www.pagereturn.com/e52864d04efa56d94b1a3cf6347a752ed4114349caf191ed6ea08f865643e085",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

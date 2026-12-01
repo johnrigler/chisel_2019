@@ -1,0 +1,20 @@
+{
+  "txid": "d2c7ecd408555892ae5745148f339fe29f16bac4b29fef731ee0bb110bd1da36",
+  "height": 566944,
+  "tx_index": 37,
+  "time": 1548527631,
+  "block_hash": "000000000000000002f6af293700b17b851519e476c3819cabf867d10cd8b611",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 15:4 Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

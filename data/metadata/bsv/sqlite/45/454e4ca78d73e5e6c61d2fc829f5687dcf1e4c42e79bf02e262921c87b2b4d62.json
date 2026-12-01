@@ -1,0 +1,20 @@
+{
+  "txid": "454e4ca78d73e5e6c61d2fc829f5687dcf1e4c42e79bf02e262921c87b2b4d62",
+  "height": 569022,
+  "tx_index": 7,
+  "time": 1549774126,
+  "block_hash": "000000000000000001fb97445b8234948d36ffc860fd6972675b0bd6bbfddb19",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: things you say will also show up at https://bitchat.bitdb.network/ where you can click the B to see the transaction in a block explorer",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

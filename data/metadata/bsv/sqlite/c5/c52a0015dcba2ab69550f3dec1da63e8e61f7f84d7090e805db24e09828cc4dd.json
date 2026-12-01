@@ -1,0 +1,20 @@
+{
+  "txid": "c52a0015dcba2ab69550f3dec1da63e8e61f7f84d7090e805db24e09828cc4dd",
+  "height": 566740,
+  "tx_index": 213,
+  "time": 1548400624,
+  "block_hash": "0000000000000000061e1e6b545d87e850c22c17fbac3f0a119437672e35a601",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:55 And the women also, which came with him from Galilee, followed after, and beheld the sepulchre, and how his body was laid.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

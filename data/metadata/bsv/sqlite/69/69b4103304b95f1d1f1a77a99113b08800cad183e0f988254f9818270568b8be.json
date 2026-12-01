@@ -1,0 +1,20 @@
+{
+  "txid": "69b4103304b95f1d1f1a77a99113b08800cad183e0f988254f9818270568b8be",
+  "height": 567937,
+  "tx_index": 36,
+  "time": 1549121689,
+  "block_hash": "000000000000000003f9943e20fcb2f7337242a49d661234d5c628d478b832db",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Titus 1:3 But hath in due times manifested his word through preaching, which is committed unto me according to the commandment of God our Saviour;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

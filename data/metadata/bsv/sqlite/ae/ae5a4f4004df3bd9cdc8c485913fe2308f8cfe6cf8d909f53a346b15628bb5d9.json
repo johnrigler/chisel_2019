@@ -1,0 +1,20 @@
+{
+  "txid": "ae5a4f4004df3bd9cdc8c485913fe2308f8cfe6cf8d909f53a346b15628bb5d9",
+  "height": 567346,
+  "tx_index": 13,
+  "time": 1548769126,
+  "block_hash": "000000000000000002bce53cc115612edf1d8f91b675b21fe144a237f7838ee4",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It is user adoption that is lacking the most right now - business adoption will follow user adoption.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

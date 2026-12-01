@@ -1,0 +1,20 @@
+{
+  "txid": "bde0422fd48e92264ef462619e2c0f2e5f4bf4db913e7e8bd8254d1d79b5c32d",
+  "height": 567423,
+  "tx_index": 19,
+  "time": 1548816201,
+  "block_hash": "00000000000000000654ef3fd9eaa4aa88760732cbe9c0994e322ae9a081ce9f",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: i just for some reason talked with a btc supporter, they explained to me how there's never been a spike in btc transaction fees :/",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

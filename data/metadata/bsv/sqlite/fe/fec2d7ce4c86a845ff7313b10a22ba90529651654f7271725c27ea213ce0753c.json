@@ -1,0 +1,48 @@
+{
+  "txid": "fec2d7ce4c86a845ff7313b10a22ba90529651654f7271725c27ea213ce0753c",
+  "height": 567451,
+  "tx_index": 21,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 580,
+    "dataBytes": 370,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n\t\t\t\t  DESMOND\n\t\t\tSmell something fishy, huh?\n\n\t\t\t\t   COLE\n\t\t\tI'VE GOT A SURPRISE FOR YOU, CHET.\n\t\t\tSOMETHING INTERESTING THAT I WOULD\n\t\t\tLIKE TO SHOW YOU.  ARRANGEMENTS ARE\n\t\t\tBEING MADE AND I WILL MEET YOU AT\n\t\t\tTHE PORTLAND, AIRPORT.\n\n6.    EXT.  SMALL AIRPORT OUTSIDE OF PORTLAND - DAY\n\n\tSmall government plane lands.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 321,
+        "availableBytes": 321,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 321,
+      "availableBytes": 321,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/fe/fec2d7ce4c86a845ff7313b10a22ba90529651654f7271725c27ea213ce0753c-0-1.txt.bin",
+      "sha256": "530442b98868a713dec0ada764900abefde3e5f6125088a1bc64fd490891db54"
+    }
+  ]
+}

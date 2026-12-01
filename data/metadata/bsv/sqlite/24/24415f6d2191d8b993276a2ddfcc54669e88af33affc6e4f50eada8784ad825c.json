@@ -1,0 +1,20 @@
+{
+  "txid": "24415f6d2191d8b993276a2ddfcc54669e88af33affc6e4f50eada8784ad825c",
+  "height": 566576,
+  "tx_index": 19,
+  "time": 1548305574,
+  "block_hash": "000000000000000006be1f5beadf2a077e7c6294180642e87ea7202b9c24b5af",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:30 For all these things do the nations of the world seek after: and your Father knoweth that ye have need of these things.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "eae3bac875aaf7bb38cc12e938c50e9587135ae379fb18d20765a9fd88af598c",
+  "height": 569612,
+  "tx_index": 10,
+  "time": 1550132522,
+  "block_hash": "000000000000000001be16846500bcffd9085d0974795e636249f47c628e2548",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Edin Jusupovic: I disclosed a vulnerability in litecore (insight-lite-api) maintained by the LTC dev team. NOT patched, can exploit it TODAY. There are serious exploits, you will hear about them from news articles...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

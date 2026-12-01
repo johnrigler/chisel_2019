@@ -1,0 +1,20 @@
+{
+  "txid": "93a087bb88224c421ae68da0404a1993c1d8c02ab8eafd4c550c02e5bd019d28",
+  "height": 566621,
+  "tx_index": 24,
+  "time": 1548337864,
+  "block_hash": "0000000000000000042a0c35baa6fa0d7a25433e7b04f96616d118e8459da67f",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 17:14 And when he saw them, he said unto them, Go shew yourselves unto the priests. And it came to pass, that, as they went, they were cleansed.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

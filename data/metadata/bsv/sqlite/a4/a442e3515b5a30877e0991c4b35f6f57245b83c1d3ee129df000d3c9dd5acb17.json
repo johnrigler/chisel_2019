@@ -1,0 +1,20 @@
+{
+  "txid": "a442e3515b5a30877e0991c4b35f6f57245b83c1d3ee129df000d3c9dd5acb17",
+  "height": 568167,
+  "tx_index": 21,
+  "time": 1549262346,
+  "block_hash": "000000000000000007be42555ce2ccbc166f82648709e1ed5764ba14bd6c4532",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 John 1:6 And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

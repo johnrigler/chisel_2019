@@ -1,0 +1,20 @@
+{
+  "txid": "f28b2bda83b5d791752737b8c6be4d33a213f4d72fe3455b2a757b0c6abdbf28",
+  "height": 566724,
+  "tx_index": 22,
+  "time": 1548389723,
+  "block_hash": "0000000000000000008a9793f67893d3bc128ede3cfdcfb04bfdd83b967626ef",
+  "summary": {
+    "transactionBytes": 450,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:14 Said unto them, Ye have brought this man unto me, as one that perverteth the people: and, behold, I, having examined him before you, have found no fault in this man touching those things whereof ye ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

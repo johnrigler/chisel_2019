@@ -1,0 +1,49 @@
+{
+  "txid": "ddc13612d1c634d9fdb87900f1f8c97ac3f9227fc09db5d4923b1b9d87860c30",
+  "height": 568045,
+  "tx_index": 75,
+  "time": 1549188308,
+  "block_hash": "000000000000000005cc2245b14c8070bcc276189436bf7af3c478e9b75f94f5",
+  "summary": {
+    "transactionBytes": 9175,
+    "dataBytes": 8966,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <meta charset=\"utf-8\">\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n<title>2019新年愿望</title>\r\n<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css\" integrity=\"sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u\" crossorigin=\"anonymous\">\r\n<script src='https://unpkg.com/bsv'></script>\r\n<script src=\"https://www.m\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 8923,
+        "availableBytes": 8923,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 8923,
+      "availableBytes": 8923,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/dd/ddc13612d1c634d9fdb87900f1f8c97ac3f9227fc09db5d4923b1b9d87860c30-0-1.html.bin",
+      "sha256": "35da3bfffe76a3e003b0931e70bef81ae9f921597f4b1366b8493b2767a398de"
+    }
+  ]
+}

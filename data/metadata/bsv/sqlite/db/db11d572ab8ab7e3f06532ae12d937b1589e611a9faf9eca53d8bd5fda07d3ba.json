@@ -1,0 +1,20 @@
+{
+  "txid": "db11d572ab8ab7e3f06532ae12d937b1589e611a9faf9eca53d8bd5fda07d3ba",
+  "height": 567462,
+  "tx_index": 23,
+  "time": 1548840023,
+  "block_hash": "0000000000000000020ccdd5a5c8fe7d3257caa1f4c2919049f2283a2aeb23c9",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "This is analogous to expecting that a general use CPU will be more efficient than an application specific one for a specific task.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

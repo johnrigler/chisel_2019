@@ -1,0 +1,49 @@
+{
+  "txid": "8cc918a508e53377c36624d98c78c1380c229f68d28f219ebb2ac97a3f2bc3ad",
+  "height": 569093,
+  "tx_index": 44,
+  "time": 1549823086,
+  "block_hash": "000000000000000000dfef523fd9192f9f9f10bd74b85d9297e764203d64c4ea",
+  "summary": {
+    "transactionBytes": 38816,
+    "dataBytes": 38574,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<script language=\"javascript\">\r\n<!--\r\n// build source code //\r\ndocument.write(unescape('%3C%21%44%4F%43%54%59%50%45%20%68%74%6D%6C%3E%0A%3C%68%74%6D%6C%20%6C%61%6E%67%3D%22%22%3E%0A%20%20%3C%68%65%61%64%3E%0A%20%20%20%20%3C%6D%65%74%61%20%68%74%74%70%2D%65%71%75%69%76%3D%22%63%6F%6E%74%65%6E%74%2D%74%79%70%65%22%20%63%6F%6E%74%65%6E%74%3D%22%74%65%78%74%2F%68%74%6D%6C%3B%20%63%68%61%72%73%65%74%3D%75%74%66%2D%38%22%3E%0A%20%20%20%20%3C%6D%65%74%61%20%68%74%74%70%2D%65%71%75%69%76%3D%22%58%2D%55%41%2D%43%6F%\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 38531,
+        "availableBytes": 38531,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 38531,
+      "availableBytes": 38531,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/8c/8cc918a508e53377c36624d98c78c1380c229f68d28f219ebb2ac97a3f2bc3ad-0-1.html.bin",
+      "sha256": "e90987fe185f0d788f1abb21fc6a3f01fae7b2ca6a2b9040e1b3a46fe06fad21"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "639a38e6e8e11697b5db4db177118c17ce8a8480a06ee835c222a67ad46ec066",
+  "height": 567471,
+  "tx_index": 21,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 1476,
+    "dataBytes": 1266,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nCONTINUED: (3)\n\n\tOn a piece of paper.\n\n\tCLOSEUP: DESMOND\n\n\tPondering what he has seen.\n\n\tON THE SCENE\n\n\tWe move across to a clock on the wall that reads:  5:04.\n\n\t\t\t\t\t\t\tDISSOLVE TO:\n\n\tTHE SAME CLOCK\n\n\tIt now reads 3:33.  Stanley zips up a regulation body bag around\n\tTeresa.\n\n\t\t\t\t\t\t\tDISSOLVE TO:\n\n18.  EXT.  MORGUE - LATE NIGHT\n\n\tDesmond and Stanley come out of the morgue.\n\n\t\t\t\t  STANLEY\n\t\t\tGeez, Agent Desmond, it's three-thirty\n\t\t\tin the morning.  Where are we going to\n\t\t\tsleep?\n\n\t\t\t\t  DESMOND\n\t\t\tWe're not. \ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 1217,
+        "availableBytes": 1217,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 1217,
+      "availableBytes": 1217,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/63/639a38e6e8e11697b5db4db177118c17ce8a8480a06ee835c222a67ad46ec066-0-1.txt.bin",
+      "sha256": "af6bc026bbda5ef3e511685992d237ebbcd47b7b3dd2c24f3a9156aafc0c9c78"
+    }
+  ]
+}

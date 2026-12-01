@@ -1,0 +1,48 @@
+{
+  "txid": "cca75e4ba518f553fcba8d755e3929c695a32342d04dc2ef620073e9b0992245",
+  "height": 567457,
+  "tx_index": 8,
+  "time": 1548836151,
+  "block_hash": "0000000000000000042cf676258c0957ee7231ee322d0f365886bd3095e61060",
+  "summary": {
+    "transactionBytes": 549,
+    "dataBytes": 340,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!doctype html>\r\n<html>\r\n  <head>\r\n    <title>This is the title of the BSV webpage!</title>\r\n  </head>\r\n  <body>\r\n    <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>\r\n  </body>\r\n</html>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 297,
+        "availableBytes": 297,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 297,
+      "availableBytes": 297,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/cc/cca75e4ba518f553fcba8d755e3929c695a32342d04dc2ef620073e9b0992245-0-1.html.bin",
+      "sha256": "012c4dd6dff4bc1cec06153140d8b529c536fa2a036370401cb0fd751f341476"
+    }
+  ]
+}

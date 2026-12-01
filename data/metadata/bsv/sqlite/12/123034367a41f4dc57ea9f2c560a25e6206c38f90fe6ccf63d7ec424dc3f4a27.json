@@ -1,0 +1,20 @@
+{
+  "txid": "123034367a41f4dc57ea9f2c560a25e6206c38f90fe6ccf63d7ec424dc3f4a27",
+  "height": 569192,
+  "tx_index": 6,
+  "time": 1549877723,
+  "block_hash": "000000000000000004fb17cf38876b72fe93a6ef1b3f50a209e7d6e78537824d",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "jinanbou（次男坊，じなんぼう）,6 Chome-3-4 Nagota Nakano-ku（6 チョメ-3-4　長田（ながた）　中野区（なかのく））,Tokyo（東京，とうきょう）",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

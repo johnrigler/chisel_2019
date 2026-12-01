@@ -1,0 +1,49 @@
+{
+  "txid": "0e20b473454497f6b3373ae96734fb76d6de1c6251a5cb8c3014e05443d16599",
+  "height": 569219,
+  "tx_index": 30,
+  "time": 1549895927,
+  "block_hash": "00000000000000000480b5a5aa0eb8c3051012c9df5807b83da9079088421ed0",
+  "summary": {
+    "transactionBytes": 12623,
+    "dataBytes": 12412,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/gif\nbinary\nbeatles.gif",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/gif",
+        "mimeSource": "declared",
+        "bytes": 12352,
+        "availableBytes": 12352,
+        "complete": true,
+        "encoding": "binary",
+        "name": "beatles.gif"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/gif",
+      "mimeSource": "declared",
+      "bytes": 12352,
+      "availableBytes": 12352,
+      "complete": true,
+      "encoding": "binary",
+      "name": "beatles.gif",
+      "path": "data/artifacts/bsv/0e/0e20b473454497f6b3373ae96734fb76d6de1c6251a5cb8c3014e05443d16599-0-1.gif.bin",
+      "sha256": "b9d2843da4daf7750548936ba2e426f794bda7d21197e0b51ce6ff02a7b82d24"
+    }
+  ]
+}

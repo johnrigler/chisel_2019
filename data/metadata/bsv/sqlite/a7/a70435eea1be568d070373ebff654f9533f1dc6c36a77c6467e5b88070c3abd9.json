@@ -1,0 +1,20 @@
+{
+  "txid": "a70435eea1be568d070373ebff654f9533f1dc6c36a77c6467e5b88070c3abd9",
+  "height": 567323,
+  "tx_index": 24,
+  "time": 1548754809,
+  "block_hash": "000000000000000004800fae21d4ee9116f74a0897855fd03e17442b9d6d6ff3",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: not just that they think their own systems can handle it, either, because that would reward externalizing costs to other miners",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "bd246f64d21fd2ada6e4373c4b63b2b1637bd27567522cf62e1a8b027565d1d4",
+  "height": 568212,
+  "tx_index": 21,
+  "time": 1549292212,
+  "block_hash": "00000000000000000216beeaec9ff3fafce46e70f65f9e25b0ee6bda3bbdc1e0",
+  "summary": {
+    "transactionBytes": 444,
+    "dataBytes": 207,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 7:1 And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

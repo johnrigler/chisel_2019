@@ -1,0 +1,48 @@
+{
+  "txid": "33b5f833580344de8ba6cd4c873299918a5759e5dae67cacbb39d96dbca35d84",
+  "height": 569673,
+  "tx_index": 60,
+  "time": 1550160737,
+  "block_hash": "00000000000000000501f57e5472de4e60a1a7b8c3d858326c2473099c5dbd85",
+  "summary": {
+    "transactionBytes": 467,
+    "dataBytes": 257,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n                   ¡Te queremos gata!\n\n                   De tu 🐶 y tu 🐵\n\n          Siempre podrás volver aquí para recordarlo\n\n                           ❤️\n\n                     14 Febrero 2019\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 208,
+        "availableBytes": 208,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 208,
+      "availableBytes": 208,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/33/33b5f833580344de8ba6cd4c873299918a5759e5dae67cacbb39d96dbca35d84-0-1.txt.bin",
+      "sha256": "216bcee4f6eef789500cc0a92ea1e26a0c86623dde27d90bce5d851ae3f80df6"
+    }
+  ]
+}

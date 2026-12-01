@@ -1,0 +1,20 @@
+{
+  "txid": "4a064cd8352c722d53318ac0861ebbbf3c4dbb5e0d47d6c0d7aab9c3cb86f25d",
+  "height": 568050,
+  "tx_index": 4,
+  "time": 1549189370,
+  "block_hash": "000000000000000005aba49e78bf669fd2ff17819f2486db80cfa76ba701fb8a",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "James 1:5 If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "4746d611409002f1dfa6b3530d4a504eb63f978d36d5b07fd6fbd23fa3425183",
+  "height": 567216,
+  "tx_index": 75,
+  "time": 1548682310,
+  "block_hash": "0000000000000000013807a86cc2b35196cff9f44b170f951952053f92abd30d",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 16:36 And the keeper of the prison told this saying to Paul, The magistrates have sent to let you go: now therefore depart, and go in peace.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

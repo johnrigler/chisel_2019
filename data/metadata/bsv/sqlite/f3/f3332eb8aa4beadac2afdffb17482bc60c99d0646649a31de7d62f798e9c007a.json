@@ -1,0 +1,20 @@
+{
+  "txid": "f3332eb8aa4beadac2afdffb17482bc60c99d0646649a31de7d62f798e9c007a",
+  "height": 566783,
+  "tx_index": 185,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:5 Then cometh he to a city of Samaria, which is called Sychar, near to the parcel of ground that Jacob gave to his son Joseph.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

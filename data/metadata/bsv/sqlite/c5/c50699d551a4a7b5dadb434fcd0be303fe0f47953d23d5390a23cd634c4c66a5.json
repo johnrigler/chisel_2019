@@ -1,0 +1,20 @@
+{
+  "txid": "c50699d551a4a7b5dadb434fcd0be303fe0f47953d23d5390a23cd634c4c66a5",
+  "height": 568966,
+  "tx_index": 401,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 429,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: so everything goes through => ( TOR & Onion router if using it ) => ARGO => JavaScript Workers => Application Tunnel => Digitalocean Ubuntu => IPv6 Broadcasting back out etc",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

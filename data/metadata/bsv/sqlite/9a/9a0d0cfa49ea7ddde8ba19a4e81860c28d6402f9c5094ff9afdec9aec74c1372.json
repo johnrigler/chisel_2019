@@ -1,0 +1,20 @@
+{
+  "txid": "9a0d0cfa49ea7ddde8ba19a4e81860c28d6402f9c5094ff9afdec9aec74c1372",
+  "height": 567140,
+  "tx_index": 39,
+  "time": 1548639904,
+  "block_hash": "000000000000000004cd56af3bd880954d0ad07210a1c24957f94d3eed35614d",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 10:23 Then called he them in, and lodged them. And on the morrow Peter went away with them, and certain brethren from Joppa accompanied him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

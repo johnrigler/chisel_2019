@@ -1,0 +1,20 @@
+{
+  "txid": "a3120b0aed9da9fe298f6136f68f950611f536cbefa7c0e812ddfd0fe5f1890e",
+  "height": 566899,
+  "tx_index": 47,
+  "time": 1548492605,
+  "block_hash": "000000000000000001a008a52a9cf14b9335aafa4b039d9a52dbc7ed4cbc51b6",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: i guess it would cost currently like 3 bsv/day to mirror the btc chain, did i do that math right? doesn't sound worth it just to copy their crap :P",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

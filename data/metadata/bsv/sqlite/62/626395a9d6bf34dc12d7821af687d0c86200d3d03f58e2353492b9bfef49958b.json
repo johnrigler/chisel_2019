@@ -1,0 +1,20 @@
+{
+  "txid": "626395a9d6bf34dc12d7821af687d0c86200d3d03f58e2353492b9bfef49958b",
+  "height": 566492,
+  "tx_index": 55,
+  "time": 1548248044,
+  "block_hash": "000000000000000006cfc5b97a070212957574975f3b03d92fe4e009301b786d",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "bitcoin-supporting research project funded by unknown private sponsors. DCI pays the salary of Wladimir Van Der Laan, the chief Core developer. He holds the master key to the GitHub ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

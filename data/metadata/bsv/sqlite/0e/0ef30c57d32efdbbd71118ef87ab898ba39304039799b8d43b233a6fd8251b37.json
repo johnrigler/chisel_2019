@@ -1,0 +1,20 @@
+{
+  "txid": "0ef30c57d32efdbbd71118ef87ab898ba39304039799b8d43b233a6fd8251b37",
+  "height": 567469,
+  "tx_index": 27,
+  "time": 1548843307,
+  "block_hash": "00000000000000000771aace8217cc0f6e9239ab3bb355b167066a1c8eb2624b",
+  "summary": {
+    "transactionBytes": 351,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Having a misinformed majority agree that #Bitcoin should be a lump of feces instead of P2P electronic cash will not make it a correct assessment.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

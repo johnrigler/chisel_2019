@@ -1,0 +1,20 @@
+{
+  "txid": "a9e5f9fce7435183eff97ff6d68dd8466b2237f732b6d02d9b9ea3d94f4b9ed1",
+  "height": 568150,
+  "tx_index": 15,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:12 Not as Cain, who was of that wicked one, and slew his brother. And wherefore slew he him? Because his own works were evil, and his brother's righteous.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

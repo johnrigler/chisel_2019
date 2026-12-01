@@ -1,0 +1,20 @@
+{
+  "txid": "1857d3e353904d4a405a3081a47672a9186dc1af12d45ca09060b69c7d09cc65",
+  "height": 568966,
+  "tx_index": 462,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I'm putting them in the permanent edge storage on Cloudflare, they let you store files in edge caching as real hosted files through the CDN",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

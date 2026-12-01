@@ -1,0 +1,20 @@
+{
+  "txid": "45f2b73d16851812d305805386e23edfeaba8cb7bc3cda5379ae2001dbaa9e1c",
+  "height": 566540,
+  "tx_index": 26,
+  "time": 1548278902,
+  "block_hash": "000000000000000001e3f3ca2ff8cdb6add95f6f8467d06b5db25ccd34b4ed45",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:42 And as he was yet a coming, the devil threw him down, and tare him. And Jesus rebuked the unclean spirit, and healed the child, and delivered him again to his father.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

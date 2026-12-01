@@ -1,0 +1,20 @@
+{
+  "txid": "127d9005e8b7c9266a0461b3d96c2d2d41c1eecbb56af69ca5a61df2c66dfd31",
+  "height": 567520,
+  "tx_index": 72,
+  "time": 1548865465,
+  "block_hash": "000000000000000002aea32ad04d7c60fbd04457b98a5f5fd16c19d5ed65d47b",
+  "summary": {
+    "transactionBytes": 347,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Crypto adoption is slow due to volatility, public perception and due to the relatively steep learning curve needed to implement it securely.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

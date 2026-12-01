@@ -1,0 +1,48 @@
+{
+  "txid": "1b44625147c475274ee313885e8e976be150de9c5cce9a9b5255069e89e50f1c",
+  "height": 568139,
+  "tx_index": 23,
+  "time": 1549242424,
+  "block_hash": "0000000000000000066ee51311ef7e78206f1ec50a1ab03e911646289b52cefb",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\"Every problem with Bitcoin can be solved with Bitcoin.\"\n\nAncient Bitcoin wisdom.\n\nLost on BTC.\n\nBrought back to life on BSV.\ntext/plain\nutf8\nevery-problem.txt",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 125,
+        "availableBytes": 125,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "every-problem.txt"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 125,
+      "availableBytes": 125,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "every-problem.txt",
+      "path": "data/artifacts/bsv/1b/1b44625147c475274ee313885e8e976be150de9c5cce9a9b5255069e89e50f1c-0-1.txt.bin",
+      "sha256": "2a92a05c76042077fd0a30b9511cf63041c9d46e3d6ec0cccbe544d63196768c"
+    }
+  ]
+}

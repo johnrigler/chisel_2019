@@ -1,0 +1,20 @@
+{
+  "txid": "5a09093daa5c46107cb3cd0debba5237585095f6dc47bb0a90fa371ffe62fe90",
+  "height": 567429,
+  "tx_index": 41,
+  "time": 1548821718,
+  "block_hash": "000000000000000004b683321ea2304f67b5cc23714dad9b0b2abae4a544e6db",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 13:12 The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

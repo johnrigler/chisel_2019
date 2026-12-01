@@ -1,0 +1,20 @@
+{
+  "txid": "07e821153020151a7c929f9fc4d14d001f09f022866fa7ffe43c214766c8d73e",
+  "height": 566541,
+  "tx_index": 38,
+  "time": 1548279174,
+  "block_hash": "00000000000000000577a76db6ec9af37356385680bfe09046fc199f3917886e",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "There is currently an issue with polls that I have not had time to look into.  Thanks for reporting.  Hopefully will have it fixed soon.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

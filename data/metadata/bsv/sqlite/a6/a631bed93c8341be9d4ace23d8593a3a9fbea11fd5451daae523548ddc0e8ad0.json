@@ -1,0 +1,49 @@
+{
+  "txid": "a631bed93c8341be9d4ace23d8593a3a9fbea11fd5451daae523548ddc0e8ad0",
+  "height": 568563,
+  "tx_index": 3,
+  "time": 1549507824,
+  "block_hash": "000000000000000004fe37de56eae209633bb2d82e10ef09af0483e63a1a76db",
+  "summary": {
+    "transactionBytes": 2576,
+    "dataBytes": 2333,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<link rel=\"stylesheet\" href=\"/w3css/3/w3.css\">\n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css\">\n<body>\n\n<!-- Navigation -->\n<nav class=\"w3-bar w3-black\">\n  <a href=\"#home\" class=\"w3-button w3-bar-item\">Home</a>\n  <a href=\"#about\" class=\"w3-button w3-bar-item\">Band</a>\n  <a href=\"#welcome\" class=\"w3-button w3-bar-item\">Tour</a>\n  <\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 2290,
+        "availableBytes": 2290,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 2290,
+      "availableBytes": 2290,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a6/a631bed93c8341be9d4ace23d8593a3a9fbea11fd5451daae523548ddc0e8ad0-0-1.html.bin",
+      "sha256": "07aef0557ccc3e333f872ee5fe336a938af7baace5622351dc5a6b5531a5f8fb"
+    }
+  ]
+}

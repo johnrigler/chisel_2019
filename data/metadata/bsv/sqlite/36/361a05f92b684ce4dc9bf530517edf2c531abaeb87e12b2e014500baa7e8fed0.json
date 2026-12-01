@@ -1,0 +1,20 @@
+{
+  "txid": "361a05f92b684ce4dc9bf530517edf2c531abaeb87e12b2e014500baa7e8fed0",
+  "height": 568954,
+  "tx_index": 93,
+  "time": 1549736504,
+  "block_hash": "00000000000000000768deccf7fd75ec69e5a1aaa88c3b76dd8c3fd8c9b05b38",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I will have links to the chain in chat soon, I couldn't get IRC not to filter it out so I just need to dig through the code a little to add the transaction links.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "8212f655ed73f390b5e48d3ec84e191a824f49b034811bd09e46a265002526ef",
+  "height": 567225,
+  "tx_index": 24,
+  "time": 1548690743,
+  "block_hash": "00000000000000000231c0eff50fbdb4b2785d82ce08144bff6e69e44072d7a2",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 18:7 And he departed thence, and entered into a certain man's house, named Justus, one that worshipped God, whose house joined hard to the synagogue.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

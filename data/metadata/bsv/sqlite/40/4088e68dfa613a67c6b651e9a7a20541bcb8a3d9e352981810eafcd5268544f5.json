@@ -1,0 +1,20 @@
+{
+  "txid": "4088e68dfa613a67c6b651e9a7a20541bcb8a3d9e352981810eafcd5268544f5",
+  "height": 568252,
+  "tx_index": 49,
+  "time": 1549316845,
+  "block_hash": "000000000000000003da0c605de48f41699d19c67c7bcf7167f254fd4e4652a1",
+  "summary": {
+    "transactionBytes": 334,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "SV has 500posts of bible everyday ? Why not uploading the bible a single time with a 100Kb tx ?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

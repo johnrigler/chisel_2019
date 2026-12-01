@@ -1,0 +1,20 @@
+{
+  "txid": "4d8457151ab3746335c3d7734b2f9282fda7e634dd55b01c0e086887e28ef034",
+  "height": 567679,
+  "tx_index": 16,
+  "time": 1548963388,
+  "block_hash": "0000000000000000036253cc3645d0e08b6f14c564bf6857784f63b6156bf410",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 13:14 The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

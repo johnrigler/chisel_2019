@@ -1,0 +1,20 @@
+{
+  "txid": "2d966875719917024c3ab0751cbdb9aed9faf47a0e3f9c192ab444810119bd0f",
+  "height": 566947,
+  "tx_index": 87,
+  "time": 1548530185,
+  "block_hash": "0000000000000000002daeed38ec921ee06ae8d70918ca55976b72f8c54c95c4",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 15:19 If ye were of the world, the world would love his own: but because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

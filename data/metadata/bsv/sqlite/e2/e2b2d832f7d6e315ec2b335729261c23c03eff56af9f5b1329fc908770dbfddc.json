@@ -1,0 +1,20 @@
+{
+  "txid": "e2b2d832f7d6e315ec2b335729261c23c03eff56af9f5b1329fc908770dbfddc",
+  "height": 566518,
+  "tx_index": 130,
+  "time": 1548265369,
+  "block_hash": "000000000000000001d1cddbef5499812610f360cf5f8c2cd90876d8191eeaa7",
+  "summary": {
+    "transactionBytes": 418,
+    "dataBytes": 181,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:16 No man, when he hath lighted a candle, covereth it with a vessel, or putteth it under a bed; but setteth it on a candlestick, that they which enter in may see the light.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

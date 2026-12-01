@@ -1,0 +1,20 @@
+{
+  "txid": "34ab0752ec5b7a13f35eae6e0122e1b28b64d1a0095e098fc370f6c2ace41a7d",
+  "height": 567499,
+  "tx_index": 27,
+  "time": 1548856389,
+  "block_hash": "0000000000000000075b4ca3da54ec8bf117ec3f367f408b7354c1575b4f241f",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 6:5 I speak to your shame. Is it so, that there is not a wise man among you? no, not one that shall be able to judge between his brethren?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

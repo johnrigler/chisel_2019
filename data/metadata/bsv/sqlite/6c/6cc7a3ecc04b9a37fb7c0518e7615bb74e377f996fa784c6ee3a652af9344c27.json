@@ -1,0 +1,48 @@
+{
+  "txid": "6cc7a3ecc04b9a37fb7c0518e7615bb74e377f996fa784c6ee3a652af9344c27",
+  "height": 568701,
+  "tx_index": 46,
+  "time": 1549586929,
+  "block_hash": "00000000000000000627fa258818a5ad8baa921cba27269b61f7892329ee5762",
+  "summary": {
+    "transactionBytes": 536,
+    "dataBytes": 293,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\r\n<body>\r\n\r\n<h2>My First JavaScript in B://</h2>\r\n\r\n<button type=\"button\"\r\nonclick=\"document.getElementById('demo').innerHTML = Date()\">\r\nClick me to display Date and Time.</button>\r\n\r\n<p id=\"demo\"></p>\r\n\r\n</body>\r\n</html>  \ntext/html\nutf8\njava within html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 230,
+        "availableBytes": 230,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "java within html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 230,
+      "availableBytes": 230,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "java within html",
+      "path": "data/artifacts/bsv/6c/6cc7a3ecc04b9a37fb7c0518e7615bb74e377f996fa784c6ee3a652af9344c27-0-1.html.bin",
+      "sha256": "aca496eedecce9a27748cf7a323a24d625c78c6f3622431130f80f41a71e29ef"
+    }
+  ]
+}

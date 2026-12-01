@@ -1,0 +1,20 @@
+{
+  "txid": "be74f6a9a2af9bffca4275de159818efae6277b7c6d62a5e72e95fbed205b010",
+  "height": 566881,
+  "tx_index": 7,
+  "time": 1548482313,
+  "block_hash": "0000000000000000016b114fa3e305516d85a15c69dfbfbe3e7d6fcff00eeedf",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 9:18 But the Jews did not believe concerning him, that he had been blind, and received his sight, until they called the parents of him that had received his sight.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

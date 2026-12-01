@@ -1,0 +1,20 @@
+{
+  "txid": "ccd5dc3129d76169af6d74235ea3ccfbb2bf768110129e0f0160d60eca27b15c",
+  "height": 567012,
+  "tx_index": 22,
+  "time": 1548576325,
+  "block_hash": "000000000000000008231199781a44e967dae7548afcf998839efd0eecc99dc5",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 1:13 And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alphaeus, and Simon ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "c33463166a0cd28682f1b8212c4518aac3b90abd80c80fa9336b596f895469ea",
+  "height": 569082,
+  "tx_index": 3,
+  "time": 1549816726,
+  "block_hash": "000000000000000005604395738275a873e43ebdf7bd3f325b5f6ad36ddfe32a",
+  "summary": {
+    "transactionBytes": 4437,
+    "dataBytes": 4228,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n    <style>\n        a:link, a:visited {\n            background-color: #22B14C;\n            color: White;\n            padding: 9px 24px;\n            text-align: center;\n            text-decoration: none;\n            display: inline-block;\n        }\n        a:hover, a:active {\n            background-color: Green;\n        }\n        body{\n            text-align: center;\n        }\n        header {\n            background-color: #22B1\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 4185,
+        "availableBytes": 4185,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 4185,
+      "availableBytes": 4185,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/c3/c33463166a0cd28682f1b8212c4518aac3b90abd80c80fa9336b596f895469ea-0-1.html.bin",
+      "sha256": "7a3810b1b058582deb3b1197f40d955462eab565dfb55d53df0b241650160219"
+    }
+  ]
+}

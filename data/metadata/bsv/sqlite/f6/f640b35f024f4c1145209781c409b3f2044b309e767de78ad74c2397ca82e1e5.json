@@ -1,0 +1,20 @@
+{
+  "txid": "f640b35f024f4c1145209781c409b3f2044b309e767de78ad74c2397ca82e1e5",
+  "height": 567570,
+  "tx_index": 5,
+  "time": 1548905590,
+  "block_hash": "0000000000000000019ca6e04aab3fb24c8beb303ca9067d2ab482c5e12da997",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 15:24 Then cometh the end, when he shall have delivered up the kingdom to God, even the Father; when he shall have put down all rule and all authority and power.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

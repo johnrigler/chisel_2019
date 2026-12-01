@@ -1,0 +1,20 @@
+{
+  "txid": "e68971b7d4f8b88ff7eed2e8307417195e7cac1d36219fe3aaa9029bde5d5bb8",
+  "height": 569266,
+  "tx_index": 24,
+  "time": 1549928901,
+  "block_hash": "000000000000000003fa4db8f92bcedc40b88d9a15cc93d9d431d5af3cdaa1ca",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 207,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Second academic Monday Memo!\n\nIf you have the time and strength, seek employment (doesn't have to be related to your field) while studying so you can gain work experience as well as financial independence.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

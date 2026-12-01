@@ -1,0 +1,20 @@
+{
+  "txid": "bfe3a7abbff0c2912900de7234509295f66bb57d87a3ec9b5beaca2b4152d6e4",
+  "height": 566547,
+  "tx_index": 293,
+  "time": 1548284961,
+  "block_hash": "000000000000000006b61f5e2a1e32dc932b022af9d58b7db06465c907dab6b0",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:7 And in the same house remain, eating and drinking such things as they give: for the labourer is worthy of his hire. Go not from house to house.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "cd22a20fe87a6e49af9b802eff0bd455d74cde3f5c912ca15b3df762247c05ce",
+  "height": 566620,
+  "tx_index": 22,
+  "time": 1548337273,
+  "block_hash": "000000000000000008b02541ef7376dc9a87c700863b7aaae85e3c8c56c3e231",
+  "summary": {
+    "transactionBytes": 337,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: artificial life is so cute! i love writing alife, one of the few kinds of program where you get out more than you put in",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

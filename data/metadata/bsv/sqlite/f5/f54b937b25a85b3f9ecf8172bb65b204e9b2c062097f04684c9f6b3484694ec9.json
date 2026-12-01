@@ -1,0 +1,20 @@
+{
+  "txid": "f54b937b25a85b3f9ecf8172bb65b204e9b2c062097f04684c9f6b3484694ec9",
+  "height": 567816,
+  "tx_index": 35,
+  "time": 1549052809,
+  "block_hash": "000000000000000004ca90eda2f1b1a0ca89dede14eef69ee447bbfc48fcea66",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 3:11  Where there is neither Greek nor Jew, circumcision nor uncircumcision, Barbarian, Scythian, bond nor free: but Christ is all, and in all.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

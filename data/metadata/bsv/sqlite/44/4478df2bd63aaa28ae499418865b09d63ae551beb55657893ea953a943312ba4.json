@@ -1,0 +1,20 @@
+{
+  "txid": "4478df2bd63aaa28ae499418865b09d63ae551beb55657893ea953a943312ba4",
+  "height": 566644,
+  "tx_index": 35,
+  "time": 1548349941,
+  "block_hash": "00000000000000000625da6385ba3db1632eab47ee2aac20dedf9263a9538be5",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "All development is centrally planned. Also, ABC's roadmap will create a coin so much faster than BSV, then we'll see which coin out competes the other ;)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

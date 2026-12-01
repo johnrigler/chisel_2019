@@ -1,0 +1,20 @@
+{
+  "txid": "ed0d77c9f2f9a5ba7e56fbdb09e87ec12a7fd0912371f9ea5d1a6e0250aed589",
+  "height": 566785,
+  "tx_index": 68,
+  "time": 1548431661,
+  "block_hash": "0000000000000000001b8eaafebd80ce7e3ddca9971f77ddf2f73d562b4007c5",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: it'd be great if we could have an economy based on people owning a slice of the economy rather than renting themselves out for access to one, but, bsv alone won't solve that",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

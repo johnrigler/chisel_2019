@@ -1,0 +1,49 @@
+{
+  "txid": "981b5c35ddee1e2682c0e9ccd95174780b2075b8d0dd33a0f0fe63869909d233",
+  "height": 567608,
+  "tx_index": 10,
+  "time": 1548920569,
+  "block_hash": "0000000000000000040469f636304a0829d8d7ac21396b3c19cc496a6dd879d2",
+  "summary": {
+    "transactionBytes": 16238,
+    "dataBytes": 16028,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nmodule('users.timfelgentreff.midijs.midi').requires('users.timfelgentreff.midijs.libtimidity').toRun(function() {\n  // Patch everything onto module\n  var global = users.timfelgentreff.midijs.midi;\n  var Module = users.timfelgentreff.midijs.libtimidity.Module;\n\n// From: http://midijs.net/lib/midi.js\n\n// MIDI.js \n//\n// 100% JavaScript MIDI File Player using W3C Web Audio API \n// with fallbacks for older browsers\n// \n// Copyrights Johannes Feulner, Karlsruhe, Germany, 2014. All rights reserved.\n// Contact: web\ntext/javascript\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 15974,
+        "availableBytes": 15974,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 15974,
+      "availableBytes": 15974,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/98/981b5c35ddee1e2682c0e9ccd95174780b2075b8d0dd33a0f0fe63869909d233-0-1.js.bin",
+      "sha256": "77521eb0990c6c8bdab941eac5d88325c701841dfe9acffee5d33a8551cf3ab1"
+    }
+  ]
+}

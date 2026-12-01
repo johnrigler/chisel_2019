@@ -1,0 +1,20 @@
+{
+  "txid": "cdf62d0ab314f8fffe12e26abfa76f77aa980dd0cf29bff0adb0769df91dc8c4",
+  "height": 567754,
+  "tx_index": 22,
+  "time": 1549008187,
+  "block_hash": "00000000000000000545f7db50ce1dc1c7d04c34904c8962263538d15dd58c50",
+  "summary": {
+    "transactionBytes": 352,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The reports of bitcoin environmental damage are garbage\nhttps://hackernoon.com/the-reports-of-bitcoin-environmental-damage-are-garbage-5a93d32c2d7",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "9f33ed88a913612714efbe6e8616b4e27ce5888fa990464a76d992bb26036751",
+  "height": 567232,
+  "tx_index": 6,
+  "time": 1548694881,
+  "block_hash": "000000000000000005acec64ee5eb769f16c0f50ff30b5dc565559e0d08c912c",
+  "summary": {
+    "transactionBytes": 426,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 19:4 Then said Paul, John verily baptized with the baptism of repentance, saying unto the people, that they should believe on him which should come after him, that is, on Christ Jesus.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

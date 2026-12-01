@@ -1,0 +1,49 @@
+{
+  "txid": "17831482d2ccf2aaa71c26efbe14a17d3c9b7cac7956119df16e95903ee767b4",
+  "height": 569659,
+  "tx_index": 25,
+  "time": 1550153883,
+  "block_hash": "000000000000000005f1460ad46cecd9b608c170eaf77bfeb14c37d783277f8e",
+  "summary": {
+    "transactionBytes": 6552,
+    "dataBytes": 6343,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n\n    <title>Bitcoin Status</title>\n</head>\n<body>\n    <div id=\"loading\" style=\"text-align: center\">\n        loading...\n    </div>\n    <div>\n        <canvas id=\"tx-chart\" width=\"400\" height=\"90\"></canvas>\n        <canvas id=\"price-chart\" width=\"400\" height=\"90\"></canvas>\n    </div>\n\n    <script src=\"https://code.jquery.com/jquery-3.3.1.min.js\" integrity\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 6300,
+        "availableBytes": 6300,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 6300,
+      "availableBytes": 6300,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/17/17831482d2ccf2aaa71c26efbe14a17d3c9b7cac7956119df16e95903ee767b4-0-1.html.bin",
+      "sha256": "596900376318cb59514290935febdd2b84c653d4dbbf9e6883a0c8790cd121f1"
+    }
+  ]
+}

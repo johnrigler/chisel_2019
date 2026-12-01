@@ -1,0 +1,20 @@
+{
+  "txid": "4b90e6aa1a57abe9b936bb08561f4419516787677f5980b2cd097648e6c55acd",
+  "height": 567126,
+  "tx_index": 23,
+  "time": 1548634405,
+  "block_hash": "0000000000000000048eb7b360b672779e32bc0ec3250faadca4adea98a4a40f",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 9:37 And it came to pass in those days, that she was sick, and died: whom when they had washed, they laid her in an upper chamber.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

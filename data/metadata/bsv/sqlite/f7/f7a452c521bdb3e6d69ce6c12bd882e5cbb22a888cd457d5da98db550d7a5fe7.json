@@ -1,0 +1,20 @@
+{
+  "txid": "f7a452c521bdb3e6d69ce6c12bd882e5cbb22a888cd457d5da98db550d7a5fe7",
+  "height": 566657,
+  "tx_index": 72,
+  "time": 1548355911,
+  "block_hash": "0000000000000000083f612a3c5fcff18d94970f6b0f7c7852c9de79d3dab002",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "4:30 https://www.youtube.com/watch?v=ZBGs-vul-E8\n\n//\nalso to me it seems obvious that amaury doesn't trust miners, so PoS direction makes sense",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

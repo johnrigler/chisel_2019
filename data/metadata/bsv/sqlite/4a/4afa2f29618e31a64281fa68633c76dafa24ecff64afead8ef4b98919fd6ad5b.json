@@ -1,0 +1,20 @@
+{
+  "txid": "4afa2f29618e31a64281fa68633c76dafa24ecff64afead8ef4b98919fd6ad5b",
+  "height": 567705,
+  "tx_index": 20,
+  "time": 1548976912,
+  "block_hash": "000000000000000005015d029b63d2a3c4ede8c64a548ea83adf2b614a3d69e8",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Gal 3:28 There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

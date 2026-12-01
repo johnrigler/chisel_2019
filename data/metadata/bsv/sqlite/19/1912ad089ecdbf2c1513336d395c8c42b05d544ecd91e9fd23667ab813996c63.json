@@ -1,0 +1,20 @@
+{
+  "txid": "1912ad089ecdbf2c1513336d395c8c42b05d544ecd91e9fd23667ab813996c63",
+  "height": 567231,
+  "tx_index": 13,
+  "time": 1548694671,
+  "block_hash": "000000000000000002995bf0a466bf1aa41fce49dc863b00dfbd67c4c094b244",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 19:2 He said unto them, Have ye received the Holy Ghost since ye believed?  And they said unto him, We have not so much as heard whether there be any Holy Ghost.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

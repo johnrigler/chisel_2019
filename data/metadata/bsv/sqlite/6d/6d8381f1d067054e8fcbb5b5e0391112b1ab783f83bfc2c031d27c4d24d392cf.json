@@ -1,0 +1,20 @@
+{
+  "txid": "6d8381f1d067054e8fcbb5b5e0391112b1ab783f83bfc2c031d27c4d24d392cf",
+  "height": 567267,
+  "tx_index": 23,
+  "time": 1548718433,
+  "block_hash": "00000000000000000053ee73bc1f00ea8165962d13938ef7f4698201ca150cca",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 22:9 And they that were with me saw indeed the light, and were afraid; but they heard not the voice of him that spake to me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

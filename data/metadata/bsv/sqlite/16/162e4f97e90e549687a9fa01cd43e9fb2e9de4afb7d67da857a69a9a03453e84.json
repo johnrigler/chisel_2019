@@ -1,0 +1,20 @@
+{
+  "txid": "162e4f97e90e549687a9fa01cd43e9fb2e9de4afb7d67da857a69a9a03453e84",
+  "height": 569019,
+  "tx_index": 11,
+  "time": 1549771905,
+  "block_hash": "000000000000000000bd59c5de904116df7e087b63c004b4c47b82c798a33c43",
+  "summary": {
+    "transactionBytes": 447,
+    "dataBytes": 209,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: this being steady consensus data means you can write a program any time in the future and say, get the chats from these dates, then do this, and the result will be deterministic and stable",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

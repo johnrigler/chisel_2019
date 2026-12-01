@@ -1,0 +1,20 @@
+{
+  "txid": "14966cb894168b42e13de4c9356d1bf79f6f78d13de0707d40846aaa31cd9315",
+  "height": 566548,
+  "tx_index": 296,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:22 All things are delivered to me of my Father: and no man knoweth who the Son is, but the Father; and who the Father is, but the Son, and he to whom the Son will reveal him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

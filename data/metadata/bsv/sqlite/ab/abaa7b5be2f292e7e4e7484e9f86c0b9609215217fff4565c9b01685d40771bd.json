@@ -1,0 +1,20 @@
+{
+  "txid": "abaa7b5be2f292e7e4e7484e9f86c0b9609215217fff4565c9b01685d40771bd",
+  "height": 567046,
+  "tx_index": 8,
+  "time": 1548591056,
+  "block_hash": "000000000000000002e4e9c48a02f2d5a889c0633babd2acd8b25024673ea307",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 3:24 Yea, and all the prophets from Samuel and those that follow after, as many as have spoken, have likewise foretold of these days.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

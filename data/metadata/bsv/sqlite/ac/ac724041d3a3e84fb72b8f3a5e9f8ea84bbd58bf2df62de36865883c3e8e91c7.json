@@ -1,0 +1,20 @@
+{
+  "txid": "ac724041d3a3e84fb72b8f3a5e9f8ea84bbd58bf2df62de36865883c3e8e91c7",
+  "height": 568140,
+  "tx_index": 16,
+  "time": 1549243429,
+  "block_hash": "00000000000000000639c4609e7280bd9130e29af413cb66f7bf3308c0afd1a6",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:13 I write unto you, fathers, because ye have known him that is from the beginning. I write unto you, young men, because ye have overcome the wicked one. I write unto you, little children, because ye have ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

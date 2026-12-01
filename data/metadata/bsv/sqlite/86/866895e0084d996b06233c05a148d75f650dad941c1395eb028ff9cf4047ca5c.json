@@ -1,0 +1,20 @@
+{
+  "txid": "866895e0084d996b06233c05a148d75f650dad941c1395eb028ff9cf4047ca5c",
+  "height": 566963,
+  "tx_index": 33,
+  "time": 1548542810,
+  "block_hash": "000000000000000003a4940fc3b38bd38692f2112fd7dbcc9e1cde2e8a5932a2",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:3 Judas then, having received a band of men and officers from the chief priests and Pharisees, cometh thither with lanterns and torches and weapons.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

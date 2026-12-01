@@ -1,0 +1,20 @@
+{
+  "txid": "7698b938405ccf9d76c2142bce92a5a7978dac6ef84e5585c5f65a45dbb93c82",
+  "height": 568120,
+  "tx_index": 12,
+  "time": 1549229690,
+  "block_hash": "0000000000000000023f6fdaf00e0df2d8ef84030279d3cae86fdabb5db68ad5",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 1:12 Wherefore I will not be negligent to put you always in remembrance of these things, though ye know them, and be established in the present truth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

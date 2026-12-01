@@ -1,0 +1,20 @@
+{
+  "txid": "7d39b456e30a2e9f5fff346febfc993298b88f946aa7d0344425924302a47127",
+  "height": 566997,
+  "tx_index": 29,
+  "time": 1548565406,
+  "block_hash": "000000000000000007927fda7dabe0151c39a69f4597b2cf0e600a3895caee38",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:12 And seeth two angels in white sitting, the one at the head, and the other at the feet, where the body of Jesus had lain.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

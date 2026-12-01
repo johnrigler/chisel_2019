@@ -1,0 +1,20 @@
+{
+  "txid": "26fe16f597d4d6d9293b034ed80c748ec3ec70363fc82f7c594cf4aff4c7a515",
+  "height": 566661,
+  "tx_index": 43,
+  "time": 1548358325,
+  "block_hash": "00000000000000000579d167060002dfe036f0f9c5688c00f9da5c8d79b3f7eb",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 19:47 And he taught daily in the temple. But the chief priests and the scribes and the chief of the people sought to destroy him,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

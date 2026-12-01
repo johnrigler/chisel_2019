@@ -1,0 +1,20 @@
+{
+  "txid": "21e679f9173f7396bcfdeb914b89d07fdc62234fc3411fa188cd96c796e29d68",
+  "height": 567007,
+  "tx_index": 17,
+  "time": 1548573622,
+  "block_hash": "000000000000000008ee9a95b7a84db8b8701b6363ac7369ee550633c1887466",
+  "summary": {
+    "transactionBytes": 445,
+    "dataBytes": 209,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 21:25 And there are also many other things which Jesus did, the which, if they should be written every one, I suppose that even the world itself could not contain the books that should be written. Amen.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

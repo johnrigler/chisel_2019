@@ -1,0 +1,20 @@
+{
+  "txid": "b1e98c468b0742da7750c2a544576571808f1e901075ca40899c0bf72729e58a",
+  "height": 567735,
+  "tx_index": 45,
+  "time": 1548993904,
+  "block_hash": "000000000000000003a70c39d643591392a431c8ff550a3c8a49a22295aeeee2",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 1:17 That the God of our Lord Jesus Christ, the Father of glory, may give unto you the spirit of wisdom and revelation in the knowledge of him:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "2ca85c61d968540446cdc6b9a1ad74c853c253244d477391b0f468e1b880e007",
+  "height": 568293,
+  "tx_index": 91,
+  "time": 1549340657,
+  "block_hash": "00000000000000000870a4193370d27add6e0235178ca3197a0a418b067d27b6",
+  "summary": {
+    "transactionBytes": 1401,
+    "dataBytes": 1156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<head>\n<title>Satoshi Wolf</title>\n</head>\n<body text=\"white\" background=\"https://pbs.twimg.com/profile_images/936857935182929920/P6IG8Slt_400x400.jpg\">\n\n<marquee behavior=scroll direction=\"left\" scrollamount=\"2\"><h1>THIS IS NOT THE REAL BITCOIN!</h1></marquee>\n<marquee behavior=scroll direction=\"right\" scrollamount=\"5\"><h1>THIS IS NOT THE REAL BITCOIN!</h1></marquee>\n<marquee><h1>THIS IS NOT THE REAL BITCOIN!</h1></marquee>\n<marquee behavior=scroll direction=\"right\" scrollamount=\"7\">\ntext/html\nutf8\nSatoshiWolf",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1098,
+        "availableBytes": 1098,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "SatoshiWolf"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1098,
+      "availableBytes": 1098,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "SatoshiWolf",
+      "path": "data/artifacts/bsv/2c/2ca85c61d968540446cdc6b9a1ad74c853c253244d477391b0f468e1b880e007-0-1.html.bin",
+      "sha256": "76375e50facf7d8a6d668052c649388dbe45eca7f70f8c4fc58a278b359adcb3"
+    }
+  ]
+}

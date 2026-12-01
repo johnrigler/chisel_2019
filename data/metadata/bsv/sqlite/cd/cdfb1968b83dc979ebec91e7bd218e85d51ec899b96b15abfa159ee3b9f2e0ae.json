@@ -1,0 +1,20 @@
+{
+  "txid": "cdfb1968b83dc979ebec91e7bd218e85d51ec899b96b15abfa159ee3b9f2e0ae",
+  "height": 567159,
+  "tx_index": 30,
+  "time": 1548651728,
+  "block_hash": "000000000000000002f4967f4d29797c73be96e2d71967e1a870cc81556dd094",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 12:6 And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

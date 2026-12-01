@@ -1,0 +1,20 @@
+{
+  "txid": "f26cdb4ab37df1dbf66bb87b876ed1b8f05b93a55649a088b79486063a9d1e78",
+  "height": 568174,
+  "tx_index": 139,
+  "time": 1549266544,
+  "block_hash": "00000000000000000419c3efeb7cde7103c0f3d0d396440c7bed18d2ea5de5b4",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "ANNE\n1EenSXfruNowNJhaKKfhwL7YHy7DGJM7Qg\n42ead0906d37c5911adb00a8bc2fa22294fd08737f8e63b552bcc1ca53f3f80cf2a9a83290a0ca2ddaea034e8a385a5f1828ff3a4b1ee8294a17b9cc4c00356ada",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

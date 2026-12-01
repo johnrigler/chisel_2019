@@ -1,0 +1,20 @@
+{
+  "txid": "94ea172fcda72aa565099c799cf8bd1b156df4fcb26cd48e6a48d39c7e465b11",
+  "height": 566548,
+  "tx_index": 150,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 355,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "faggots: nothing appears in chat, which means it's working. you could probably shut off their server or do something worse if you were motivated enough",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

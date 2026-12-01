@@ -1,0 +1,20 @@
+{
+  "txid": "8a5c6197f00c17dad29e7241b184882affad49d84565c8d073f1106042ed712a",
+  "height": 566533,
+  "tx_index": 61,
+  "time": 1548276624,
+  "block_hash": "0000000000000000071b7cfe345a48b3ebc27100192a394b87094314cd681097",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:22 Saying, The Son of man must suffer many things, and be rejected of the elders and chief priests and scribes, and be slain, and be raised the third day.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

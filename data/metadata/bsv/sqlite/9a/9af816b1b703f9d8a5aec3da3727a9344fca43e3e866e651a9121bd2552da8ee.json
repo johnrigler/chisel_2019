@@ -1,0 +1,49 @@
+{
+  "txid": "9af816b1b703f9d8a5aec3da3727a9344fca43e3e866e651a9121bd2552da8ee",
+  "height": 567558,
+  "tx_index": 69,
+  "time": 1548893509,
+  "block_hash": "00000000000000000334c4b8a5bdfa222bb83b36351960ca966350d7d15f2c86",
+  "summary": {
+    "transactionBytes": 2913,
+    "dataBytes": 2702,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n// For fun, and useful reference, this code often uses \n// strange verbage. Here is a reference:\n//\n// Golden Hash - A final SHA-256 hash which is less than the getwork Target.\n// Golden Ticket - The nonce that gave rise to a Golden Hash.\n//\n// This is in reference to the classic story of Willy Wonka and the Chocolate Factory.\n\n\nvar TotalHashes = 0;\n\nimportScripts('sha256.js');\n\n// Function: scanhash\n// \n// This function attempts to find a Golden Ticket for the\n// given parameters.\n//\n// All of the argument\ntext/javascript\nutf8\nminer.js",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 2641,
+        "availableBytes": 2641,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "miner.js"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 2641,
+      "availableBytes": 2641,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "miner.js",
+      "path": "data/artifacts/bsv/9a/9af816b1b703f9d8a5aec3da3727a9344fca43e3e866e651a9121bd2552da8ee-0-1.js.bin",
+      "sha256": "9ca5a40c2d668ce123d326ba47c0a27cc41887ef1536b2d11bcafe1170de2512"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "67991f56297fe27c8cdeefffb80ddee08f29374d7dbb88b3f6bcc195774c5d87",
+  "height": 568236,
+  "tx_index": 15,
+  "time": 1549308022,
+  "block_hash": "000000000000000007b1cc2d5d750e31ef71d038d35144ef78c301153a94a5e7",
+  "summary": {
+    "transactionBytes": 343,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": ">6 slightly modified versions of bitserve with features removed\n>2 pseudo-decentralized one-liner dapps",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

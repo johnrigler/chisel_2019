@@ -1,0 +1,49 @@
+{
+  "txid": "674b1209513fa30007386b474e24fdb3aa436e5c45c4c97dae726a180dc9b80a",
+  "height": 569096,
+  "tx_index": 27,
+  "time": 1549826859,
+  "block_hash": "000000000000000001f7e7506fe00f8c261b4fc0882fbcbc33b3cc41b60f6f44",
+  "summary": {
+    "transactionBytes": 2832,
+    "dataBytes": 2294,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nvue2-medium-editor test\n=======================\n\nA [medium-editor](https://github.com/yabwe/medium-editor) component for Vue2. For Vue1 checkout branch 1.0.\n\n[![Standard - JavaScript Style Guide](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://github.com/feross/standard)\n\nInstallation\n------------\n\n    #bash\n    npm i --save vue2-medium-editor\n    \n\nUsage\n-----\n\n    //app.js\n    import editor from 'vue2-medium-editor'\n    import Vue from 'vue'\n    \n    new Vue {\n      ...\n      components:\ntext/markdown\nutf8\ntest.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 2236,
+        "availableBytes": 2236,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "test.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 2236,
+      "availableBytes": 2236,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "test.md",
+      "path": "data/artifacts/bsv/67/674b1209513fa30007386b474e24fdb3aa436e5c45c4c97dae726a180dc9b80a-0-1.md.bin",
+      "sha256": "3206e3499a41162f25065ebaa90dbd92fe4911e20d7e99de3ed3a3ac77194e47"
+    }
+  ]
+}

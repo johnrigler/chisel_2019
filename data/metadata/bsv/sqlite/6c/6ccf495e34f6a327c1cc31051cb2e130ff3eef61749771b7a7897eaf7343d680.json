@@ -1,0 +1,20 @@
+{
+  "txid": "6ccf495e34f6a327c1cc31051cb2e130ff3eef61749771b7a7897eaf7343d680",
+  "height": 567010,
+  "tx_index": 6,
+  "time": 1548574729,
+  "block_hash": "0000000000000000081e9ac153229cc79b91bd1e871fa0b3516f3d49bb94ec70",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 1:6 When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "98121b251d5dcd98b9a5d8479e6e3e6cc7ab371a751499da01a58ea48bb24acd",
+  "height": 566842,
+  "tx_index": 50,
+  "time": 1548462289,
+  "block_hash": "00000000000000000658e4ccedf2f78603023c9e3ba03d5f10704b8e63a21e30",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:18 He that speaketh of himself seeketh his own glory: but he that seeketh his glory that sent him, the same is true, and no unrighteousness is in him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

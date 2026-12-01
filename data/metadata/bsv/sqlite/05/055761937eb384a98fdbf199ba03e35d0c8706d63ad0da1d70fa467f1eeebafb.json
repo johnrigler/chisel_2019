@@ -1,0 +1,20 @@
+{
+  "txid": "055761937eb384a98fdbf199ba03e35d0c8706d63ad0da1d70fa467f1eeebafb",
+  "height": 566498,
+  "tx_index": 44,
+  "time": 1548251033,
+  "block_hash": "000000000000000006db67ed5c8c4afd00125a48c0358f3b668ab82c0e9d2ca1",
+  "summary": {
+    "transactionBytes": 452,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:45 A good man out of the good treasure of his heart bringeth forth that which is good; and an evil man out of the evil treasure of his heart bringeth forth that which is evil: for of the abundance of the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

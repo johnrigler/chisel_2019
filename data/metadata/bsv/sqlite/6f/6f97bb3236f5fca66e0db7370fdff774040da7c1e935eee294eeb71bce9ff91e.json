@@ -1,0 +1,20 @@
+{
+  "txid": "6f97bb3236f5fca66e0db7370fdff774040da7c1e935eee294eeb71bce9ff91e",
+  "height": 569509,
+  "tx_index": 79,
+  "time": 1550066065,
+  "block_hash": "000000000000000007003414f0a2d4cbe5aac67b093f93c65946be8c5d0db9df",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 161,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Badger v0.2.0 is live. Now supports OP_RETURN outputs\n* Web4BCH API now supports OP_RETURN https://developer.bitcoin.com/badger/docs/send-bch#op_return-example",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

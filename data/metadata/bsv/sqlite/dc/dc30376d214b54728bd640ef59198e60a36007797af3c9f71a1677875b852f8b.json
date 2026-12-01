@@ -1,0 +1,20 @@
+{
+  "txid": "dc30376d214b54728bd640ef59198e60a36007797af3c9f71a1677875b852f8b",
+  "height": 567619,
+  "tx_index": 10,
+  "time": 1548930737,
+  "block_hash": "000000000000000000e3731b1101a26f3a2e6efb56b421f842363ea1c3a12a75",
+  "summary": {
+    "transactionBytes": 442,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "TESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERRORTESTFEEERROR",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

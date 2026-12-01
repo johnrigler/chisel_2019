@@ -1,0 +1,20 @@
+{
+  "txid": "973f3eb395c94351fdbd66b55b4f6e6b791a049d8a2d51df5add4e336e94018c",
+  "height": 567043,
+  "tx_index": 34,
+  "time": 1548589625,
+  "block_hash": "000000000000000004df2bd0c76bb1284da717a57a42cca80b83f07357534493",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 3:13 The God of Abraham, and of Isaac, and of Jacob, the God of our fathers, hath glorified his Son Jesus; whom ye delivered up, and denied him in the presence of Pilate, when he was determined to let him go.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

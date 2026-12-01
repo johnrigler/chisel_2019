@@ -1,0 +1,20 @@
+{
+  "txid": "7343db34491644564cd81d0ad591737543bc62c2e8add9393e657341e28340fc",
+  "height": 566899,
+  "tx_index": 57,
+  "time": 1548492605,
+  "block_hash": "000000000000000001a008a52a9cf14b9335aafa4b039d9a52dbc7ed4cbc51b6",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 10:33 The Jews answered him, saying, For a good work we stone thee not; but for blasphemy; and because that thou, being a man, makest thyself God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

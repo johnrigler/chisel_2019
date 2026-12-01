@@ -1,0 +1,20 @@
+{
+  "txid": "a0ec770582f1d45665e35a17017be0463a093f3b693ec14a9f2ed6d6116eb2e2",
+  "height": 567165,
+  "tx_index": 6,
+  "time": 1548654624,
+  "block_hash": "000000000000000006292ef89458c84c0a8743f672df2fe7617cf63305d436e6",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:5 And when they were at Salamis, they preached the word of God in the synagogues of the Jews: and they had also John to their minister.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

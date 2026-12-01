@@ -1,0 +1,20 @@
+{
+  "txid": "1f5147a3d8ec82028a1faacff548e692d725d34a575762376a11d0d03746265b",
+  "height": 567799,
+  "tx_index": 24,
+  "time": 1549041384,
+  "block_hash": "000000000000000002e5f30df75618fd182af5c345feebcc362497f11d2222ff",
+  "summary": {
+    "transactionBytes": 391,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 1:2  To the saints and faithful brethren in Christ which are at Colosse: Grace be unto you, and peace, from God our Father and the Lord Jesus Christ.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "fb43ac65abe7e68f1de71c612aeb05d7891705a9b6bb40e9eb6f63c47ef16eaa",
+  "height": 568951,
+  "tx_index": 210,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: There are duplciates going out right now but I'm letting it happen for now just to do a lot of transactions and I'll fix that soon so it doesn't repeat any.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

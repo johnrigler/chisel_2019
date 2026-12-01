@@ -1,0 +1,20 @@
+{
+  "txid": "f69abc5bd1ea2de9577e9547fd0fc761d5930050832105ef37543f8e27995438",
+  "height": 566650,
+  "tx_index": 52,
+  "time": 1548352609,
+  "block_hash": "0000000000000000003c63b84e2205fa0bfbcbecd256b617b7ccf4c96a7e52ea",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 19:11 And as they heard these things, he added and spake a parable, because he was nigh to Jerusalem, and because they thought that the kingdom of God should immediately appear.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

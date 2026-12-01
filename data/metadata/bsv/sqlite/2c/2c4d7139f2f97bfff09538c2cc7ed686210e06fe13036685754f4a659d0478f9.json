@@ -1,0 +1,20 @@
+{
+  "txid": "2c4d7139f2f97bfff09538c2cc7ed686210e06fe13036685754f4a659d0478f9",
+  "height": 566849,
+  "tx_index": 51,
+  "time": 1548467542,
+  "block_hash": "00000000000000000136a3397862b36a64569cf5c877ee6a8f359b7f91686283",
+  "summary": {
+    "transactionBytes": 411,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The BCH devs are looking to see if Avalanche consensus can be used as a preconsensus for transactions. It just manages the mempool for miners to process transactions from.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "b31939b2c7dbff46ecacd33498be6ad8a4645a88e8748f39d9ce125df69e671a",
+  "height": 566782,
+  "tx_index": 19,
+  "time": 1548428001,
+  "block_hash": "000000000000000005c7082a0afa228b26ceea6751a5852dd0a9ae2c616d8ca0",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: you just ask a zillion servers for various data and stitch it together, you're not looking at what they give you to get advertised at",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

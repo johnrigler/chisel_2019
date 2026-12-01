@@ -1,0 +1,20 @@
+{
+  "txid": "18cd589d7e94ab4a81e2ab3ccdac2c662fb8aa8455bc5b583ee30b51160d9d83",
+  "height": 567160,
+  "tx_index": 32,
+  "time": 1548652549,
+  "block_hash": "0000000000000000044a6560f8a23cd9f8f913029be072b395667686e1059cf7",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 212,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "SYSTEM is not defined or measured as good or bad by type of individual that uses it. SYSTEM is defined as good or bad by RULES it has and outcomes that can come from those rules.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

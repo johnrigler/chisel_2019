@@ -1,0 +1,20 @@
+{
+  "txid": "83cb173145881e2568c9272867861ca9f74e5aadbf15f0bc7a1d7da2395ecf98",
+  "height": 569656,
+  "tx_index": 50,
+  "time": 1550151242,
+  "block_hash": "000000000000000003335789ca6d4b07f8b32bc3ed1b4d2b629b2e832372149c",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Bitcoin Cash\nBitcoin ABC developers have bumped version to 0.19.0 https://reviews.bitcoinabc.org/rABC93a3a1eee9c34e6cec76d453c216ed52bab26816 . Version with new features will soon release.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

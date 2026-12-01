@@ -1,0 +1,48 @@
+{
+  "txid": "6ba44c84204200a16a75bbd724799305b27a14069f8d727bf03bc0ea40d397ba",
+  "height": 567471,
+  "tx_index": 9,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 695,
+    "dataBytes": 484,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nCLIFF (continued)\n\t\t\tAAAHHHHHHHH...\n\n\tDesmond spins the deputy 180 degrees placing himself on the inside of\n\tthe office and then still pressing the nerve guides Cliff down into a\n\tchair.\n\n\tWhile the Deputy's eyes tear copiously Desmond turns to the secretary.\n\n\t\t\t\t  DESMOND\n\t\t\tYou can start that FRESH pot of coffee\n\t\t\tright now.\n\n\tDesmond stalks to Sheriff Cable's office.  Stanley remains behind\n\tcontinuing to observe every detail.\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 435,
+        "availableBytes": 435,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 435,
+      "availableBytes": 435,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/6b/6ba44c84204200a16a75bbd724799305b27a14069f8d727bf03bc0ea40d397ba-0-1.txt.bin",
+      "sha256": "db95847237a3c1bf999c06ee7f14b8c70ac49e76bb9d4d0efa6d676b5b6bd7ff"
+    }
+  ]
+}

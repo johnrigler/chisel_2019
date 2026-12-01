@@ -1,0 +1,48 @@
+{
+  "txid": "8866322721121f05a6ab389ed0e45d18765901b81d4f5bec0eb2a02e48635633",
+  "height": 567450,
+  "tx_index": 54,
+  "time": 1548833153,
+  "block_hash": "0000000000000000045590f4c7b4cb3d3394298e71ea22b58549ca738357df6d",
+  "summary": {
+    "transactionBytes": 606,
+    "dataBytes": 396,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nAugust 8, 1991                                                  1.\n\n\nFADE IN:\n\n1.    EXT.  WIND RIVER, WASHINGTON - DAY\n\n\tOn screen it reads:\n\n\t\t\t    \"1988, WIND RIVER,\n\t\t\t DEER MEADOW, WASHINGTON\"\n\n\tTERESA BANKS' body wrapped in plastic floating through Hells Canyon,\n\tdrifting along in Wind River.\n\n\tOn screen it reads:\n\n\t\t\t      \"TERESA BANKS\"\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 347,
+        "availableBytes": 347,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 347,
+      "availableBytes": 347,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/88/8866322721121f05a6ab389ed0e45d18765901b81d4f5bec0eb2a02e48635633-0-1.txt.bin",
+      "sha256": "ca97eb2f5b45a53cb92b07b775a894d1b4f1e9fe4cdb6f8e287c91d1bca77c27"
+    }
+  ]
+}

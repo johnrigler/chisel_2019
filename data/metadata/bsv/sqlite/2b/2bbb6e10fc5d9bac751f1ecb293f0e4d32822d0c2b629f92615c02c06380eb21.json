@@ -1,0 +1,20 @@
+{
+  "txid": "2bbb6e10fc5d9bac751f1ecb293f0e4d32822d0c2b629f92615c02c06380eb21",
+  "height": 567368,
+  "tx_index": 40,
+  "time": 1548784137,
+  "block_hash": "000000000000000007dc304da56648a9c972ce9d2e6633fc629b024455959254",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 6:6 Knowing this, that our old man is crucified with him, that the body of sin might be destroyed, that henceforth we should not serve sin.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

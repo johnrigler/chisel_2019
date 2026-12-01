@@ -1,0 +1,49 @@
+{
+  "txid": "cb9530cb380c95f1eaead5863f776e3ee4b57ed748c1302e4678231159a571c9",
+  "height": 568085,
+  "tx_index": 13,
+  "time": 1549212071,
+  "block_hash": "000000000000000004ea8ae5529a63d9f9cc6f300435cf26eef002204362a864",
+  "summary": {
+    "transactionBytes": 2382,
+    "dataBytes": 2172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n  <div id='asd'></div>\n  <button onclick='myfunction()'>get hex data from blockchain</button>\n    <body>\n<script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.7.3/p5.js\"></script>\n<script>\n\nvar rand =0;\nvar stream;\nvar symbolSize = 20\nvar string = []\n\nfunction setup() {\n  createCanvas(800,600);\n\tstream = new Stream();\n\tstream.generateSymbols();\n\ttextSize(30)\n}\n\nfunction draw() {\n  background(0);\n\tstream.render();\n}\n\nfunction Symbol(x,y, speed){\n\tthis.x=x;\n\tthis.y=y;\n\tthis.value;\n\tthis.speed = s\ntext/html\nutf8\nsvmatrix.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 2112,
+        "availableBytes": 2112,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "svmatrix.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 2112,
+      "availableBytes": 2112,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "svmatrix.html",
+      "path": "data/artifacts/bsv/cb/cb9530cb380c95f1eaead5863f776e3ee4b57ed748c1302e4678231159a571c9-0-1.html.bin",
+      "sha256": "5042719131f9b36119b31867fe45804cadd2a4289e27de0b5a7c2fafa4526960"
+    }
+  ]
+}

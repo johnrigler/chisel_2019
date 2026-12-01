@@ -1,0 +1,20 @@
+{
+  "txid": "c7476bd3ed53551531cf4003c2806647cd7c92f3799dd0cd1abb1e2b16543bc8",
+  "height": 567189,
+  "tx_index": 5,
+  "time": 1548668392,
+  "block_hash": "000000000000000004bb8867eb31689d7506766e0aefd989a323fc44d4402914",
+  "summary": {
+    "transactionBytes": 450,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:2 When therefore Paul and Barnabas had no small dissension and disputation with them, they determined that Paul and Barnabas, and certain other of them, should go up to Jerusalem unto the apostles and ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

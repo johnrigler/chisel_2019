@@ -1,0 +1,20 @@
+{
+  "txid": "f4ab2c8a49310148f5fecf540c54069998782fae59e476cb85f8e7e37c6e5122",
+  "height": 569663,
+  "tx_index": 17,
+  "time": 1550157485,
+  "block_hash": "000000000000000001302b9da22fcd629652dde61717c8220be836446f27e261",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "LN needs to be an \"all in\", and it fails Bitcoin has multiple forks. Not a weakness in my opinion but I understand what you mean",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "c82ff0f45834cf037983dd2fafcc06e58e709011ec3d9b43e1aaa657386d5132",
+  "height": 568107,
+  "tx_index": 38,
+  "time": 1549226934,
+  "block_hash": "000000000000000003eeea11cf60ae74a8811422385db414c7bfe24519180789",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 5:2 Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

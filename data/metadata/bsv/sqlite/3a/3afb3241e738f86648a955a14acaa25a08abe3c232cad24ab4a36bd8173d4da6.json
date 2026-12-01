@@ -1,0 +1,20 @@
+{
+  "txid": "3afb3241e738f86648a955a14acaa25a08abe3c232cad24ab4a36bd8173d4da6",
+  "height": 566581,
+  "tx_index": 296,
+  "time": 1548310971,
+  "block_hash": "0000000000000000017434666fb28d8dd9c0df8e0df490eac799d44153ff5c08",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:53 The father shall be divided against the son, and the son against the father; the mother against the daughter, and the daughter against the mother; the mother in law against her daughter in law, and the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

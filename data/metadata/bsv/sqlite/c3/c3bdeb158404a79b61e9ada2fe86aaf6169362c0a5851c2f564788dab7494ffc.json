@@ -1,0 +1,21 @@
+{
+  "txid": "c3bdeb158404a79b61e9ada2fe86aaf6169362c0a5851c2f564788dab7494ffc",
+  "height": 567448,
+  "tx_index": 21,
+  "time": 1548832073,
+  "block_hash": "0000000000000000065bcaba01dfc9d6f844aa3e69a7be943fd07397d6742ce2",
+  "summary": {
+    "transactionBytes": 6328,
+    "dataBytes": 6120,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n﻿<html><head>\n<title>Bitcoin.org - Open Source P2P Electronic Cash</title>\n</head>\n<body>\n<font size=\"5\"><b>Bitcoin.org</b></font>\n<hr>\nBitcoin v0.1 Alpha Release<br>\n<br>\nAnnouncing the first release of Bitcoin, a new open source peer-to-peer electronic cash system that's completely decentralized, with no central server or trusted parties.  Users hold the crypto keys to their own money and transact directly with each other, with the help of the network to check for double-spending.<br>\n<br>\n<html><body><\ntext/html UTF-8",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a5ee4c1bfc18bda5bc9687f2ecc6fe2eb51b641e3ef8032e7c6660d3e1b22cbc",
+  "height": 566950,
+  "tx_index": 38,
+  "time": 1548531726,
+  "block_hash": "000000000000000002703328151a13f6c09621c12419eaa38c63682591a6aa63",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 15:25 But this cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

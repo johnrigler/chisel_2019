@@ -1,0 +1,20 @@
+{
+  "txid": "509749ea14758342f99651625f461ddf93635afa891e28246c1819b908ba452b",
+  "height": 567542,
+  "tx_index": 177,
+  "time": 1548880403,
+  "block_hash": "000000000000000003ade0709ba2e6fb0409ebb9383428f4983ce4e132eba321",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 11:2 Now I praise you, brethren, that ye remember me in all things, and keep the ordinances, as I delivered them to you.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

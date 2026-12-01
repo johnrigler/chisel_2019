@@ -1,0 +1,48 @@
+{
+  "txid": "bf2695229861d96be9a1cd1990149911eb322b8e868efc62d94d890acba136f2",
+  "height": 567365,
+  "tx_index": 22,
+  "time": 1548782389,
+  "block_hash": "000000000000000005a03334b79703f6040a65d20178f7436305abac7228bbcd",
+  "summary": {
+    "transactionBytes": 347,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nMarriage vows should not be broken!\nNow are they not twayne then, but one flesh.\ntext/plain\nutf8\ndivorce.txt",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 80,
+        "availableBytes": 80,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "divorce.txt"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 80,
+      "availableBytes": 80,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "divorce.txt",
+      "path": "data/artifacts/bsv/bf/bf2695229861d96be9a1cd1990149911eb322b8e868efc62d94d890acba136f2-0-1.txt.bin",
+      "sha256": "8a3af5bd3fc9f92212c094bc24e1ea06fe680886bbbab5abe1094f5622e28154"
+    }
+  ]
+}

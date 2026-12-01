@@ -1,0 +1,20 @@
+{
+  "txid": "b241cf41b71a2480a4c56ba4b1d0f5bea67b1bbbfbf9712f11e4495d54eb5b1b",
+  "height": 566677,
+  "tx_index": 28,
+  "time": 1548364628,
+  "block_hash": "0000000000000000023a7bafeef1899a5b8942fd3e80fb11a04742e280119c73",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "If you are seeing this message you are connected to the METANET.CASH Open Messaging Network! - $AMRITA https://twitter.com/handcashapp",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

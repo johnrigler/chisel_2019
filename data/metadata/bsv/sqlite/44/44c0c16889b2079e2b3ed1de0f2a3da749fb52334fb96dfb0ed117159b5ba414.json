@@ -1,0 +1,20 @@
+{
+  "txid": "44c0c16889b2079e2b3ed1de0f2a3da749fb52334fb96dfb0ed117159b5ba414",
+  "height": 566844,
+  "tx_index": 15,
+  "time": 1548463822,
+  "block_hash": "000000000000000003315b5ea3052ebff8e63fcea7bee24098f39d9b63a4f5aa",
+  "summary": {
+    "transactionBytes": 418,
+    "dataBytes": 182,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 7:28 Then cried Jesus in the temple as he taught, saying, Ye both know me, and ye know whence I am: and I am not come of myself, but he that sent me is true, whom ye know not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

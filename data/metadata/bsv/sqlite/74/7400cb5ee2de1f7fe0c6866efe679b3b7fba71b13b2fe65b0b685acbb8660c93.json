@@ -1,0 +1,20 @@
+{
+  "txid": "7400cb5ee2de1f7fe0c6866efe679b3b7fba71b13b2fe65b0b685acbb8660c93",
+  "height": 567877,
+  "tx_index": 23,
+  "time": 1549088269,
+  "block_hash": "000000000000000001cfdfb6a5e589fc1f1e0fdc48ac32c6238af9600c214f3e",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nI don't know if this is a Google chrome change or a memo change but when replying to topic the text field is cut off by the keyboard on iOS. Didn't used to be this way. Anyone else test with Gboard?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

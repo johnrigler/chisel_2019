@@ -1,0 +1,20 @@
+{
+  "txid": "1e5fe1cb890940eb81ee865cea0f9a4c536b10253800f032afddb45d8d418f6a",
+  "height": 566942,
+  "tx_index": 74,
+  "time": 1548525950,
+  "block_hash": "00000000000000000382ac302c7d269b6889dfc60ccc9d93c21498b9beacb450",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:22 Judas saith unto him, not Iscariot, Lord, how is it that thou wilt manifest thyself unto us, and not unto the world?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

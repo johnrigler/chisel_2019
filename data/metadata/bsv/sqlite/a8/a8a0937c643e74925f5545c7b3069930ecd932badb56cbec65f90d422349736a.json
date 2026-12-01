@@ -1,0 +1,20 @@
+{
+  "txid": "a8a0937c643e74925f5545c7b3069930ecd932badb56cbec65f90d422349736a",
+  "height": 566553,
+  "tx_index": 11,
+  "time": 1548291649,
+  "block_hash": "000000000000000005f45a2d28aca91995e799e4481c034f21817570358a7f21",
+  "summary": {
+    "transactionBytes": 335,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Samooth: I wanted to post some special unicode characters like Pi... but somehow they are filtered but sent to the blockchain empty",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

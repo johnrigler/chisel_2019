@@ -1,0 +1,20 @@
+{
+  "txid": "be6525e8d2573cbbbb0fb295cbe67581ebd7d72b2995cfaa6f75a415d48f37b9",
+  "height": 566970,
+  "tx_index": 60,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 416,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:20 Jesus answered him, I spake openly to the world; I ever taught in the synagogue, and in the temple, whither the Jews always resort; and in secret have I said nothing.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

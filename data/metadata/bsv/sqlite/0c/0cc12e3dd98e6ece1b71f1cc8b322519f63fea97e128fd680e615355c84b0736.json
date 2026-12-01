@@ -1,0 +1,20 @@
+{
+  "txid": "0cc12e3dd98e6ece1b71f1cc8b322519f63fea97e128fd680e615355c84b0736",
+  "height": 568200,
+  "tx_index": 111,
+  "time": 1549282790,
+  "block_hash": "000000000000000000f702eee76d480319d88eb73e486f47e08cf20faca8a4db",
+  "summary": {
+    "transactionBytes": 418,
+    "dataBytes": 181,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 3:17 Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

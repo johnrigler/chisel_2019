@@ -1,0 +1,49 @@
+{
+  "txid": "41976b8fdf9b31d262b11394ceeb8ecc4137609291797396d3e9be5b27cc9b26",
+  "height": 567609,
+  "tx_index": 73,
+  "time": 1548922729,
+  "block_hash": "000000000000000001309997684911ec147f0829e36ac7fb83af1bf3c299fe8e",
+  "summary": {
+    "transactionBytes": 1066,
+    "dataBytes": 856,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n\n<script>\nsoundManager.onready(function() {\n   soundManager.createSound({id:'mySound1',url:'https://bico.media/dec1aa767e223bc7767b5a85c281c9a5f5c1dacf2130f63678147611dec2e818.mp3'});\n\"\n});\n</script>\n\n<button id=\"play\" onclick=\"soundManager.play('mySound1');return false\">Play Button</button>\n<button id=\"pause\" onclick=\"soundManager.pause('mySound1');return false\">Pause Button</button>\n\n<!-- This line should go where you want to put your button -->\n<div class=\"money-button\"\n  data-to=\"1774\"\n  data-am\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 808,
+        "availableBytes": 808,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 808,
+      "availableBytes": 808,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/41/41976b8fdf9b31d262b11394ceeb8ecc4137609291797396d3e9be5b27cc9b26-0-1.html.bin",
+      "sha256": "23cb36fe8fd172ded43ae8deaa2da97de5319049f4b4acdf76b45ffa4328ac8f"
+    }
+  ]
+}

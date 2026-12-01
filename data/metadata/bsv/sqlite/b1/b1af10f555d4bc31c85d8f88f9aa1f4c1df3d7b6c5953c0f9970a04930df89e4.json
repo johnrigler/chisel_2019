@@ -1,0 +1,20 @@
+{
+  "txid": "b1af10f555d4bc31c85d8f88f9aa1f4c1df3d7b6c5953c0f9970a04930df89e4",
+  "height": 566548,
+  "tx_index": 136,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 361,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Its an AI Paradise: The whole point of bitdb is that you can run your own bitdb and it will all result in exactly the same content as all other bitdb nodes.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

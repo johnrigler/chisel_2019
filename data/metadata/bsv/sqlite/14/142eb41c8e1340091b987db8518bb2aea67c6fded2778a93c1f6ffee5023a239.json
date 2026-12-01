@@ -1,0 +1,20 @@
+{
+  "txid": "142eb41c8e1340091b987db8518bb2aea67c6fded2778a93c1f6ffee5023a239",
+  "height": 566631,
+  "tx_index": 49,
+  "time": 1548344001,
+  "block_hash": "000000000000000001f992236100a8f22c05820be435d1699404caea4a951854",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 18:13 And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

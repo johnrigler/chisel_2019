@@ -1,0 +1,20 @@
+{
+  "txid": "75440e5ba26088c1947dd0c1ce054891e29c554046e1158beca640bf62a81801",
+  "height": 566651,
+  "tx_index": 61,
+  "time": 1548353452,
+  "block_hash": "0000000000000000041dd01d0e7d4927931b63fb9b9dc18877bb20a49bdb08c6",
+  "summary": {
+    "transactionBytes": 381,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 19:21 For I feared thee, because thou art an austere man: thou takest up that thou layedst not down, and reapest that thou didst not sow.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

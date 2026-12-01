@@ -1,0 +1,20 @@
+{
+  "txid": "e184749e455f527984232c9f5b30dd73173ffb92c77ff78ac98c7dcbc2512f53",
+  "height": 568135,
+  "tx_index": 8,
+  "time": 1549240309,
+  "block_hash": "000000000000000007e0077fcdf78a07c2b50034df446332b8d2b3d8c6f1df6e",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 1:5 This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

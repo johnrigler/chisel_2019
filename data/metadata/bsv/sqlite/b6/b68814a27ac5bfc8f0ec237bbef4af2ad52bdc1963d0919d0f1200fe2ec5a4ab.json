@@ -1,0 +1,20 @@
+{
+  "txid": "b68814a27ac5bfc8f0ec237bbef4af2ad52bdc1963d0919d0f1200fe2ec5a4ab",
+  "height": 566551,
+  "tx_index": 85,
+  "time": 1548291024,
+  "block_hash": "00000000000000000372455c97769cb80d5adf588c95a548f83b0aadc5e95b63",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: One month of fees for a 60-70 person Slack workspace is enough to upload 3 to 5 years of those workspaces' activities to the blockchain.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

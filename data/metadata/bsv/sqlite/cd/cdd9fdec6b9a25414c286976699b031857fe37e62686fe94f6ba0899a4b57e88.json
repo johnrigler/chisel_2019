@@ -1,0 +1,20 @@
+{
+  "txid": "cdd9fdec6b9a25414c286976699b031857fe37e62686fe94f6ba0899a4b57e88",
+  "height": 567905,
+  "tx_index": 7,
+  "time": 1549100645,
+  "block_hash": "000000000000000006e586361d0401ec979d3c11066f9fa8ab11a60f870c553f",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Storing data on a bitcoin has the obvious advantage that a payment mechanism is built into the system. It's possible to develop payperview of encrypted data. The complexity of every data solution is low.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

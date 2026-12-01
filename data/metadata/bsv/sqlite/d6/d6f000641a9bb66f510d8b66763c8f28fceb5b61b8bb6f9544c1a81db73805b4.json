@@ -1,0 +1,49 @@
+{
+  "txid": "d6f000641a9bb66f510d8b66763c8f28fceb5b61b8bb6f9544c1a81db73805b4",
+  "height": 567789,
+  "tx_index": 7,
+  "time": 1549025345,
+  "block_hash": "0000000000000000066ca30eabecaf0c8c97cf090eede1d967e8dcfbd6168f84",
+  "summary": {
+    "transactionBytes": 10244,
+    "dataBytes": 10034,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\nduck.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 9976,
+        "availableBytes": 9976,
+        "complete": true,
+        "encoding": "binary",
+        "name": "duck.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 9976,
+      "availableBytes": 9976,
+      "complete": true,
+      "encoding": "binary",
+      "name": "duck.jpg",
+      "path": "data/artifacts/bsv/d6/d6f000641a9bb66f510d8b66763c8f28fceb5b61b8bb6f9544c1a81db73805b4-0-1.jpg.bin",
+      "sha256": "e83726e4f5096496c917010e17e4f55452bb5c4f1045902d0e334a1639108516"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "f9fb7761d68f5a2910afe4a844ee91c43f4252afa11b360250dea85f3f9f3226",
+  "height": 566581,
+  "tx_index": 289,
+  "time": 1548310971,
+  "block_hash": "0000000000000000017434666fb28d8dd9c0df8e0df490eac799d44153ff5c08",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:48 But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

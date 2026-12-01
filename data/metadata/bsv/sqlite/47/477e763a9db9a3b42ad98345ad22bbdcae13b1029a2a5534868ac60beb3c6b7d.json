@@ -1,0 +1,20 @@
+{
+  "txid": "477e763a9db9a3b42ad98345ad22bbdcae13b1029a2a5534868ac60beb3c6b7d",
+  "height": 566603,
+  "tx_index": 102,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 351,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: what bitcoin really is is you can just type things in and it turns out the reason that's \"on-chain\" is because of bitcoin, whatever! :D",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

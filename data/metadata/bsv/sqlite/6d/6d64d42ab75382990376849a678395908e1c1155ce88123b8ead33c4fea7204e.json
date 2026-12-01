@@ -1,0 +1,20 @@
+{
+  "txid": "6d64d42ab75382990376849a678395908e1c1155ce88123b8ead33c4fea7204e",
+  "height": 566583,
+  "tx_index": 86,
+  "time": 1548312023,
+  "block_hash": "0000000000000000053f6b0e2eaed05f58fc55988e7151657286d6c2fb6b392a",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 13:1 There were present at that season some that told him of the Galilaeans, whose blood Pilate had mingled with their sacrifices.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

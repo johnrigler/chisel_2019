@@ -1,0 +1,20 @@
+{
+  "txid": "54bb30f1102230f2be58140ad7e17afb1df477f45416644a6736fa14cd4f0d13",
+  "height": 567070,
+  "tx_index": 19,
+  "time": 1548606290,
+  "block_hash": "0000000000000000097c79d351e16a029998befa64819a612edeaa0f89b023b2",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 5:40 And to him they agreed: and when they had called the apostles, and beaten them, they commanded that they should not speak in the name of Jesus, and let them go.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "8a16c5a877be38cbd3239a5f4ef42df37e5cfa3d71104f62e729f32f62f3833a",
+  "height": 567697,
+  "tx_index": 12,
+  "time": 1548972052,
+  "block_hash": "00000000000000000213f1b08cbf688f434d31aec57da65684d96a71279e6ccc",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Gal 3:1 O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

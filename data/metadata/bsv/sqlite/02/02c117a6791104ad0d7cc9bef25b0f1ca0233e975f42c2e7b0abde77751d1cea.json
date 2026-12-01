@@ -1,0 +1,20 @@
+{
+  "txid": "02c117a6791104ad0d7cc9bef25b0f1ca0233e975f42c2e7b0abde77751d1cea",
+  "height": 568185,
+  "tx_index": 3,
+  "time": 1549274524,
+  "block_hash": "00000000000000000358bb1775cc678494d22fe28bfc1d5fd90d065b6504f1a8",
+  "summary": {
+    "transactionBytes": 440,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 2:2 I know thy works, and thy labour, and thy patience, and how thou canst not bear them which are evil: and thou hast tried them which say they are apostles, and are not, and hast found them liars:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

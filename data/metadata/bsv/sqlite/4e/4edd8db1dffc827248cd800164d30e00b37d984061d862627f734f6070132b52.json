@@ -1,0 +1,49 @@
+{
+  "txid": "4edd8db1dffc827248cd800164d30e00b37d984061d862627f734f6070132b52",
+  "height": 568675,
+  "tx_index": 6,
+  "time": 1549574270,
+  "block_hash": "0000000000000000070686d0635cd6db2b6a7b4029129d077b0d472f7df08cc6",
+  "summary": {
+    "transactionBytes": 1926,
+    "dataBytes": 1683,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<FORM NAME=\"Calc\">\r\n<TABLE BORDER=4>\r\n<TR>\r\n<TD>\r\n<INPUT TYPE=\"text\"   NAME=\"Input\" Size=\"16\">\r\n<br>\r\n</TD>\r\n</TR>\r\n<TR>\r\n<TD>\r\n<INPUT TYPE=\"button\" NAME=\"one\"   VALUE=\"  1  \" OnClick=\"Calc.Input.value += '1'\">\r\n<INPUT TYPE=\"button\" NAME=\"two\"   VALUE=\"  2  \" OnCLick=\"Calc.Input.value += '2'\">\r\n<INPUT TYPE=\"button\" NAME=\"three\" VALUE=\"  3  \" OnClick=\"Calc.Input.value += '3'\">\r\n<INPUT TYPE=\"button\" NAME=\"plus\"  VALUE=\"  +  \" OnClick=\"Calc.Input.value += ' + '\">\r\n<br>\r\n<INPUT TYPE=\"button\" NAME=\"four\"  VALUE=\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1640,
+        "availableBytes": 1640,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1640,
+      "availableBytes": 1640,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/4e/4edd8db1dffc827248cd800164d30e00b37d984061d862627f734f6070132b52-0-1.html.bin",
+      "sha256": "5edc87c723f416db72fbc4dd540154addf70ddffe040ca5cb608e565b5d56dd5"
+    }
+  ]
+}

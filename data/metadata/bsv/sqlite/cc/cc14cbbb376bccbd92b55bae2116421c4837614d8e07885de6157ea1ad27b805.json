@@ -1,0 +1,20 @@
+{
+  "txid": "cc14cbbb376bccbd92b55bae2116421c4837614d8e07885de6157ea1ad27b805",
+  "height": 568155,
+  "tx_index": 14,
+  "time": 1549258129,
+  "block_hash": "000000000000000004680234deef19feccf2ef8b9c24ce7b937323d29c787ac9",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:9 If we receive the witness of men, the witness of God is greater: for this is the witness of God which he hath testified of his Son.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

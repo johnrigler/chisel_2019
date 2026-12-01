@@ -1,0 +1,20 @@
+{
+  "txid": "20646600a7d8f940c87917c82a7a4652edc2b6cd6815cfa7d1ede08d9b4eaf47",
+  "height": 566626,
+  "tx_index": 264,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 429,
+    "dataBytes": 192,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 17:31 In that day, he which shall be upon the housetop, and his stuff in the house, let him not come down to take it away: and he that is in the field, let him likewise not return back.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

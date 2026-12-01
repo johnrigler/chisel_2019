@@ -1,0 +1,20 @@
+{
+  "txid": "0a028bd89b9966191d9c83487ff62aa94345cc5bab0e9121e77e8e8532d13430",
+  "height": 567790,
+  "tx_index": 13,
+  "time": 1549025809,
+  "block_hash": "0000000000000000017e557561ee09477957ac823b6a43420539ea998c08cce0",
+  "summary": {
+    "transactionBytes": 344,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "If some fund want to buy these BCH priced securities and get dividends. They will have to buy BCH first.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

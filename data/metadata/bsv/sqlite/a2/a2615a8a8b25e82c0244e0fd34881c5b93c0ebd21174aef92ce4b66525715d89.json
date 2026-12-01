@@ -1,0 +1,20 @@
+{
+  "txid": "a2615a8a8b25e82c0244e0fd34881c5b93c0ebd21174aef92ce4b66525715d89",
+  "height": 566521,
+  "tx_index": 57,
+  "time": 1548267954,
+  "block_hash": "00000000000000000485bfd21d7084c29bd129dfd868064282855442941221fc",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "\"If Bitcoin (the technology) is actually antifragile then BCH (the implementation) should be practically indestructible by now, because no other blockchain or community has been so ruthlessly 'tried by fire'\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "aca35d88d4e92ae5a604c1643a17664dc2c1f76fc4df76a9bf57c2af7d6b41a2",
+  "height": 567499,
+  "tx_index": 24,
+  "time": 1548856389,
+  "block_hash": "0000000000000000075b4ca3da54ec8bf117ec3f367f408b7354c1575b4f241f",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 6:2 Do ye not know that the saints shall judge the world? and if the world shall be judged by you, are ye unworthy to judge the smallest matters?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

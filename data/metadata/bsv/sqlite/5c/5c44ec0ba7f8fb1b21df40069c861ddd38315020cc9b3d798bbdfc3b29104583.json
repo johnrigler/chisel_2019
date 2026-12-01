@@ -1,0 +1,20 @@
+{
+  "txid": "5c44ec0ba7f8fb1b21df40069c861ddd38315020cc9b3d798bbdfc3b29104583",
+  "height": 568120,
+  "tx_index": 10,
+  "time": 1549229690,
+  "block_hash": "0000000000000000023f6fdaf00e0df2d8ef84030279d3cae86fdabb5db68ad5",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 1:10 Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

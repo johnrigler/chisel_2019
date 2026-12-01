@@ -1,0 +1,20 @@
+{
+  "txid": "0543b8c7224f4062b9a2839042ffcbd1799d09a34c589959f3e90e390ff12a0e",
+  "height": 568150,
+  "tx_index": 17,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:14 We know that we have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

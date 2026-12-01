@@ -1,0 +1,49 @@
+{
+  "txid": "faf8daa6a4228f06ba2c4168e41ffe874f9432402aa1fa6cdd3f421a0d77f9ff",
+  "height": 568680,
+  "tx_index": 11,
+  "time": 1549579369,
+  "block_hash": "000000000000000003e7f34ea9f2900dfb77ab41e82b8ebd5543c934f9dcbafa",
+  "summary": {
+    "transactionBytes": 1734,
+    "dataBytes": 1491,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<style>\na:link, a:visited {\n  background-color: #36b7f4;\n  color: White;\n  padding: 10px 25px;\n  text-align: center;\n  text-decoration: none;\n  display: inline-block;\n}\n\na:hover, a:active {\n  background-color: Blue;\n}\n</style>\n</head>\n<body>\n\n<h1>Bitlinks.Org</h1>\n\n<h2>A Bitcoin SV Bookmark - Stored in a single Bitcoin SV transaction</h2>\n\n<h3>Uses bitcoinfiles.org to upload and display webpages</h3>\n<h3>A link to a single transacton that leads to </h3>\n\n<a href=\"https://static.bitcoinfiles.or\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1448,
+        "availableBytes": 1448,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1448,
+      "availableBytes": 1448,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/fa/faf8daa6a4228f06ba2c4168e41ffe874f9432402aa1fa6cdd3f421a0d77f9ff-0-1.html.bin",
+      "sha256": "4cf15c88417c602bd75f34e523873e981590b484ec337d53d5fb607f17b97ad2"
+    }
+  ]
+}

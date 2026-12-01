@@ -1,0 +1,20 @@
+{
+  "txid": "4bff64c238e20ede73839018db45d9fa8928d20fff7d344484d00c38b03878a1",
+  "height": 566970,
+  "tx_index": 79,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:38 Pilate saith unto him, What is truth? And when he had said this, he went out again unto the Jews, and saith unto them, I find in him no fault at all.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

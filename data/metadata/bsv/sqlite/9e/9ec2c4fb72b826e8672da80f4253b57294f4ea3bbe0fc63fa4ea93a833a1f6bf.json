@@ -1,0 +1,20 @@
+{
+  "txid": "9ec2c4fb72b826e8672da80f4253b57294f4ea3bbe0fc63fa4ea93a833a1f6bf",
+  "height": 566577,
+  "tx_index": 12,
+  "time": 1548305816,
+  "block_hash": "0000000000000000071e55b0afa1c8129231ddd219fcc6b49c0c360abedd7354",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:33 Sell that ye have, and give alms; provide yourselves bags which wax not old, a treasure in the heavens that faileth not, where no thief approacheth, neither moth corrupteth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

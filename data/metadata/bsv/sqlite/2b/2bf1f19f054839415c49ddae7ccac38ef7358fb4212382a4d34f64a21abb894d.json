@@ -1,0 +1,20 @@
+{
+  "txid": "2bf1f19f054839415c49ddae7ccac38ef7358fb4212382a4d34f64a21abb894d",
+  "height": 568151,
+  "tx_index": 13,
+  "time": 1549254566,
+  "block_hash": "00000000000000000186a630dda2d1c7a432791da92c0c1e13f9319ff2a4d48c",
+  "summary": {
+    "transactionBytes": 394,
+    "dataBytes": 158,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 4:6 We are of God: he that knoweth God heareth us; he that is not of God heareth not us. Hereby know we the spirit of truth, and the spirit of error.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

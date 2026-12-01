@@ -1,0 +1,20 @@
+{
+  "txid": "25494db058fdde59efd9653552bd443c777bde298c188b5abf0a516dcab657fb",
+  "height": 567867,
+  "tx_index": 3,
+  "time": 1549084129,
+  "block_hash": "000000000000000001c56aebf79f1fdda9c9c19b27edc751d880d1d454551c28",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 1:3 As I besought thee to abide still at Ephesus, when I went into Macedonia, that thou mightest charge some that they teach no other doctrine,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

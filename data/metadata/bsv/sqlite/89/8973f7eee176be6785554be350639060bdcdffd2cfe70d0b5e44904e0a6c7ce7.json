@@ -1,0 +1,20 @@
+{
+  "txid": "8973f7eee176be6785554be350639060bdcdffd2cfe70d0b5e44904e0a6c7ce7",
+  "height": 566942,
+  "tx_index": 76,
+  "time": 1548525950,
+  "block_hash": "00000000000000000382ac302c7d269b6889dfc60ccc9d93c21498b9beacb450",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:24 He that loveth me not keepeth not my sayings: and the word which ye hear is not mine, but the Father's which sent me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

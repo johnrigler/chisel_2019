@@ -1,0 +1,20 @@
+{
+  "txid": "7f07378e17d87414a8b29546bbdaf909dfd75ad62c9a20a7dc2531ab1c0b5c75",
+  "height": 567810,
+  "tx_index": 25,
+  "time": 1549048823,
+  "block_hash": "000000000000000006e01a28219c16b5f265a606c0d40debb1b8807d2ce61387",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 2:8  Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

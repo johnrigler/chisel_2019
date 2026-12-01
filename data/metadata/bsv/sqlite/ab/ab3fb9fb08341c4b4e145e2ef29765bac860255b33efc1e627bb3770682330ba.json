@@ -1,0 +1,20 @@
+{
+  "txid": "ab3fb9fb08341c4b4e145e2ef29765bac860255b33efc1e627bb3770682330ba",
+  "height": 567899,
+  "tx_index": 9,
+  "time": 1549098624,
+  "block_hash": "0000000000000000054d16a4fdc4ca6d3bb018e2b0f4fe3dbc3819995a806b6b",
+  "summary": {
+    "transactionBytes": 410,
+    "dataBytes": 174,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 5:13 And withal they learn to be idle, wandering about from house to house; and not only idle, but tattlers also and busybodies, speaking things which they ought not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

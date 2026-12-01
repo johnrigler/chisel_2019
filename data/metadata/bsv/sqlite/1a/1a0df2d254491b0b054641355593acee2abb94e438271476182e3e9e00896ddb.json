@@ -1,0 +1,48 @@
+{
+  "txid": "1a0df2d254491b0b054641355593acee2abb94e438271476182e3e9e00896ddb",
+  "height": 569453,
+  "tx_index": 206,
+  "time": 1550038521,
+  "block_hash": "000000000000000002c3a7e4f50b678870d1aa39e27f7f31a7f92a3fc8c6359b",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n덕분에 총감독 잘 채용할 것 같아요.\ntext/markdown\nutf-8\n김한수 팀장님 감사합니다.",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 48,
+        "availableBytes": 48,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "김한수 팀장님 감사합니다."
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 48,
+      "availableBytes": 48,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "김한수 팀장님 감사합니다.",
+      "path": "data/artifacts/bsv/1a/1a0df2d254491b0b054641355593acee2abb94e438271476182e3e9e00896ddb-0-1.md.bin",
+      "sha256": "ff8c157e112889bd3d7d0cb76d85e568678c311b36b8ae1cbb8c56733ec13c53"
+    }
+  ]
+}

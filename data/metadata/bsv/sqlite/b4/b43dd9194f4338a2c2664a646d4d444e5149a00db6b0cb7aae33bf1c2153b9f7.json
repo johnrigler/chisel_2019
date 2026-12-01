@@ -1,0 +1,20 @@
+{
+  "txid": "b43dd9194f4338a2c2664a646d4d444e5149a00db6b0cb7aae33bf1c2153b9f7",
+  "height": 567810,
+  "tx_index": 10,
+  "time": 1549048823,
+  "block_hash": "000000000000000006e01a28219c16b5f265a606c0d40debb1b8807d2ce61387",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 1:23  If ye continue in the faith grounded and settled, and be not moved away from the hope of the gospel, which ye have heard, and which was preached to every creature which is under heaven; whereof I Paul am ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

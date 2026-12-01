@@ -1,0 +1,20 @@
+{
+  "txid": "0fa993b5792540b54d8f2c2a1cb03fd09af33e70717e0c6e95d31e61f624e470",
+  "height": 566531,
+  "tx_index": 8,
+  "time": 1548273836,
+  "block_hash": "000000000000000004de91271022819f1609c97cdc4903b273353e9664a9ab08",
+  "summary": {
+    "transactionBytes": 421,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: Oh great bitchat is up again, yes the API has been live the entire time and its going great on my API side... I am fine tuning fees lower so if any messages lag I'll put fees back up a satoshi and leave there.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

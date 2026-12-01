@@ -1,0 +1,49 @@
+{
+  "txid": "ffe8f32c9003a50a82a7d1a68a4ca40cbc0429718e483c8dc79fbd6ddc8a4089",
+  "height": 568088,
+  "tx_index": 21,
+  "time": 1549212892,
+  "block_hash": "000000000000000006098c62ab4dd4c2f545f44c91f671e0d5ff4535e352100d",
+  "summary": {
+    "transactionBytes": 6190,
+    "dataBytes": 5980,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\"19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAutM�\u0016<html>\n\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <title>Embedding Example</title>\n\n    <script type=\"text/javascript\" src=\"https://static.bitcoinfiles.org/aded9f959df1b3648741eca5bf4c643147cafd82bf64304d9b0af6583801d1ec\"></script>\n    <script type=\"text/javascript\">\n        var SCREEN_WIDTH = 256;\n        var SCREEN_HEIGHT = 240;\n        var FRAMEBUFFER_SIZE = SCREEN_WIDTH * SCREEN_HEIGHT;\n\n        var canvas_ctx, image;\n     \ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 5932,
+        "availableBytes": 5932,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 5932,
+      "availableBytes": 5932,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/ff/ffe8f32c9003a50a82a7d1a68a4ca40cbc0429718e483c8dc79fbd6ddc8a4089-0-1.html.bin",
+      "sha256": "f4447fa26674fb5e8ea921d8ea5f1f55281b1b0848c86b8431df785bb59c2c73"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "5300b88399d2c4f58d7ce1a554a3f3545a1cc97f02614e1fd5e91e0424bff178",
+  "height": 567871,
+  "tx_index": 9,
+  "time": 1549085123,
+  "block_hash": "0000000000000000054727f990fa0ac157424428de1f038e91abe8664cb800fe",
+  "summary": {
+    "transactionBytes": 448,
+    "dataBytes": 211,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Tim 1:9 Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "25b83b86b5aba461da02cdea2c6f4731237a2ed979d9583efc0096de16045cc1",
+  "height": 566543,
+  "tx_index": 6,
+  "time": 1548279906,
+  "block_hash": "000000000000000001be7d57a88bf0d08a4e9ec4062e26185eb95f37855cb565",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:49 And John answered and said, Master, we saw one casting out devils in thy name; and we forbad him, because he followeth not with us.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

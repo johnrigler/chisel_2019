@@ -1,0 +1,20 @@
+{
+  "txid": "966cb8c6041da2a4d669cc166ce2a8a71bbdccdaa2ca5e5792380ccef50ced66",
+  "height": 567564,
+  "tx_index": 35,
+  "time": 1548900081,
+  "block_hash": "000000000000000005eb4572417f987ffa3f0d87a30db166fbb933d198a38fe0",
+  "summary": {
+    "transactionBytes": 440,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "jerry: if you were designing a 'world computer'.... where the network IS the computer. then that would be the ideal language that you would use.... as the actual CPUs that comprise your 'network computer'",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

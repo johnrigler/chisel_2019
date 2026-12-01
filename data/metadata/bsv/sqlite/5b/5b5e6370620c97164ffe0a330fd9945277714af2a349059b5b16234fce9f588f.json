@@ -1,0 +1,20 @@
+{
+  "txid": "5b5e6370620c97164ffe0a330fd9945277714af2a349059b5b16234fce9f588f",
+  "height": 566678,
+  "tx_index": 7,
+  "time": 1548364729,
+  "block_hash": "00000000000000000854c2ecb36fbb1c2bbb038fcc60f0ea263ebe46c0186a9b",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:35 But they which shall be accounted worthy to obtain that world, and the resurrection from the dead, neither marry, nor are given in marriage:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

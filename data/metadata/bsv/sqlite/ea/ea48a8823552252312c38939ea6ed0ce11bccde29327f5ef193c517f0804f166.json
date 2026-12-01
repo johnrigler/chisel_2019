@@ -1,0 +1,20 @@
+{
+  "txid": "ea48a8823552252312c38939ea6ed0ce11bccde29327f5ef193c517f0804f166",
+  "height": 566783,
+  "tx_index": 189,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:9 Then saith the woman of Samaria unto him, How is it that thou, being a Jew, askest drink of me, which am a woman of Samaria? for the Jews have no dealings with the Samaritans.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

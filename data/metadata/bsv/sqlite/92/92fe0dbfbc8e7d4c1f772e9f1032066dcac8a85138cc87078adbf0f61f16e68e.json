@@ -1,0 +1,20 @@
+{
+  "txid": "92fe0dbfbc8e7d4c1f772e9f1032066dcac8a85138cc87078adbf0f61f16e68e",
+  "height": 569239,
+  "tx_index": 5,
+  "time": 1549910046,
+  "block_hash": "0000000000000000072357172ae9a889eed512a390352d9520e269b265204400",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 193,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It is planned, but probably not anytime soon. Cashaddr is just a different format. You can still use those addresses you just need to convert to legacy format.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "5727025698ee80e8543b33095f34c1a5d9695751457dada14e8b9304200cc080",
+  "height": 566499,
+  "tx_index": 10,
+  "time": 1548251601,
+  "block_hash": "00000000000000000415dc7bf5754d4a9021552aaf9e772617a27f91a5e4e804",
+  "summary": {
+    "transactionBytes": 456,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:48 He is like a man which built an house, and digged deep, and laid the foundation on a rock: and when the flood arose, the stream beat vehemently upon that house, and could not shake it: for it was founded ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

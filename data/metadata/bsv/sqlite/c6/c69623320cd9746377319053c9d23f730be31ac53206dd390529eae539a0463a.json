@@ -1,0 +1,20 @@
+{
+  "txid": "c69623320cd9746377319053c9d23f730be31ac53206dd390529eae539a0463a",
+  "height": 567225,
+  "tx_index": 25,
+  "time": 1548690743,
+  "block_hash": "00000000000000000231c0eff50fbdb4b2785d82ce08144bff6e69e44072d7a2",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 18:8 And Crispus, the chief ruler of the synagogue, believed on the Lord with all his house; and many of the Corinthians hearing believed, and were baptized.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "ab001f51154d31554431fbf1c4195c59207d773bdfe0085ac0844f329b231306",
+  "height": 567736,
+  "tx_index": 14,
+  "time": 1548994432,
+  "block_hash": "0000000000000000020209bca728dde59621b349fad0a315dce52d0e8f560f2c",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 1:20 Which he wrought in Christ, when he raised him from the dead, and set him at his own right hand in the heavenly places,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

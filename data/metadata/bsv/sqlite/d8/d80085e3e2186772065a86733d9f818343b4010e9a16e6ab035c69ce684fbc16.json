@@ -1,0 +1,20 @@
+{
+  "txid": "d80085e3e2186772065a86733d9f818343b4010e9a16e6ab035c69ce684fbc16",
+  "height": 568966,
+  "tx_index": 467,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 447,
+    "dataBytes": 209,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I'm going to enumerate all of the SV nodes that exist also, so that when I send a transaction it simulcasts to every single one at once so double spends will be like astronomically impossible.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

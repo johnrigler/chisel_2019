@@ -1,0 +1,20 @@
+{
+  "txid": "f8f767c8e25d5ce52fa2cc49b5ee97b1af252f35a9b04f91c797be8f96603ba6",
+  "height": 566503,
+  "tx_index": 11,
+  "time": 1548252786,
+  "block_hash": "000000000000000000ad6265b042888c7d5533a70eaf9f3f0c28397b1e83c997",
+  "summary": {
+    "transactionBytes": 357,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: Share Purchase Agreement-compressed.pdf\nSize: 8521137 bytes (8321 KiB)\nSHA256: 6FAFFCD121E804F9018FE5B83C8E075E1094F0154815FAF04B0C93BED60EB0E8\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

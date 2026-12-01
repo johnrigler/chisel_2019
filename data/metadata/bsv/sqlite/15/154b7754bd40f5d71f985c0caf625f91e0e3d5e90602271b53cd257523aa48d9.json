@@ -1,0 +1,49 @@
+{
+  "txid": "154b7754bd40f5d71f985c0caf625f91e0e3d5e90602271b53cd257523aa48d9",
+  "height": 567605,
+  "tx_index": 21,
+  "time": 1548920045,
+  "block_hash": "000000000000000003a36e3b59c9e12aa10f31683b6d36adb1f96601ec95f876",
+  "summary": {
+    "transactionBytes": 11421,
+    "dataBytes": 11211,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/*\n\t----------------------------------------------------------\n\tMIDI.player : 2015-05-16\n\t----------------------------------------------------------\n\thttps://github.com/mudcube/MIDI.js\n\t----------------------------------------------------------\n*/\n\nif (typeof MIDI === 'undefined') MIDI = {};\nif (typeof MIDI.player === 'undefined') MIDI.player = {};\n\n(function() { 'use strict';\n\nvar player = MIDI.player;\nplayer.currentTime = 0; // current time within current song\nplayer.duration = 0; // duration of current s\ntext/javascript\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 11157,
+        "availableBytes": 11157,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 11157,
+      "availableBytes": 11157,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/15/154b7754bd40f5d71f985c0caf625f91e0e3d5e90602271b53cd257523aa48d9-0-1.js.bin",
+      "sha256": "f15bdb17d57fcdb136a97c1f3f8f9de692cecb7d3ba4c0928554028dccb9caaa"
+    }
+  ]
+}

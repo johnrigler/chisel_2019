@@ -1,0 +1,20 @@
+{
+  "txid": "0e361b3cd7152a872c9634b825c7a10af11e60ec7a91f2b9dc572ccab26d7b29",
+  "height": 567601,
+  "tx_index": 12,
+  "time": 1548918744,
+  "block_hash": "0000000000000000031a9e17e07f133d5f483268004da426af35a5ec08a50b63",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 1:13 For we write none other things unto you, than what ye read or acknowledge; and I trust ye shall acknowledge even to the end;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

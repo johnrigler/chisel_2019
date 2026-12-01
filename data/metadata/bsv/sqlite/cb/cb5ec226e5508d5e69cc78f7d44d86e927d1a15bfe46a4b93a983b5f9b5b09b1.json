@@ -1,0 +1,20 @@
+{
+  "txid": "cb5ec226e5508d5e69cc78f7d44d86e927d1a15bfe46a4b93a983b5f9b5b09b1",
+  "height": 566858,
+  "tx_index": 52,
+  "time": 1548473271,
+  "block_hash": "000000000000000000634704e2650bb4657a95564c8b52356856b0983a774035",
+  "summary": {
+    "transactionBytes": 434,
+    "dataBytes": 198,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 8:28 Then said Jesus unto them, When ye have lifted up the Son of man, then shall ye know that I am he, and that I do nothing of myself; but as my Father hath taught me, I speak these things.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

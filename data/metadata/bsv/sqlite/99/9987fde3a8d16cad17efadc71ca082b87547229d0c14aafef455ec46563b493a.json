@@ -1,0 +1,20 @@
+{
+  "txid": "9987fde3a8d16cad17efadc71ca082b87547229d0c14aafef455ec46563b493a",
+  "height": 566989,
+  "tx_index": 21,
+  "time": 1548562685,
+  "block_hash": "000000000000000001b31934cf291ca102d2f9498e4bc26afbc888497ec7d86e",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:40 Then took they the body of Jesus, and wound it in linen clothes with the spices, as the manner of the Jews is to bury.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

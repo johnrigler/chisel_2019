@@ -1,0 +1,49 @@
+{
+  "txid": "81e3ce125d07c489d7b8e164eb1e5fe805cbed37d1fad0fa93e277bd58085b82",
+  "height": 569442,
+  "tx_index": 11,
+  "time": 1550030670,
+  "block_hash": "000000000000000005533792bd6a124afcbbd5d129dc6a8a675fb4008fbaeae9",
+  "summary": {
+    "transactionBytes": 7787,
+    "dataBytes": 5367,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nB://\n====\n\n> Bitcoin Data Protocol\n\nStore and reference data on the Bitcoin blockchain.\n\n![store](https://static.bitcoinfiles.org/9ed35d4653a59f27bcf3824d22bc76cb88d5ca106456f4f579564e4292740e49)\n\n![reference](https://static.bitcoinfiles.org/31457bbc063924f8d06a49ee230aa807d5c750499b87f2f0dfbcaf198997d839)\n\n<br>\n\nIntro\n=====\n\nB is an OP\\_RETURN protocol to **store** and **reference** arbitrary data on Bitcoin.\n\nThe design goal:\n\n1.  The simplest protocol to upload arbitrary media to the blockchain\n2.  A pro\ntext/markdown\nutf-8\nBitcoin Data Protocol.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 5291,
+        "availableBytes": 5291,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "Bitcoin Data Protocol.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 5291,
+      "availableBytes": 5291,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "Bitcoin Data Protocol.md",
+      "path": "data/artifacts/bsv/81/81e3ce125d07c489d7b8e164eb1e5fe805cbed37d1fad0fa93e277bd58085b82-0-1.md.bin",
+      "sha256": "449ba8b99a12dcb6d547601d02ea4d82b475452277a46d3f7e3e644afd14e681"
+    }
+  ]
+}

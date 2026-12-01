@@ -1,0 +1,20 @@
+{
+  "txid": "540956e052077f0816782d28955f589de1c62d3d149233a4a9d7395bd5ff6718",
+  "height": 567180,
+  "tx_index": 63,
+  "time": 1548664581,
+  "block_hash": "000000000000000006b3765474dcc3c4c9fd35ec09b37607d9cb93dca4da2eab",
+  "summary": {
+    "transactionBytes": 363,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "since BTC will then get congested (rising  fees, transactions getting stuck) and user will search for alternative that work",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

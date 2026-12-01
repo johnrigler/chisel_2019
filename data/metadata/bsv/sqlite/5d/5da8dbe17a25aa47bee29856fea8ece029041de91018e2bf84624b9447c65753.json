@@ -1,0 +1,20 @@
+{
+  "txid": "5da8dbe17a25aa47bee29856fea8ece029041de91018e2bf84624b9447c65753",
+  "height": 567034,
+  "tx_index": 4,
+  "time": 1548585050,
+  "block_hash": "000000000000000008cdccad054c146853085236ef571b0b8f4cbb1217be98c2",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 2:38 Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

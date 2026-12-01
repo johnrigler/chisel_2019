@@ -1,0 +1,20 @@
+{
+  "txid": "cfcf596f86248ebac7e47c6efaa44fb2dc5530476994ab260b16c85dce59e527",
+  "height": 566521,
+  "tx_index": 41,
+  "time": 1548267954,
+  "block_hash": "00000000000000000485bfd21d7084c29bd129dfd868064282855442941221fc",
+  "summary": {
+    "transactionBytes": 448,
+    "dataBytes": 212,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:35 Then they went out to see what was done; and came to Jesus, and found the man, out of whom the devils were departed, sitting at the feet of Jesus, clothed, and in his right mind: and they were afraid.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

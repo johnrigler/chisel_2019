@@ -1,0 +1,20 @@
+{
+  "txid": "8731befce33341c1b3618ccf6643939ba1cd3e440f1e89089f56b83838f2d843",
+  "height": 567162,
+  "tx_index": 11,
+  "time": 1548653713,
+  "block_hash": "00000000000000000271e8046370b1a5d95abc523aca3e5d87aaa1eae279a7ce",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:1 Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

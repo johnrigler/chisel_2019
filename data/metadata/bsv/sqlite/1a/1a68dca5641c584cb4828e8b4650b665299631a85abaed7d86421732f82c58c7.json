@@ -1,0 +1,20 @@
+{
+  "txid": "1a68dca5641c584cb4828e8b4650b665299631a85abaed7d86421732f82c58c7",
+  "height": 568153,
+  "tx_index": 29,
+  "time": 1549256850,
+  "block_hash": "000000000000000008a5a95a9be37b3afee54800b234dec8991781d8087c96c8",
+  "summary": {
+    "transactionBytes": 391,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:1 Whosoever believeth that Jesus is the Christ is born of God: and every one that loveth him that begat loveth him also that is begotten of him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

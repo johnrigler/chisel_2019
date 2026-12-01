@@ -1,0 +1,48 @@
+{
+  "txid": "9e9d8a6f6b344ed8f3448abde29eb4462f6326572b77560de4ce8f5477cbf4ae",
+  "height": 569306,
+  "tx_index": 4,
+  "time": 1549947458,
+  "block_hash": "0000000000000000016126b366880e8aa9dfe8f56adca13423971ca7f9c98455",
+  "summary": {
+    "transactionBytes": 339,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\ndrew creates 1000 5BD608D4BFA052335CDFCB5CF69D8DA2D2E137D69E365B44A505D66B4190AE59\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 82,
+        "availableBytes": 82,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 82,
+      "availableBytes": 82,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/9e/9e9d8a6f6b344ed8f3448abde29eb4462f6326572b77560de4ce8f5477cbf4ae-0-1.txt.bin",
+      "sha256": "57b032d6a2c7feff1d101bfd93a3becb637c392bc12feb01dc14a2aa06d6096c"
+    }
+  ]
+}

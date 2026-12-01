@@ -1,0 +1,20 @@
+{
+  "txid": "706a81815c98c0b43875c9bb662e8aec9db81fe2cf1ff1bc73eaf8c5f1394178",
+  "height": 566805,
+  "tx_index": 93,
+  "time": 1548443510,
+  "block_hash": "00000000000000000563ca0b4d32d5e60dcda8877dcd61016706fca87c50d78f",
+  "summary": {
+    "transactionBytes": 437,
+    "dataBytes": 200,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:24 Verily, verily, I say unto you, He that heareth my word, and believeth on him that sent me, hath everlasting life, and shall not come into condemnation; but is passed from death unto life.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

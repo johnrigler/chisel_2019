@@ -1,0 +1,49 @@
+{
+  "txid": "f8e074f65c87a9cb799f789d45eb1204dbbb12659fe95c993df6df924ba9ac0f",
+  "height": 568017,
+  "tx_index": 342,
+  "time": 1549168147,
+  "block_hash": "000000000000000003ee023ceaf938eda7c98cbfae50af4f7c971fd7e90dd98e",
+  "summary": {
+    "transactionBytes": 2231,
+    "dataBytes": 2021,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nEnd of Europe's Middle Ages\n\nThe Impact of the Printing Press\nimage of printing shop\nTo understand the importance of the printing press, it is necessary to understand that before the printing press virtually every book and every document was a manuscript. Written by hand, the production of even a single page was an arduous and time-consuming task. Books were expensive and only very popular texts of universal appeal were likely to be copied. Wood-cut printing had been in use in Europe since the twelfth centu\ntext/plain\nutf8\nimpact-of-printing-press.txt",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 1945,
+        "availableBytes": 1945,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "impact-of-printing-press.txt"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 1945,
+      "availableBytes": 1945,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "impact-of-printing-press.txt",
+      "path": "data/artifacts/bsv/f8/f8e074f65c87a9cb799f789d45eb1204dbbb12659fe95c993df6df924ba9ac0f-0-1.txt.bin",
+      "sha256": "1c88eb96d286e7652f76a70df87c2cdbd91e2fb561ad4d683ffc68f9b1c494e7"
+    }
+  ]
+}

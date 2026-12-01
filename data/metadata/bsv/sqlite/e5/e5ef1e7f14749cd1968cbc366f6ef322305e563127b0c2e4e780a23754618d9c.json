@@ -1,0 +1,20 @@
+{
+  "txid": "e5ef1e7f14749cd1968cbc366f6ef322305e563127b0c2e4e780a23754618d9c",
+  "height": 567317,
+  "tx_index": 78,
+  "time": 1548751206,
+  "block_hash": "0000000000000000059f446e2191b3ba4dfc6f1ddba5487828c0ca5b976ffc4a",
+  "summary": {
+    "transactionBytes": 418,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "\"It's clear that Tether was the kickstarter to the mania by printing about 2 billion in 2017 on a total market of 1 - 10 billion in the last 10 years.\"\nhttps://papers.ssrn.com/sol3/papers.cfm?abstract_id=3195066",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

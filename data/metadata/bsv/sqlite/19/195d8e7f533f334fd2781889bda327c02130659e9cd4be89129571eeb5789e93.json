@@ -1,0 +1,49 @@
+{
+  "txid": "195d8e7f533f334fd2781889bda327c02130659e9cd4be89129571eeb5789e93",
+  "height": 567500,
+  "tx_index": 42,
+  "time": 1548857164,
+  "block_hash": "00000000000000000757b1bfb1cddae2182c1ecf432d3f942c2b68139c4db73b",
+  "summary": {
+    "transactionBytes": 4359,
+    "dataBytes": 4150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:creator\" content=\"@_unwriter\" />\n<meta name=\"twitter:title\" content=\"Button Page\" />\n<meta name=\"twitter:description\" content=\"Generate and Share Moneybutton Landing Pages\" />\n<meta name=\"twitter:image\" content=\"https://button.bitdb.network/buttonpage.png\" />\n<meta property=\"og:url\" content=\"https://button.bitdb.network\" />\n<meta property=\"og:type\"\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 4107,
+        "availableBytes": 4107,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 4107,
+      "availableBytes": 4107,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/19/195d8e7f533f334fd2781889bda327c02130659e9cd4be89129571eeb5789e93-0-1.html.bin",
+      "sha256": "268cc61e55fb4653cb28ef1150846071161fcffdb7bcd6be8c20c32110774974"
+    }
+  ]
+}

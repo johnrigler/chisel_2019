@@ -1,0 +1,20 @@
+{
+  "txid": "c3dcf636d838962236b7ce842b4d94bcfb7998c4c543f243080cb0a550e139fb",
+  "height": 567511,
+  "tx_index": 26,
+  "time": 1548860586,
+  "block_hash": "0000000000000000022a01ac1d77a64c31d010b60be996c62231c86c83ce9c8d",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "score1more: it'll be interesting to see how this pans out...  all this sudden growth has created all these pockets of information",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

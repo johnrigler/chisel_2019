@@ -1,0 +1,49 @@
+{
+  "txid": "1c6ad10988b590cc8a4685412e564ecd1b663eb171ea7e7b2d7707437cac4155",
+  "height": 569077,
+  "tx_index": 3,
+  "time": 1549814986,
+  "block_hash": "0000000000000000071d4d40ba9d8a81a9a8a0122d8744044a0a9c27373bd899",
+  "summary": {
+    "transactionBytes": 13809,
+    "dataBytes": 13598,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\napplication/vnd.openxmlformats-officedocument.spreadsheetml.sheet\nbinary\nOP_RESERVED.xlsx",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "mimeSource": "declared",
+        "bytes": 13477,
+        "availableBytes": 13477,
+        "complete": true,
+        "encoding": "binary",
+        "name": "OP_RESERVED.xlsx"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimeSource": "declared",
+      "bytes": 13477,
+      "availableBytes": 13477,
+      "complete": true,
+      "encoding": "binary",
+      "name": "OP_RESERVED.xlsx",
+      "path": "data/artifacts/bsv/1c/1c6ad10988b590cc8a4685412e564ecd1b663eb171ea7e7b2d7707437cac4155-0-1.xlsx.bin",
+      "sha256": "9a376c71be22234c3ea50bd19926167e2a907409f5ca7acad20d7cd65c923930"
+    }
+  ]
+}

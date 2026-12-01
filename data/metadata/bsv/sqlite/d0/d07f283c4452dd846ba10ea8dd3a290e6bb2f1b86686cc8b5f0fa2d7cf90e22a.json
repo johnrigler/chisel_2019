@@ -1,0 +1,20 @@
+{
+  "txid": "d07f283c4452dd846ba10ea8dd3a290e6bb2f1b86686cc8b5f0fa2d7cf90e22a",
+  "height": 566805,
+  "tx_index": 92,
+  "time": 1548443510,
+  "block_hash": "00000000000000000563ca0b4d32d5e60dcda8877dcd61016706fca87c50d78f",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 5:23 That all men should honour the Son, even as they honour the Father. He that honoureth not the Son honoureth not the Father which hath sent him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

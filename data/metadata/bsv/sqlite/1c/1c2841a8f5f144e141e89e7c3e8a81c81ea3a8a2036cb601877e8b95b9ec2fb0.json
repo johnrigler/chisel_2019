@@ -1,0 +1,20 @@
+{
+  "txid": "1c2841a8f5f144e141e89e7c3e8a81c81ea3a8a2036cb601877e8b95b9ec2fb0",
+  "height": 567613,
+  "tx_index": 14,
+  "time": 1548924786,
+  "block_hash": "00000000000000000063aedaf5a02e23abe52e412c4e88aaf09fa6d462a4bbf3",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Cor 3:6 Who also hath made us able ministers of the new testament; not of the letter, but of the spirit: for the letter killeth, but the spirit giveth life.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

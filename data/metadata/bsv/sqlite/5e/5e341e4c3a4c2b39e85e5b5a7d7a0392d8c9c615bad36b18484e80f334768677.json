@@ -1,0 +1,20 @@
+{
+  "txid": "5e341e4c3a4c2b39e85e5b5a7d7a0392d8c9c615bad36b18484e80f334768677",
+  "height": 566497,
+  "tx_index": 7,
+  "time": 1548250073,
+  "block_hash": "000000000000000004d4dca91ad70c7af2c1a0a0d1d67e19db4a78ff33558ee8",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 215,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:42 Either how canst thou say to thy brother, Brother, let me pull out the mote that is in thine eye, when thou thyself beholdest not the beam that is in thine own eye? Thou hypocrite, cast out first the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

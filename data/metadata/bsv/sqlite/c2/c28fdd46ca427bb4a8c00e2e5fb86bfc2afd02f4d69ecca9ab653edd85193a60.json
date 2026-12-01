@@ -1,0 +1,20 @@
+{
+  "txid": "c28fdd46ca427bb4a8c00e2e5fb86bfc2afd02f4d69ecca9ab653edd85193a60",
+  "height": 567425,
+  "tx_index": 23,
+  "time": 1548818989,
+  "block_hash": "00000000000000000067d45a45281e1efd19f4a970b67962890fca0f8bc75544",
+  "summary": {
+    "transactionBytes": 371,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 13:1 Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

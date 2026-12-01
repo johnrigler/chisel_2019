@@ -1,0 +1,20 @@
+{
+  "txid": "7d1f948b79d79e114742ab748397e1a85bb6902449b2b8a4111c6277c682931c",
+  "height": 566749,
+  "tx_index": 16,
+  "time": 1548405530,
+  "block_hash": "0000000000000000031dcb4a78ac4d852b5e6bb56d476471a25a99eb56882ca7",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:47 And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

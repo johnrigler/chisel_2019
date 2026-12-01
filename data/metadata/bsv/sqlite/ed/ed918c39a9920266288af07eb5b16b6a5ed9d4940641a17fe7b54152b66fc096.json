@@ -1,0 +1,49 @@
+{
+  "txid": "ed918c39a9920266288af07eb5b16b6a5ed9d4940641a17fe7b54152b66fc096",
+  "height": 567200,
+  "tx_index": 1,
+  "time": 1548674345,
+  "block_hash": "0000000000000000016b62820e7cc8be278d942c0a4fac04fa28e0cf25c2a6dc",
+  "summary": {
+    "transactionBytes": 11331,
+    "dataBytes": 11122,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nMarkdown\n========\n\nVersion 1.0.1 - Tue 14 Dec 2004\n\nby John Gruber  \n<http://daringfireball.net/>\n\n\nIntroduction\n------------\n\nMarkdown is a text-to-HTML conversion tool for web writers. Markdown\nallows you to write using an easy-to-read, easy-to-write plain text\nformat, then convert it to structurally valid XHTML (or HTML).\n\nThus, \"Markdown\" is two things: a plain text markup syntax, and a\nsoftware tool, written in Perl, that converts the plain text markup \nto HTML.\n\nMarkdown works both as a Movable Type p\ntext/markdown",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 11075,
+        "availableBytes": 11075,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 11075,
+      "availableBytes": 11075,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/ed/ed918c39a9920266288af07eb5b16b6a5ed9d4940641a17fe7b54152b66fc096-0-1.md.bin",
+      "sha256": "fca6fd830fe50e4e80fb477d2c3bc7913729443c09c45045b9ea92f20db22fbb"
+    }
+  ]
+}

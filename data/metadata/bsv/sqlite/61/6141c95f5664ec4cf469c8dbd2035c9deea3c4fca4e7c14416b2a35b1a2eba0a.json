@@ -1,0 +1,20 @@
+{
+  "txid": "6141c95f5664ec4cf469c8dbd2035c9deea3c4fca4e7c14416b2a35b1a2eba0a",
+  "height": 567220,
+  "tx_index": 61,
+  "time": 1548685999,
+  "block_hash": "00000000000000000430b3072be112353cf5fa72bab620898e5d3414044943f2",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 17:17 Therefore disputed he in the synagogue with the Jews, and with the devout persons, and in the market daily with them that met with him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

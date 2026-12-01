@@ -1,0 +1,20 @@
+{
+  "txid": "9fbb9a185fdb6c5b74770bba2505f475fe80dc17b74e984c361f1b320352149f",
+  "height": 566962,
+  "tx_index": 19,
+  "time": 1548542304,
+  "block_hash": "000000000000000000c39e8248a9823a3204508dbb5cdf9369b20adabde856d2",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 17:25 O righteous Father, the world hath not known thee: but I have known thee, and these have known that thou hast sent me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

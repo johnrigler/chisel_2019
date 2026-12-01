@@ -1,0 +1,20 @@
+{
+  "txid": "a70b518b8c11c02b0319e5ad3fc50e7bf258729f5e6da8e62992e5c2bfd7c407",
+  "height": 566498,
+  "tx_index": 41,
+  "time": 1548251033,
+  "block_hash": "000000000000000006db67ed5c8c4afd00125a48c0358f3b668ab82c0e9d2ca1",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:42 ... beam out of thine own eye, and then shalt thou see clearly to pull out the mote that is in thy brother's eye.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

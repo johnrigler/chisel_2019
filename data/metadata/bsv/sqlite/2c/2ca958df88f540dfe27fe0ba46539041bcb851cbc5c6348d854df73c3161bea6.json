@@ -1,0 +1,21 @@
+{
+  "txid": "2ca958df88f540dfe27fe0ba46539041bcb851cbc5c6348d854df73c3161bea6",
+  "height": 567265,
+  "tx_index": 1,
+  "time": 1548716524,
+  "block_hash": "0000000000000000057a3460c26d7bcd53eef74ca485375746b92f07324ad206",
+  "summary": {
+    "transactionBytes": 10411,
+    "dataBytes": 10171,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "The following content is stored on and served to you from an immutable commodity ledger (blockchain):\n\nTHE 4TH INDUSTRIAL REVOLUTION\nWith distributed ledger technologies and mobile augmented and virtual reality devices approaching an inflection point for mainstream adoption, the future seems closer than ever. We seem at the cusp of the next great human era: the fourth industrial revolution. And powering it, a new computing paradigm and technology stack (that some call Web3.0), enabling for the first time, n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "c0018e47e232e8fe9357c95f666b82cbc9e273a4cfb01d62959787e62eadbb61",
+  "height": 568150,
+  "tx_index": 20,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:17 But whoso hath this world's good, and seeth his brother have need, and shutteth up his bowels of compassion from him, how dwelleth the love of God in him?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

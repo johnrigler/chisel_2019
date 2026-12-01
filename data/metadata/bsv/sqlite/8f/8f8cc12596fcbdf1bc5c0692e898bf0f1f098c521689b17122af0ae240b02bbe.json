@@ -1,0 +1,20 @@
+{
+  "txid": "8f8cc12596fcbdf1bc5c0692e898bf0f1f098c521689b17122af0ae240b02bbe",
+  "height": 566774,
+  "tx_index": 17,
+  "time": 1548424909,
+  "block_hash": "000000000000000004556c68da54f6743a63321e6fda9e77182eded27c26815f",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:22 After these things came Jesus and his disciples into the land of Judaea; and there he tarried with them, and baptized.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

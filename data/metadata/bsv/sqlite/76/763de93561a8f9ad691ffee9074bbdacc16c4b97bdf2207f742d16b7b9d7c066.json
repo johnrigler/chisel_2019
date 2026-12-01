@@ -1,0 +1,20 @@
+{
+  "txid": "763de93561a8f9ad691ffee9074bbdacc16c4b97bdf2207f742d16b7b9d7c066",
+  "height": 566596,
+  "tx_index": 71,
+  "time": 1548321985,
+  "block_hash": "00000000000000000786e864616de6a2f020cbd566ccf6cbd1c43f8c863dea25",
+  "summary": {
+    "transactionBytes": 353,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: it would change the existing transaction cost model in the code but it wouldn't be a consensus change, it could be changed fairly easily",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

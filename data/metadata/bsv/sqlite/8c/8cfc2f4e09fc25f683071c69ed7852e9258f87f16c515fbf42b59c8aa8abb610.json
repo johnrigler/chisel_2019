@@ -1,0 +1,20 @@
+{
+  "txid": "8cfc2f4e09fc25f683071c69ed7852e9258f87f16c515fbf42b59c8aa8abb610",
+  "height": 566601,
+  "tx_index": 3,
+  "time": 1548323181,
+  "block_hash": "00000000000000000214eb62fa3f4589b915bf24834dc233cf56de0261a2f217",
+  "summary": {
+    "transactionBytes": 338,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the bots are alive, activate the robot apocalypse plans, do we have a plan, oh *** we don't have a plan, we surrender eli",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

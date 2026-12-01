@@ -1,0 +1,21 @@
+{
+  "txid": "59731ad530d34a06007fa7f971bd89374eedc6812ddb8e5d9c29e70b24761cde",
+  "height": 566688,
+  "tx_index": 52,
+  "time": 1548369170,
+  "block_hash": "000000000000000001cbeff894f6312552388796708e2d9db90e21e62f5ccd9a",
+  "summary": {
+    "transactionBytes": 8353,
+    "dataBytes": 8144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "test\nDeclaration of Independence [Adopted in Congress 4 July 1776] The Unanimous Declaration of the Thirteen United States of AmericaWhen, in the course of human events, it becomes necessary for one people to dissolve the political bands which have connected them with another, and to assume among the powers of the earth, the separate and equal station to which the laws of nature and of nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes which impel ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

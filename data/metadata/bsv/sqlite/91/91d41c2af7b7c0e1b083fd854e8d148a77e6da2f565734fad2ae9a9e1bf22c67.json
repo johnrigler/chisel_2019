@@ -1,0 +1,20 @@
+{
+  "txid": "91d41c2af7b7c0e1b083fd854e8d148a77e6da2f565734fad2ae9a9e1bf22c67",
+  "height": 568950,
+  "tx_index": 229,
+  "time": 1549731903,
+  "block_hash": "0000000000000000011111b984fe139d04c234930b82c031f6c0b70a538a8c66",
+  "summary": {
+    "transactionBytes": 360,
+    "dataBytes": 154,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Dogecoin is an inflationary joke coin. Litecoin is copy-cat shitcoin with no other roadmap than copying BlockstreamCore.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

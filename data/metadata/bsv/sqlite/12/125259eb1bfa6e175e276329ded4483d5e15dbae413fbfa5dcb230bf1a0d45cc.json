@@ -1,0 +1,20 @@
+{
+  "txid": "125259eb1bfa6e175e276329ded4483d5e15dbae413fbfa5dcb230bf1a0d45cc",
+  "height": 567745,
+  "tx_index": 25,
+  "time": 1548999925,
+  "block_hash": "00000000000000000141dbde935bffa039b1d59b30ed356563470fa221f1ae6e",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 3:5 Which in other ages was not made known unto the sons of men, as it is now revealed unto his holy apostles and prophets by the Spirit;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

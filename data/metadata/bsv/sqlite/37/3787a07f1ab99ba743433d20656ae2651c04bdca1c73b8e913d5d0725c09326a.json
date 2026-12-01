@@ -1,0 +1,20 @@
+{
+  "txid": "3787a07f1ab99ba743433d20656ae2651c04bdca1c73b8e913d5d0725c09326a",
+  "height": 566613,
+  "tx_index": 146,
+  "time": 1548334103,
+  "block_hash": "000000000000000007ae092d323ea68ba6e24b31fc8455c547bb33ee9adc9590",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:22 And it came to pass, that the beggar died, and was carried by the angels into Abraham's bosom: the rich man also died, and was buried;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

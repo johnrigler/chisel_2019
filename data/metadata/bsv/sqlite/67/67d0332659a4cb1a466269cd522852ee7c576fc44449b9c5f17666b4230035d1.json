@@ -1,0 +1,20 @@
+{
+  "txid": "67d0332659a4cb1a466269cd522852ee7c576fc44449b9c5f17666b4230035d1",
+  "height": 567135,
+  "tx_index": 7,
+  "time": 1548636769,
+  "block_hash": "0000000000000000036f062faab18fca5bf7141f18cf26854b9cf0d9c520c58c",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 10:12 Wherein were all manner of fourfooted beasts of the earth, and wild beasts, and creeping things, and fowls of the air.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

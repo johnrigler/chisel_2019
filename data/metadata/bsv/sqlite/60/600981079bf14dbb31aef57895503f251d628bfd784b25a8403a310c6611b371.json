@@ -1,0 +1,48 @@
+{
+  "txid": "600981079bf14dbb31aef57895503f251d628bfd784b25a8403a310c6611b371",
+  "height": 567558,
+  "tx_index": 73,
+  "time": 1548893509,
+  "block_hash": "00000000000000000334c4b8a5bdfa222bb83b36351960ca966350d7d15f2c86",
+  "summary": {
+    "transactionBytes": 869,
+    "dataBytes": 658,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\t<HEAD>\n\t\t<SCRIPT src=\"b://98ca4b6ba40a5e0322ab5f88865a95ee90c9a9cb39fb4b68b1d4def580486030.js\"></SCRIPT>\n\t\t<SCRIPT src=\"b://a967226f1f1bf099cdc8135e00771e172f1dcd0616468c602ebfd28e3c86c409.js\"></SCRIPT>\n\t\t<SCRIPT src=\"b://14659afc3ad44aee239f55d89b4bce8a9fc66fc2e836cf9eed66e698fb9fa9d4.js\"></SCRIPT>\n\t</HEAD>\n\n\t<BODY>\n\t\t<INPUT id=\"server-user\" />\n\t\t<INPUT id=\"server-pass\" />\n\t\t<br />Total Hashes: <INPUT id=\"total-hashes\" />\n\t\t<br />Hash/s: <INPUT id=\"hashes-per-second\" />\n\t\t<br />Golden Ticket: <INPU\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 610,
+        "availableBytes": 610,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 610,
+      "availableBytes": 610,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/60/600981079bf14dbb31aef57895503f251d628bfd784b25a8403a310c6611b371-0-1.html.bin",
+      "sha256": "2edd35e2a284ec199f38ff62d27da75cd462db7929b3c46ffab39c8ddf7ce13a"
+    }
+  ]
+}

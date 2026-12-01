@@ -1,0 +1,20 @@
+{
+  "txid": "c31e672fb29501f4663bb7baf6ff21887cb4971818a307fad2c475bc43de5288",
+  "height": 567011,
+  "tx_index": 6,
+  "time": 1548575242,
+  "block_hash": "00000000000000000840f667fd644e65bb0aac26737c6ac8aa0145a0f4eaa7d4",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 1:9 And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

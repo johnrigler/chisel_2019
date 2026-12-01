@@ -1,0 +1,20 @@
+{
+  "txid": "d5ebff8a5c1c71d60c2971ec1e13096010ecb02ea653b1343ccc9680e382cabe",
+  "height": 569067,
+  "tx_index": 18,
+  "time": 1549808190,
+  "block_hash": "000000000000000001ba71846b438c163b00693472aaef2b3180f0d727cb238c",
+  "summary": {
+    "transactionBytes": 713,
+    "dataBytes": 505,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1AKyFQWGGrpj1Nwp6H6uUEercQP213zj3P\nobject/extend\n/**\n * @function    object/extend\n * @description Extends the context object with a list of arguments paired into key-value pairs.\n * @param       {...string} args  Any number of arguments\n * @return      {object}\n */\nmodule.exports = ({ ctx }, ...args) => {\n  return args.reduce((obj, arg, i) => {\n    if (i % 2 === 0) {\n      const val = args[i + 1];\n      obj[ arg.toString() ] = val ? val.toString() : undefined;\n    };\n    return obj;\n  }, { ...ctx })\n}",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

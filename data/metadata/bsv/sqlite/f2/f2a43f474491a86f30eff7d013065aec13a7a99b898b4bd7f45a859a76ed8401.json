@@ -1,0 +1,20 @@
+{
+  "txid": "f2a43f474491a86f30eff7d013065aec13a7a99b898b4bd7f45a859a76ed8401",
+  "height": 568819,
+  "tx_index": 11,
+  "time": 1549660829,
+  "block_hash": "000000000000000001779436000b133c878df915349cdd1f7a818b4469e87cba",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 199,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "That wouldn't make sense so I guess no DEX does. Even traditional exchanges could be implemented in a way which eliminates trust (it was another patent CSW trolled).",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

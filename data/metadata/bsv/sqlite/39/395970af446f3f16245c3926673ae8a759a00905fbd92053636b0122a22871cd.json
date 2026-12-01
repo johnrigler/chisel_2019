@@ -1,0 +1,20 @@
+{
+  "txid": "395970af446f3f16245c3926673ae8a759a00905fbd92053636b0122a22871cd",
+  "height": 567044,
+  "tx_index": 8,
+  "time": 1548590001,
+  "block_hash": "00000000000000000327f9c65323ce8086cacfaed5cc95eabe96c1122f1e0a07",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 203,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "High guys. Here's a nice python3 bitcoin cash library ported to bitcoin sv https://github.com/AustEcon/bitsv also added some ease-of-use op_return functionality. Enjoy :) Available from pypi as \"bitsv\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

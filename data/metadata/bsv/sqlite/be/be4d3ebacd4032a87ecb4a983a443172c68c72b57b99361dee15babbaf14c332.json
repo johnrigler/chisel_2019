@@ -1,0 +1,20 @@
+{
+  "txid": "be4d3ebacd4032a87ecb4a983a443172c68c72b57b99361dee15babbaf14c332",
+  "height": 568124,
+  "tx_index": 32,
+  "time": 1549233829,
+  "block_hash": "000000000000000004388448a4da3c021b900b21c51340952b2f397066fa7b68",
+  "summary": {
+    "transactionBytes": 419,
+    "dataBytes": 183,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 2:12 But these, as natural brute beasts, made to be taken and destroyed, speak evil of the things that they understand not; and shall utterly perish in their own corruption;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

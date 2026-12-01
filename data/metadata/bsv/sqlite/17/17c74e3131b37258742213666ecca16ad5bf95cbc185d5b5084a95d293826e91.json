@@ -1,0 +1,48 @@
+{
+  "txid": "17c74e3131b37258742213666ecca16ad5bf95cbc185d5b5084a95d293826e91",
+  "height": 568406,
+  "tx_index": 57,
+  "time": 1549398606,
+  "block_hash": "0000000000000000065dc4cb683e4af429135cfe6323b3229a8832945c2534f1",
+  "summary": {
+    "transactionBytes": 927,
+    "dataBytes": 684,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<p><img src=\"https://bico.media/0178ca2ba465da129b4aa618ce99752a92c7beed01fb3b92c71525c968437368\" alt=\"\" width=\"350\" height=\"333\" /><audio autoplay=\"autoplay\" loop=\"loop\">\n      <source src=\"https://bico.media/ec266bc5c77c55e61f45086e612fe989b2c8cb2e0c631dc33acfb121d941009a.mp3\" /></audio></p>\n\n<!-- This line should go where you want to put your button -->\n<div class=\"money-button\" data-to=\"1774\" data-amount=\"0.25\" data-currency=\"USD\" data-label=\"\" data-client-identifier=\"33d9de32db7e3abee7dc55b322aebf14\" d\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 641,
+        "availableBytes": 641,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 641,
+      "availableBytes": 641,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/17/17c74e3131b37258742213666ecca16ad5bf95cbc185d5b5084a95d293826e91-0-1.html.bin",
+      "sha256": "345ec31efd88ac2dd91ad147d0d83807c018b319f5046740f72269ecb8a89b67"
+    }
+  ]
+}

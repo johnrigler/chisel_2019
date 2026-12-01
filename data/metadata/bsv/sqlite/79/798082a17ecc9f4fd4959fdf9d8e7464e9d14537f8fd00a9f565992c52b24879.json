@@ -1,0 +1,20 @@
+{
+  "txid": "798082a17ecc9f4fd4959fdf9d8e7464e9d14537f8fd00a9f565992c52b24879",
+  "height": 567811,
+  "tx_index": 8,
+  "time": 1549049095,
+  "block_hash": "000000000000000000399ed78bbf36a1050221858630965b28b172b6f24fb398",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 2:16  Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

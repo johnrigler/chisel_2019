@@ -1,0 +1,20 @@
+{
+  "txid": "0f566e7fc71de5750b410f2dac4610ae1295adec61b0946bd69dc367cb662880",
+  "height": 567810,
+  "tx_index": 30,
+  "time": 1549048823,
+  "block_hash": "000000000000000006e01a28219c16b5f265a606c0d40debb1b8807d2ce61387",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 2:13  And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

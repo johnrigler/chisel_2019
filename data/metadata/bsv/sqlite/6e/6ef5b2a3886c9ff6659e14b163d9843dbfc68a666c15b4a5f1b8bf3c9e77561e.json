@@ -1,0 +1,20 @@
+{
+  "txid": "6ef5b2a3886c9ff6659e14b163d9843dbfc68a666c15b4a5f1b8bf3c9e77561e",
+  "height": 568069,
+  "tx_index": 12,
+  "time": 1549204281,
+  "block_hash": "000000000000000003357a620391e5c2e630801ed47f70343dc8fa7772cc070b",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "James 4:14 Whereas ye know not what shall be on the morrow. For what is your life? It is even a vapour, that appeareth for a little time, and then vanisheth away.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

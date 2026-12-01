@@ -1,0 +1,20 @@
+{
+  "txid": "4126c8ec6b44aeaed7b076facff7b03ac690351c6192a4ecf588e963d9a3d6b4",
+  "height": 569709,
+  "tx_index": 27,
+  "time": 1550190303,
+  "block_hash": "0000000000000000064cc494c4d128c006f875b7f5da23ba22796664569db10d",
+  "summary": {
+    "transactionBytes": 334,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "https://poc.polyalpha.io progress and next steps:\nhttps://medium.com/@polyalpha.io/proof-of-concept-and-next-steps-ed928ac654a6",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

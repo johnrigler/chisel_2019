@@ -1,0 +1,20 @@
+{
+  "txid": "4e710e27ae00fd0d0c235fbe9496dd826a723e8b14ad25c8e575efd0d10c0ee7",
+  "height": 566544,
+  "tx_index": 44,
+  "time": 1548280480,
+  "block_hash": "00000000000000000052706b5623b13f95d67d96930eeaeb96d930c34c9e20c7",
+  "summary": {
+    "transactionBytes": 336,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "txskl0: La recompensa a la que te refieres al ser una transaccion al fin y al cabo va a parar a los mineros de la blockchain de BSV",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

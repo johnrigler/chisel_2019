@@ -1,0 +1,49 @@
+{
+  "txid": "a35c2a58300c022b5fd583318217d16178936b204c8c534690dec12bb518358d",
+  "height": 567805,
+  "tx_index": 156,
+  "time": 1549047071,
+  "block_hash": "000000000000000006cecc50ea2f7f70a3a3e39c856d875c1327ca19e7c2a878",
+  "summary": {
+    "transactionBytes": 31489,
+    "dataBytes": 31281,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<img src=\"data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAQEBAQEBAQEBAQGBgUGBggHBwcHCAwJCQkJCQwTDA4MDA4MExEUEA8QFBEeFxUVFx4iHRsdIiolJSo0MjRERFwBBAQEBAQEBAQEBAYGBQYGCAcHBwcIDAkJCQkJDBMMDgwMDgwTERQQDxAUER4XFRUXHiIdGx0iKiUlKjQyNEREXP/CABEIASMA+gMBIgACEQEDEQH/xAAdAAADAQEAAwEBAAAAAAAAAAAGBwgFBAIDCQAB/9oACAEBAAAAALA7pIn6rOr+S5sNNaqkA0+7x2M/I3jhqpkXuP3jUanNmCrKPZPUzaLCn3TakuBpLvPsb+yRW/bNWwUIX2bFVMaDeZhL2+m3FXVb06oN1REU/wBMHNPKvqfelynteYGxvIscNQAszXSx/CTnn4Xiqy6ElNbWnLIDTiqAMrcx9jn6D/fRJzQwdNZPVfcTRj7qc4Hn\ntext/plain",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 31237,
+        "availableBytes": 31237,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 31237,
+      "availableBytes": 31237,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a3/a35c2a58300c022b5fd583318217d16178936b204c8c534690dec12bb518358d-0-1.txt.bin",
+      "sha256": "935f15e81a7030fb6587470b713eae37300764eb77cb3bcce5a30a664ba44811"
+    }
+  ]
+}

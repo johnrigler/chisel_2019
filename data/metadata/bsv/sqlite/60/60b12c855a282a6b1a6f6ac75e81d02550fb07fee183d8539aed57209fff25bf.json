@@ -1,0 +1,20 @@
+{
+  "txid": "60b12c855a282a6b1a6f6ac75e81d02550fb07fee183d8539aed57209fff25bf",
+  "height": 567820,
+  "tx_index": 3,
+  "time": 1549053144,
+  "block_hash": "000000000000000004f60410194664e6bf972f8d2033f638e3156e689b0f03fa",
+  "summary": {
+    "transactionBytes": 430,
+    "dataBytes": 194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Col 3:16  Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one another in psalms and hymns and spiritual songs, singing with grace in your hearts to the Lord.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

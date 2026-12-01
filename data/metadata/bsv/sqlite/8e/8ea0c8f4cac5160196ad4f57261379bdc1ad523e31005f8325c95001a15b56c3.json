@@ -1,0 +1,48 @@
+{
+  "txid": "8ea0c8f4cac5160196ad4f57261379bdc1ad523e31005f8325c95001a15b56c3",
+  "height": 567559,
+  "tx_index": 34,
+  "time": 1548894677,
+  "block_hash": "0000000000000000021d140935daa5a5d68f9890a011217301c127da7b273ca6",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\n<script src=\"b://82969224bb3add0cffd1c123f706d059ed99e023890bc59f425dacde9507631d.js\"></script>\n\n</html>\ntext/html\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 112,
+        "availableBytes": 112,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 112,
+      "availableBytes": 112,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/8e/8ea0c8f4cac5160196ad4f57261379bdc1ad523e31005f8325c95001a15b56c3-0-1.html.bin",
+      "sha256": "59a0b55d6c17db8a2f85c0b7adfe1a41d5e25ce8b30a171ffb84a286e9394972"
+    }
+  ]
+}

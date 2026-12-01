@@ -1,0 +1,20 @@
+{
+  "txid": "1b5ee881e66dc604f1285181bc18b0c85b35460855bcce9a8c847427511dd917",
+  "height": 566833,
+  "tx_index": 23,
+  "time": 1548457404,
+  "block_hash": "000000000000000000b781c57809a26a4503890b7a5a3e16db186b2cd9baf75c",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 149,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:64 But there are some of you that believe not. For Jesus knew from the beginning who they were that believed not, and who should betray him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

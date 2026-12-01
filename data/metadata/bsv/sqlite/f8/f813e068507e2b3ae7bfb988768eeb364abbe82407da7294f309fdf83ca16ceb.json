@@ -1,0 +1,49 @@
+{
+  "txid": "f813e068507e2b3ae7bfb988768eeb364abbe82407da7294f309fdf83ca16ceb",
+  "height": 567538,
+  "tx_index": 68,
+  "time": 1548879050,
+  "block_hash": "0000000000000000078537c98d6e06f923ec2db45154ce280d2443140772029c",
+  "summary": {
+    "transactionBytes": 7168,
+    "dataBytes": 6923,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0001\u0003\u0000\u0000\u0001\u0003\b\u0006\u0000\u0000\u00001�a�\u0000\u0000\u0000\u0019tEXtSoftware\u0000Adobe ImageReadyq�e<\u0000\u0000\u0003(iTXtXML:com.adobe.xmp\u0000\u0000\u0000\u0000\u0000<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 5.5-c021 79.155772, 2014/01/13-19:44:00        \"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\" xmp:\nimage/png\nascii\nprofilephoto.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 6859,
+        "availableBytes": 6859,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "profilephoto.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 6859,
+      "availableBytes": 6859,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "profilephoto.png",
+      "path": "data/artifacts/bsv/f8/f813e068507e2b3ae7bfb988768eeb364abbe82407da7294f309fdf83ca16ceb-0-1.png.bin",
+      "sha256": "e7e551aea5541c598ddf52d38c4628013aef7a76d54a18bb5007583aee68cc8a"
+    }
+  ]
+}

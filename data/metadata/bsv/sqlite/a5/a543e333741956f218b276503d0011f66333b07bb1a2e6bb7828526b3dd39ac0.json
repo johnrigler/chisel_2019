@@ -1,0 +1,20 @@
+{
+  "txid": "a543e333741956f218b276503d0011f66333b07bb1a2e6bb7828526b3dd39ac0",
+  "height": 567364,
+  "tx_index": 54,
+  "time": 1548781849,
+  "block_hash": "00000000000000000149101bd8595b943657f658424a79184c68db1094a58b5a",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 181,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 5:14 Nevertheless death reigned from Adam to Moses, even over them that had not sinned after the similitude of Adam's transgression, who is the figure of him that was to come.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

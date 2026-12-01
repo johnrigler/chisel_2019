@@ -1,0 +1,20 @@
+{
+  "txid": "27c6c11aa75a4ba8a2d626b97779b5fe2cadb99a61b2eff15898289772872768",
+  "height": 568682,
+  "tx_index": 11,
+  "time": 1549580329,
+  "block_hash": "000000000000000008c5b6dfa3c3d1df1f1b47330c5bececea53c76e62661f22",
+  "summary": {
+    "transactionBytes": 391,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "We are planning to add a faucet that instead of paying out immediately, pays for individual transactions as needed.  This should prevent wasted funding.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

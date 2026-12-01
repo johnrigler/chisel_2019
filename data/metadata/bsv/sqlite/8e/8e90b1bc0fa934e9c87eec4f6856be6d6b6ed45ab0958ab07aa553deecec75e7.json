@@ -1,0 +1,20 @@
+{
+  "txid": "8e90b1bc0fa934e9c87eec4f6856be6d6b6ed45ab0958ab07aa553deecec75e7",
+  "height": 566544,
+  "tx_index": 41,
+  "time": 1548280480,
+  "block_hash": "00000000000000000052706b5623b13f95d67d96930eeaeb96d930c34c9e20c7",
+  "summary": {
+    "transactionBytes": 343,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "txskl0: Aquí cada mensaje es una transaccion con OP_Return, es decir , al ser una transaccion hay que pagar un fee que intenta ser minimo",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

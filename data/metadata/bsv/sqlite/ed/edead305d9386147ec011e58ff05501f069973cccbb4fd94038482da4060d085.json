@@ -1,0 +1,20 @@
+{
+  "txid": "edead305d9386147ec011e58ff05501f069973cccbb4fd94038482da4060d085",
+  "height": 566783,
+  "tx_index": 164,
+  "time": 1548430009,
+  "block_hash": "000000000000000002a06ff31a93b709b9c9ad9e954fcb1435e20bc3f3dd7611",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "score1more: we should figure out how to store and authenticate data on chain.  storing data is one thing.  having authentic data is another.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

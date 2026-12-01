@@ -1,0 +1,20 @@
+{
+  "txid": "c7dc9d3cd1c314b6cab73d264189a2df974d662faef3631e0c2291f0b226e01f",
+  "height": 567291,
+  "tx_index": 39,
+  "time": 1548735364,
+  "block_hash": "00000000000000000161b5dc51e4f75c2e4af221ebd49652880bd56bfed26d98",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 25:9 But Festus, willing to do the Jews a pleasure, answered Paul, and said, Wilt thou go up to Jerusalem, and there be judged of these things before me?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

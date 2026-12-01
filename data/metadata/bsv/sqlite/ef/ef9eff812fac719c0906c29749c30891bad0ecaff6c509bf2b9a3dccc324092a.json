@@ -1,0 +1,48 @@
+{
+  "txid": "ef9eff812fac719c0906c29749c30891bad0ecaff6c509bf2b9a3dccc324092a",
+  "height": 568563,
+  "tx_index": 2,
+  "time": 1549507824,
+  "block_hash": "000000000000000004fe37de56eae209633bb2d82e10ef09af0483e63a1a76db",
+  "summary": {
+    "transactionBytes": 579,
+    "dataBytes": 336,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n <!-- Navigation -->\n<nav class=\"w3-bar w3-black\">\n  <a href=\"#home\" class=\"w3-button w3-bar-item\">Home</a>\n  <a href=\"#band\" class=\"w3-button w3-bar-item\">Band</a>\n  <a href=\"#tour\" class=\"w3-button w3-bar-item\">Tour</a>\n  <a href=\"#contact\" class=\"w3-button w3-bar-item\">Contact</a>\n</nav> \n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 293,
+        "availableBytes": 293,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 293,
+      "availableBytes": 293,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/ef/ef9eff812fac719c0906c29749c30891bad0ecaff6c509bf2b9a3dccc324092a-0-1.html.bin",
+      "sha256": "94d5b5268002868623928973a2152e023763a2e6a93670af7b93b37136a0d643"
+    }
+  ]
+}

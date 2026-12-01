@@ -1,0 +1,20 @@
+{
+  "txid": "73f832dca96828c9eecea5b04c353d8cdfb32b7cf3bc56ff12cd433c23eb52d3",
+  "height": 567757,
+  "tx_index": 15,
+  "time": 1549009701,
+  "block_hash": "000000000000000002331c0f340c560778991da0d6dea5a44838ee52bdb185ef",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 5:5 For this ye know, that no whoremonger, nor unclean person, nor covetous man, who is an idolater, hath any inheritance in the kingdom of Christ and of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

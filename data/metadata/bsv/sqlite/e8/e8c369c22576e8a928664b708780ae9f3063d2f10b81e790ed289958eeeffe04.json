@@ -1,0 +1,20 @@
+{
+  "txid": "e8c369c22576e8a928664b708780ae9f3063d2f10b81e790ed289958eeeffe04",
+  "height": 566944,
+  "tx_index": 39,
+  "time": 1548527631,
+  "block_hash": "000000000000000002f6af293700b17b851519e476c3819cabf867d10cd8b611",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 15:6 If a man abide not in me, he is cast forth as a branch, and is withered; and men gather them, and cast them into the fire, and they are burned.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

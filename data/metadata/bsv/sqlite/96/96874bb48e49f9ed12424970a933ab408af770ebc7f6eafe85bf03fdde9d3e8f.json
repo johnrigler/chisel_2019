@@ -1,0 +1,20 @@
+{
+  "txid": "96874bb48e49f9ed12424970a933ab408af770ebc7f6eafe85bf03fdde9d3e8f",
+  "height": 566581,
+  "tx_index": 109,
+  "time": 1548310971,
+  "block_hash": "0000000000000000017434666fb28d8dd9c0df8e0df490eac799d44153ff5c08",
+  "summary": {
+    "transactionBytes": 335,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "score1more: its funny how we can take something that we take for granted everyday and act like complete idiots when it's on chain.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

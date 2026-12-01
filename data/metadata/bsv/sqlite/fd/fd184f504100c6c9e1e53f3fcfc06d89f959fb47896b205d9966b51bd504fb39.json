@@ -1,0 +1,48 @@
+{
+  "txid": "fd184f504100c6c9e1e53f3fcfc06d89f959fb47896b205d9966b51bd504fb39",
+  "height": 567886,
+  "tx_index": 23,
+  "time": 1549091534,
+  "block_hash": "000000000000000000a6084a8e6abe5bd6e54b515e7e86b90a6dc65d64f8d394",
+  "summary": {
+    "transactionBytes": 805,
+    "dataBytes": 594,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nFIRST WOODSMAN\n\t\t\t\t(subtitled)\n\t\t\tOur world.\n\n\t\t\t  MAN FROM ANOTHER PLACE\n\t\t\t\t(subtitled)\n\t\t\tWith chrome.  Any everything will\n\t\t\tproceed cyclically.\n\n\t\t\t      SECOND WOODSMAN\n\t\t\t\t(subtitled)\n\t\t\tBoneless.\n\n\t\t\t\t   MIKE\n\t\t\t\t(subtitled)\n\t\t\tYes, find the middle place.\n\n\tBob begins to scream with anger.\n\n\t\t\t\t    BOB\n\t\t\t\t(subtitled)\n\t\t\tI HAVE THE FURY OF MY OWN MOMENTUM.\n\n\t\t\t     TREMOND'S GRANDSON\n\t\t\t\t(subtitled)\n\t\t\tFell a victim.\n\n\tThe Man From Another Place raises his hand.\n\n\t\t\t  MAN FROM ANOTHER PLACE\n\t\t\t\t(su\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 545,
+        "availableBytes": 545,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 545,
+      "availableBytes": 545,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/fd/fd184f504100c6c9e1e53f3fcfc06d89f959fb47896b205d9966b51bd504fb39-0-1.txt.bin",
+      "sha256": "9068dbe76c008fa90251fc3d76f81341e7842c22c970e3325a4361571a89773a"
+    }
+  ]
+}

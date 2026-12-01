@@ -1,0 +1,20 @@
+{
+  "txid": "fd9371789771bf2446f956c98dbc9f54f582aa65435e19c957f2037fd3f28e73",
+  "height": 568144,
+  "tx_index": 49,
+  "time": 1549248367,
+  "block_hash": "000000000000000006b02ccefddd5619f71531a65f9a227920dab21130ba410d",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:2 Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

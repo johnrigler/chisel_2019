@@ -1,0 +1,20 @@
+{
+  "txid": "334a022f2eda0eea10729297a932acfbdfb9c39d20e8d551f81dadd857b9559d",
+  "height": 566506,
+  "tx_index": 45,
+  "time": 1548254809,
+  "block_hash": "000000000000000006fc54263b7f66f650375e921adfac8964f6c8f6d89d8f06",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 7:14 And he came and touched the bier: and they that bare him stood still. And he said, Young man, I say unto thee, Arise.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

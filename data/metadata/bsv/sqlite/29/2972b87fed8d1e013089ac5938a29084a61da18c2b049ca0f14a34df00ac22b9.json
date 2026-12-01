@@ -1,0 +1,20 @@
+{
+  "txid": "2972b87fed8d1e013089ac5938a29084a61da18c2b049ca0f14a34df00ac22b9",
+  "height": 566765,
+  "tx_index": 112,
+  "time": 1548417982,
+  "block_hash": "0000000000000000050ee100cddb5d28478c4d36f96bf366f9599dcac911d950",
+  "summary": {
+    "transactionBytes": 439,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 2:9 When the ruler of the feast had tasted the water that was made wine, and knew not whence it was: (but the servants which drew the water knew;) the governor of the feast called the bridegroom,",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "aab919c52931e724373df3cffc3f8de446acd5a0ee90842230dd46635dc629a3",
+  "height": 567276,
+  "tx_index": 12,
+  "time": 1548723830,
+  "block_hash": "00000000000000000386ce69ad770d493b696034b9e46b815929784924d08d3b",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 23:10 And when there arose a great dissension, the chief captain, fearing lest Paul should have been pulled in pieces of them, commanded the soldiers to go down, and to take him by force from among them, and ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

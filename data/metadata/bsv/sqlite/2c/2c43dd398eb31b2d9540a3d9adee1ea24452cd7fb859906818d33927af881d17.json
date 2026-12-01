@@ -1,0 +1,20 @@
+{
+  "txid": "2c43dd398eb31b2d9540a3d9adee1ea24452cd7fb859906818d33927af881d17",
+  "height": 566758,
+  "tx_index": 15,
+  "time": 1548413484,
+  "block_hash": "000000000000000001462cb29b6fd926cbbba7e53eaeb54ea82829273eb5b7c4",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:22 Then said they unto him, Who art thou? that we may give an answer to them that sent us. What sayest thou of thyself?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

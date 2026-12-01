@@ -1,0 +1,20 @@
+{
+  "txid": "9895aacfc7dca6ce80bdedcbc5be02c52de7ed9c2f2492bc7be8eddc9d30460c",
+  "height": 569030,
+  "tx_index": 47,
+  "time": 1549781685,
+  "block_hash": "000000000000000002a181cf862063cb42f96431d7350d8109a771887ca7d930",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "moneybutton.com\nutf8\n123chat adam: romeo juliet act 2 scene VI https://bico.media/fc3844f7240ea82568bd3cb8a73ffb93b19a019589f11d3dfdde1d75aa527966",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

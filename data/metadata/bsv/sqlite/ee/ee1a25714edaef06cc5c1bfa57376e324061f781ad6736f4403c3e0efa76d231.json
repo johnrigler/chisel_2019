@@ -1,0 +1,20 @@
+{
+  "txid": "ee1a25714edaef06cc5c1bfa57376e324061f781ad6736f4403c3e0efa76d231",
+  "height": 566985,
+  "tx_index": 2553,
+  "time": 1548561262,
+  "block_hash": "0000000000000000078ecf691bb3c81b63c78941410b09eaf73df4f72dafcaf7",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:11 Jesus answered, Thou couldest have no power at all against me, except it were given thee from above: therefore he that delivered me unto thee hath the greater sin.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

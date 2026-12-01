@@ -1,0 +1,49 @@
+{
+  "txid": "b050050f93ff283250d9133d9dd8d4145c1f783897418f0e56cf30b4a2cef1e5",
+  "height": 569040,
+  "tx_index": 35,
+  "time": 1549787626,
+  "block_hash": "0000000000000000022043ae66fd64ffae5c468bf8c14b284d31202acb311f5c",
+  "summary": {
+    "transactionBytes": 16080,
+    "dataBytes": 15835,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\nSFRJ RViPVO",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 15775,
+        "availableBytes": 15775,
+        "complete": true,
+        "encoding": "binary",
+        "name": "SFRJ RViPVO"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 15775,
+      "availableBytes": 15775,
+      "complete": true,
+      "encoding": "binary",
+      "name": "SFRJ RViPVO",
+      "path": "data/artifacts/bsv/b0/b050050f93ff283250d9133d9dd8d4145c1f783897418f0e56cf30b4a2cef1e5-0-1.png.bin",
+      "sha256": "9f64ed48639903db35045e1878eaa0c3c780a0743a06998d43e137982f2e2fbd"
+    }
+  ]
+}

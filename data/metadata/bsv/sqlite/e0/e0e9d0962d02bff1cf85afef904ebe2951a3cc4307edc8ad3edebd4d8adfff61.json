@@ -1,0 +1,20 @@
+{
+  "txid": "e0e9d0962d02bff1cf85afef904ebe2951a3cc4307edc8ad3edebd4d8adfff61",
+  "height": 568775,
+  "tx_index": 6,
+  "time": 1549632226,
+  "block_hash": "00000000000000000767ceb7f77229c8769c4f1935012df9ca4eb73549864998",
+  "summary": {
+    "transactionBytes": 363,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\n@memo pay for the tx of new users, and puts ads on the site for them. I'm not an expert but maybe ads will generate the money they need to use the site",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

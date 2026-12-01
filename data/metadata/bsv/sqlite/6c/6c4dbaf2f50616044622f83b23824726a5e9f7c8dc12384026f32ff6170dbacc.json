@@ -1,0 +1,20 @@
+{
+  "txid": "6c4dbaf2f50616044622f83b23824726a5e9f7c8dc12384026f32ff6170dbacc",
+  "height": 568511,
+  "tx_index": 6,
+  "time": 1549475031,
+  "block_hash": "00000000000000000424aeb7c4ca77674983d07e62ed236c2899d0fe953b9631",
+  "summary": {
+    "transactionBytes": 357,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BSV is a a lot more dangerous for BTC than BCH. BCH people are fine to coexist with other chains. BSV people are not.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "0249cf71933f94e30bc3ea9316cff7d55a6e1e2bcc27a2156a54aaac2a8e0625",
+  "height": 566970,
+  "tx_index": 80,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:39 But ye have a custom, that I should release unto you one at the passover: will ye therefore that I release unto you the King of the Jews?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

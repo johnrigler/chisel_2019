@@ -1,0 +1,20 @@
+{
+  "txid": "59c77cb9d3454db86adaed8533c0d4d5141c130f5c72537b9c2e132f35071bb2",
+  "height": 568167,
+  "tx_index": 22,
+  "time": 1549262346,
+  "block_hash": "000000000000000007be42555ce2ccbc166f82648709e1ed5764ba14bd6c4532",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 John 1:7 For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

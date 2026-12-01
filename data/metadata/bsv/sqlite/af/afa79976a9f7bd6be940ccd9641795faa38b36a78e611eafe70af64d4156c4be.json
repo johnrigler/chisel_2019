@@ -1,0 +1,20 @@
+{
+  "txid": "afa79976a9f7bd6be940ccd9641795faa38b36a78e611eafe70af64d4156c4be",
+  "height": 566825,
+  "tx_index": 9,
+  "time": 1548452810,
+  "block_hash": "0000000000000000029fea25f179b5ac211fe7dbb8e3c42bffe816999ad1b5f8",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:39 And this is the Father's will which hath sent me, that of all which he hath given me I should lose nothing, but should raise it up again at the last day.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

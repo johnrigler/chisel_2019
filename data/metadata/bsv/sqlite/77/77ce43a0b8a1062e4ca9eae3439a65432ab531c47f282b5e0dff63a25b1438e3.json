@@ -1,0 +1,20 @@
+{
+  "txid": "77ce43a0b8a1062e4ca9eae3439a65432ab531c47f282b5e0dff63a25b1438e3",
+  "height": 566548,
+  "tx_index": 289,
+  "time": 1548288352,
+  "block_hash": "000000000000000001fe9835e1bffe415ae48e31068656a375f4e7032b20d51e",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 10:16 He that heareth you heareth me; and he that despiseth you despiseth me; and he that despiseth me despiseth him that sent me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

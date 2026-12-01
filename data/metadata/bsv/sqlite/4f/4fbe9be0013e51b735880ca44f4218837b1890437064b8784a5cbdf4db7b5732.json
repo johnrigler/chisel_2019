@@ -1,0 +1,20 @@
+{
+  "txid": "4fbe9be0013e51b735880ca44f4218837b1890437064b8784a5cbdf4db7b5732",
+  "height": 568119,
+  "tx_index": 2,
+  "time": 1549229089,
+  "block_hash": "000000000000000000d630bd0bb87703416af85d20bea16847e2d1e21754408c",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Peter 1:9 But he that lacketh these things is blind, and cannot see afar off, and hath forgotten that he was purged from his old sins.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

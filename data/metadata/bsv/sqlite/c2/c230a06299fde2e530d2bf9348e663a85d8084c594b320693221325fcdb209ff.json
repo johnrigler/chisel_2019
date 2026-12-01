@@ -1,0 +1,20 @@
+{
+  "txid": "c230a06299fde2e530d2bf9348e663a85d8084c594b320693221325fcdb209ff",
+  "height": 567929,
+  "tx_index": 9,
+  "time": 1549116023,
+  "block_hash": "00000000000000000726886b330cd80f89f7a6a126b361de5717c0e96541e631",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Tim 3:16 All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

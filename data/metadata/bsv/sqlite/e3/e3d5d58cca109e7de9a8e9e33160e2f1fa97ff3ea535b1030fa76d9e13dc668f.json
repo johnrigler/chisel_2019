@@ -1,0 +1,20 @@
+{
+  "txid": "e3d5d58cca109e7de9a8e9e33160e2f1fa97ff3ea535b1030fa76d9e13dc668f",
+  "height": 566830,
+  "tx_index": 48,
+  "time": 1548455951,
+  "block_hash": "00000000000000000726e60660bf695bcde43028119acf4d9e3d28ab44989e91",
+  "summary": {
+    "transactionBytes": 441,
+    "dataBytes": 205,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:51 I am the living bread which came down from heaven: if any man eat of this bread, he shall live for ever: and the bread that I will give is my flesh, which I will give for the life of the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

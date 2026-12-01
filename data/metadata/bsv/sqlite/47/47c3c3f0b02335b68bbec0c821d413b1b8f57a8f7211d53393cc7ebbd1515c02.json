@@ -1,0 +1,20 @@
+{
+  "txid": "47c3c3f0b02335b68bbec0c821d413b1b8f57a8f7211d53393cc7ebbd1515c02",
+  "height": 566768,
+  "tx_index": 45,
+  "time": 1548421146,
+  "block_hash": "000000000000000000cfd7d7ad8a1cc6146a2ae676898a2add37507f0e051410",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 2:23 Now when he was in Jerusalem at the passover, in the feast day, many believed in his name, when they saw the miracles which he did.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

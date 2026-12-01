@@ -1,0 +1,20 @@
+{
+  "txid": "55c271ae218636bff501eff3cab4c00877b1d018bce85d163ecd6bc16504f3c7",
+  "height": 569636,
+  "tx_index": 7,
+  "time": 1550142964,
+  "block_hash": "0000000000000000054139b5deb0107edd174bcd2072950fceb36828e5863fb6",
+  "summary": {
+    "transactionBytes": 348,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "served over 20,000 meals to a hungry community in Uganda  (2005-2007), who wants to help revive this program?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

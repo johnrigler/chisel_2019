@@ -1,0 +1,20 @@
+{
+  "txid": "ada52a9a3381d078a701ad286ad182e3520b8132e039c45dd41a2af3322c90cd",
+  "height": 567340,
+  "tx_index": 30,
+  "time": 1548765679,
+  "block_hash": "000000000000000004350c337856a7da9ca65271f959053f7e41d9d7dd6bdc12",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 146,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 2:12 For as many as have sinned without law shall also perish without law: and as many as have sinned in the law shall be judged by the law;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

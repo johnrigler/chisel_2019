@@ -1,0 +1,20 @@
+{
+  "txid": "885c4d1c662b5097b2d93792a378a515f15c39fe3ccff466379606219f799e91",
+  "height": 568951,
+  "tx_index": 239,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: That is why multiple transactions are happening right now in bitchat, because the CDN is doing my API's transactions and I didn't add a check yet.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

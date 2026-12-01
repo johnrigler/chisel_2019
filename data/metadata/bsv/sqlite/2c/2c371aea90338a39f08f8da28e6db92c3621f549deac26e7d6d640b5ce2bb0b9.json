@@ -1,0 +1,20 @@
+{
+  "txid": "2c371aea90338a39f08f8da28e6db92c3621f549deac26e7d6d640b5ce2bb0b9",
+  "height": 566583,
+  "tx_index": 83,
+  "time": 1548312023,
+  "block_hash": "0000000000000000053f6b0e2eaed05f58fc55988e7151657286d6c2fb6b392a",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 12:58 When thou goest with thine adversary to the magistrate, as thou art in the way, give diligence that thou mayest be delivered from him; lest he hale thee to the judge, and the judge deliver thee to the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

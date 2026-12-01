@@ -1,0 +1,20 @@
+{
+  "txid": "e8d6b57a01a3a741ef36f092d26c8b0f89fcdaa9742c94bc1fb8da6d967aac60",
+  "height": 566926,
+  "tx_index": 24,
+  "time": 1548514016,
+  "block_hash": "000000000000000000df1d7dbab566b8aa4e89ef9dac7bc7838848099be23ed8",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:49 For I have not spoken of myself; but the Father which sent me, he gave me a commandment, what I should say, and what I should speak.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

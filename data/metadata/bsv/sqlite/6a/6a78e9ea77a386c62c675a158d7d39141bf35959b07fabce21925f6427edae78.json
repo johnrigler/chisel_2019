@@ -1,0 +1,20 @@
+{
+  "txid": "6a78e9ea77a386c62c675a158d7d39141bf35959b07fabce21925f6427edae78",
+  "height": 569227,
+  "tx_index": 19,
+  "time": 1549902201,
+  "block_hash": "000000000000000000b36784f249ded068b7f8cef06e81b89e177035663f22fe",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: the price currently is zero, you can just go to bico.media or bitcoinfiles.org or a zillion other places and they all serve you everything for free",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

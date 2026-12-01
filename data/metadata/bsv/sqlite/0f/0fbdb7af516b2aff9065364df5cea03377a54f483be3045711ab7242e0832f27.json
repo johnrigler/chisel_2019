@@ -1,0 +1,20 @@
+{
+  "txid": "0fbdb7af516b2aff9065364df5cea03377a54f483be3045711ab7242e0832f27",
+  "height": 566535,
+  "tx_index": 10,
+  "time": 1548277494,
+  "block_hash": "000000000000000003c879834e1a9326b1e55073dee861f616961f5a6ecb2107",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Amrita: And if I really wanted to go crazy, for each \"minute\" of the day I could have a dedicated individual key array of a thousand keys, so that you would basically have to instantly break SHA-256 encryption.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

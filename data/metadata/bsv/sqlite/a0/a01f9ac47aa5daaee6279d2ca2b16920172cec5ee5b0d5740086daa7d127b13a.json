@@ -1,0 +1,20 @@
+{
+  "txid": "a01f9ac47aa5daaee6279d2ca2b16920172cec5ee5b0d5740086daa7d127b13a",
+  "height": 568139,
+  "tx_index": 6,
+  "time": 1549242424,
+  "block_hash": "0000000000000000066ee51311ef7e78206f1ec50a1ab03e911646289b52cefb",
+  "summary": {
+    "transactionBytes": 393,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 2:8 Again, a new commandment I write unto you, which thing is true in him and in you: because the darkness is past, and the true light now shineth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "74cc62984b251c643ffb1ab8976fe7aaccd537fc413c0d1231d9fc744864685d",
+  "height": 566965,
+  "tx_index": 6,
+  "time": 1548543247,
+  "block_hash": "000000000000000002eeaa20fc894f4e6c6997920b3126f3c0691b74126e934c",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 134,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:5 They answered him, Jesus of Nazareth. Jesus saith unto them, I am he. And Judas also, which betrayed him, stood with them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

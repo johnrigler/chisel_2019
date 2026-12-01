@@ -1,0 +1,20 @@
+{
+  "txid": "71314c75fca0596bc6ecdb28c31210dd046d906811b608aa475829a3a3a008cc",
+  "height": 567682,
+  "tx_index": 55,
+  "time": 1548965630,
+  "block_hash": "000000000000000003b77b8557089ecf4114b5d1051006fd9a26a6d0a92e06c8",
+  "summary": {
+    "transactionBytes": 335,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Name: Final Release.pdf\nSize: 1427157 bytes (1393 KiB)\nSHA256: F454214675FD55C548073719B797C11608F94430D141E896713C78F7B6F8F8F0\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

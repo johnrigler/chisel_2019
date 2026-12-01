@@ -1,0 +1,20 @@
+{
+  "txid": "b81fcbf4e3f7f78dc407a42d783958bbfcc07d231d3363fe6b62b0628bbcc783",
+  "height": 568187,
+  "tx_index": 24,
+  "time": 1549275187,
+  "block_hash": "00000000000000000032e7dcf5941699a5b005c64b027c6fdfc76aaddca9132b",
+  "summary": {
+    "transactionBytes": 350,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "We have 2 because a coingeek/nchain decided to attack the #BitcoinCash blockchain and was forced to split off.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

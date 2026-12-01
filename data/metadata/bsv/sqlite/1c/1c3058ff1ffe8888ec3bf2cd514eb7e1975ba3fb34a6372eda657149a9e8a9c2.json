@@ -1,0 +1,21 @@
+{
+  "txid": "1c3058ff1ffe8888ec3bf2cd514eb7e1975ba3fb34a6372eda657149a9e8a9c2",
+  "height": 566675,
+  "tx_index": 50,
+  "time": 1548363366,
+  "block_hash": "000000000000000007fceb9cdd557b6f68c1687fd901e2c8f59e21714be0fe06",
+  "summary": {
+    "transactionBytes": 5012,
+    "dataBytes": 4805,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "Decentralization\nIn general, most Bitcoiners (BTC and BCH) agree that Bitcoin is a highly secure network that is immutable and robust. You would find it incredibly difficult to change past transactions or disrupt network communication. The main point of contention comes when discussing “miner centralization” of the network, where BTC proponents argue that scaling Bitcoin on-chain centralizes the network. However, what does centralization actually mean? Think back to the beginning of this article when we",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

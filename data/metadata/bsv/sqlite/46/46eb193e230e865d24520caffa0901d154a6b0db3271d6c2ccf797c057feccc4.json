@@ -1,0 +1,48 @@
+{
+  "txid": "46eb193e230e865d24520caffa0901d154a6b0db3271d6c2ccf797c057feccc4",
+  "height": 567453,
+  "tx_index": 16,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 438,
+    "dataBytes": 230,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\tDesmond pulls his arm back so that only his fingers come out of his\n\tsleeve.\n\n\t\t\t\t  DESMOND\n\t\t\tSort of shorthand.\n\n\t\t\t\t  STANLEY\n\t\t\t    (missing the humor)\n\t\t\tShorthand.  really?\n\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 181,
+        "availableBytes": 181,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 181,
+      "availableBytes": 181,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/46/46eb193e230e865d24520caffa0901d154a6b0db3271d6c2ccf797c057feccc4-0-1.txt.bin",
+      "sha256": "0305271ddf83d32de4df82c6ceb998b25f37c7ad84bebdc3a148f93b621e40df"
+    }
+  ]
+}

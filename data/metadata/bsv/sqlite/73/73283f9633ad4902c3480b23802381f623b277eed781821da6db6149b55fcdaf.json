@@ -1,0 +1,20 @@
+{
+  "txid": "73283f9633ad4902c3480b23802381f623b277eed781821da6db6149b55fcdaf",
+  "height": 568966,
+  "tx_index": 480,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: you can do stuff with change addresses and stuff to which I'll get to eventually, but for now I can not worry about it and get things rolling with apps",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

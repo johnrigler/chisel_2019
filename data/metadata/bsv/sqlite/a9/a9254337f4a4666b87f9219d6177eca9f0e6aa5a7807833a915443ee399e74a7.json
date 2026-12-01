@@ -1,0 +1,20 @@
+{
+  "txid": "a9254337f4a4666b87f9219d6177eca9f0e6aa5a7807833a915443ee399e74a7",
+  "height": 568966,
+  "tx_index": 505,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet derekm: BSV would make a create backend for such a CDN, actually -- with data-only (non-UXTO) pruning nodes that prune different shards of the CDN's chain keys",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

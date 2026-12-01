@@ -1,0 +1,20 @@
+{
+  "txid": "d45e34703fa61c4a69ca6e31744e50acc26542c1add652c68ae568177baff2c6",
+  "height": 566842,
+  "tx_index": 20,
+  "time": 1548462289,
+  "block_hash": "00000000000000000658e4ccedf2f78603023c9e3ba03d5f10704b8e63a21e30",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 209,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Ok everyone, we should start replacing the weekly BCH videos with weekly updates by Jimmy/Steve/Craig who share some of the interesting developments on BSV and how this applies in the real world. \n\nThoughts?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

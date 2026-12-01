@@ -1,0 +1,20 @@
+{
+  "txid": "1a3cf5ff2675c41115a299514b2ac4630509e270e3e750394de5eec687d9788b",
+  "height": 566673,
+  "tx_index": 51,
+  "time": 1548362389,
+  "block_hash": "000000000000000002846cd7e44f7f860f53bc15a0d730287ebe7d54cf39dfb9",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 20:17 And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

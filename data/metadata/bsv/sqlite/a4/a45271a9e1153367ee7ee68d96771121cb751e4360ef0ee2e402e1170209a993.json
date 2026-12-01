@@ -1,0 +1,48 @@
+{
+  "txid": "a45271a9e1153367ee7ee68d96771121cb751e4360ef0ee2e402e1170209a993",
+  "height": 568566,
+  "tx_index": 64,
+  "time": 1549509305,
+  "block_hash": "00000000000000000116dfdd6271d75a8d9bcb6911a7e00a60b6b2b85f53a9a2",
+  "summary": {
+    "transactionBytes": 541,
+    "dataBytes": 299,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<body>\n\n<h2>JavaScript while</h2>\n\n<p id=\"demo\"></p>\n\n<script>\nvar text = \"\";\nvar i = 0;\nwhile (i < 10) {\n  text += \"<br>The number is \" + i;\n  i++;\n}\ndocument.getElementById(\"demo\").innerHTML = text;\n</script>\n\n</body>\n</html>\ntext/javascript",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 250,
+        "availableBytes": 250,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 250,
+      "availableBytes": 250,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a4/a45271a9e1153367ee7ee68d96771121cb751e4360ef0ee2e402e1170209a993-0-1.js.bin",
+      "sha256": "c2257cf29e58d617b53dc872451718fcc808e6c4478ce7455f2d220048088e97"
+    }
+  ]
+}

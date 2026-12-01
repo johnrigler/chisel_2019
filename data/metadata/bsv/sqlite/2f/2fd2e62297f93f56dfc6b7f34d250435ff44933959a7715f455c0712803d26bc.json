@@ -1,0 +1,48 @@
+{
+  "txid": "2fd2e62297f93f56dfc6b7f34d250435ff44933959a7715f455c0712803d26bc",
+  "height": 567451,
+  "tx_index": 26,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 659,
+    "dataBytes": 449,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n9.    EXT.  HIGHWAY ON THE WAY TO DEER MEADOW - DAY\n\n\tDesmond's car on the highway.\n\n10.  INT.  DESMOND'S CAR - SAME\n\n\tAs they barrel down the highway - \n\n\t\t\t\t  STANLEY\n\t\t\tThat was really something.  That\n\t\t\tdancing girl.\n\t\t\t      (after a beat)\n\t\t\tWhat did it mean?\n\n\t\t\t\t  DESMOND\n\t\t\tCode.  If you work with Gordon you learn\n\t\t\tthat right away.\n\n\t\t\t\t  STANLEY\n\t\t\tCode, I've heard a lot about this.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 400,
+        "availableBytes": 400,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 400,
+      "availableBytes": 400,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/2f/2fd2e62297f93f56dfc6b7f34d250435ff44933959a7715f455c0712803d26bc-0-1.txt.bin",
+      "sha256": "67b30ee45c5e7687e9b417b74645d8abc74f16f6c22bca73c7121a4202379e45"
+    }
+  ]
+}

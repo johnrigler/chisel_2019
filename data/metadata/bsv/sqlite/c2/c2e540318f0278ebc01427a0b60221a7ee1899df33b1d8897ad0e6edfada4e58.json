@@ -1,0 +1,20 @@
+{
+  "txid": "c2e540318f0278ebc01427a0b60221a7ee1899df33b1d8897ad0e6edfada4e58",
+  "height": 569009,
+  "tx_index": 43,
+  "time": 1549766424,
+  "block_hash": "0000000000000000013931a315daa5cc9164f7f8f224c380a68e4d6c7af997d8",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet mungojelly: feed an rnn what :D should i feed it a delicious meal .. nobody considers whether the robots might be hungry",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

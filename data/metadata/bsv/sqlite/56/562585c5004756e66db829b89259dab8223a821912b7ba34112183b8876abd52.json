@@ -1,0 +1,48 @@
+{
+  "txid": "562585c5004756e66db829b89259dab8223a821912b7ba34112183b8876abd52",
+  "height": 568268,
+  "tx_index": 1,
+  "time": 1549326861,
+  "block_hash": "0000000000000000021dbb4d0a018e9d4d902c70fb69a19ede76fe940bd71248",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nHello world this is test message that will be stored on the blockchain forever - Love you Suni. Forever\ntext/plain\nutf8\nHello World",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 103,
+        "availableBytes": 103,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Hello World"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 103,
+      "availableBytes": 103,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Hello World",
+      "path": "data/artifacts/bsv/56/562585c5004756e66db829b89259dab8223a821912b7ba34112183b8876abd52-0-1.txt.bin",
+      "sha256": "968e3e145038ece82a9ec440dc914a912f6d663bd210c089cb93e495a07df90d"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "434c2b0c8f9f371529e7e3366939a297a5e600f5494c3e1e0212ab6b85e80fc5",
+  "height": 568965,
+  "tx_index": 32,
+  "time": 1549740180,
+  "block_hash": "0000000000000000031b3b44848e65a7c8d36eb57990758653b81c45aff89c39",
+  "summary": {
+    "transactionBytes": 395,
+    "dataBytes": 156,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I thought of ways to do channels so I could recycle the dust but decided that its better to just let it go and let my hair blow in the wind",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

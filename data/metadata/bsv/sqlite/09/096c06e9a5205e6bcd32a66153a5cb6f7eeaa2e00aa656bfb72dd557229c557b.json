@@ -1,0 +1,20 @@
+{
+  "txid": "096c06e9a5205e6bcd32a66153a5cb6f7eeaa2e00aa656bfb72dd557229c557b",
+  "height": 566639,
+  "tx_index": 11,
+  "time": 1548348469,
+  "block_hash": "000000000000000001931ef810b3310e1e2f87238a2957fbdeb02a30c435cacc",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It's the same concept as fee filter double spends.  Some miners see the transaction and some don't.  https://jasonc.me/blog/bitcoin-double-spend",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "a49b9af863b63ba829960bef485aa8ac7367e0f9a20af36d06cc1ac888af3fd2",
+  "height": 569116,
+  "tx_index": 19,
+  "time": 1549838554,
+  "block_hash": "000000000000000002d8d944625d39ddeaa797298c2a35234ad326e943399fcd",
+  "summary": {
+    "transactionBytes": 15216,
+    "dataBytes": 15007,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!doctype html>\r\n<html lang=\"en\">\r\n  <head>\r\n    <meta charset=\"utf-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\r\n    <meta name=\"description\" content=\"\">\r\n    <meta name=\"author\" content=\"Mark Otto, Jacob Thornton, and Bootstrap contributors\">\r\n    <meta name=\"generator\" content=\"Jekyll v3.8.5\">\r\n    <title>Album example · Bootstrap</title>\r\n\r\n    <!-- Bootstrap core CSS -->\r\n<link href=\"b://1b754304089939eee3decbdc706f654707e8a6988deef41bab23d9f877089f9a\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 14964,
+        "availableBytes": 14964,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 14964,
+      "availableBytes": 14964,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/a4/a49b9af863b63ba829960bef485aa8ac7367e0f9a20af36d06cc1ac888af3fd2-0-1.html.bin",
+      "sha256": "02c98284a85919978d72c985c68cfe1c452186a783c794db83b17f1395951040"
+    }
+  ]
+}

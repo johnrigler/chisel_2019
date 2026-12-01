@@ -1,0 +1,20 @@
+{
+  "txid": "6d54103ad54242ed415e063bc6fbf33aa20b230003003c990dde3ee084eb79dd",
+  "height": 567094,
+  "tx_index": 50,
+  "time": 1548616161,
+  "block_hash": "0000000000000000068920c1093c0c21e2e2d3b985f884b47c21c7e3a183073a",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 7:40 Saying unto Aaron, Make us gods to go before us: for as for this Moses, which brought us out of the land of Egypt, we wot not what is become of him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

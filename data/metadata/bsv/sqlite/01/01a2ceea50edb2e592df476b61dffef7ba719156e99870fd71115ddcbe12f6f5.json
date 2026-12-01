@@ -1,0 +1,20 @@
+{
+  "txid": "01a2ceea50edb2e592df476b61dffef7ba719156e99870fd71115ddcbe12f6f5",
+  "height": 566899,
+  "tx_index": 49,
+  "time": 1548492605,
+  "block_hash": "000000000000000001a008a52a9cf14b9335aafa4b039d9a52dbc7ed4cbc51b6",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 132,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 10:25 Jesus answered them, I told you, and ye believed not: the works that I do in my Father's name, they bear witness of me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

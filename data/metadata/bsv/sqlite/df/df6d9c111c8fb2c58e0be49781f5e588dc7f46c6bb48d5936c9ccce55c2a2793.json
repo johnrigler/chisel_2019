@@ -1,0 +1,20 @@
+{
+  "txid": "df6d9c111c8fb2c58e0be49781f5e588dc7f46c6bb48d5936c9ccce55c2a2793",
+  "height": 566787,
+  "tx_index": 81,
+  "time": 1548433084,
+  "block_hash": "00000000000000000426f0501f7fea6e57bec63cb5d87ded326d1f21abc5a546",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "ErdoganTalk brought up a good point. will uncensorable storage out compete sound money? so far doesnt seems like that as storage chains (storj, filecoin, sia) arent used much",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

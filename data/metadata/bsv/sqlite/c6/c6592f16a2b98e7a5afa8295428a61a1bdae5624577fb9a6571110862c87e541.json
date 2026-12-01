@@ -1,0 +1,20 @@
+{
+  "txid": "c6592f16a2b98e7a5afa8295428a61a1bdae5624577fb9a6571110862c87e541",
+  "height": 567333,
+  "tx_index": 5,
+  "time": 1548760628,
+  "block_hash": "00000000000000000471b04074298d7b4719789315e8f491c0ca95127505bb9a",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 1:16 For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

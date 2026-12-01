@@ -1,0 +1,20 @@
+{
+  "txid": "bc48040aed8faa19326cb116f8a6f58347f0d853c34edea0fdff0107b7e15c15",
+  "height": 567756,
+  "tx_index": 6,
+  "time": 1549008949,
+  "block_hash": "000000000000000002244084ac1c7d03233d6792203ba29e6e40117b1cbee0b8",
+  "summary": {
+    "transactionBytes": 341,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "You obviously don't understand how the LN works. With more users it'll have to have more coins locked.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

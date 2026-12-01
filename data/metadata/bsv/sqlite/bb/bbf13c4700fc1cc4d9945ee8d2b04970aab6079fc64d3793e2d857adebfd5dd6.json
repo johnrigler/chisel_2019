@@ -1,0 +1,20 @@
+{
+  "txid": "bbf13c4700fc1cc4d9945ee8d2b04970aab6079fc64d3793e2d857adebfd5dd6",
+  "height": 566603,
+  "tx_index": 256,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 195,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Matter, oyo, bitdb, bitquery, bitsocket, cryptografiti, bitstocks, cashpay, cryptonize, hivr, fivebucks, keyport, datapay, pixel wallet, nextcash, electrum SV...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

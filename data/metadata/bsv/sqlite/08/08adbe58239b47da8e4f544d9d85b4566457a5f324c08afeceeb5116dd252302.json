@@ -1,0 +1,21 @@
+{
+  "txid": "08adbe58239b47da8e4f544d9d85b4566457a5f324c08afeceeb5116dd252302",
+  "height": 568502,
+  "tx_index": 75,
+  "time": 1549468971,
+  "block_hash": "000000000000000002efee54661a24ca16c2b657eb281b3b5a06d9e145e02e2e",
+  "summary": {
+    "transactionBytes": 36994,
+    "dataBytes": 36782,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "1BGUipRWPj63awCM2z5FkLJBWvg5iMf3uF\namanita",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

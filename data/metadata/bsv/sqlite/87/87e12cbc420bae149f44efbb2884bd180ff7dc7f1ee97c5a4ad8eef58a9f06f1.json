@@ -1,0 +1,20 @@
+{
+  "txid": "87e12cbc420bae149f44efbb2884bd180ff7dc7f1ee97c5a4ad8eef58a9f06f1",
+  "height": 567514,
+  "tx_index": 23,
+  "time": 1548862009,
+  "block_hash": "0000000000000000009a3e61c06b04cc3bfe43551c53277addee73aecc3d745d",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: i think bitmain is operating under that assumption too, is why they've been freaking out and suggesting all kinds of proof-of-stake shit",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

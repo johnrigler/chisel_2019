@@ -1,0 +1,49 @@
+{
+  "txid": "ed43895b9ddd8c8085a219c378b7e63e7961c9d89f6a00292e1721e0b82618d8",
+  "height": 567761,
+  "tx_index": 2,
+  "time": 1549011889,
+  "block_hash": "0000000000000000041fc38e9914b2bf4f4f197e424ccc648945f8fb1f118ec2",
+  "summary": {
+    "transactionBytes": 46306,
+    "dataBytes": 46097,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nsnapchat.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 46041,
+        "availableBytes": 46041,
+        "complete": true,
+        "encoding": "snapchat.jpg",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 46041,
+      "availableBytes": 46041,
+      "complete": true,
+      "encoding": "snapchat.jpg",
+      "name": "",
+      "path": "data/artifacts/bsv/ed/ed43895b9ddd8c8085a219c378b7e63e7961c9d89f6a00292e1721e0b82618d8-0-1.jpg.bin",
+      "sha256": "d62847f4dc46863e2c829ec867a0e1c462bd6ade16a7d7a4627c2dfefb1986f6"
+    }
+  ]
+}

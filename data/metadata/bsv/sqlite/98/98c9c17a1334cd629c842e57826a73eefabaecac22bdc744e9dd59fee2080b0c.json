@@ -1,0 +1,49 @@
+{
+  "txid": "98c9c17a1334cd629c842e57826a73eefabaecac22bdc744e9dd59fee2080b0c",
+  "height": 567580,
+  "tx_index": 19,
+  "time": 1548910969,
+  "block_hash": "0000000000000000061bf718dfdfb76c1ace93fe445e917de3bd66c1830abe24",
+  "summary": {
+    "transactionBytes": 19323,
+    "dataBytes": 19113,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n## 1. Introduction\n\nCommerce on the Internet has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments.\nWhile the system works well enough for most transactions, it still suffers from the inherent weaknesses of the trust based model.\nCompletely non-reversible transactions are not really possible, since financial institutions cannot avoid mediating disputes.\nThe cost of mediation increases transaction costs, limiting the minimum practical tr\ntext/markdown\nutf8\nwp.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 19057,
+        "availableBytes": 19057,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "wp.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 19057,
+      "availableBytes": 19057,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "wp.md",
+      "path": "data/artifacts/bsv/98/98c9c17a1334cd629c842e57826a73eefabaecac22bdc744e9dd59fee2080b0c-0-1.md.bin",
+      "sha256": "0dbfc5d0f583dd2582955b316f04ac0f20ee4326db00bc6dc44b3d161e82ede8"
+    }
+  ]
+}

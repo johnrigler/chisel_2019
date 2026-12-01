@@ -1,0 +1,20 @@
+{
+  "txid": "4be238c71d27e52cfc6c467b5c3bc52d763ae7bcc47a350abeea3bbc9f55fc70",
+  "height": 566507,
+  "tx_index": 21,
+  "time": 1548256492,
+  "block_hash": "0000000000000000034ed42aceb07c3d935860bcb4fc6d2d0f9665e860320874",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 182,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: Eli, it gets even worse. We might be exposing our wallet's private keys because we are signing txns over and over with the same key as we send chat messages to the blockchain",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

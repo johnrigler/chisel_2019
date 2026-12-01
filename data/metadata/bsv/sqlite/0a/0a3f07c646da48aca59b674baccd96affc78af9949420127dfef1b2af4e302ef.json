@@ -1,0 +1,20 @@
+{
+  "txid": "0a3f07c646da48aca59b674baccd96affc78af9949420127dfef1b2af4e302ef",
+  "height": 566730,
+  "tx_index": 45,
+  "time": 1548393864,
+  "block_hash": "00000000000000000382a9e34c127dc907164e59d0017dd4516c398afaf55ca6",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 23:35 And the people stood beholding. And the rulers also with them derided him, saying, He saved others; let him save himself, if he be Christ, the chosen of God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

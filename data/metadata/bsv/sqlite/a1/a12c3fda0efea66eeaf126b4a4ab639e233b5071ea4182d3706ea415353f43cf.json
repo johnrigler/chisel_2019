@@ -1,0 +1,20 @@
+{
+  "txid": "a12c3fda0efea66eeaf126b4a4ab639e233b5071ea4182d3706ea415353f43cf",
+  "height": 566519,
+  "tx_index": 55,
+  "time": 1548266193,
+  "block_hash": "000000000000000002fabbcf855f89725bfdf7f1f91b68bb807ed92e51520bd9",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 187,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:24 And they came to him, and awoke him, saying, Master, master, we perish. Then he arose, and rebuked the wind and the raging of the water: and they ceased, and there was a calm.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

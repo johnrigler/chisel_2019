@@ -1,0 +1,20 @@
+{
+  "txid": "642ab68eb529b65763750ebb6ecc0d73c2fbc45fbf67c970b4373077038e7a7b",
+  "height": 566498,
+  "tx_index": 43,
+  "time": 1548251033,
+  "block_hash": "000000000000000006db67ed5c8c4afd00125a48c0358f3b668ab82c0e9d2ca1",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 6:44 For every tree is known by his own fruit. For of thorns men do not gather figs, nor of a bramble bush gather they grapes.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "4630ef195bc3a997d0d454eed0df1526f937d43c4870c8276b3d024ca07e5689",
+  "height": 567449,
+  "tx_index": 8,
+  "time": 1548832492,
+  "block_hash": "000000000000000002ca26593958b2c7f0b3b1bad85041d6e050ecff7dbe3952",
+  "summary": {
+    "transactionBytes": 440,
+    "dataBytes": 201,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: we get transactions in transactions, self-generating transactions, also, fittingly enough, this ouroboros https://bico.media/efdfe4b5b7bb3390eee186e5c7a0edd8edd29bf791f856ec0e3ed381b973cec6",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

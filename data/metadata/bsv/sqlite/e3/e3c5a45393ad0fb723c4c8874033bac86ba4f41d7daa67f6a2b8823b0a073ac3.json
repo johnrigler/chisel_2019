@@ -1,0 +1,20 @@
+{
+  "txid": "e3c5a45393ad0fb723c4c8874033bac86ba4f41d7daa67f6a2b8823b0a073ac3",
+  "height": 568131,
+  "tx_index": 5,
+  "time": 1549239111,
+  "block_hash": "00000000000000000235fe250de5e87b03b877f1b0a897c15b866ead457bcd1d",
+  "summary": {
+    "transactionBytes": 414,
+    "dataBytes": 178,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 1:1 That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled, of the Word of life;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

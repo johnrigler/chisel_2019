@@ -1,0 +1,20 @@
+{
+  "txid": "fc96e7a1a6060c7c809f11f083dafa80983a2fe0224593d804ba1c21be8500c7",
+  "height": 566530,
+  "tx_index": 76,
+  "time": 1548273305,
+  "block_hash": "0000000000000000073955614591ce1a75ae3a20c8c4a22756a79420f675b187",
+  "summary": {
+    "transactionBytes": 380,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 9:5 And whosoever will not receive you, when ye go out of that city, shake off the very dust from your feet for a testimony against them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

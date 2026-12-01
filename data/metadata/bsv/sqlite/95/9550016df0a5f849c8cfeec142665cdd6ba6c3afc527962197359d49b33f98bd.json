@@ -1,0 +1,20 @@
+{
+  "txid": "9550016df0a5f849c8cfeec142665cdd6ba6c3afc527962197359d49b33f98bd",
+  "height": 566562,
+  "tx_index": 174,
+  "time": 1548295446,
+  "block_hash": "0000000000000000013d918ac2589015a90032c79e50278fdfe1ad5428a68a79",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Science\nif it only affects a few people, why are the rest of us forced to pay? You can argue that there are too few people with scientific curiosity. Or the projects are too large/expensive.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

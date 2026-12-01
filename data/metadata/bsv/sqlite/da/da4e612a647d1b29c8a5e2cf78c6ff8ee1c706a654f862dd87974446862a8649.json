@@ -1,0 +1,20 @@
+{
+  "txid": "da4e612a647d1b29c8a5e2cf78c6ff8ee1c706a654f862dd87974446862a8649",
+  "height": 567646,
+  "tx_index": 18,
+  "time": 1548946434,
+  "block_hash": "000000000000000007c234d7ed880c543f274be1805c774c78ee23dcc8bf4469",
+  "summary": {
+    "transactionBytes": 384,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the transaction data is still **hashed** though, and so the data inside the op_return becomes essential to the integrity of the chain",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

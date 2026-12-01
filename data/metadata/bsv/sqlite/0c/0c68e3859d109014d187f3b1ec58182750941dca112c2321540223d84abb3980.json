@@ -1,0 +1,20 @@
+{
+  "txid": "0c68e3859d109014d187f3b1ec58182750941dca112c2321540223d84abb3980",
+  "height": 567227,
+  "tx_index": 9,
+  "time": 1548692948,
+  "block_hash": "00000000000000000301340d5b5d0f39cf46352aa867a07361e0b078ad103807",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 18:19 And he came to Ephesus, and left them there: but he himself entered into the synagogue, and reasoned with the Jews.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

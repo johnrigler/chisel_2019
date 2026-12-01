@@ -1,0 +1,49 @@
+{
+  "txid": "d7fcfd9f1fec7278bb264ec492d6c0a41eb1ec32f48d95c0a28a855c43ebc666",
+  "height": 567308,
+  "tx_index": 99,
+  "time": 1548745797,
+  "block_hash": "0000000000000000042d8f617d4d195c1bb4ce1c34405253a10febc7d27f48f5",
+  "summary": {
+    "transactionBytes": 2493,
+    "dataBytes": 2282,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# 一种使用区块链进行内容交易的方法\n\n## 背景\n\n假设蔡明是一个网络小说作者，她写的小说很好看。最近，她刚写了一部短篇小说《熊出没》。郭达是蔡明的粉丝，他想购买并阅读这部新小说。下面，我们介绍如何完全通过区块链网络（这里我们以BSV网络为例）来完成小说的自动交易。\n\n## 交互\n\n![交互图](https://img.szsing.com//tribe/content/FgeHYH0PF9OlwBnLQ_woaZjF5Oao.png)\n\n1. 蔡明通过自己的服务器�\ntext/markdown\nutf8\n一种使用区块链进行内容交易的方法.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 2180,
+        "availableBytes": 2180,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "一种使用区块链进行内容交易的方法.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 2180,
+      "availableBytes": 2180,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "一种使用区块链进行内容交易的方法.md",
+      "path": "data/artifacts/bsv/d7/d7fcfd9f1fec7278bb264ec492d6c0a41eb1ec32f48d95c0a28a855c43ebc666-0-1.md.bin",
+      "sha256": "af6537ed5ac4db15219fd71bfa47c549b1267692d44c4bb8a735904d4fe7f9bb"
+    }
+  ]
+}

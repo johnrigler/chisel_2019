@@ -1,0 +1,20 @@
+{
+  "txid": "228a14fe5ab3999a05b7f904c2c80e91767145d8f05893284f65ff83fdd36c2f",
+  "height": 567481,
+  "tx_index": 56,
+  "time": 1548849146,
+  "block_hash": "00000000000000000189f5667059fcce8f4a26bd09d80bd4a11ab8febb5a2a6a",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 202,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "No. The bigger the network becomes the stronger/efficient it is. This is wrong on your example : the more task a CPU the have to do the slower it will be doing them all",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

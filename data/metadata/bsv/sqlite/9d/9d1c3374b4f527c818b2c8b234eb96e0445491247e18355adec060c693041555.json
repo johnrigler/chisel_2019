@@ -1,0 +1,49 @@
+{
+  "txid": "9d1c3374b4f527c818b2c8b234eb96e0445491247e18355adec060c693041555",
+  "height": 568656,
+  "tx_index": 21,
+  "time": 1549559908,
+  "block_hash": "0000000000000000047a8033c492eb059499d38dcf134eb983464e7d9fbca6fd",
+  "summary": {
+    "transactionBytes": 38526,
+    "dataBytes": 38282,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nascii\nIMG_20180217_234612 klein-min.jpg",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 38200,
+        "availableBytes": 38200,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "IMG_20180217_234612 klein-min.jpg"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 38200,
+      "availableBytes": 38200,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "IMG_20180217_234612 klein-min.jpg",
+      "path": "data/artifacts/bsv/9d/9d1c3374b4f527c818b2c8b234eb96e0445491247e18355adec060c693041555-0-1.jpg.bin",
+      "sha256": "a4aeef93f05eb02074b4f52c2d9efe8ba9eae136ced1a89a3b39aabe1da2fcb5"
+    }
+  ]
+}

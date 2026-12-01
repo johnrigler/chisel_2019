@@ -1,0 +1,20 @@
+{
+  "txid": "0be877280d8f456860455212672b41edae9d3b5b433e39576a0f487a5b447cb7",
+  "height": 566790,
+  "tx_index": 60,
+  "time": 1548435710,
+  "block_hash": "000000000000000005ede2dd7434a48a51230ab26995ef0f30e1fa3b157aaa02",
+  "summary": {
+    "transactionBytes": 415,
+    "dataBytes": 179,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 4:42 And said unto the woman, Now we believe, not because of thy saying: for we have heard him ourselves, and know that this is indeed the Christ, the Saviour of the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

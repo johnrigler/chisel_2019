@@ -1,0 +1,20 @@
+{
+  "txid": "5327d8baddab08637cb82eef8c9fdaf361b68692c4cae5eebb4486b8b6a16be4",
+  "height": 569388,
+  "tx_index": 28,
+  "time": 1549998621,
+  "block_hash": "00000000000000000793a9189373733888cde52c881776ef33528ab83c52a01d",
+  "summary": {
+    "transactionBytes": 352,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Accumulators for Blockchains\npdf\nhttps://ipfs.io/ipfs/QmV9PyYhEpKuvVSuR4jdb18SCpBp3NJYaSGBwJRbPZLzCD",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

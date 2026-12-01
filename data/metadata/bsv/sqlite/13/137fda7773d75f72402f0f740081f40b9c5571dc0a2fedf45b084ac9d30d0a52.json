@@ -1,0 +1,20 @@
+{
+  "txid": "137fda7773d75f72402f0f740081f40b9c5571dc0a2fedf45b084ac9d30d0a52",
+  "height": 567222,
+  "tx_index": 25,
+  "time": 1548688069,
+  "block_hash": "000000000000000006459d1608ee10d1a6c5769656f82e3efb4a5683c08893a0",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 17:27 That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

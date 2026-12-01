@@ -1,0 +1,49 @@
+{
+  "txid": "a967226f1f1bf099cdc8135e00771e172f1dcd0616468c602ebfd28e3c86c409",
+  "height": 567558,
+  "tx_index": 68,
+  "time": 1548893509,
+  "block_hash": "00000000000000000334c4b8a5bdfa222bb83b36351960ca966350d7d15f2c86",
+  "summary": {
+    "transactionBytes": 4951,
+    "dataBytes": 4740,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/**\n *\n *  Secure Hash Algorithm (SHA256)\n *\n *  Original code by Angel Marin, Paul Johnston of\n *\n *  http://www.webtoolkit.info/\n *\n *  Modified for simplicity in Bitcoin Mining.\n *  Only provides a function for the SHA-256 Chunk processing.\n *\n *  i.e. SHA-256 pre-processes a string, and then runs chunk\n *  processing on 512-bit chunks of the pre-processed string.\n *\n *  This code only contains the chunk processing, which\n *  is the only part needed for Bitcoin Mining.\n *\n **/\n\nvar SHA_256_INITIAL_STATE \ntext/javascript\nutf8\nsha256d.js",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 4677,
+        "availableBytes": 4677,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "sha256d.js"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 4677,
+      "availableBytes": 4677,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "sha256d.js",
+      "path": "data/artifacts/bsv/a9/a967226f1f1bf099cdc8135e00771e172f1dcd0616468c602ebfd28e3c86c409-0-1.js.bin",
+      "sha256": "9b23590abcb0f2943d5abbd2baa81c91e64412a3990768f6941bbd38858e2a7d"
+    }
+  ]
+}

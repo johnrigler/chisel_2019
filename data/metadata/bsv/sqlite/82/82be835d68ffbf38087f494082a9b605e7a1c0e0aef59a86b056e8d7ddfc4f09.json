@@ -1,0 +1,20 @@
+{
+  "txid": "82be835d68ffbf38087f494082a9b605e7a1c0e0aef59a86b056e8d7ddfc4f09",
+  "height": 566605,
+  "tx_index": 112,
+  "time": 1548327776,
+  "block_hash": "0000000000000000088cc2c79f84ed136a69b0e49b594cefcb16b9b5d7e20b23",
+  "summary": {
+    "transactionBytes": 356,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BCH roadmap -> small blocks... 128MB is to much, core copy pasta schnorr, DSV, cashaddr... and ETH zelouty... wormhole",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

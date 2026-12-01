@@ -1,0 +1,48 @@
+{
+  "txid": "c5134e539049502933483b46c25d3bd5ae15876891b99b8653452a090f015de2",
+  "height": 568679,
+  "tx_index": 80,
+  "time": 1549579163,
+  "block_hash": "000000000000000004e17f346faf9dd9e1127183a46b85999de9d3102f3d94a5",
+  "summary": {
+    "transactionBytes": 386,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nhttps://www.newsnow.co.uk/h/Sport/Football/Championship/West+Brom\nhttp://idimsports.eu/\ntext/plain\nutf8\nbookmarks",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 87,
+        "availableBytes": 87,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "bookmarks"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 87,
+      "availableBytes": 87,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "bookmarks",
+      "path": "data/artifacts/bsv/c5/c5134e539049502933483b46c25d3bd5ae15876891b99b8653452a090f015de2-0-1.txt.bin",
+      "sha256": "1126201f0db78d1f49348ddf6ce5bbf99fa240003a2ea80632fc66e1e7b9ca2b"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "4ce71ac19f7aa9d8293b855f8555f50d47b98f48367b0fd24c72c0dfc24d66dd",
+  "height": 566988,
+  "tx_index": 7,
+  "time": 1548562372,
+  "block_hash": "000000000000000008bddbe5373a1dca34bce09451695c93020f29c9ce120866",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 159,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:39 And there came also Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pound weight.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

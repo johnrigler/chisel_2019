@@ -1,0 +1,20 @@
+{
+  "txid": "e819a93d6121b8b45b02937f67a48593ec7de449fbd83f496af1b2285b419d1e",
+  "height": 566991,
+  "tx_index": 35,
+  "time": 1548563450,
+  "block_hash": "000000000000000007b29ceac0b73bbabd350cf39cf18af84ef2a7d03d73662f",
+  "summary": {
+    "transactionBytes": 387,
+    "dataBytes": 148,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: nchain said they got a testnet up to accepting continuous 64mb blocks and they're going to do it on mainnet a couple weeks into february",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

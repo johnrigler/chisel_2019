@@ -1,0 +1,20 @@
+{
+  "txid": "bc9036ced6b2c033369d6238f0c354e0bb055eb8dc00c37070306849cd757d4a",
+  "height": 566540,
+  "tx_index": 18,
+  "time": 1548278902,
+  "block_hash": "000000000000000001e3f3ca2ff8cdb6add95f6f8467d06b5db25ccd34b4ed45",
+  "summary": {
+    "transactionBytes": 332,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "KNIW: I would like to know the rewards that you give me in my name. where do they send them? a hashcash? with the same username?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

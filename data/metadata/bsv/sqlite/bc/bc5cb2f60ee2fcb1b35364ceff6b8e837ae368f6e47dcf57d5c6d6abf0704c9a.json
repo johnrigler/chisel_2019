@@ -1,0 +1,20 @@
+{
+  "txid": "bc5cb2f60ee2fcb1b35364ceff6b8e837ae368f6e47dcf57d5c6d6abf0704c9a",
+  "height": 568102,
+  "tx_index": 34,
+  "time": 1549221967,
+  "block_hash": "0000000000000000035b18b0fd87c76b01c7a872395e8c80686b1f962db494d6",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 3:16 Having a good conscience; that, whereas they speak evil of you, as of evildoers, they may be ashamed that falsely accuse your good conversation in Christ.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

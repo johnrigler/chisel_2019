@@ -1,0 +1,48 @@
+{
+  "txid": "b312642544a5b73ca2334467fae84b1abbb78a0c47e2bc897f0682fff1cda763",
+  "height": 567514,
+  "tx_index": 33,
+  "time": 1548862009,
+  "block_hash": "0000000000000000009a3e61c06b04cc3bfe43551c53277addee73aecc3d745d",
+  "summary": {
+    "transactionBytes": 739,
+    "dataBytes": 531,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Testpage</title>\n  </head>\n  <body>\n    <h1>Testpage b://</h1>\n    <img src=\"b://09674ff6a1af2d838548d846cd87d26bdd8581b154763a366fbd9b4bfbe78976\">\n    <audio src=\"b://a709ea4264466252c1704cb74e1c5537f229954a6a4b77b1db4325b9c510ee1e\n    \" controls></audio>\n    <audio data-key=\"83\" src=\"B://7abcd8da1f29fdf11a195cf329e2e782a1136805126f0542a863129ac5e1d3b6\n    \" controls></audio>\n  </body>\n</html>\n\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 488,
+        "availableBytes": 488,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 488,
+      "availableBytes": 488,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/b3/b312642544a5b73ca2334467fae84b1abbb78a0c47e2bc897f0682fff1cda763-0-1.html.bin",
+      "sha256": "3d687222eefeb553606dd8e54666d8a749d3814d314632109ecabbdb232b0b44"
+    }
+  ]
+}

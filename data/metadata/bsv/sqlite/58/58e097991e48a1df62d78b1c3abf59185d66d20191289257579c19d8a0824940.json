@@ -1,0 +1,20 @@
+{
+  "txid": "58e097991e48a1df62d78b1c3abf59185d66d20191289257579c19d8a0824940",
+  "height": 566947,
+  "tx_index": 88,
+  "time": 1548530185,
+  "block_hash": "0000000000000000002daeed38ec921ee06ae8d70918ca55976b72f8c54c95c4",
+  "summary": {
+    "transactionBytes": 444,
+    "dataBytes": 208,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 15:20 Remember the word that I said unto you, The servant is not greater than his lord. If they have persecuted me, they will also persecute you; if they have kept my saying, they will keep yours also.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

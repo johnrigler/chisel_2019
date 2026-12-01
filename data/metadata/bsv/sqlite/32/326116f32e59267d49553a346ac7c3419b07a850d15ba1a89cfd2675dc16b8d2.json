@@ -1,0 +1,49 @@
+{
+  "txid": "326116f32e59267d49553a346ac7c3419b07a850d15ba1a89cfd2675dc16b8d2",
+  "height": 569142,
+  "tx_index": 27,
+  "time": 1549853264,
+  "block_hash": "0000000000000000062407fbe2339d039beadc18b4b56e4e0c13ff20120d50cc",
+  "summary": {
+    "transactionBytes": 4515,
+    "dataBytes": 4305,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<head><link rel='stylesheet' href='https://bootswatch.com/4/united/bootstrap.min.css'>\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n\n<!-- search script using BITDB babel -->\n  <script>\n    var username = 'Default-username'\n      username = localStorage.getItem('username')\n      var query = {\n        \"v\": 3,\n        \"q\": {\n          \"find\": {\n                  \"$text\": { \"$search\": username }\n          }\n        },\n        \"r\": {\n          \"f\": \"[ .[] | {msg: .out[0].s3} ]\"\n        }\n  \ntext/html\nutf8\ncalendarapp.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 4242,
+        "availableBytes": 4242,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "calendarapp.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 4242,
+      "availableBytes": 4242,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "calendarapp.html",
+      "path": "data/artifacts/bsv/32/326116f32e59267d49553a346ac7c3419b07a850d15ba1a89cfd2675dc16b8d2-0-1.html.bin",
+      "sha256": "411fa2d87253c69738da26c27a0c49a5b9f6bd55c4d28c9b26b6fbbb79c0e82e"
+    }
+  ]
+}

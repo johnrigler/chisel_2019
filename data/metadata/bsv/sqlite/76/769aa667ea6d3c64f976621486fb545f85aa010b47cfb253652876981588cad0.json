@@ -1,0 +1,49 @@
+{
+  "txid": "769aa667ea6d3c64f976621486fb545f85aa010b47cfb253652876981588cad0",
+  "height": 568518,
+  "tx_index": 15,
+  "time": 1549478106,
+  "block_hash": "00000000000000000567e803be9a90fe61feb258379b31eaa0fdc6c465da7a87",
+  "summary": {
+    "transactionBytes": 6415,
+    "dataBytes": 6204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nhttps://paulgeorgiou.org/post/2018/03/making-a-turing-machine-in-bitcoins-script/\n\nMaking a Turing Machine in Bitcoin’s script\nIntroduction\nWhile Bitcoin supports smart contracts through its script, the expressive power of the language is intentionally limited. Particularly it doesn’t have loops and therefore it is considered to be not Turing Complete. It is possible though to approximate a loop through repeated if statements in the following way:\n\nwhile (condition) doSomething();\nis equivalent to\n\nif (\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 6155,
+        "availableBytes": 6155,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 6155,
+      "availableBytes": 6155,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/76/769aa667ea6d3c64f976621486fb545f85aa010b47cfb253652876981588cad0-0-1.txt.bin",
+      "sha256": "e7b452c293e55f3d0631a014d9bd7ad73c58ae2f51bec83804149de5979bcbb8"
+    }
+  ]
+}

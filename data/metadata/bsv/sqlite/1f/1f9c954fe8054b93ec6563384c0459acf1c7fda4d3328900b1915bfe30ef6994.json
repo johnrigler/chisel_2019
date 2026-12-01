@@ -1,0 +1,20 @@
+{
+  "txid": "1f9c954fe8054b93ec6563384c0459acf1c7fda4d3328900b1915bfe30ef6994",
+  "height": 566773,
+  "tx_index": 63,
+  "time": 1548424522,
+  "block_hash": "0000000000000000053772da5a03442eac95939afc06cf89229921df7f4d578f",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 3:16 For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

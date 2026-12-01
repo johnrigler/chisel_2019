@@ -1,0 +1,20 @@
+{
+  "txid": "e0fae322a14d06c8b53203684ceef94089bab20cc1faee75c3528864afe8ceaa",
+  "height": 567969,
+  "tx_index": 6,
+  "time": 1549139361,
+  "block_hash": "000000000000000000d48a8518ddf15593987b00bbdc70c0db131fa6979c109e",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 3:3 For this man was counted worthy of more glory than Moses, inasmuch as he who hath builded the house hath more honour than the house.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

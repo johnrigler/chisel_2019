@@ -1,0 +1,20 @@
+{
+  "txid": "f32770dcc3e6c70d086285090f10fff7058b2cf737cb49e9977d71d3b38a2090",
+  "height": 568210,
+  "tx_index": 294,
+  "time": 1549289647,
+  "block_hash": "00000000000000000660ba4a5c2282d16110593d4fb3d26441090aa985dca5f3",
+  "summary": {
+    "transactionBytes": 397,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "It should be clear by now what ties together Blockstream and BSV are both part of a strategy to make it impossible for Bitcoin to ever hardfork successfully.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "d811bb6d5a686d778d95d533e511e40ef2a4d18f0224093cd461e1daf38b8d63",
+  "height": 568221,
+  "tx_index": 7,
+  "time": 1549298047,
+  "block_hash": "00000000000000000353041a4356d790a63f2dee9c46a1431b0f7b336bd153cc",
+  "summary": {
+    "transactionBytes": 674,
+    "dataBytes": 431,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"122\" height=\"124\" viewBox=\"0 0 122 124\">\n  <defs>\n    <style>\n      .cls-1 {\n        fill: #d80000;\n        stroke: #000;\n        stroke-width: 2.51px;\n        fill-rule: evenodd;\n      }\n    </style>\n  </defs>\n  <path id=\"Polygon_1\" data-name=\"Polygon 1\" class=\"cls-1\" d=\"M72,86L-22.116,97.54-62.175,11.6,7.183-53.06,90.108-7.076Z\"/>\n</svg>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 388,
+        "availableBytes": 388,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 388,
+      "availableBytes": 388,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/d8/d811bb6d5a686d778d95d533e511e40ef2a4d18f0224093cd461e1daf38b8d63-0-1.html.bin",
+      "sha256": "d33a114bfaa8159182833cfe025155a344ca52f5df502e19841d31f4a93a9370"
+    }
+  ]
+}

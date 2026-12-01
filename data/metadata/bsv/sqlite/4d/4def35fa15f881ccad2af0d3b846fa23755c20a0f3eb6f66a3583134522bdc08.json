@@ -1,0 +1,20 @@
+{
+  "txid": "4def35fa15f881ccad2af0d3b846fa23755c20a0f3eb6f66a3583134522bdc08",
+  "height": 566765,
+  "tx_index": 105,
+  "time": 1548417982,
+  "block_hash": "0000000000000000050ee100cddb5d28478c4d36f96bf366f9599dcac911d950",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 171,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: the idea very briefly was that people would \"tip\" reddit comments they thought were awesome, but then people just started giving them out pretty much at random",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

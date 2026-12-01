@@ -1,0 +1,20 @@
+{
+  "txid": "8bf65e36c688ee25fe2e554728eca2d8dce1b101a0fd989b321d25fef7e17d80",
+  "height": 566625,
+  "tx_index": 85,
+  "time": 1548339054,
+  "block_hash": "000000000000000007bf8c514f8e5d79bf0e2e5fc0759468cb5073b8b6e7489c",
+  "summary": {
+    "transactionBytes": 334,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: bodies will become computable, matter will be more malleable than blockchain, this is the new solid ground of reality",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

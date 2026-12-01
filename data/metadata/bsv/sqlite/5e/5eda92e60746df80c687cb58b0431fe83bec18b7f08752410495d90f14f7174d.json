@@ -1,0 +1,20 @@
+{
+  "txid": "5eda92e60746df80c687cb58b0431fe83bec18b7f08752410495d90f14f7174d",
+  "height": 566690,
+  "tx_index": 26,
+  "time": 1548369786,
+  "block_hash": "000000000000000001dd5d1d66373f1e3b76ef4d453bcfb4940c75963fc4cd4e",
+  "summary": {
+    "transactionBytes": 338,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "memo\nBSV  blocks are bigger with largest mined 103 MB and now the op return text limit is bigger on BSV too. Bigger is better ☺️",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

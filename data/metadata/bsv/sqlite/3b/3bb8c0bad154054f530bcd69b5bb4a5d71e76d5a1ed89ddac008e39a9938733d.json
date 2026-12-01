@@ -1,0 +1,20 @@
+{
+  "txid": "3bb8c0bad154054f530bcd69b5bb4a5d71e76d5a1ed89ddac008e39a9938733d",
+  "height": 567525,
+  "tx_index": 31,
+  "time": 1548868730,
+  "block_hash": "00000000000000000563989ce94ee5d45dcdab930bcdfe3bb4cb3059c05ad9f4",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 8:8 But meat commendeth us not to God: for neither, if we eat, are we the better; neither, if we eat not, are we the worse.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

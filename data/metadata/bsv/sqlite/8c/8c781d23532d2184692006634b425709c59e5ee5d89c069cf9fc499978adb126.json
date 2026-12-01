@@ -1,0 +1,20 @@
+{
+  "txid": "8c781d23532d2184692006634b425709c59e5ee5d89c069cf9fc499978adb126",
+  "height": 566545,
+  "tx_index": 21,
+  "time": 1548281092,
+  "block_hash": "000000000000000005bf79e3ff27724348a42d5ddaf1a65d0d2894b1b2d6c486",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "txskl0: Si lo tienes en un exchange tecnicamente no son tuyos. Si no tienes las llaves privadas que te permiten moverlo tu mismo dentro de la blockchain te pueden joder por todos lados",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

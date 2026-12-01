@@ -1,0 +1,48 @@
+{
+  "txid": "d159ddd2954e59b4ca114db98049e13e385a640c945210684bc6fa23cdf09554",
+  "height": 567390,
+  "tx_index": 13,
+  "time": 1548794389,
+  "block_hash": "0000000000000000002aaf91e0f27e5d42b5bce5f0320eb4c3dd24689021c2e9",
+  "summary": {
+    "transactionBytes": 375,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<style>\n  html, body {\n    background: url(https://media.giphy.com/media/l4pTfx2qLszoacZRS/giphy.gif) !important;\n  }\n</style>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 126,
+        "availableBytes": 126,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 126,
+      "availableBytes": 126,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/d1/d159ddd2954e59b4ca114db98049e13e385a640c945210684bc6fa23cdf09554-0-1.html.bin",
+      "sha256": "f9b387a21557ad893873107c1ca81e27adce6e7f8b89395a29bef95fbe7aa5af"
+    }
+  ]
+}

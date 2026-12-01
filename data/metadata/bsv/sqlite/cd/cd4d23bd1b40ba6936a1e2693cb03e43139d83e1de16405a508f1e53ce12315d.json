@@ -1,0 +1,20 @@
+{
+  "txid": "cd4d23bd1b40ba6936a1e2693cb03e43139d83e1de16405a508f1e53ce12315d",
+  "height": 566688,
+  "tx_index": 56,
+  "time": 1548369170,
+  "block_hash": "000000000000000001cbeff894f6312552388796708e2d9db90e21e62f5ccd9a",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 171,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 21:8 And he said, Take heed that ye be not deceived: for many shall come in my name, saying, I am Christ; and the time draweth near: go ye not therefore after them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

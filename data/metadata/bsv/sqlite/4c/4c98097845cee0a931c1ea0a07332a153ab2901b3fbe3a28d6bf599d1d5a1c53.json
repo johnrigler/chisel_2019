@@ -1,0 +1,20 @@
+{
+  "txid": "4c98097845cee0a931c1ea0a07332a153ab2901b3fbe3a28d6bf599d1d5a1c53",
+  "height": 566970,
+  "tx_index": 77,
+  "time": 1548551424,
+  "block_hash": "0000000000000000020040b01283cad3f1e29d2af38050ed611a8b348f643838",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:37 Pilate therefore said unto him, Art thou a king then? Jesus answered, Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

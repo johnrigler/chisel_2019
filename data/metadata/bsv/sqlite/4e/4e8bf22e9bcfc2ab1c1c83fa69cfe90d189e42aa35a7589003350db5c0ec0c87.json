@@ -1,0 +1,20 @@
+{
+  "txid": "4e8bf22e9bcfc2ab1c1c83fa69cfe90d189e42aa35a7589003350db5c0ec0c87",
+  "height": 566914,
+  "tx_index": 1104,
+  "time": 1548504311,
+  "block_hash": "0000000000000000032fe893a05382bcd242bee9382346d025b6b97662ec8875",
+  "summary": {
+    "transactionBytes": 354,
+    "dataBytes": 150,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Mastercard Fined $650M by EU for ‘Artificially’ Raising Fees\nhttps://news.bitcoin.com/mastercard-fined-650m-by-eu-for-artificially-raising-fees/",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

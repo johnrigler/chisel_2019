@@ -1,0 +1,49 @@
+{
+  "txid": "2ef9b63ebf0e1409a354649fce24015195e1a555783f2388a6210db6931856fc",
+  "height": 569027,
+  "tx_index": 31,
+  "time": 1549778745,
+  "block_hash": "0000000000000000058bb1b2f10b9b8af2c65012d17281798cc58c7fc6665b8d",
+  "summary": {
+    "transactionBytes": 3601,
+    "dataBytes": 3391,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<!-- uses https://jazz-soft.net/doc/JZZ/\n and BITdb.network to play music/MIDI file from the blockchain in a jazz piano-->\n  \n  <title>pull arabesque from the SV blockchain</title>\n  <div id='asd'>asd</div>\n  <button onclick='myfunction()'>get hex data from blockchain</button>\n    <button onclick='myfunction2()'>hex to text button</button>\n    <script src='https://unpkg.com/jzz@0.6.6/javascript/JZZ.js'></script>\n    <script src=\"https://unpkg.com/jzz-midi-smf@1.0.9/javascript/JZZ.midi.SMF.js\"></scrip\ntext/html\nutf8\nbitdbarab.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 3330,
+        "availableBytes": 3330,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "bitdbarab.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 3330,
+      "availableBytes": 3330,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "bitdbarab.html",
+      "path": "data/artifacts/bsv/2e/2ef9b63ebf0e1409a354649fce24015195e1a555783f2388a6210db6931856fc-0-1.html.bin",
+      "sha256": "dc4c33c61c99cd0b81115d6895c92e8356c6d9cc9287d8007c592449ac47f895"
+    }
+  ]
+}

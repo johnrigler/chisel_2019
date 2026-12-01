@@ -1,0 +1,20 @@
+{
+  "txid": "f0c44550c02167b19401cbc5f3cc72033423fddd26b90057016b164e72c3d909",
+  "height": 567289,
+  "tx_index": 27,
+  "time": 1548733324,
+  "block_hash": "000000000000000004235bf47ed6084cbd76da60a8bba3dc57a2e4ecf7e5ab17",
+  "summary": {
+    "transactionBytes": 396,
+    "dataBytes": 160,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 24:24 And after certain days, when Felix came with his wife Drusilla, which was a Jewess, he sent for Paul, and heard him concerning the faith in Christ.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

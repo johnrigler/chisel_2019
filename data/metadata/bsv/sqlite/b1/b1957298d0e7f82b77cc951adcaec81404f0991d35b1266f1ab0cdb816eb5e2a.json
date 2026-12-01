@@ -1,0 +1,20 @@
+{
+  "txid": "b1957298d0e7f82b77cc951adcaec81404f0991d35b1266f1ab0cdb816eb5e2a",
+  "height": 567533,
+  "tx_index": 13,
+  "time": 1548875002,
+  "block_hash": "0000000000000000026d716937c5c5311e797c92955c270e0783a5ebbd31617c",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 10:7 Neither be ye idolaters, as were some of them; as it is written, The people sat down to eat and drink, and rose up to play.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

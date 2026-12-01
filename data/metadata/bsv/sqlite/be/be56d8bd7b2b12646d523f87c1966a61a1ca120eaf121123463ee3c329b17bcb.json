@@ -1,0 +1,48 @@
+{
+  "txid": "be56d8bd7b2b12646d523f87c1966a61a1ca120eaf121123463ee3c329b17bcb",
+  "height": 568399,
+  "tx_index": 50,
+  "time": 1549394227,
+  "block_hash": "000000000000000006a2c26261d550718c41cf24d65222fd158d0454af7685e1",
+  "summary": {
+    "transactionBytes": 432,
+    "dataBytes": 191,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n\n<audio autoplay loop>\n      <source src=\"https://bico.media/84b13c6d34d76dcdc3b87924a379ade6342c1e313204fe5df663aa98840392b3\">\n</audio>\ntext/html\nutf8\nbucket2",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 137,
+        "availableBytes": 137,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "bucket2"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 137,
+      "availableBytes": 137,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "bucket2",
+      "path": "data/artifacts/bsv/be/be56d8bd7b2b12646d523f87c1966a61a1ca120eaf121123463ee3c329b17bcb-0-1.html.bin",
+      "sha256": "2abeb1e311c0602bbf97c74b248a162fe5bfbb38e6a4e78b0e3148e21acd2504"
+    }
+  ]
+}

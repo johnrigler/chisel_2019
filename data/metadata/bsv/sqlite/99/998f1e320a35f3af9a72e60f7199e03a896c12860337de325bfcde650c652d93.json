@@ -1,0 +1,20 @@
+{
+  "txid": "998f1e320a35f3af9a72e60f7199e03a896c12860337de325bfcde650c652d93",
+  "height": 568647,
+  "tx_index": 116,
+  "time": 1549554710,
+  "block_hash": "0000000000000000013ace662d3eeb727752e1218defbf9925d76dba45053464",
+  "summary": {
+    "transactionBytes": 420,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I'm talking about nodes lol, there's only one implementation for SV, and Coingeek likely controls most of them.\n\nIt's easy for Coingeek to point their miners at different pools too",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

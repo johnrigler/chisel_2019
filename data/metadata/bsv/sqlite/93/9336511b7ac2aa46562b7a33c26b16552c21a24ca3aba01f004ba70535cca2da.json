@@ -1,0 +1,20 @@
+{
+  "txid": "9336511b7ac2aa46562b7a33c26b16552c21a24ca3aba01f004ba70535cca2da",
+  "height": 568951,
+  "tx_index": 207,
+  "time": 1549733243,
+  "block_hash": "000000000000000000fef4e2fb7c1e1d31fc8cb51f1f05c398785a9398e6a1d2",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 137,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: On edge caching cloudflare hosts your file all over the world on their CDN's servers, so it is super redundant and fast.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

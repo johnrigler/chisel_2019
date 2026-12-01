@@ -1,0 +1,21 @@
+{
+  "txid": "fa92acbd0770d11c1f9531d858973482f8ad71cb4e4ef8365181e649cfe4d924",
+  "height": 566765,
+  "tx_index": 132,
+  "time": 1548417982,
+  "block_hash": "0000000000000000050ee100cddb5d28478c4d36f96bf366f9599dcac911d950",
+  "summary": {
+    "transactionBytes": 21682,
+    "dataBytes": 21474,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "8. Simplified Payment Verification\n\nIt is possible to verify payments without running a full network node. A user only needs to keep a copy of the block headers of the longest proof-of-work chain, which he can get by querying network nodes until he's convinced he has the longest chain, and obtain the Merkle branch linking the transaction to the block it's timestamped in. He can't check the transaction for himself, but by linking it to a place in the chain, he can see that a network node has accepted it, and",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

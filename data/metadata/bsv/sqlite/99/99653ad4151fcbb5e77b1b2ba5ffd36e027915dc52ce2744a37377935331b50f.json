@@ -1,0 +1,20 @@
+{
+  "txid": "99653ad4151fcbb5e77b1b2ba5ffd36e027915dc52ce2744a37377935331b50f",
+  "height": 566742,
+  "tx_index": 12,
+  "time": 1548401545,
+  "block_hash": "0000000000000000049b95c4dd51c9fcaccf719bc48a309c859fbd2af0d682a3",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 136,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:13 And, behold, two of them went that same day to a village called Emmaus, which was from Jerusalem about threescore furlongs.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "bad0424cdb01b4eb64da8d0cfd7b2d049f468b6f4b5d9bb4aebdaf397a488e26",
+  "height": 566517,
+  "tx_index": 62,
+  "time": 1548262850,
+  "block_hash": "000000000000000005801116dc42899ca95f10d695f9162e5410d7bbe2438b7c",
+  "summary": {
+    "transactionBytes": 409,
+    "dataBytes": 173,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 8:8 And other fell on good ground, and sprang up, and bare fruit an hundredfold. And when he had said these things, he cried, He that hath ears to hear, let him hear.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

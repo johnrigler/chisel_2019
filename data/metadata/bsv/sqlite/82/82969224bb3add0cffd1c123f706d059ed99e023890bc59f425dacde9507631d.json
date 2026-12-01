@@ -1,0 +1,49 @@
+{
+  "txid": "82969224bb3add0cffd1c123f706d059ed99e023890bc59f425dacde9507631d",
+  "height": 567559,
+  "tx_index": 32,
+  "time": 1548894677,
+  "block_hash": "0000000000000000021d140935daa5a5d68f9890a011217301c127da7b273ca6",
+  "summary": {
+    "transactionBytes": 8691,
+    "dataBytes": 8481,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n// Create the object that contains functions that use web audio to\n// make sound.\nvar audio = new AudioContext();\n\n// Create the data for the drum machine.\nvar data = {\n\n  // `step` represents the current step (or beat) of the loop.\n  step: 0,\n\n  // `tracks` holds the six tracks of the drum machine.  Each track\n  // has a sound and sixteen steps (or beats).\n  tracks: [createTrack(\"gold\", note(audio, 880)),\n           createTrack(\"gold\", note(audio, 659)),\n           createTrack(\"gold\", note(audio, 587)),\n  \ntext/javascript\nutf8\ndrum",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/javascript",
+        "mimeSource": "declared",
+        "bytes": 8424,
+        "availableBytes": 8424,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "drum"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/javascript",
+      "mimeSource": "declared",
+      "bytes": 8424,
+      "availableBytes": 8424,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "drum",
+      "path": "data/artifacts/bsv/82/82969224bb3add0cffd1c123f706d059ed99e023890bc59f425dacde9507631d-0-1.js.bin",
+      "sha256": "374b297686036d44b97f87eca8a7960b821972445e15aad3288b34fa891cd5a2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "fb25f841ceac65c8bd4d39785e8e936244736265e6632fc2bf923721e4641fac",
+  "height": 566998,
+  "tx_index": 16,
+  "time": 1548566108,
+  "block_hash": "0000000000000000074cddf95f5b98a64f71044a7705e343b20a077282e3e98e",
+  "summary": {
+    "transactionBytes": 437,
+    "dataBytes": 201,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:17 Jesus saith unto her, Touch me not; for I am not yet ascended to my Father: but go to my brethren, and say unto them, I ascend unto my Father, and your Father; and to my God, and your God.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

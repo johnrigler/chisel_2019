@@ -1,0 +1,20 @@
+{
+  "txid": "00b604edfe0ff8c55d13ec6e027aa4908dce008276cd1fc359a6e8170710f534",
+  "height": 568996,
+  "tx_index": 22,
+  "time": 1549756727,
+  "block_hash": "00000000000000000549474520b14dbd044cc92054daa05f4bacac4a6cf6b4fe",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet guest_31300: I think I have it so people can connect in from the outside just fine, but am trying to get a hostname to use instead of the IP real quick....",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

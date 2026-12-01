@@ -1,0 +1,20 @@
+{
+  "txid": "b07420b697fa891e401233037a2ee5f04c2b72b4913b7133d40d49960fe082ca",
+  "height": 566953,
+  "tx_index": 59,
+  "time": 1548534805,
+  "block_hash": "000000000000000001514483e32183837ac38cda283e0317caa3f52bd3fd9a1d",
+  "summary": {
+    "transactionBytes": 452,
+    "dataBytes": 216,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 16:13 Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

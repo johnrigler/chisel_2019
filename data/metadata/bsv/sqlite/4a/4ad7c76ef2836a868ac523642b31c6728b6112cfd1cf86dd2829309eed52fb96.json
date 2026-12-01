@@ -1,0 +1,49 @@
+{
+  "txid": "4ad7c76ef2836a868ac523642b31c6728b6112cfd1cf86dd2829309eed52fb96",
+  "height": 567532,
+  "tx_index": 96,
+  "time": 1548874625,
+  "block_hash": "0000000000000000022b22ecdec3e5b808133c706b6828c2123d7fb4a3e52548",
+  "summary": {
+    "transactionBytes": 2398,
+    "dataBytes": 2190,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n#EXTM3U\n#EXT-X-VERSION:3\n## Created with <3 by Keyport Labs\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXTINF:1.600000,\nhttps://bico.media/823215743f581c9953b14121118df108ad8ed3303d276496a0059717ef3d536c.ts\n#EXTINF:1.600000,\nhttps://bico.media/eeae8aecf719b31f106427ff03b80bc5563cdea11867ade3718a3a9281a17485.ts\n#EXTINF:1.600000,\nhttps://bico.media/042ac06c7768c119d56454d41f624cd388230bebc644f669655c03b3b13b8eef.ts\n#EXTINF:1.600000,\nhttps://bico.media/c25e24bff5956ca0dab85672e15\naudio/mpegurl",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "audio/mpegurl",
+        "mimeSource": "declared",
+        "bytes": 2143,
+        "availableBytes": 2143,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "audio/mpegurl",
+      "mimeSource": "declared",
+      "bytes": 2143,
+      "availableBytes": 2143,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/4a/4ad7c76ef2836a868ac523642b31c6728b6112cfd1cf86dd2829309eed52fb96-0-1.bin.bin",
+      "sha256": "25ef922da515e50d0a0f46000a133edd962db97c37a8123c305c7c3b4f154a11"
+    }
+  ]
+}

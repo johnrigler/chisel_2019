@@ -1,0 +1,20 @@
+{
+  "txid": "6757d0ecf55dd8fd78ae9fe9f52c04b73b5847e721d4df5b7e94bcb19c85aa92",
+  "height": 566942,
+  "tx_index": 75,
+  "time": 1548525950,
+  "block_hash": "00000000000000000382ac302c7d269b6889dfc60ccc9d93c21498b9beacb450",
+  "summary": {
+    "transactionBytes": 408,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:23 Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

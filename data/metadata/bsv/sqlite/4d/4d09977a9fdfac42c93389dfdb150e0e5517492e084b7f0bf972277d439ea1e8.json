@@ -1,0 +1,49 @@
+{
+  "txid": "4d09977a9fdfac42c93389dfdb150e0e5517492e084b7f0bf972277d439ea1e8",
+  "height": 567615,
+  "tx_index": 98,
+  "time": 1548929044,
+  "block_hash": "0000000000000000028792da5361342488095033e9512c84fdc534574f9d54ce",
+  "summary": {
+    "transactionBytes": 4006,
+    "dataBytes": 3761,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html> <head> <style>@import url('https://fonts.googleapis.com/css?family=Nunito|Montserrat'); .header{font-family: Nunito; font-size: 40px; width: 100%; text-align: center; margin-top: 100px;}.subheader{font-family: Montserrat; font-size: 12px; width: 100%; text-align: center;}#upload__area{height: 100px; width: 100px; background-color: #EEE;}#upload__area{margin: auto; width: 300px; height: 300px;}#payment{text-align: center; font-family: Nunito; display: none;}#total{font-size: 12px; font-family: Nunito;\ntext/html\nascii\nminified.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 3700,
+        "availableBytes": 3700,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "minified.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 3700,
+      "availableBytes": 3700,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "minified.html",
+      "path": "data/artifacts/bsv/4d/4d09977a9fdfac42c93389dfdb150e0e5517492e084b7f0bf972277d439ea1e8-0-1.html.bin",
+      "sha256": "3194ba3d46701315c13f583c81e0f321c8b1e2104d20244036773ba77c12aa35"
+    }
+  ]
+}

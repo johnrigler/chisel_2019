@@ -1,0 +1,48 @@
+{
+  "txid": "ea8fff3bcb5989658dae88f735ff6e6869ab6605d520688292c91877a4050853",
+  "height": 567453,
+  "tx_index": 18,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 508,
+    "dataBytes": 299,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\t  DESMOND\n\t\t\tLil was wearing a sour face.\n\n\t\t\t\t  STANLEY\n\t\t\tWhat do you mean?\n\n\t\t\t\t  DESMOND\n\t\t\tHer face had a sour look...  that means\n\t\t\twe're going to have trouble with the\n\t\t\tlocal authorities.  They are not going to\n\t\t\tbe receptive to the FBI.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 250,
+        "availableBytes": 250,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 250,
+      "availableBytes": 250,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/ea/ea8fff3bcb5989658dae88f735ff6e6869ab6605d520688292c91877a4050853-0-1.txt.bin",
+      "sha256": "6c035321d8cc525e454c6f3095d6712f43e65fa4e334c53a901c431bc6077ad2"
+    }
+  ]
+}

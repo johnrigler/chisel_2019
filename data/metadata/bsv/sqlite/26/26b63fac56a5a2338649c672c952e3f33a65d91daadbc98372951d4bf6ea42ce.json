@@ -1,0 +1,20 @@
+{
+  "txid": "26b63fac56a5a2338649c672c952e3f33a65d91daadbc98372951d4bf6ea42ce",
+  "height": 566749,
+  "tx_index": 15,
+  "time": 1548405530,
+  "block_hash": "0000000000000000031dcb4a78ac4d852b5e6bb56d476471a25a99eb56882ca7",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:46 And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

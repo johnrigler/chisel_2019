@@ -1,0 +1,20 @@
+{
+  "txid": "f9796d5de06616f5d631265944a7ca80c903fa670d87087c55f798acaf537b45",
+  "height": 568439,
+  "tx_index": 15,
+  "time": 1549417429,
+  "block_hash": "000000000000000003e5c0cce4c57f55aae5d559a03eae63967509fd79668804",
+  "summary": {
+    "transactionBytes": 423,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "...Unique miners? A single entity producing almost 50% of SV's hashrate does not a decentralized blockchain make. Could at least disguise it as a pool, but Coingeek is an embarrassment",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

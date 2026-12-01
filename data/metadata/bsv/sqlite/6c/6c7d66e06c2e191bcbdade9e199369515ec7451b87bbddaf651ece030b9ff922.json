@@ -1,0 +1,20 @@
+{
+  "txid": "6c7d66e06c2e191bcbdade9e199369515ec7451b87bbddaf651ece030b9ff922",
+  "height": 566603,
+  "tx_index": 188,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 358,
+    "dataBytes": 153,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: it consumes resources so it shouldn't be free because then someone could demand the entire planet be turned into cancer cures they don't need",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

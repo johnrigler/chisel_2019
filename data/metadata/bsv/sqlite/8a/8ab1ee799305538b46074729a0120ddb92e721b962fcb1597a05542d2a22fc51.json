@@ -1,0 +1,20 @@
+{
+  "txid": "8ab1ee799305538b46074729a0120ddb92e721b962fcb1597a05542d2a22fc51",
+  "height": 567317,
+  "tx_index": 71,
+  "time": 1548751206,
+  "block_hash": "0000000000000000059f446e2191b3ba4dfc6f1ddba5487828c0ca5b976ffc4a",
+  "summary": {
+    "transactionBytes": 416,
+    "dataBytes": 211,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "99% of the flow in to the other stable coins comes from Tether.\nIf you make up 2 Billion and then sell those 2 billion for 2 billion TrueUSD, all you do is change names around.\n",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

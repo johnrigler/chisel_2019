@@ -1,0 +1,20 @@
+{
+  "txid": "b239c598b279300503435c5711124bf3ffea487c85b71002e604af9a9ac67388",
+  "height": 566653,
+  "tx_index": 43,
+  "time": 1548354256,
+  "block_hash": "0000000000000000017e2995d639ae5a702617489ce40b2447a4bfc1dc58f575",
+  "summary": {
+    "transactionBytes": 392,
+    "dataBytes": 155,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 19:26 For I say unto you, That unto every one which hath shall be given; and from him that hath not, even that he hath shall be taken away from him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

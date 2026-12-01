@@ -1,0 +1,20 @@
+{
+  "txid": "3180ba66f69318cefea5ab33f56f614899571b931dff5fb1b792013ffb559e4a",
+  "height": 568731,
+  "tx_index": 8,
+  "time": 1549606130,
+  "block_hash": "00000000000000000853b556349f26ad713e8329ef363780218bd648e3919697",
+  "summary": {
+    "transactionBytes": 385,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "craft",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

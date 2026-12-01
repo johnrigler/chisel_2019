@@ -1,0 +1,20 @@
+{
+  "txid": "3db0692abd901b4fa212506ca069613a90e49df08cb142a41af238ef0bbbe528",
+  "height": 567323,
+  "tx_index": 27,
+  "time": 1548754809,
+  "block_hash": "000000000000000004800fae21d4ee9116f74a0897855fd03e17442b9d6d6ff3",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: so miners can produce as much block space as their conservative estimate of what every important participant can handle, just as you'd hope",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

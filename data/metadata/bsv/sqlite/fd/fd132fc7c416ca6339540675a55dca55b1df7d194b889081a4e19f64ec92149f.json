@@ -1,0 +1,20 @@
+{
+  "txid": "fd132fc7c416ca6339540675a55dca55b1df7d194b889081a4e19f64ec92149f",
+  "height": 566514,
+  "tx_index": 54,
+  "time": 1548260989,
+  "block_hash": "00000000000000000248d41c0228dcdbd6123467877910818c4b1bee5313c6f1",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 197,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I wonder how it's fabricated and parsed? Further, are there any SPV clients that can request segments of the blockchain from the network at will? Good project idea",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,49 @@
+{
+  "txid": "63853a74dbb9131e83e177eec332c8da752426ea2b53e9672737a6a1f42ef220",
+  "height": 568473,
+  "tx_index": 24,
+  "time": 1549444807,
+  "block_hash": "000000000000000003e2eee1875e092211e2aab2b758c8f202c2e82a6b2ae5dd",
+  "summary": {
+    "transactionBytes": 33313,
+    "dataBytes": 33103,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/jpeg\nbinary\njims bitcoin.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/jpeg",
+        "mimeSource": "declared",
+        "bytes": 33037,
+        "availableBytes": 33037,
+        "complete": true,
+        "encoding": "binary",
+        "name": "jims bitcoin.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/jpeg",
+      "mimeSource": "declared",
+      "bytes": 33037,
+      "availableBytes": 33037,
+      "complete": true,
+      "encoding": "binary",
+      "name": "jims bitcoin.png",
+      "path": "data/artifacts/bsv/63/63853a74dbb9131e83e177eec332c8da752426ea2b53e9672737a6a1f42ef220-0-1.jpg.bin",
+      "sha256": "9a64eeaea9efcf7fea4c906d48b272ef33728738d53db319353944e12f36bef3"
+    }
+  ]
+}

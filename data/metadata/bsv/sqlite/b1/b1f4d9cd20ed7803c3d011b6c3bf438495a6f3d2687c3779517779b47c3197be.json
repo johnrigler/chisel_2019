@@ -1,0 +1,20 @@
+{
+  "txid": "b1f4d9cd20ed7803c3d011b6c3bf438495a6f3d2687c3779517779b47c3197be",
+  "height": 566973,
+  "tx_index": 1037,
+  "time": 1548556041,
+  "block_hash": "000000000000000002a2cdd8fab350e3665c77156590c46f0dd39beb05c50882",
+  "summary": {
+    "transactionBytes": 343,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "You know with the new larger limit and eventually you will probably be able to put entire books onchain!",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

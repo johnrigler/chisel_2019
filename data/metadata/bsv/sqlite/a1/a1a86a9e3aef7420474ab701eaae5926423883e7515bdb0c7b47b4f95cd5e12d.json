@@ -1,0 +1,20 @@
+{
+  "txid": "a1a86a9e3aef7420474ab701eaae5926423883e7515bdb0c7b47b4f95cd5e12d",
+  "height": 566819,
+  "tx_index": 13,
+  "time": 1548451643,
+  "block_hash": "0000000000000000058725236e9a5d8b089ef3adfc67d1435a87c63ad5888b64",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:32 Then Jesus said unto them, Verily, verily, I say unto you, Moses gave you not that bread from heaven; but my Father giveth you the true bread from heaven.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

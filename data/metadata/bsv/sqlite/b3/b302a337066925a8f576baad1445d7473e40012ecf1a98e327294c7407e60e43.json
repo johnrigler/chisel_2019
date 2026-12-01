@@ -1,0 +1,20 @@
+{
+  "txid": "b302a337066925a8f576baad1445d7473e40012ecf1a98e327294c7407e60e43",
+  "height": 567927,
+  "tx_index": 36,
+  "time": 1549114747,
+  "block_hash": "000000000000000004a4522e86981646e44eabc0130e094fd2e96de6ad9500f9",
+  "summary": {
+    "transactionBytes": 401,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Tim 3:11 Persecutions, afflictions, which came unto me at Antioch, at Iconium, at Lystra; what persecutions I endured: but out of them all the Lord delivered me.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

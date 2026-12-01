@@ -1,0 +1,20 @@
+{
+  "txid": "721ce52c7da4dbd9e1da8c4dd0704c567f6666e588670371c2c65a29d5edc625",
+  "height": 567219,
+  "tx_index": 24,
+  "time": 1548685433,
+  "block_hash": "000000000000000006a0171090b50577effe2665ddede13cad8c5d2ec3c082f0",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 186,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 17:11 These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

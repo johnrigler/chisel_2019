@@ -1,0 +1,20 @@
+{
+  "txid": "388c442b993f8bb729a1069d60ed8bc97df99cfe3f9bf87cfda59a91f576c30d",
+  "height": 566804,
+  "tx_index": 25,
+  "time": 1548440811,
+  "block_hash": "000000000000000000d0d9b2f1f2ff2fe00537ff2a27cba39e8bba97c207afd2",
+  "summary": {
+    "transactionBytes": 416,
+    "dataBytes": 210,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "If a miner is feeling sympathetic to larger OP_RETURNs, they're going to need to advertise an endpoint to submit some, since it's the propagation that is currently the problem.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

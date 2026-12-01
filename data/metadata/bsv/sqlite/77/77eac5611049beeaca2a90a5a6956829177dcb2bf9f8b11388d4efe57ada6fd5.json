@@ -1,0 +1,20 @@
+{
+  "txid": "77eac5611049beeaca2a90a5a6956829177dcb2bf9f8b11388d4efe57ada6fd5",
+  "height": 566816,
+  "tx_index": 15,
+  "time": 1548448194,
+  "block_hash": "000000000000000003a8da02b3c06b569073f9bdbab41fd28d170e4ce861bd1f",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 145,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:14 Then those men, when they had seen the miracle that Jesus did, said, This is of a truth that prophet that should come into the world.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

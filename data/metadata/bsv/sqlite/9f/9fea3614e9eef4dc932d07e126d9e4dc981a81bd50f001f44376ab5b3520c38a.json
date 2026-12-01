@@ -1,0 +1,48 @@
+{
+  "txid": "9fea3614e9eef4dc932d07e126d9e4dc981a81bd50f001f44376ab5b3520c38a",
+  "height": 567648,
+  "tx_index": 49,
+  "time": 1548949073,
+  "block_hash": "00000000000000000688a1892c3271e549ff21661b14adadcff964d72f012d8a",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 184,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n\t<body>\n\t\t<h1>Test B protocol</h1>\n\t\t<img src=\"b://11626a5c6ebb481309ea39e7090376442ef0e07c21e95e212fdc3e6f7077e882\">\n\t</body>\n</html>\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 141,
+        "availableBytes": 141,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 141,
+      "availableBytes": 141,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/9f/9fea3614e9eef4dc932d07e126d9e4dc981a81bd50f001f44376ab5b3520c38a-0-1.html.bin",
+      "sha256": "3c988e48ce71f1678fd7756bf7aa91c1b818d07bb9237d8c78d0dd1110949165"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "20d501e4a24e87aa023e93e7618278007ff38f97629fb2858747fddea417af21",
+  "height": 567797,
+  "tx_index": 133,
+  "time": 1549040122,
+  "block_hash": "0000000000000000002282c80cdc4fa025252be040cb8743ec80b9471cec5a8a",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Php 4:15 Now ye Philippians know also, that in the beginning of the gospel, when I departed from Macedonia, no church communicated with me as concerning giving and receiving, but ye only.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

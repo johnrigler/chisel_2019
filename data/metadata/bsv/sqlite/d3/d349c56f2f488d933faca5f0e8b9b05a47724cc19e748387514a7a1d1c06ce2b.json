@@ -1,0 +1,20 @@
+{
+  "txid": "d349c56f2f488d933faca5f0e8b9b05a47724cc19e748387514a7a1d1c06ce2b",
+  "height": 566634,
+  "tx_index": 58,
+  "time": 1548345201,
+  "block_hash": "000000000000000005eefb1c2429d51e9ec4b19be8ce48d013e754a1e64fa376",
+  "summary": {
+    "transactionBytes": 1129,
+    "dataBytes": 10,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size"
+    ],
+    "opReturnText": "Pet test 2",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

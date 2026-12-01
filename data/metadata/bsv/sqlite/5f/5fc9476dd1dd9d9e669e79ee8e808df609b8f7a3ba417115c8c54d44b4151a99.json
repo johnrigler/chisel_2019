@@ -1,0 +1,20 @@
+{
+  "txid": "5fc9476dd1dd9d9e669e79ee8e808df609b8f7a3ba417115c8c54d44b4151a99",
+  "height": 566972,
+  "tx_index": 1061,
+  "time": 1548554273,
+  "block_hash": "000000000000000005bc2d4048f1da4d68680f155a80ccbd2163ca886fdff7e2",
+  "summary": {
+    "transactionBytes": 383,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 19:4 Pilate therefore went forth again, and saith unto them, Behold, I bring him forth to you, that ye may know that I find no fault in him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

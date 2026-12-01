@@ -1,0 +1,20 @@
+{
+  "txid": "c396dbc50767af972826e7965a30ebf1ad7dc0c770b3430600239202d82374b3",
+  "height": 566942,
+  "tx_index": 79,
+  "time": 1548525950,
+  "block_hash": "00000000000000000382ac302c7d269b6889dfc60ccc9d93c21498b9beacb450",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:27 Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

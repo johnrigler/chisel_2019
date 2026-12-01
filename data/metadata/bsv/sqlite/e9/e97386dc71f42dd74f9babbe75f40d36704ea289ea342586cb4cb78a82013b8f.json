@@ -1,0 +1,20 @@
+{
+  "txid": "e97386dc71f42dd74f9babbe75f40d36704ea289ea342586cb4cb78a82013b8f",
+  "height": 568096,
+  "tx_index": 8,
+  "time": 1549217394,
+  "block_hash": "00000000000000000636678a55d936038bb8f1a8b431c309920d9c2388c8f6b3",
+  "summary": {
+    "transactionBytes": 388,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 2:23 Who, when he was reviled, reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

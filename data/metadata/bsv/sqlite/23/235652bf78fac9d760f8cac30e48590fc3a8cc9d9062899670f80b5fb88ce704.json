@@ -1,0 +1,21 @@
+{
+  "txid": "235652bf78fac9d760f8cac30e48590fc3a8cc9d9062899670f80b5fb88ce704",
+  "height": 569109,
+  "tx_index": 39,
+  "time": 1549832929,
+  "block_hash": "0000000000000000038ae0625855041ead4ea80bbfd83860e75b23c8333e853b",
+  "summary": {
+    "transactionBytes": 76569,
+    "dataBytes": 49993,
+    "dataComplete": false,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n/*!\n  * Bootstrap v4.2.1 (https://getbootstrap.com/)\n  * Copyright 2011-2018 The Bootstrap Authors (https://github.com/twbs/bootstrap/graphs/contributors)\n  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)\n  */\n!function(t,e){\"object\"==typeof exports&&\"undefined\"!=typeof module?e(exports,require(\"jquery\")):\"function\"==typeof define&&define.amd?define([\"exports\",\"jquery\"],e):e(t.bootstrap={},t.jQuery)}(this,function(t,p){\"use strict\";function i(t,e){for(var n=0;n<e.length;n++){var",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "021dca47a1867cb5f5675d6c27f1b88b93b96be0c8fe4e0d3db770e7eb980340",
+  "height": 567451,
+  "tx_index": 25,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 655,
+    "dataBytes": 444,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n\t\t\t\t  DESMOND\n\t\t\t  (noticing the fingers)\n\t\t\tFederal?\n\n\tCole gives him the thumbs up.\n\n\tLil finishes her dance.\n\n\t\t\t\t   COLE\n\t\t\tGOOD LUCK, CHET.\n\t\t\t      (turns to Sam)\n\t\t\tSAM, YOU STICK WITH CHET, HE'S GOT\n\t\t\tHIS OWN M.O. MODUS OPERANDI.\n\t\t\t      (back to Chet)\n\t\t\tYOU CAN REACH ME AT THE\n\t\t\tPHILADELPHIA OFFICES.  I AM FLYING\n\t\t\tOUT TODAY\n\n\t\t\t\t  DESMOND\n\t\t\tRight, Gordon.  We'll be in touch.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 395,
+        "availableBytes": 395,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 395,
+      "availableBytes": 395,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/02/021dca47a1867cb5f5675d6c27f1b88b93b96be0c8fe4e0d3db770e7eb980340-0-1.txt.bin",
+      "sha256": "2aceebb62ffd47bffe1a2bf2d49a1c632cdfe5873c3daee7423de3fb7330884e"
+    }
+  ]
+}

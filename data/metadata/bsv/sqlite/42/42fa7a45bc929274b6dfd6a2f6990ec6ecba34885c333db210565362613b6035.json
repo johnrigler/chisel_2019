@@ -1,0 +1,20 @@
+{
+  "txid": "42fa7a45bc929274b6dfd6a2f6990ec6ecba34885c333db210565362613b6035",
+  "height": 566506,
+  "tx_index": 14,
+  "time": 1548254809,
+  "block_hash": "000000000000000006fc54263b7f66f650375e921adfac8964f6c8f6d89d8f06",
+  "summary": {
+    "transactionBytes": 349,
+    "dataBytes": 144,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: This chat used to be based on a single wallet address. Only tx's with opreturns and another output targeting that wallet would show here",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "bb6af83a529745895ac76d9af396a19c832fb8584a5e6d1df79d21a7ebf282ea",
+  "height": 568281,
+  "tx_index": 6,
+  "time": 1549334753,
+  "block_hash": "000000000000000000f70e4967cc46539256a68f63db9736e5709839a89a150e",
+  "summary": {
+    "transactionBytes": 442,
+    "dataBytes": 206,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 20:6 Blessed and holy is he that hath part in the first resurrection: on such the second death hath no power, but they shall be priests of God and of Christ, and shall reign with him a thousand years.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

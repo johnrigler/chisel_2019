@@ -1,0 +1,20 @@
+{
+  "txid": "1b7b5f3563b11f021349dfe6df01cd4bed9da222d9f27484d4e41f08587aa901",
+  "height": 567629,
+  "tx_index": 8,
+  "time": 1548935487,
+  "block_hash": "000000000000000006724dc240e1efb21f7ec25d9618d4e780579cc5486c53b7",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "breign: @mungojelly you can check shilch post on yours.org he demonstrated how to do merkle3 validation, gpu tansformed to asic :)",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

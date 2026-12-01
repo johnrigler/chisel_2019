@@ -1,0 +1,20 @@
+{
+  "txid": "f793f40f8c75b5bd1b02ef4cd607ef12b2f0fe1e1e1f0552eb88b0f387b2ebc5",
+  "height": 567178,
+  "tx_index": 30,
+  "time": 1548662363,
+  "block_hash": "00000000000000000449fcd2d6d34b0e7f3145226232447e223fde02ef137226",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 167,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:47 For so hath the Lord commanded us, saying, I have set thee to be a light of the Gentiles, that thou shouldest be for salvation unto the ends of the earth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

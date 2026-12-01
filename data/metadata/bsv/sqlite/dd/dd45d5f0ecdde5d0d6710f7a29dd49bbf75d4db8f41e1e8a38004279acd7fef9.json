@@ -1,0 +1,20 @@
+{
+  "txid": "dd45d5f0ecdde5d0d6710f7a29dd49bbf75d4db8f41e1e8a38004279acd7fef9",
+  "height": 566914,
+  "tx_index": 1101,
+  "time": 1548504311,
+  "block_hash": "0000000000000000032fe893a05382bcd242bee9382346d025b6b97662ec8875",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 176,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Good news:\n\"The cryptocurrencies and tokens supported initially may include Bitcoin, Ethereum, Ethereum-derived token ERC20 and Bitcoin Cash.\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

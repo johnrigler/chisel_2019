@@ -1,0 +1,20 @@
+{
+  "txid": "641623502a5aba5cbb246f937ef16a182408baedb3c551239565751cb6fdabb9",
+  "height": 567368,
+  "tx_index": 38,
+  "time": 1548784137,
+  "block_hash": "000000000000000007dc304da56648a9c972ce9d2e6633fc629b024455959254",
+  "summary": {
+    "transactionBytes": 425,
+    "dataBytes": 189,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 6:4 Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

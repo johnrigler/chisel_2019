@@ -1,0 +1,20 @@
+{
+  "txid": "b2ac4fd7af9d1d8de77da89d66f7379b775eb03c45001cfc0236f783fd2cb10a",
+  "height": 569247,
+  "tx_index": 21,
+  "time": 1549913145,
+  "block_hash": "0000000000000000048f2dd1af2a970512de5cd677fa4e6b4214effa1eabdc79",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 206,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "If you don't put all the eggs on the LN basket it won't work cause it needs capacity. But yeah it needs to solve that ..\nThey let bch-guys fork off, that's more than enough",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

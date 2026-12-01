@@ -1,0 +1,20 @@
+{
+  "txid": "d1bbe111a4fece588c5e76ca9774c2ccd27e7b807fdcc7dff8234a1b6d5c1ae9",
+  "height": 566775,
+  "tx_index": 48,
+  "time": 1548426246,
+  "block_hash": "000000000000000002a544b98d134764116c012a32ccb6333304bf470d09878c",
+  "summary": {
+    "transactionBytes": 413,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: no coin or token will matter at all that's not on BSV, everything will either transition to a BSV token or die or live a half life as an untrustworthy zombie chain",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

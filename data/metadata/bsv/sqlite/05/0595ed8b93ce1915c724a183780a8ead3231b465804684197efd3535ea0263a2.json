@@ -1,0 +1,20 @@
+{
+  "txid": "0595ed8b93ce1915c724a183780a8ead3231b465804684197efd3535ea0263a2",
+  "height": 566795,
+  "tx_index": 16,
+  "time": 1548437115,
+  "block_hash": "0000000000000000051f7ea1f55a922ed73917716587f37c382a2b5472d5848b",
+  "summary": {
+    "transactionBytes": 426,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: everybody assumes this emission schedule in building their systems, so they'd all benefit most from sticking to it because they planned for that, the end, we stick to this plan",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "9f56c8422d502cffa33c072e24dbf52364e4bcc6b2dbf97d4c9f710536fa9359",
+  "height": 566762,
+  "tx_index": 20,
+  "time": 1548416347,
+  "block_hash": "0000000000000000022a034914e1e8939f108f56f7b40a93db64dce03b3d04f2",
+  "summary": {
+    "transactionBytes": 407,
+    "dataBytes": 170,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 1:51 And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

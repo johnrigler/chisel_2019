@@ -1,0 +1,20 @@
+{
+  "txid": "dffc96ba9c5292e520dd7a01ce55a34b6639283252d84db24d702312ea5a9a31",
+  "height": 566790,
+  "tx_index": 43,
+  "time": 1548435710,
+  "block_hash": "000000000000000005ede2dd7434a48a51230ab26995ef0f30e1fa3b157aaa02",
+  "summary": {
+    "transactionBytes": 370,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: everything's recorded but presumably most of it is encrypted... sometimes leaks give you accidental windows into things",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

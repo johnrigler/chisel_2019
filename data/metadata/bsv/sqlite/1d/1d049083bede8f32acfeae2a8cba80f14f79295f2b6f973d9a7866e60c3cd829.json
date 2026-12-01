@@ -1,0 +1,20 @@
+{
+  "txid": "1d049083bede8f32acfeae2a8cba80f14f79295f2b6f973d9a7866e60c3cd829",
+  "height": 568155,
+  "tx_index": 15,
+  "time": 1549258129,
+  "block_hash": "000000000000000004680234deef19feccf2ef8b9c24ce7b937323d29c787ac9",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 5:10 He that believeth on the Son of God hath the witness in himself: he that believeth not God hath made him a liar; because he believeth not the record that God gave of his Son.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

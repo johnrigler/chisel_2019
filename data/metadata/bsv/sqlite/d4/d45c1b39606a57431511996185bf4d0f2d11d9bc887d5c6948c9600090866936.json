@@ -1,0 +1,49 @@
+{
+  "txid": "d45c1b39606a57431511996185bf4d0f2d11d9bc887d5c6948c9600090866936",
+  "height": 567463,
+  "tx_index": 15,
+  "time": 1548840469,
+  "block_hash": "000000000000000004de24a1942957a2bd38d4097cc76fa23fa568355b8d4513",
+  "summary": {
+    "transactionBytes": 1187,
+    "dataBytes": 942,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# Contributing to this Repository\n\nThank you for your interest in contributing!\n\nSend us your patches early and often and in whatever shape or form.\n\n## Legal\n\nUnfortunately there are some legal hurdles. Sorry about that.\n\nThis repository is a Google open source project, and so we require contributors to sign Google's open source Contributor License Agreement.\nIt's easy to do, just click here to sign as an [individual](https://developers.google.com/open-source/cla/individual) or [corporation](https://develo\ntext/markdown\nascii\nCONTRIBUTING.md",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/markdown",
+        "mimeSource": "declared",
+        "bytes": 875,
+        "availableBytes": 875,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "CONTRIBUTING.md"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/markdown",
+      "mimeSource": "declared",
+      "bytes": 875,
+      "availableBytes": 875,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "CONTRIBUTING.md",
+      "path": "data/artifacts/bsv/d4/d45c1b39606a57431511996185bf4d0f2d11d9bc887d5c6948c9600090866936-0-1.md.bin",
+      "sha256": "cd38ce44b8e1f38836c62bdc0d20ede8ec2ef5fef348631d650909d4a23e1f09"
+    }
+  ]
+}

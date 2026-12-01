@@ -1,0 +1,49 @@
+{
+  "txid": "81bf0332eda9f8e193092c54c3eb7f241b9c94d09d5358d289d7df7c3132843c",
+  "height": 568626,
+  "tx_index": 46,
+  "time": 1549540325,
+  "block_hash": "0000000000000000078618d250b9aeec8ec91859efdc0736a78c5468a2d6b185",
+  "summary": {
+    "transactionBytes": 5319,
+    "dataBytes": 5074,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"utf-8\" />\n<title>The real purpose of Proof of Work in Bitcoin</title>\n<style>\nbody {font-family:arial}\ndiv {margin-right:20%; margin-left:20%;max-width:750px; font-size:18px}\n#paidcontent {visibility:hidden}\n\n\n</style>\n</head>\n<body>\n\n<script src=\"https://www.moneybutton.com/moneybutton.js\"></script>\n<script>\nfunction show() {\n\tdocument.getElementById(\"paidcontent\").style.visibility = \"visible\"; \n}\n</script>\n<div>\n<h1>The real purpose of Proof of Work in Bitcoin<\ntext/html\nascii\nrealpurporse.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 5009,
+        "availableBytes": 5009,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "realpurporse.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 5009,
+      "availableBytes": 5009,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "realpurporse.html",
+      "path": "data/artifacts/bsv/81/81bf0332eda9f8e193092c54c3eb7f241b9c94d09d5358d289d7df7c3132843c-0-1.html.bin",
+      "sha256": "d4c2e94568d9120d666e7b833613e6c4efe23405f2aeeeb96c5014e95dcde490"
+    }
+  ]
+}

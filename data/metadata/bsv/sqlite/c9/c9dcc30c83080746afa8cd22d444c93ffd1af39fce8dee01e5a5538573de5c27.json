@@ -1,0 +1,49 @@
+{
+  "txid": "c9dcc30c83080746afa8cd22d444c93ffd1af39fce8dee01e5a5538573de5c27",
+  "height": 567471,
+  "tx_index": 22,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 2855,
+    "dataBytes": 2645,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nA GUY in the room is working on a light that keeps buzzing and\n\tshorting out.  He doesn't really know what he's doing so he is\n\tpoking at the wiring.\n\n\t\t\t\t   JACK\n\t\t\tHad the FBI here once before.  Back in\n\t\t\tthe fifties when Hap was running the\n\t\t\tplace.\n\n\t\t\t\t  DESMOND\n\t\t\tWhere's Hap?\n\n\t\t\t\t   JACK\n\t\t\tHe's dead - good and dead.\n\n\t\t\t\t  DESMOND\n\t\t\tSorry to hear it.\n\n\t\t\t\t   JACK\n\t\t\tHe didn't suffer.\n\n\t\t\t\t  DESMOND\n\t\t\tI'd like to ask you a few questions about\n\t\t\tTeresa Banks\n\n\t\t\t\t   JACK\n\t\t\tSheriff Cable's alrea\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 2596,
+        "availableBytes": 2596,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 2596,
+      "availableBytes": 2596,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/c9/c9dcc30c83080746afa8cd22d444c93ffd1af39fce8dee01e5a5538573de5c27-0-1.txt.bin",
+      "sha256": "d045fc6c9bb5310142ef83fed4427ae55138f82c564ab63824e5e0e98906d244"
+    }
+  ]
+}

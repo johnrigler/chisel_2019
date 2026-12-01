@@ -1,0 +1,20 @@
+{
+  "txid": "1814453fff3675983f83ccf6addb52df2f3d91d2e23294a49198cfc94e941e20",
+  "height": 566605,
+  "tx_index": 74,
+  "time": 1548327776,
+  "block_hash": "0000000000000000088cc2c79f84ed136a69b0e49b594cefcb16b9b5d7e20b23",
+  "summary": {
+    "transactionBytes": 351,
+    "dataBytes": 147,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: so.. what? you wish we were having this conversation on irc? we get it, you're not going to run a bsv node..? what action should i take",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

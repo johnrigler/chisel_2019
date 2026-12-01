@@ -1,0 +1,20 @@
+{
+  "txid": "8a7bdeb7b8b8533ec7782ba5c732117fb0d3d304833ca17afebaf35b2b50ba85",
+  "height": 567213,
+  "tx_index": 28,
+  "time": 1548679312,
+  "block_hash": "00000000000000000562f4e8f1b0ab954e1047c10397926faafde08b01033b1c",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Bitcoin SV\nFor those of you who are looking for a good desktop wallet check out https://electrumsv.io/ it is basically Electron Cash but maintained for SV, feels good man.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

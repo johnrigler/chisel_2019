@@ -1,0 +1,20 @@
+{
+  "txid": "aeb1ad239f283cbe509fefea5e7ae33fb2cfa44a9075311fd69621d28a7b916f",
+  "height": 569292,
+  "tx_index": 22,
+  "time": 1549942052,
+  "block_hash": "00000000000000000176278b138a477a9c843c0a7d7790111ecae36f431fcbc1",
+  "summary": {
+    "transactionBytes": 406,
+    "dataBytes": 168,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet guest_23175: <a href='#' title='RPC Error' style='color: red;'>&#62;</a>im' fixing some firewall rules for the api right now and things should work in a minute",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

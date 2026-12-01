@@ -1,0 +1,20 @@
+{
+  "txid": "3fbf86b1e8f8ef75dc9a3c81cc576cb6c13649f4cb94a71477ff1903a71a1c2e",
+  "height": 566608,
+  "tx_index": 30,
+  "time": 1548329706,
+  "block_hash": "0000000000000000054ce1568393736462163704daccebeed4b672e7b7f0412f",
+  "summary": {
+    "transactionBytes": 399,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:1 And he said also unto his disciples, There was a certain rich man, which had a steward; and the same was accused unto him that he had wasted his goods.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a0508b5e291582917bcea723d814cfd520ee92b98f217910e4709bef347b4277",
+  "height": 568966,
+  "tx_index": 305,
+  "time": 1549742865,
+  "block_hash": "0000000000000000026bc454ada6e4dfa890ce420606d5a778b8ae9502ff7b77",
+  "summary": {
+    "transactionBytes": 404,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: I think I can technically spend the exact amount in fees for op_return, so nothing would arrive in the outgoing wallet apart from the op_return data",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

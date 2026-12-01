@@ -1,0 +1,20 @@
+{
+  "txid": "718aef52837668b43b0dde080147708cb8d57a045dcd2ca65b29c60930f0614a",
+  "height": 566545,
+  "tx_index": 24,
+  "time": 1548281092,
+  "block_hash": "000000000000000005bf79e3ff27724348a42d5ddaf1a65d0d2894b1b2d6c486",
+  "summary": {
+    "transactionBytes": 368,
+    "dataBytes": 164,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "txskl0: Cuando yo empeze en este mundo todo el mundo se ayudaba y compartia sus concimientos. Cuando bitcoin pasó de 1000$ dólares los foros pasaron a ser un caos",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

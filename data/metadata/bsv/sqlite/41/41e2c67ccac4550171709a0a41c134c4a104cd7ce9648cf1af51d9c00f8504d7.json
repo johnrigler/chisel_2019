@@ -1,0 +1,20 @@
+{
+  "txid": "41e2c67ccac4550171709a0a41c134c4a104cd7ce9648cf1af51d9c00f8504d7",
+  "height": 566730,
+  "tx_index": 34,
+  "time": 1548393864,
+  "block_hash": "00000000000000000382a9e34c127dc907164e59d0017dd4516c398afaf55ca6",
+  "summary": {
+    "transactionBytes": 344,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "TheWildCard: \"this message will go thru, this message will go thru...\" when it works, I acknowledge my super powers and practice elsewhere.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

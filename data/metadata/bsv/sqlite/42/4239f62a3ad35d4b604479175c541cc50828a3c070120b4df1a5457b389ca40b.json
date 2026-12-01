@@ -1,0 +1,49 @@
+{
+  "txid": "4239f62a3ad35d4b604479175c541cc50828a3c070120b4df1a5457b389ca40b",
+  "height": 568028,
+  "tx_index": 2,
+  "time": 1549176365,
+  "block_hash": "000000000000000000ce1ae400ed12973298f0166f85cc927711b4a0e2e9c6c1",
+  "summary": {
+    "transactionBytes": 1400,
+    "dataBytes": 1192,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css\" integrity=\"sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u\" crossorigin=\"anonymous\">\r\n</head>\r\n<body>\r\n  <nav class=\"navbar navbar-inverse\">\r\n    <div class=\"container\">\r\n      <div id=\"navbar\" class=\"navbar-colla\ntext/html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 1149,
+        "availableBytes": 1149,
+        "complete": true,
+        "encoding": "",
+        "name": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 1149,
+      "availableBytes": 1149,
+      "complete": true,
+      "encoding": "",
+      "name": "",
+      "path": "data/artifacts/bsv/42/4239f62a3ad35d4b604479175c541cc50828a3c070120b4df1a5457b389ca40b-0-1.html.bin",
+      "sha256": "582f56f465e2e935963bb040a107871fcd5c0361470b4a9388c8f25a2dd3a552"
+    }
+  ]
+}

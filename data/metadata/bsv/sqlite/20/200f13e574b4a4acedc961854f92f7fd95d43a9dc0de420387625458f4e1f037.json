@@ -1,0 +1,20 @@
+{
+  "txid": "200f13e574b4a4acedc961854f92f7fd95d43a9dc0de420387625458f4e1f037",
+  "height": 566930,
+  "tx_index": 21,
+  "time": 1548515749,
+  "block_hash": "000000000000000004eef297164cc643f1482af72967570efe4a78f8fb147731",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 13:10 Jesus saith to him, He that is washed needeth not save to wash his feet, but is clean every whit: and ye are clean, but not all.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "f305475d5f51550a4ad64a45952cea5f41874bc8a2700d12d57855549ee8a8fb",
+  "height": 567350,
+  "tx_index": 27,
+  "time": 1548770962,
+  "block_hash": "000000000000000003f03ec4e672a9f767f38868c8c29340bf28c0f3a1c7a68c",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rom 3:9 What then? are we better than they? No, in no wise: for we have before proved both Jews and Gentiles, that they are all under sin;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

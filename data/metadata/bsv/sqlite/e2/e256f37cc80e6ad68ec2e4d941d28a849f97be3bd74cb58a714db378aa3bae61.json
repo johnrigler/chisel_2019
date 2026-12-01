@@ -1,0 +1,20 @@
+{
+  "txid": "e256f37cc80e6ad68ec2e4d941d28a849f97be3bd74cb58a714db378aa3bae61",
+  "height": 566966,
+  "tx_index": 86,
+  "time": 1548546304,
+  "block_hash": "000000000000000004d064b1fac85a3d1ed40cf26f93e919d67d5a5945d5db4e",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 18:11 Then said Jesus unto Peter, Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

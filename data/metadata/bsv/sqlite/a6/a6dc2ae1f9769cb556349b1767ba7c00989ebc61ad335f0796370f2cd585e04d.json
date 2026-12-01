@@ -1,0 +1,20 @@
+{
+  "txid": "a6dc2ae1f9769cb556349b1767ba7c00989ebc61ad335f0796370f2cd585e04d",
+  "height": 566626,
+  "tx_index": 110,
+  "time": 1548342229,
+  "block_hash": "000000000000000004e0fcf987e797c65dd079a464af7b7ffd35a11f80e5ccbe",
+  "summary": {
+    "transactionBytes": 382,
+    "dataBytes": 177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: bitcoin themselves are credits in the bitcoin DAO good for transactions, the fundamental value is that you can make transactions, that you can say stuff like this hi",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

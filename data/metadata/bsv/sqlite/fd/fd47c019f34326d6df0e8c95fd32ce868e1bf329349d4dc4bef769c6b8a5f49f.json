@@ -1,0 +1,20 @@
+{
+  "txid": "fd47c019f34326d6df0e8c95fd32ce868e1bf329349d4dc4bef769c6b8a5f49f",
+  "height": 568182,
+  "tx_index": 21,
+  "time": 1549273466,
+  "block_hash": "00000000000000000035cf39ce5d1ea1e84056ce68219a0b208bbc80605f0ee4",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 1:9 I John, who also am your brother, and companion in tribulation, and in the kingdom and patience of Jesus Christ, was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

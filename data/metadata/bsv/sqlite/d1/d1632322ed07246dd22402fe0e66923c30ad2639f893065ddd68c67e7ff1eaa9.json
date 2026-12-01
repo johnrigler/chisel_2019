@@ -1,0 +1,20 @@
+{
+  "txid": "d1632322ed07246dd22402fe0e66923c30ad2639f893065ddd68c67e7ff1eaa9",
+  "height": 569700,
+  "tx_index": 54,
+  "time": 1550179710,
+  "block_hash": "000000000000000007174e072ef0134c7dcf026cb46c5d54a9bf57847caebea4",
+  "summary": {
+    "transactionBytes": 362,
+    "dataBytes": 157,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/master/src/chainparams.cpp\nCtrl+F \"Wed, 15 may 2019 12:00:00 UTC hard fork\"",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

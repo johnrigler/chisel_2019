@@ -1,0 +1,20 @@
+{
+  "txid": "3416966fa895a2a56718c39a12de046f642bcf5bf66ce277c9d62200c2e9c87c",
+  "height": 569646,
+  "tx_index": 6,
+  "time": 1550145421,
+  "block_hash": "000000000000000004b954d856872ea7f89e7832a0bd4a4f2f69f52bad308480",
+  "summary": {
+    "transactionBytes": 347,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "The current \"incentive\" is laughable, and it's uncertain that it will ever be adequate even for big players.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

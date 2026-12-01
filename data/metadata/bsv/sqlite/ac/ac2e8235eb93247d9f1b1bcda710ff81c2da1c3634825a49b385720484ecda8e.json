@@ -1,0 +1,48 @@
+{
+  "txid": "ac2e8235eb93247d9f1b1bcda710ff81c2da1c3634825a49b385720484ecda8e",
+  "height": 567358,
+  "tx_index": 6,
+  "time": 1548777206,
+  "block_hash": "000000000000000003a8e6c99059f3ebec309538371e5d2836091e2062dbbe97",
+  "summary": {
+    "transactionBytes": 872,
+    "dataBytes": 661,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/gif\nbinary\nfist-gif.gif",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/gif",
+        "mimeSource": "declared",
+        "bytes": 600,
+        "availableBytes": 600,
+        "complete": true,
+        "encoding": "binary",
+        "name": "fist-gif.gif"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/gif",
+      "mimeSource": "declared",
+      "bytes": 600,
+      "availableBytes": 600,
+      "complete": true,
+      "encoding": "binary",
+      "name": "fist-gif.gif",
+      "path": "data/artifacts/bsv/ac/ac2e8235eb93247d9f1b1bcda710ff81c2da1c3634825a49b385720484ecda8e-0-1.gif.bin",
+      "sha256": "cdbeab6192a8877c9140b18c9be0052ae0bd746e13ea9bd056752e0060e3cbc4"
+    }
+  ]
+}

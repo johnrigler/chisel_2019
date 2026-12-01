@@ -1,0 +1,48 @@
+{
+  "txid": "ddd97c783ea15557f83e73203187c739ef20745bc28c7498c090a1da945d5da4",
+  "height": 569466,
+  "tx_index": 1,
+  "time": 1550043566,
+  "block_hash": "0000000000000000032d4b37eca8aabe58bf2bb817d58a9327cbabd343ff0cd6",
+  "summary": {
+    "transactionBytes": 373,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nPublishing sarawak 1st transaction on bitcoinsv chain. From Dennis =) \ntext/plain\nutf-8\nSarawak borneo",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 70,
+        "availableBytes": 70,
+        "complete": true,
+        "encoding": "utf-8",
+        "name": "Sarawak borneo"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 70,
+      "availableBytes": 70,
+      "complete": true,
+      "encoding": "utf-8",
+      "name": "Sarawak borneo",
+      "path": "data/artifacts/bsv/dd/ddd97c783ea15557f83e73203187c739ef20745bc28c7498c090a1da945d5da4-0-1.txt.bin",
+      "sha256": "e0636bc3865ae0c44bbe5137836240d171c8982f674634bdef62062fe24d66f3"
+    }
+  ]
+}

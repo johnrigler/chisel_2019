@@ -1,0 +1,20 @@
+{
+  "txid": "702dd32ef70c64b3a20b284e3d5c3cc94f89cf528db4bc466ceb9db024a6d9f4",
+  "height": 568184,
+  "tx_index": 14,
+  "time": 1549274467,
+  "block_hash": "00000000000000000072a15ca55518a6c036c98259cb50f96ad1413457f61b05",
+  "summary": {
+    "transactionBytes": 422,
+    "dataBytes": 185,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 2:1 Unto the angel of the church of Ephesus write; These things saith he that holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

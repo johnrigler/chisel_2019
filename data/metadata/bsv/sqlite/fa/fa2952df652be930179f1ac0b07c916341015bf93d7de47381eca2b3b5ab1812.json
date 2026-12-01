@@ -1,0 +1,20 @@
+{
+  "txid": "fa2952df652be930179f1ac0b07c916341015bf93d7de47381eca2b3b5ab1812",
+  "height": 569599,
+  "tx_index": 7,
+  "time": 1550123240,
+  "block_hash": "00000000000000000677ea70bafc9b83a714859f48fd6bda834c131f097295d7",
+  "summary": {
+    "transactionBytes": 467,
+    "dataBytes": 261,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "status\n{\"version\":\"0.1.0\",\"timestamp\":1550120342,\"data\":{\"bsv\":{\"price\":64.78,\"tx_num_24h\":7000},\"bch\":{\"price\":122.89,\"tx_num_24h\":31221},\"btc\":{\"price\":3628.91,\"tx_num_24h\":330563}},\"source\":{\"price\":\"https://bitkan.com\",\"tx_num_24h\":\"https://blockchair.com\"}}",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

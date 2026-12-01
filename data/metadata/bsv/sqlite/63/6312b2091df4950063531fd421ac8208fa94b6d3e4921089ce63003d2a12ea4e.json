@@ -1,0 +1,20 @@
+{
+  "txid": "6312b2091df4950063531fd421ac8208fa94b6d3e4921089ce63003d2a12ea4e",
+  "height": 566636,
+  "tx_index": 94,
+  "time": 1548347412,
+  "block_hash": "00000000000000000764360fe1341bdf8c0ce2e2608e36fd3398116d0d895049",
+  "summary": {
+    "transactionBytes": 430,
+    "dataBytes": 194,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 18:31 Then he took unto him the twelve, and said unto them, Behold, we go up to Jerusalem, and all things that are written by the prophets concerning the Son of man shall be accomplished.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

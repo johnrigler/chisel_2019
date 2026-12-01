@@ -1,0 +1,20 @@
+{
+  "txid": "c1dfc4543339dd3330ad7b5d61663f65462a06a2f79ff5c24ea1f1ec1a4dc54c",
+  "height": 569254,
+  "tx_index": 51,
+  "time": 1549919491,
+  "block_hash": "0000000000000000081b09cefff31cd758ce3602b29324ad6212c97457e7007f",
+  "summary": {
+    "transactionBytes": 335,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Bch has like 10% of btc hashrate and same hash algo isnt it ? So yeah you need their permission",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

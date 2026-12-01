@@ -1,0 +1,20 @@
+{
+  "txid": "d9fd4bc804da9f2577a11722f64f4df0f2c29b94ba4045b2995793aa3cd05b08",
+  "height": 566921,
+  "tx_index": 60,
+  "time": 1548511761,
+  "block_hash": "000000000000000003c88d9be3feabcad62e133f1e481b6d2f5b3577e88caf3c",
+  "summary": {
+    "transactionBytes": 412,
+    "dataBytes": 175,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 12:34 The people answered him, We have heard out of the law that Christ abideth for ever: and how sayest thou, The Son of man must be lifted up? who is this Son of man?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

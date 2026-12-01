@@ -1,0 +1,20 @@
+{
+  "txid": "0a0704b85924ec2eece1243dfe5c970e87e3eff05a7886440288a0a4b53f748a",
+  "height": 568102,
+  "tx_index": 32,
+  "time": 1549221967,
+  "block_hash": "0000000000000000035b18b0fd87c76b01c7a872395e8c80686b1f962db494d6",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Peter 3:14 But and if ye suffer for righteousness' sake, happy are ye: and be not afraid of their terror, neither be troubled;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

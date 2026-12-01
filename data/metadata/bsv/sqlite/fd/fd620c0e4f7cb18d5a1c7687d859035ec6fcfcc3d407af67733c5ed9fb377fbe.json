@@ -1,0 +1,20 @@
+{
+  "txid": "fd620c0e4f7cb18d5a1c7687d859035ec6fcfcc3d407af67733c5ed9fb377fbe",
+  "height": 566999,
+  "tx_index": 14,
+  "time": 1548566835,
+  "block_hash": "0000000000000000014a5d218b2c7e875e733de7cb95acec200d103c0400a254",
+  "summary": {
+    "transactionBytes": 453,
+    "dataBytes": 217,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 20:19 Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

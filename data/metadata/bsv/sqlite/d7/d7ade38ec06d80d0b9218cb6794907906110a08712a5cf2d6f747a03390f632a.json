@@ -1,0 +1,49 @@
+{
+  "txid": "d7ade38ec06d80d0b9218cb6794907906110a08712a5cf2d6f747a03390f632a",
+  "height": 567444,
+  "tx_index": 186,
+  "time": 1548830572,
+  "block_hash": "000000000000000006963a184f93f62127da20733b4b92990734092a75caaa03",
+  "summary": {
+    "transactionBytes": 8356,
+    "dataBytes": 8112,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n# ===----------------------------------------------------------------------===\n\nSIGHASH_ALL          = 0x01\nSIGHASH_NONE         = 0x02\nSIGHASH_SINGLE       = 0x03\nSIGHASH_ANYONECANPAY = 0x80\n\nTX_NONSTANDARD = 'non-standard'\nTX_PUBKEY      = 'pubkey'\nTX_PUBKEYHASH  = 'pubkey-hash'\nTX_SCRIPTHASH  = 'script-hash'\nTX_MULTISIG    = 'multi-sig'\n\n# ===----------------------------------------------------------------------===\n\n# push value\nOP_0         = 0x00\nOP_FALSE     = OP_0\nOP_PUSHDATA1 = 0x4c\nOP_PUSHDATA2 = 0\ntext/x-python\nascii\nopcode.py",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/x-python",
+        "mimeSource": "declared",
+        "bytes": 8051,
+        "availableBytes": 8051,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "opcode.py"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/x-python",
+      "mimeSource": "declared",
+      "bytes": 8051,
+      "availableBytes": 8051,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "opcode.py",
+      "path": "data/artifacts/bsv/d7/d7ade38ec06d80d0b9218cb6794907906110a08712a5cf2d6f747a03390f632a-0-1.py.bin",
+      "sha256": "97ebcb0ea7e21acc6ebf65c687c82e3f6dad169e49e74606a303f4c4be2433b8"
+    }
+  ]
+}

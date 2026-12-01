@@ -1,0 +1,20 @@
+{
+  "txid": "861578f307c49cae29ecc4e66869e2ba1a383aae875c4495a6066058a3908a02",
+  "height": 568200,
+  "tx_index": 108,
+  "time": 1549282790,
+  "block_hash": "000000000000000000f702eee76d480319d88eb73e486f47e08cf20faca8a4db",
+  "summary": {
+    "transactionBytes": 403,
+    "dataBytes": 166,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 3:14 And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

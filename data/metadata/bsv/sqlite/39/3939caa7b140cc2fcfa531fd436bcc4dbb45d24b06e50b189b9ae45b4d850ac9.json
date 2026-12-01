@@ -1,0 +1,49 @@
+{
+  "txid": "3939caa7b140cc2fcfa531fd436bcc4dbb45d24b06e50b189b9ae45b4d850ac9",
+  "height": 567374,
+  "tx_index": 25,
+  "time": 1548786476,
+  "block_hash": "0000000000000000054e64cc4af43d85ce3ad54674a3feb9b53a66528f9ced71",
+  "summary": {
+    "transactionBytes": 2387,
+    "dataBytes": 2177,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nbinary\ncherrio.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 2117,
+        "availableBytes": 2117,
+        "complete": true,
+        "encoding": "binary",
+        "name": "cherrio.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 2117,
+      "availableBytes": 2117,
+      "complete": true,
+      "encoding": "binary",
+      "name": "cherrio.png",
+      "path": "data/artifacts/bsv/39/3939caa7b140cc2fcfa531fd436bcc4dbb45d24b06e50b189b9ae45b4d850ac9-0-1.png.bin",
+      "sha256": "85ebf1361cc298c9d86e2d2fca4df5e9beb1b5b345b21bb073f5e6e893d76298"
+    }
+  ]
+}

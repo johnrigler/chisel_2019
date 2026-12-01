@@ -1,0 +1,20 @@
+{
+  "txid": "4fe87e12555a154097089ef5fad73f774f1c561f5e5a0c40ab4892c7e691ad18",
+  "height": 567481,
+  "tx_index": 58,
+  "time": 1548849146,
+  "block_hash": "00000000000000000189f5667059fcce8f4a26bd09d80bd4a11ab8febb5a2a6a",
+  "summary": {
+    "transactionBytes": 344,
+    "dataBytes": 139,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "BIP62 and Schnorr: a new era in BCH privacy and smart contracting\nhttps://gist.github.com/markblundeberg/a3aba3c9d610e59c3c49199f697bc38b",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

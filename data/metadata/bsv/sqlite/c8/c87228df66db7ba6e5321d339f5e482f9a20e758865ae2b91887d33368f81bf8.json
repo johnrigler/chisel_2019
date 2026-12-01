@@ -1,0 +1,48 @@
+{
+  "txid": "c87228df66db7ba6e5321d339f5e482f9a20e758865ae2b91887d33368f81bf8",
+  "height": 567451,
+  "tx_index": 20,
+  "time": 1548833405,
+  "block_hash": "00000000000000000801913adf72026f367ec08d840a452af037188e2ebcada0",
+  "summary": {
+    "transactionBytes": 662,
+    "dataBytes": 451,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\t\t\t\t  DESMOND\n\t\t\t      (little louder)\n\t\t\tOK, Gordon.\n\n\t\t\t\t   COLE\n\t\t\tOREGON.  A YOUNG GIRL HAS BEEN\n\t\t\tMURDERED.  SEVENTEEN YEARS OLD.\n\t\t\tNAMED TERESA BANKS.\n\n\t\t\t\t  DESMOND\n\t\t\t\t(very loud)\n\t\t\tOkay, Gordon!!!\n\n\tDesmond electronically lowers the aerial adjusting the volume.\n\n\t\t\t\t   COLE\n\t\t\tGOT A MAP OF THE ENVIRONS OF THE\n\t\t\tYAKIMA INDIAN RESERVATION WITH\n\t\t\tYOUR NAME ON IT.  BETTER BRING A\n\t\t\tPOLE.\n\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 402,
+        "availableBytes": 402,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 402,
+      "availableBytes": 402,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/c8/c87228df66db7ba6e5321d339f5e482f9a20e758865ae2b91887d33368f81bf8-0-1.txt.bin",
+      "sha256": "dac94b58f2d837f9d390e3a36ecc1687f3c47944a4743abd24ccc2abcbc1a782"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "422f84c23f0aa2663c6205040ac9669d56eacd6bb75f4c2b4433e9d234aa3ef1",
+  "height": 567329,
+  "tx_index": 52,
+  "time": 1548759109,
+  "block_hash": "000000000000000000281a9f8a445af3c065bf941e805c40071f365e59a2a0b4",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: making a computer that can read, process, and display bytes while somehow being unable to write them is just strictly impossible",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

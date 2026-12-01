@@ -1,0 +1,20 @@
+{
+  "txid": "72f20abccf81c464485bb6fa57e7e17890f2280149bacac7cc4804de6d431f24",
+  "height": 566595,
+  "tx_index": 25,
+  "time": 1548320150,
+  "block_hash": "0000000000000000001ce21e84474b07b24651d7c139190b3c272a35f4dcc747",
+  "summary": {
+    "transactionBytes": 340,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Question: Q2 data uploads are prices in sat/byte, what if bsv price goes really high? How can a normal person pay for data upload then?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

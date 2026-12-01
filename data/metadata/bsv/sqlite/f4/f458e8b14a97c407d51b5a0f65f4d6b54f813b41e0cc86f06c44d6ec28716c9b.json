@@ -1,0 +1,48 @@
+{
+  "txid": "f458e8b14a97c407d51b5a0f65f4d6b54f813b41e0cc86f06c44d6ec28716c9b",
+  "height": 568399,
+  "tx_index": 53,
+  "time": 1549394227,
+  "block_hash": "000000000000000006a2c26261d550718c41cf24d65222fd158d0454af7685e1",
+  "summary": {
+    "transactionBytes": 509,
+    "dataBytes": 265,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n\n <audio controls loop>\n  <source src=\"https://www.bico.media/261222f297180b81877b795361ac21b740cb45591cd03bc07b12e8d6fe30cac2.mp3\" type=\"audio/mpeg\">\n  Your browser does not support the audio element.\n</audio> \ntext/html\nutf8\nbucket1",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 211,
+        "availableBytes": 211,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "bucket1"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 211,
+      "availableBytes": 211,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "bucket1",
+      "path": "data/artifacts/bsv/f4/f458e8b14a97c407d51b5a0f65f4d6b54f813b41e0cc86f06c44d6ec28716c9b-0-1.html.bin",
+      "sha256": "ab9b293772d0825f91f21bfe481391cca13c10026bda0ab895f897bc027777d1"
+    }
+  ]
+}

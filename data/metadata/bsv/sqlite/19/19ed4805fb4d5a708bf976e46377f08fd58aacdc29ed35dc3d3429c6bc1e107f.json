@@ -1,0 +1,20 @@
+{
+  "txid": "19ed4805fb4d5a708bf976e46377f08fd58aacdc29ed35dc3d3429c6bc1e107f",
+  "height": 567166,
+  "tx_index": 22,
+  "time": 1548655912,
+  "block_hash": "000000000000000001a03e5aa9dd202701653f6df21cf8b362b203d4ca432def",
+  "summary": {
+    "transactionBytes": 374,
+    "dataBytes": 138,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:8 But Elymas the sorcerer (for so is his name by interpretation) withstood them, seeking to turn away the deputy from the faith.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

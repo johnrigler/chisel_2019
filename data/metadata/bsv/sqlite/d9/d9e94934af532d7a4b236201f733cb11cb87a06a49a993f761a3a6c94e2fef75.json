@@ -1,0 +1,20 @@
+{
+  "txid": "d9e94934af532d7a4b236201f733cb11cb87a06a49a993f761a3a6c94e2fef75",
+  "height": 568210,
+  "tx_index": 57,
+  "time": 1549289647,
+  "block_hash": "00000000000000000660ba4a5c2282d16110593d4fb3d26441090aa985dca5f3",
+  "summary": {
+    "transactionBytes": 400,
+    "dataBytes": 163,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Rev 5:12 Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

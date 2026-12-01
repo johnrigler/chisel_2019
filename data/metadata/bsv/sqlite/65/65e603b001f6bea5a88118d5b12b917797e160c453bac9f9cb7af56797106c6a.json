@@ -1,0 +1,20 @@
+{
+  "txid": "65e603b001f6bea5a88118d5b12b917797e160c453bac9f9cb7af56797106c6a",
+  "height": 568150,
+  "tx_index": 30,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 455,
+    "dataBytes": 219,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 4:3 And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God: and this is that spirit of antichrist, whereof ye have heard that it should come; and even now already is it in ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

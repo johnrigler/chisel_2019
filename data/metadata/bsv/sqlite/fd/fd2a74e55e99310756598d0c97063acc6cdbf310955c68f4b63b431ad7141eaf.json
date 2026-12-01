@@ -1,0 +1,20 @@
+{
+  "txid": "fd2a74e55e99310756598d0c97063acc6cdbf310955c68f4b63b431ad7141eaf",
+  "height": 567754,
+  "tx_index": 18,
+  "time": 1549008187,
+  "block_hash": "00000000000000000545f7db50ce1dc1c7d04c34904c8962263538d15dd58c50",
+  "summary": {
+    "transactionBytes": 402,
+    "dataBytes": 165,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Eph 4:28 Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

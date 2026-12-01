@@ -1,0 +1,21 @@
+{
+  "txid": "9571f4dc835d8a4e261298bab80f12c053b497ed5a12eae2d2b0972054d30e79",
+  "height": 566935,
+  "tx_index": 11,
+  "time": 1548519711,
+  "block_hash": "000000000000000001d55200f67b23f3a99693f4bff558c5480acdd4918f2a08",
+  "summary": {
+    "transactionBytes": 5008,
+    "dataBytes": 4766,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": ">From nowhere@bsu-cs.bsu.edu Tue Aug 17 15:28:39 1993\nReturn-Path: <nowhere@bsu-cs.bsu.edu>\nReceived: from bsu-cs.bsu.edu ([147.226.112.101]) by hemp-imi.hep.anl.gov.noname (4.1/SMI-4.1)\n\tid AA01228; Tue, 17 Aug 93 15:28:35 CDT\nReceived: by bsu-cs.bsu.edu (5.57/Ultrix3.0-C)\n\tid AA07310; Tue, 17 Aug 93 15:32:24 -0500\nDate: Tue, 17 Aug 93 15:32:24 -0500\nMessage-Id: <9308172032.AA07310@bsu-cs.bsu.edu>\nFrom: Anonymous <nowhere@bsu-cs.bsu.edu>\nTo: EDITED\nX-Remailed-By: Anonymous <nowhere@bsu-cs.bsu.edu>\nX-Ttl: 0",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

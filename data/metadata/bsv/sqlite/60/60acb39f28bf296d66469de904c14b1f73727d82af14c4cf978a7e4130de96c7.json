@@ -1,0 +1,20 @@
+{
+  "txid": "60acb39f28bf296d66469de904c14b1f73727d82af14c4cf978a7e4130de96c7",
+  "height": 568235,
+  "tx_index": 25,
+  "time": 1549307527,
+  "block_hash": "0000000000000000068fae833c7b55a44637499995ffb88896e11df4adaa5c47",
+  "summary": {
+    "transactionBytes": 417,
+    "dataBytes": 213,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "You must survive, no matter the cost.  Why? Here's my answer: (A work in progress)\nhttps://docs.google.com/document/d/e/2PACX-1vRxEnknwb69JwYaxcWQGHYqt4JgtTb5Km6Yj6_TYeZHadrFSXKMG7QlcmaULqZEXxOHgJBVVTUT33lu/pub ",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

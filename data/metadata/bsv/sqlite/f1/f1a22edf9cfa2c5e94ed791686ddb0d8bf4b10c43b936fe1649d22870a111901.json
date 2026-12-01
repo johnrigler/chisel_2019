@@ -1,0 +1,20 @@
+{
+  "txid": "f1a22edf9cfa2c5e94ed791686ddb0d8bf4b10c43b936fe1649d22870a111901",
+  "height": 567862,
+  "tx_index": 13,
+  "time": 1549081492,
+  "block_hash": "000000000000000004b5fa39ea7fdc3615b319f289a97e066d0cc65058602ef6",
+  "summary": {
+    "transactionBytes": 442,
+    "dataBytes": 206,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 Thess 3:6 Now we command you, brethren, in the name of our Lord Jesus Christ, that ye withdraw yourselves from every brother that walketh disorderly, and not after the tradition which he received of us.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

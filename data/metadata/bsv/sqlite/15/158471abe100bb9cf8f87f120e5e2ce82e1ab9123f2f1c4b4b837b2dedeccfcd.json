@@ -1,0 +1,49 @@
+{
+  "txid": "158471abe100bb9cf8f87f120e5e2ce82e1ab9123f2f1c4b4b837b2dedeccfcd",
+  "height": 568728,
+  "tx_index": 75,
+  "time": 1549604505,
+  "block_hash": "00000000000000000619894bb5ba6cadfde4a363463ad61eb2a85204597d1379",
+  "summary": {
+    "transactionBytes": 1369,
+    "dataBytes": 1124,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nascii\nfuckponies.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 1062,
+        "availableBytes": 1062,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "fuckponies.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 1062,
+      "availableBytes": 1062,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "fuckponies.png",
+      "path": "data/artifacts/bsv/15/158471abe100bb9cf8f87f120e5e2ce82e1ab9123f2f1c4b4b837b2dedeccfcd-0-1.png.bin",
+      "sha256": "4e2f66f623bfd9249c1f299b2d6eb35e203dccafa730154e6ccfa964985ccf41"
+    }
+  ]
+}

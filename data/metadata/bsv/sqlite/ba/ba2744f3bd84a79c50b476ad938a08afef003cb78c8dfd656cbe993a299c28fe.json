@@ -1,0 +1,20 @@
+{
+  "txid": "ba2744f3bd84a79c50b476ad938a08afef003cb78c8dfd656cbe993a299c28fe",
+  "height": 567172,
+  "tx_index": 24,
+  "time": 1548659509,
+  "block_hash": "00000000000000000273ae5ac4568c6de3afa6fe256bb2605b0d2eec2e1279b5",
+  "summary": {
+    "transactionBytes": 440,
+    "dataBytes": 204,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:27 For they that dwell at Jerusalem, and their rulers, because they knew him not, nor yet the voices of the prophets which are read every sabbath day, they have fulfilled them in condemning him.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

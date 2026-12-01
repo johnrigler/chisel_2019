@@ -1,0 +1,20 @@
+{
+  "txid": "abf77dd208256f30063e8bdbe1160d15b6f6f99f465fd68ff158650d0cf72cd9",
+  "height": 566554,
+  "tx_index": 26,
+  "time": 1548292101,
+  "block_hash": "0000000000000000010dd397fd84fa14771112988128bbad25e00bf801174651",
+  "summary": {
+    "transactionBytes": 344,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: soon we'll have agent friends like Eli but instead of any particular server we can put in BSV and they'll rent their own servers",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

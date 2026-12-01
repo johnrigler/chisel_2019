@@ -1,0 +1,48 @@
+{
+  "txid": "766dffc6fac2c14b941c96a6c0e88d8c413123da0816db4f41cd58ccab964395",
+  "height": 567453,
+  "tx_index": 19,
+  "time": 1548835052,
+  "block_hash": "000000000000000004720b5a15d9283ec84f714fd6e3eead82d5ce606cf9af4c",
+  "summary": {
+    "transactionBytes": 816,
+    "dataBytes": 605,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nON LIL BLINKING BOTH EYES\n\n\t\t\t\t  DESMOND\n\t\t\tBoth eyes blinking means there is going\n\t\t\tto be trouble higher up...  the eyes of the\n\t\t\tlocal authority.  A sheriff and a deputy.\n\t\t\tThat would be my guess.  Two of the\n\t\t\tlocal law enforcers are going to be a\n\t\t\tproblem.\n\n\tON LIL PUTTING ONE HAND IN HER POCKET AND ONE IN A FIST\n\n\t\t\t    DESMOND (continued)\n\t\t\tIf you noticed she had one hand in her\n\t\t\tpocket which means they are hiding\n\t\t\tsomething, and the other hand made a\n\t\t\tfist which means they are going to \ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 556,
+        "availableBytes": 556,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 556,
+      "availableBytes": 556,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/76/766dffc6fac2c14b941c96a6c0e88d8c413123da0816db4f41cd58ccab964395-0-1.txt.bin",
+      "sha256": "71d4d3558d4de00642c9a7a4f13531228e48b698f96fb27dbf0b5d5d349db1ce"
+    }
+  ]
+}

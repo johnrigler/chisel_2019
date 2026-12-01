@@ -1,0 +1,20 @@
+{
+  "txid": "24ad7763767c6767d1409830fef34c35a2f18bb9c1808922291f8696f3674aa6",
+  "height": 567553,
+  "tx_index": 30,
+  "time": 1548889520,
+  "block_hash": "000000000000000006a98994b8a2ef48e8004351b54b55cb971c4b461e95530a",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 143,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 Cor 12:12 For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

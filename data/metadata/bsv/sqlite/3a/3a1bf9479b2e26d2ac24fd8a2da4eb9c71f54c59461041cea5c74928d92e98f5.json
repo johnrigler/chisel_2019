@@ -1,0 +1,20 @@
+{
+  "txid": "3a1bf9479b2e26d2ac24fd8a2da4eb9c71f54c59461041cea5c74928d92e98f5",
+  "height": 568166,
+  "tx_index": 8,
+  "time": 1549261284,
+  "block_hash": "00000000000000000267a8c3bd6d2783fa94efa1ee27fb2c0197d0efcba3662d",
+  "summary": {
+    "transactionBytes": 365,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "2 John 1:4 I rejoiced greatly that I found of thy children walking in truth, as we have received a commandment from the Father.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

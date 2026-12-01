@@ -1,0 +1,20 @@
+{
+  "txid": "728f83ffb52d13134c54969c22cf9ecd5a0c8cc0e350ab2662944952d3282789",
+  "height": 566740,
+  "tx_index": 227,
+  "time": 1548400624,
+  "block_hash": "0000000000000000061e1e6b545d87e850c22c17fbac3f0a119437672e35a601",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 24:7 Saying, The Son of man must be delivered into the hands of sinful men, and be crucified, and the third day rise again.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

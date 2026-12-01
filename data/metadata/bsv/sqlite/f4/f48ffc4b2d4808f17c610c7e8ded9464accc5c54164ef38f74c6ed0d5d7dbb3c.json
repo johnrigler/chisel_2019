@@ -1,0 +1,20 @@
+{
+  "txid": "f48ffc4b2d4808f17c610c7e8ded9464accc5c54164ef38f74c6ed0d5d7dbb3c",
+  "height": 566826,
+  "tx_index": 6,
+  "time": 1548453257,
+  "block_hash": "0000000000000000011fed185d3b120c4708b1789ee0f5a16b8cf54c8123991e",
+  "summary": {
+    "transactionBytes": 389,
+    "dataBytes": 152,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 6:42 And they said, Is not this Jesus, the son of Joseph, whose father and mother we know? how is it then that he saith, I came down from heaven?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

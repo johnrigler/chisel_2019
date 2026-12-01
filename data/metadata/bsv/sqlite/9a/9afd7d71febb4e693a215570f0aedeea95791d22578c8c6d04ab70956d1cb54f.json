@@ -1,0 +1,20 @@
+{
+  "txid": "9afd7d71febb4e693a215570f0aedeea95791d22578c8c6d04ab70956d1cb54f",
+  "height": 566521,
+  "tx_index": 31,
+  "time": 1548267954,
+  "block_hash": "00000000000000000485bfd21d7084c29bd129dfd868064282855442941221fc",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 172,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "This bitchat app is just one application of Bitpipe.\r\n\r\nWith Bitpipe, (combined with bitsocket/bitdb) you can easily build:\r\n\r\n1. AI chatbots.\r\n2. a MUD game.\r\n3. whatever.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

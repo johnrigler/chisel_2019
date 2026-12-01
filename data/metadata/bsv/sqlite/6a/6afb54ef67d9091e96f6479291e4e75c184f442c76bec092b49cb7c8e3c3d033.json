@@ -1,0 +1,20 @@
+{
+  "txid": "6afb54ef67d9091e96f6479291e4e75c184f442c76bec092b49cb7c8e3c3d033",
+  "height": 567260,
+  "tx_index": 35,
+  "time": 1548714145,
+  "block_hash": "000000000000000003ea2b83206d971a07d380b63e9948475905a54213277295",
+  "summary": {
+    "transactionBytes": 451,
+    "dataBytes": 214,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 21:26 Then Paul took the men, and the next day purifying himself with them entered into the temple, to signify the accomplishment of the days of purification, until that an offering should be offered for ...",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "06e19641aaa294973a7d35f3c265994e28b3ffb18fcc6328625ae2470690662d",
+  "height": 567174,
+  "tx_index": 13,
+  "time": 1548660440,
+  "block_hash": "00000000000000000294da9e0afe21aff248989ec6805a165a7c7d4b629dd9ed",
+  "summary": {
+    "transactionBytes": 367,
+    "dataBytes": 130,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 13:38 Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

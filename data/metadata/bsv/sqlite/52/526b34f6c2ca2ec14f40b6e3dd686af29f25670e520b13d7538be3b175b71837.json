@@ -1,0 +1,20 @@
+{
+  "txid": "526b34f6c2ca2ec14f40b6e3dd686af29f25670e520b13d7538be3b175b71837",
+  "height": 568957,
+  "tx_index": 125,
+  "time": 1549737533,
+  "block_hash": "000000000000000007583f94f494a906837fa65572c0a09d711c9f988b2c0dbd",
+  "summary": {
+    "transactionBytes": 379,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "#metanet Amrita: All of this is working on javascript from my edge caching right now, so we don't have to use node or anything to program now",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

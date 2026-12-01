@@ -1,0 +1,20 @@
+{
+  "txid": "35f259338bf8a7acc8ebb9b017ba89768edc27c7708a36e55ab28167be418974",
+  "height": 566603,
+  "tx_index": 111,
+  "time": 1548326823,
+  "block_hash": "000000000000000004d64aa1513d0b97f95eaad422cf0681c29f2df4c2e3060b",
+  "summary": {
+    "transactionBytes": 345,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Question: Oh I need to install a LN node before? Is this difficult? I don't want to, can't you just sent via Bitcoin? Aren't you independent?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

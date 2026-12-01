@@ -1,0 +1,20 @@
+{
+  "txid": "db27274bb868b6af473caa32790245901a2546c74e0ea3da6edb0911c94bd3be",
+  "height": 567494,
+  "tx_index": 113,
+  "time": 1548854569,
+  "block_hash": "0000000000000000046b21724cdb0f9865dc32800f4274840c0fe39149455866",
+  "summary": {
+    "transactionBytes": 345,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "I don't think you comprehend the implications of using a payment system like Bitcoin as universal storage.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

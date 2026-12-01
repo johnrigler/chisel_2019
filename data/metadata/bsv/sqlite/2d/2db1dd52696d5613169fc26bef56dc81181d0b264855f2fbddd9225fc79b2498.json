@@ -1,0 +1,20 @@
+{
+  "txid": "2db1dd52696d5613169fc26bef56dc81181d0b264855f2fbddd9225fc79b2498",
+  "height": 568150,
+  "tx_index": 11,
+  "time": 1549253353,
+  "block_hash": "000000000000000000a87cc2c5045189dfa1c372a917e4b14ab9adcc8451cd85",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 188,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "1 John 3:8 He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "baab556a8501c9cb6a7d7e82fbf8df708f752a3b87b635cc6eb3e4305f83f688",
+  "height": 567192,
+  "tx_index": 22,
+  "time": 1548670353,
+  "block_hash": "0000000000000000009ebcc6246e397682cec3c44b7a40f94e20e49e4da5784e",
+  "summary": {
+    "transactionBytes": 378,
+    "dataBytes": 142,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:10 Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

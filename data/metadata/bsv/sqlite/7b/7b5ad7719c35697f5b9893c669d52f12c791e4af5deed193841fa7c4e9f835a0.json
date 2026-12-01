@@ -1,0 +1,48 @@
+{
+  "txid": "7b5ad7719c35697f5b9893c669d52f12c791e4af5deed193841fa7c4e9f835a0",
+  "height": 568305,
+  "tx_index": 49,
+  "time": 1549348146,
+  "block_hash": "000000000000000000466b838e68d3b3665bcf58112c1c1d58baa9fd95cf0b11",
+  "summary": {
+    "transactionBytes": 517,
+    "dataBytes": 274,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\n<html>\n<head>\n<style>\nhtml {\n  height: 100%;\n  width: 100%;\n  overflow: hidden;\n}\nbody {\n  height: 100%;\n  width: 100%;\n  overflow: auto;\n  display: flex;\n  margin: 0;\n}\n.hidden {\n  display: none;\n} \ntext/html\nutf8\ndatapay-sample-bitindex.html",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/html",
+        "mimeSource": "declared",
+        "bytes": 199,
+        "availableBytes": 199,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "datapay-sample-bitindex.html"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/html",
+      "mimeSource": "declared",
+      "bytes": 199,
+      "availableBytes": 199,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "datapay-sample-bitindex.html",
+      "path": "data/artifacts/bsv/7b/7b5ad7719c35697f5b9893c669d52f12c791e4af5deed193841fa7c4e9f835a0-0-1.html.bin",
+      "sha256": "295155e5616195cc9040bcb08bf3055e38479657911c8f2f040df2cf5058a96b"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "txid": "a8fc942dbafc2e7cbb0737c8e7d7785cdaca90d1998f404d0fcfaa95416869a7",
+  "height": 566790,
+  "tx_index": 42,
+  "time": 1548435710,
+  "block_hash": "000000000000000005ede2dd7434a48a51230ab26995ef0f30e1fa3b157aaa02",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 131,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "mungojelly: it's as simple as deciding on a protocol for how to say the coordinates of something, and then we can start making maps",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

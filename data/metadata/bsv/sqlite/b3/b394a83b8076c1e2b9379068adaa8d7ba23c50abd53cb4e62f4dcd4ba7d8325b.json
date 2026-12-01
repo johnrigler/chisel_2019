@@ -1,0 +1,49 @@
+{
+  "txid": "b394a83b8076c1e2b9379068adaa8d7ba23c50abd53cb4e62f4dcd4ba7d8325b",
+  "height": 567260,
+  "tx_index": 55,
+  "time": 1548714145,
+  "block_hash": "000000000000000003ea2b83206d971a07d380b63e9948475905a54213277295",
+  "summary": {
+    "transactionBytes": 45949,
+    "dataBytes": 45590,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/gif\nbinary\nLl5U.gif",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/gif",
+        "mimeSource": "declared",
+        "bytes": 45533,
+        "availableBytes": 45533,
+        "complete": true,
+        "encoding": "binary",
+        "name": "Ll5U.gif"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/gif",
+      "mimeSource": "declared",
+      "bytes": 45533,
+      "availableBytes": 45533,
+      "complete": true,
+      "encoding": "binary",
+      "name": "Ll5U.gif",
+      "path": "data/artifacts/bsv/b3/b394a83b8076c1e2b9379068adaa8d7ba23c50abd53cb4e62f4dcd4ba7d8325b-0-1.gif.bin",
+      "sha256": "814a28e18ee806b57c9d1fc0b29e129a7b83951fbd60761bb67098ed5b5a5ee1"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "txid": "d9da8e462a306f97dc4f4b3f9d35aa591318f5a0b81aae78b93b8e3819ccd32a",
+  "height": 568642,
+  "tx_index": 266,
+  "time": 1549548198,
+  "block_hash": "0000000000000000038be8b36f8a11b90f469c67120ecd8f537f23dc7210869c",
+  "summary": {
+    "transactionBytes": 590,
+    "dataBytes": 379,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nIl est de plus en plus claire que Bitcoin est une solution révolutionnaire dans le domaine de l'informatique en ce qui concerne le stockage de données.\nC'est aussi un système économique complet qui rendra nos gouvernements et nos banques plus transparentes.\nBref, nous avons enfin une monnaie mondiale juste et équitable.\ntext/plain\nutf8\nTrick",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 326,
+        "availableBytes": 326,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "Trick"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 326,
+      "availableBytes": 326,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "Trick",
+      "path": "data/artifacts/bsv/d9/d9da8e462a306f97dc4f4b3f9d35aa591318f5a0b81aae78b93b8e3819ccd32a-0-1.txt.bin",
+      "sha256": "50ee05783232eadd4eb784cf028addb6d58e8b88b7f997362f47dd70467faa1b"
+    }
+  ]
+}

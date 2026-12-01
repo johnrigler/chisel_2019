@@ -1,0 +1,20 @@
+{
+  "txid": "7c5bfb26f36c4629624cb98a897c6293e319005d96d88c063f0229a9ee14e653",
+  "height": 566688,
+  "tx_index": 60,
+  "time": 1548369170,
+  "block_hash": "000000000000000001cbeff894f6312552388796708e2d9db90e21e62f5ccd9a",
+  "summary": {
+    "transactionBytes": 438,
+    "dataBytes": 201,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 21:12 But before all these, they shall lay their hands on you, and persecute you, delivering you up to the synagogues, and into prisons, being brought before kings and rulers for my name's sake.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

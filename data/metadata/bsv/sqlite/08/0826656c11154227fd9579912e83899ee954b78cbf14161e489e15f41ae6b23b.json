@@ -1,0 +1,20 @@
+{
+  "txid": "0826656c11154227fd9579912e83899ee954b78cbf14161e489e15f41ae6b23b",
+  "height": 566891,
+  "tx_index": 52,
+  "time": 1548486882,
+  "block_hash": "00000000000000000735e8370ddfb3a7a99c46b0ae57eff7966d3911119f0db9",
+  "summary": {
+    "transactionBytes": 398,
+    "dataBytes": 162,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 10:1 Verily, verily, I say unto you, He that entereth not by the door into the sheepfold, but climbeth up some other way, the same is a thief and a robber.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

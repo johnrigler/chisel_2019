@@ -1,0 +1,49 @@
+{
+  "txid": "87ea0df49d4265be40337e09cf4df2866e9f2a86ccbbafe3e7d24979e5fb26ae",
+  "height": 567458,
+  "tx_index": 32,
+  "time": 1548837110,
+  "block_hash": "000000000000000004774870003b643966a3d1894373ef299a64b154a2617106",
+  "summary": {
+    "transactionBytes": 15001,
+    "dataBytes": 14756,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nimage/png\nascii\nScreenshot from 2019-01-27 22.59.51.png",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "image/png",
+        "mimeSource": "declared",
+        "bytes": 14669,
+        "availableBytes": 14669,
+        "complete": true,
+        "encoding": "ascii",
+        "name": "Screenshot from 2019-01-27 22.59.51.png"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "image/png",
+      "mimeSource": "declared",
+      "bytes": 14669,
+      "availableBytes": 14669,
+      "complete": true,
+      "encoding": "ascii",
+      "name": "Screenshot from 2019-01-27 22.59.51.png",
+      "path": "data/artifacts/bsv/87/87ea0df49d4265be40337e09cf4df2866e9f2a86ccbbafe3e7d24979e5fb26ae-0-1.png.bin",
+      "sha256": "ff03d82c64e57dd8628ac607579a49576e5896bb446c52195fd6d6b2d0dcaf9c"
+    }
+  ]
+}

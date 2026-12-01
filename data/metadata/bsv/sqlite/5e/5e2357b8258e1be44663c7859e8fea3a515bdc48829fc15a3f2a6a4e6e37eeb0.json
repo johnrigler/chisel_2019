@@ -1,0 +1,20 @@
+{
+  "txid": "5e2357b8258e1be44663c7859e8fea3a515bdc48829fc15a3f2a6a4e6e37eeb0",
+  "height": 566943,
+  "tx_index": 55,
+  "time": 1548526884,
+  "block_hash": "0000000000000000057dd6070cd476d7ba7894d17c51fe1ec14edb49440477d7",
+  "summary": {
+    "transactionBytes": 377,
+    "dataBytes": 141,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 14:31 But that the world may know that I love the Father; and as the Father gave me commandment, even so I do. Arise, let us go hence.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

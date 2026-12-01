@@ -1,0 +1,20 @@
+{
+  "txid": "d59491fc34ef49b4c039e25ff50307d3b389c9d9a4e697d4fc3d49c570789f2d",
+  "height": 566900,
+  "tx_index": 24,
+  "time": 1548493826,
+  "block_hash": "000000000000000000d64f61cf68c9c518b9d283e6b3987ed94c3cbbb174fd99",
+  "summary": {
+    "transactionBytes": 376,
+    "dataBytes": 140,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "John 10:36 Say ye of him, whom the Father hath sanctified, and sent into the world, Thou blasphemest; because I said, I am the Son of God?",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

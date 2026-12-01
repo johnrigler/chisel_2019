@@ -1,0 +1,20 @@
+{
+  "txid": "87b855794dfa15dc25fbd057e1f671241f8bca3ee6119352d1ebb6853e718436",
+  "height": 567445,
+  "tx_index": 29,
+  "time": 1548830990,
+  "block_hash": "00000000000000000288d8289004ab00059fcf119e99a5ec7b0ab8879c6c5f96",
+  "summary": {
+    "transactionBytes": 390,
+    "dataBytes": 151,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "derekm: Here Alexander Stepanov surveys the history of the greatest common divisor as an 2,000 year old generic algorithm: https://youtu.be/fanm5y00joc",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

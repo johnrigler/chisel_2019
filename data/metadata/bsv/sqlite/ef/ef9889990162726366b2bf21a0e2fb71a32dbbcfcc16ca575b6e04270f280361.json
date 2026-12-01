@@ -1,0 +1,21 @@
+{
+  "txid": "ef9889990162726366b2bf21a0e2fb71a32dbbcfcc16ca575b6e04270f280361",
+  "height": 567780,
+  "tx_index": 125,
+  "time": 1549021504,
+  "block_hash": "00000000000000000515159a9a875480f36cc1f1a05c36e80f725c2ac4a64ef7",
+  "summary": {
+    "transactionBytes": 8679,
+    "dataBytes": 8471,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "transaction-size",
+      "data-output"
+    ],
+    "opReturnText": "The Bank of International Settlement (BIS), sometimes dubbed the „Central Bank of the Central Bank“, released a paper about the „Doomsday Economy of Bitcoin.“ It claims that Bitcoin can‘t be secure longterm; in the future transactions will need months to reach a state of finality.\n\nThe paper has some weaknesses – it misses important details, plays up hypothesis as facts, isolates mathematics from the economic and legal context – but it states an enlightening thesis: A transaction can only be c",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

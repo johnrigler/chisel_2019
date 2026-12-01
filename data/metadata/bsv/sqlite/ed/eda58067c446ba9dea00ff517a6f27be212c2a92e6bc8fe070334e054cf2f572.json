@@ -1,0 +1,20 @@
+{
+  "txid": "eda58067c446ba9dea00ff517a6f27be212c2a92e6bc8fe070334e054cf2f572",
+  "height": 566611,
+  "tx_index": 30,
+  "time": 1548330409,
+  "block_hash": "000000000000000002c58bb22177bf4044e810f459683a2e118cec52f7a42ebf",
+  "summary": {
+    "transactionBytes": 364,
+    "dataBytes": 128,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 16:6 And he said, An hundred measures of oil. And he said unto him, Take thy bill, and sit down quickly, and write fifty.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

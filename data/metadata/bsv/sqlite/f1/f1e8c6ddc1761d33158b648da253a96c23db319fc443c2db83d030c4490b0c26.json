@@ -1,0 +1,48 @@
+{
+  "txid": "f1e8c6ddc1761d33158b648da253a96c23db319fc443c2db83d030c4490b0c26",
+  "height": 567471,
+  "tx_index": 11,
+  "time": 1548843733,
+  "block_hash": "00000000000000000837662ac6f1e030d506e7869fad074c5db277fa8d05a56d",
+  "summary": {
+    "transactionBytes": 800,
+    "dataBytes": 589,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "19HxigV4QyBv3tHpQVcUEQyq1pzZVdoAut\nCliff, still holding his nose, appears just behind Desmond, who turns\n\tto him.\n\n\t\t\t    DESMOND (continued)\n\t\t\tThat's all right, Deputy, Sheriff Cable\n\t\t\tcan take it from here\n\n\tCable signals Cliff to leave.\n\n\t\t\t    DESMOND (continued)\n\t\t\tI'm here to investigate the murder of\n\t\t\tTeresa Banks.\n\n\t\t\t\t   CABLE\n\t\t\tWell, little fella, we don't need any\n\t\t\toutside help here.  I don't like you\n\t\t\tpeople sniffin' around my neck of the\n\t\t\twoods.  In fact, when the state boys\n\t\t\tcalled me about a \"J. Edgar\" coming up I\ntext/plain\nutf8",
+    "coinbase": false,
+    "files": [
+      {
+        "protocol": "B",
+        "output": 0,
+        "part": 1,
+        "mime": "text/plain",
+        "mimeSource": "declared",
+        "bytes": 540,
+        "availableBytes": 540,
+        "complete": true,
+        "encoding": "utf8",
+        "name": "\u0000"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "protocol": "B",
+      "output": 0,
+      "part": 1,
+      "mime": "text/plain",
+      "mimeSource": "declared",
+      "bytes": 540,
+      "availableBytes": 540,
+      "complete": true,
+      "encoding": "utf8",
+      "name": "\u0000",
+      "path": "data/artifacts/bsv/f1/f1e8c6ddc1761d33158b648da253a96c23db319fc443c2db83d030c4490b0c26-0-1.txt.bin",
+      "sha256": "552823e77724304d5a5466db4388910132acc112bf9622cbf816d889a8a7fd32"
+    }
+  ]
+}

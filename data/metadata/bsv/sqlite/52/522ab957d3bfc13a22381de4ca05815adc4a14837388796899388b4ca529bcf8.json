@@ -1,0 +1,20 @@
+{
+  "txid": "522ab957d3bfc13a22381de4ca05815adc4a14837388796899388b4ca529bcf8",
+  "height": 567192,
+  "tx_index": 24,
+  "time": 1548670353,
+  "block_hash": "0000000000000000009ebcc6246e397682cec3c44b7a40f94e20e49e4da5784e",
+  "summary": {
+    "transactionBytes": 405,
+    "dataBytes": 169,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 15:12 Then all the multitude kept silence, and gave audience to Barnabas and Paul, declaring what miracles and wonders God had wrought among the Gentiles by them.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

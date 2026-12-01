@@ -1,0 +1,20 @@
+{
+  "txid": "70bc5d08635ac4f5078fa3a6c89fbf5151a9c25490863e2cbf8f07d7a962143f",
+  "height": 567359,
+  "tx_index": 75,
+  "time": 1548779093,
+  "block_hash": "0000000000000000033215129c876a35b980141db6fc30a12d882a410cee5ee5",
+  "summary": {
+    "transactionBytes": 424,
+    "dataBytes": 218,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Nope. Fair values are hard to manipulate because they are intrinsic to the coin. How can you manipulate the avg tx amt on an entire chain? The total velocity? You'd have to be the only",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

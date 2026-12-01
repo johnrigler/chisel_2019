@@ -1,0 +1,20 @@
+{
+  "txid": "a90820cbea8b58c39edf635bd9c9eac0418b1a9d6357f8e7326a31196122b556",
+  "height": 567959,
+  "tx_index": 27,
+  "time": 1549135372,
+  "block_hash": "000000000000000002bc8cdee2ec4ae395950bff2eaee546b95b844227c5acde",
+  "summary": {
+    "transactionBytes": 366,
+    "dataBytes": 129,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Heb 1:10 And, Thou, Lord, in the beginning hast laid the foundation of the earth; and the heavens are the works of thine hands:",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

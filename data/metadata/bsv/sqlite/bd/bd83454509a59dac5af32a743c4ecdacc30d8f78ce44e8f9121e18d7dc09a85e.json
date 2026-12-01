@@ -1,0 +1,20 @@
+{
+  "txid": "bd83454509a59dac5af32a743c4ecdacc30d8f78ce44e8f9121e18d7dc09a85e",
+  "height": 567120,
+  "tx_index": 47,
+  "time": 1548632211,
+  "block_hash": "00000000000000000211683b11a5575f2e2073ac56233fc8494bff1dc7b6ae08",
+  "summary": {
+    "transactionBytes": 369,
+    "dataBytes": 133,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Acts 9:19 And when he had received meat, he was strengthened. Then was Saul certain days with the disciples which were at Damascus.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}

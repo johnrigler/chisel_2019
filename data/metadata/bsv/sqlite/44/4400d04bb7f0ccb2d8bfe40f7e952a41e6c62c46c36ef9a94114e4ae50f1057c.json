@@ -1,0 +1,20 @@
+{
+  "txid": "4400d04bb7f0ccb2d8bfe40f7e952a41e6c62c46c36ef9a94114e4ae50f1057c",
+  "height": 566567,
+  "tx_index": 144,
+  "time": 1548298913,
+  "block_hash": "00000000000000000165c4d5eddfb26830f1f4620ea9f8fa20053c0df6415831",
+  "summary": {
+    "transactionBytes": 372,
+    "dataBytes": 135,
+    "dataComplete": true,
+    "dataOutputs": 1,
+    "selectionReasons": [
+      "data-output"
+    ],
+    "opReturnText": "Luke 11:48 Truly ye bear witness that ye allow the deeds of your fathers: for they indeed killed them, and ye build their sepulchres.",
+    "coinbase": false,
+    "files": []
+  },
+  "artifacts": []
+}
