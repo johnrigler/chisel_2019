@@ -36,6 +36,9 @@ manifest = json.loads((ROOT / "data/manifest.json").read_text())
 def curated_index(index):
     if not m or year != 2019:
         return index
+    # A locally reconciled catalog is authoritative; do not regenerate it at deploy time.
+    if isinstance(index, dict) and index.get("year") == 2019:
+        return index
     root = ROOT / "data/transactions/bsv"
     original = {row["txid"]: row for row in index["transactions"]}
     def locate(txid):
