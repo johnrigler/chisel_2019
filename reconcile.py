@@ -145,6 +145,13 @@ def base_record(coin, txid, path):
             "streamLabel": ticker + " curated history", "discoverySource": "curated"}
 
 
+def archive_order(row):
+    summary = row.get("summary") or {}
+    return (int(summary.get("blockHeight") or 0),
+            int(summary["transactionIndex"]) if summary.get("transactionIndex") is not None else -1,
+            int(summary.get("blockTime") or row.get("blockTime") or 0),
+            str(row.get("txid") or ""))
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--apply", action="store_true", help="write generated JSON catalog and manifest")
@@ -219,7 +226,7 @@ def main():
                     merge(selected[key]["summary"], metadata(row), prefer=True)
 
     catalog = {"version": 1, "year": 2019,
-               "transactions": list(selected.values())}
+               "transactions": sorted(selected.values(), key=archive_order, reverse=True)}
     counts["catalogRecords"] = len(selected)
     report = {"counts": dict(counts), "errors": errors}
     print(json.dumps(report, indent=2))

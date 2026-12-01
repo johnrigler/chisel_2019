@@ -94,6 +94,13 @@ def curated_index(index):
     print(f"Archive index: {promoted_count} promoted + {len(selected)-promoted_count} original = {len(selected)} unique records")
     return {"version": index.get("version", 1), "transactions": list(selected.values())}
 
+def archive_order(row):
+    summary = row.get("summary") or {}
+    return (int(summary.get("blockHeight") or 0),
+            int(summary["transactionIndex"]) if summary.get("transactionIndex") is not None else -1,
+            int(summary.get("blockTime") or row.get("blockTime") or 0),
+            str(row.get("txid") or ""))
+
 paths = {manifest["defaultIndex"]} | {p["path"] for p in manifest.get("pages", [])}
 archive_indexes = {}
 if manifest.get("remoteBaseUrls") or manifest.get("baseUrl") not in (None, "./", ""):
@@ -105,6 +112,9 @@ for relative in paths:
     index = json.loads(path.read_text())
     if relative == manifest["defaultIndex"]:
         index = curated_index(index)
+    if m and year == 2019:
+        records = index if isinstance(index, list) else index["transactions"]
+        records.sort(key=archive_order, reverse=True)
     archive_indexes[relative] = index
     rows = index if isinstance(index, list) else index["transactions"]
     for row in rows:
