@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reconcile the 2019 curated catalog with the relocated raw files and old metadata.
+"""Reconcile the full 2019 archive with relocated raw files and metadata.
 
 Dry run by default. No raw transaction, staging file or SQLite database is changed.
 """
@@ -161,9 +161,9 @@ def main():
     selected = {}
     errors = []
     counts = Counter()
-    candidates = sorted((f for f in (TXROOT / "bsv").glob("*.json")
+    candidates = sorted((f for f in (TXROOT / "bsv").rglob("*.json")
                          if f.is_file() and not f.is_symlink() and TXID.fullmatch(f.stem)),
-                        key=lambda f: (-f.stat().st_size, f.name))
+                        key=lambda f: (len(f.relative_to(TXROOT).parts), f.as_posix()))
     def add(key, path):
         try:
             selected[key] = base_record(*key, path)
@@ -173,10 +173,12 @@ def main():
             return False
 
     for path in candidates:
-        if counts["promoted"] == 100:
-            break
-        if add(("bsv", path.stem), path):
-            counts["promoted"] += 1
+        key = ("bsv", path.stem)
+        if key in selected:
+            counts["duplicates"] += 1
+            continue
+        if add(key, path):
+            counts["rawIndexed"] += 1
     seed = list(rows(load(SEED)))
     for row in seed:
         key = identity(row, "bsv")
@@ -196,16 +198,12 @@ def main():
                STAGING / "index/transactions.index.json"]
     sources += sorted((STAGING / "bsv/index").glob("*.json"))
     matched = set()
-    wanted = tuple(txid for _, txid in selected)
     for source in sources:
         if not source.is_file():
             continue
         counts["metadataFiles"] += 1
         try:
             content = source.read_text(encoding="utf-8")
-            # Avoid parsing irrelevant historical snapshots.
-            if not any(txid in content for txid in wanted):
-                continue
             for row in rows(json.loads(content)):
                 key = identity(row, "bsv" if source.parent.parent.name == "bsv" else "")
                 if key in selected:
@@ -224,6 +222,27 @@ def main():
                 key = identity(row, "bsv")
                 if key in selected:
                     merge(selected[key]["summary"], metadata(row), prefer=True)
+
+    # SQLite extraction supplies authoritative block ordering and payload summaries.
+    for source in sorted((DATA / "metadata/bsv/sqlite").glob("*/*.json")):
+        counts["sqliteMetadataFiles"] += 1
+        try:
+            row = load(source)
+            key = identity(row, "bsv")
+            if key not in selected:
+                counts["sqliteWithoutIndexedRaw"] += 1
+                continue
+            summary = selected[key]["summary"]
+            merge(summary, metadata(row), prefer=True)
+            for src, dst in (("height", "blockHeight"), ("tx_index", "transactionIndex"), ("time", "blockTime")):
+                if row.get(src) is not None:
+                    summary[dst] = row[src]
+            counts["matchedSqliteMetadata"] += 1
+        except (ValueError, OSError, TypeError) as exc:
+            errors.append({"path": str(source.relative_to(ROOT)), "error": str(exc)})
+    for row in selected.values():
+        row["streamLabel"] = "BSV historical archive"
+        row["discoverySource"] = "archive"
 
     catalog = {"version": 1, "year": 2019,
                "transactions": sorted(selected.values(), key=archive_order, reverse=True)}
