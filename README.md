@@ -21,3 +21,21 @@ original historical selections, matches metadata by currency and TXID, and
 repairs raw paths. It does not move raw files, import cross-year SQLite
 records, or publish the staging directory. The generated catalog is then
 used directly by the Pages build. Review the printed counts and errors.
+
+## Recover media from reconciled transactions
+
+```sh
+python3 enrich.py
+python3 enrich.py --apply
+git add data/assets data/index/portal.index.json
+git commit -m "Recover 2019 media"
+git push
+```
+
+The extractor reads only transactions selected in the reconciled catalog.
+It handles OP_RETURN media (using extract.py) and candidate JPEG/PNG streams
+stored across contiguous P2PKH output hashes. It saves recovered bytes and
+SHA-256 metadata in data/assets/bsv/<txid>/ and records recoveredMedia in the
+catalog. Images are checked for file markers, not fully decoded. Existing
+curated/ assets are untouched; recoverable copies can be regenerated in the
+published location. Truncated records may require complete raw transactions.
