@@ -1,0 +1,3992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-7/dL6gDKh8JiRJxCmTPDQPL7RXg9XqH7+bwIUAOk5vM=' 'sha256-y6csnKO6qFLjATKeEj3BbcML9GSbaunxrEruIrtt4KI='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data: blob:; media-src 'self' https: http: data: blob:; connect-src 'self' https: http: wss: ws:; frame-src 'self' https: http:; worker-src 'self' blob:; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Chisel 2.9.60</title>
+  <meta name="description" content="Chisel is a browser-first portal for public ledger records, readable artifacts, and transaction tools.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chisel">
+  <meta property="og:title" content="Chisel | Public ledger artifacts">
+  <meta property="og:description" content="Read and publish ledger-native records, reconstructable artifacts, and public transaction media.">
+  <meta property="og:url" content="https://johnrigler.github.io/chisel/">
+  <meta property="og:image" content="https://johnrigler.github.io/chisel/docs/chisel-social.png">
+  <meta property="og:image:secure_url" content="https://johnrigler.github.io/chisel/docs/chisel-social.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chisel: Public Ledger Records">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chisel | Public ledger artifacts">
+  <meta name="twitter:description" content="Read and publish public blockchain records and reconstructed artifacts.">
+  <meta name="twitter:image" content="https://johnrigler.github.io/chisel/docs/chisel-social.png">
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0f1318" />
+  <link rel="icon" type="image/svg+xml" href="chisel-icon.svg" />
+
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #0b0d10;
+      color: #e6edf3;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    header {
+      border-bottom: 1px solid #222a33;
+      background: #0f1318;
+    }
+
+    header .shell,
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+
+    main {
+      display: grid;
+      gap: 16px;
+    }
+
+    .panel {
+      background: #11161c;
+      border: 1px solid #222a33;
+      border-radius: 12px;
+      padding: 16px;
+      display: grid;
+      gap: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+    }
+
+    .hero {
+      display: grid;
+      gap: 8px;
+    }
+
+    .hero p {
+      color: #9fb0c0;
+      line-height: 1.5;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 180px minmax(0, 1fr);
+      align-items: start;
+    }
+
+    .fieldStack {
+      display: grid;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    label {
+      color: #b8c7d6;
+      padding-top: 10px;
+      font-size: 14px;
+    }
+
+    input,
+    select,
+    button,
+    textarea {
+      font: inherit;
+    }
+
+    /* EVM/UTXO addresses and their chooser options must not use proportional glyph widths. */
+    input[id*="address" i],
+    input[name*="address" i],
+    input[id*="recipient" i],
+    select[id*="address" i],
+    select[name*="address" i],
+    select[id*="address" i] option,
+    select[name*="address" i] option,
+    select[id*="recipient" i] option,
+    .address,
+    .address-option,
+    [data-fixed-width] {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace !important;
+      font-variant-ligatures: none;
+      font-kerning: none;
+      font-feature-settings: "liga" 0, "tnum" 1;
+      letter-spacing: 0;
+    }
+
+
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #2c3642;
+      border-radius: 10px;
+      background: #0a0f14;
+      color: #e6edf3;
+      outline: none;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #7c6dff;
+      box-shadow: 0 0 0 3px rgba(124, 109, 255, 0.16);
+    }
+
+    textarea {
+      min-height: 88px;
+      resize: vertical;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .portalRecordSaveView {
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      padding: 8px;
+      border: 1px solid #39434f;
+      border-radius: 10px;
+      background: #11161c;
+      color: #b8c7d6;
+      cursor: pointer;
+    }
+
+    .portalRecordSaveView:hover,
+    .portalRecordSaveView:focus-visible {
+      border-color: #8aa1b8;
+      color: #e6edf3;
+    }
+
+    .portalRecordSaveView svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .portalRecordSaveView[aria-pressed="true"] {
+      color: #ffd166;
+    }
+
+    .portalRecordSaveView[aria-pressed="true"] svg {
+      fill: rgba(255, 209, 102, 0.22);
+    }
+
+    .recipientEditor {
+      display: grid;
+      gap: 8px;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .recipientRows {
+      display: grid;
+      gap: 8px;
+    }
+
+    .recipientRow {
+      display: grid;
+      gap: 8px;
+      grid-template-columns: 1fr 160px auto;
+      align-items: center;
+    }
+
+    .recipientRow.unspendableRecipient {
+      border: 1px solid #755c16;
+      border-radius: 12px;
+      padding: 8px;
+      background: rgba(255, 209, 102, 0.08);
+    }
+
+    .recipientRow.unspendableRecipient::before {
+      content: "BURN / UNSPENDABLE";
+      color: #ffd166;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      grid-column: 1 / -1;
+    }
+
+    .inlineTool {
+      display: grid;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .inlineTool > * {
+      min-width: 0;
+    }
+
+    #spendableTool {
+      grid-template-columns: minmax(300px, 1fr) 160px auto;
+    }
+
+    .recipientAddressScanGroup {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+      align-items: center;
+    }
+
+    #unspendableTool {
+      grid-template-columns: minmax(180px, 0.75fr) minmax(260px, 1.5fr) minmax(130px, 0.55fr) auto;
+    }
+
+    .suggestionBar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .suggestionBar select {
+      max-width: 420px;
+    }
+
+    @media (max-width: 900px) {
+      #spendableTool,
+      #unspendableTool {
+        grid-template-columns: 1fr;
+      }
+
+      .recipientAddressScanGroup {
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+    }
+
+    .secondaryButton,
+    .removeRecipientButton {
+      background: #1d2630;
+      color: #d7e2ee;
+      border: 1px solid #2c3642;
+    }
+
+    .removeRecipientButton {
+      padding: 10px 12px;
+      font-weight: 700;
+    }
+
+    button {
+      border: 0;
+      border-radius: 10px;
+      padding: 12px 16px;
+      background: linear-gradient(180deg, #8b7bff 0%, #705dff 100%);
+      color: white;
+      cursor: pointer;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: default;
+    }
+
+    #status {
+      color: #ffd166;
+      min-height: 1.5em;
+    }
+
+    #status.error {
+      color: #ff7b7b;
+    }
+
+    .help {
+      color: #91a4b7;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    dialog.transactionReviewDialog {
+      width: min(92vw, 760px);
+      max-width: 760px;
+      max-height: 85vh;
+      overflow: auto;
+      padding: 20px;
+      border: 1px solid #34434f;
+      border-radius: 12px;
+      background: #18222b;
+      color: #e7edf1;
+      box-shadow: 0 24px 72px rgba(0, 0, 0, 0.7);
+    }
+
+    dialog.transactionReviewDialog::backdrop {
+      background: rgba(0, 0, 0, 0.78);
+    }
+
+    .transactionReviewDialog h2 {
+      margin: 0 0 12px;
+      font: 700 25px/1.2 system-ui, sans-serif;
+    }
+
+    .transactionReviewDialog pre {
+      max-height: 55vh;
+      overflow: auto;
+      margin: 0;
+      padding: 14px;
+      border-radius: 8px;
+      background: #10171d;
+      color: #c7d1d9;
+      font: 13px/1.55 system-ui, sans-serif;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .transactionReviewActions {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .transactionReviewActions button {
+      min-height: 56px;
+      flex: 1;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      padding: 13px 16px;
+      color: white;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .transactionReviewCancel {
+      background: #7e252a;
+      border-color: #c4484e !important;
+    }
+
+    .transactionReviewAccept {
+      background: #26964b;
+      border-color: #45c96a !important;
+    }
+
+    @media (max-width: 600px) {
+      dialog.transactionReviewDialog { padding: 16px; }
+      .transactionReviewActions { flex-direction: column-reverse; }
+    }
+
+    dialog.addressQrDialog {
+      width: min(92vw, 430px);
+      max-width: 430px;
+      padding: 0;
+      border: 1px solid #394858;
+      border-radius: 16px;
+      background: #11161c;
+      color: #e6edf3;
+      box-shadow: 0 24px 72px rgba(0, 0, 0, 0.7);
+    }
+
+    dialog.addressQrDialog::backdrop {
+      background: rgba(0, 0, 0, 0.78);
+    }
+
+    .addressQrDialogBody {
+      display: grid;
+      gap: 16px;
+      justify-items: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .addressQrCode {
+      width: min(78vw, 320px);
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      padding: 14px;
+      border-radius: 12px;
+      background: #ffffff;
+    }
+
+    .addressQrCode canvas,
+    .addressQrCode img,
+    .addressQrCode svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      max-height: 100%;
+    }
+
+    .addressQrValue {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #2c3642;
+      border-radius: 10px;
+      background: #080c10;
+      color: #c5f467;
+      overflow-wrap: anywhere;
+      user-select: all;
+    }
+
+    .addressQrDialogActions {
+      justify-content: center;
+    }
+    .receiveMonitor {
+      display:flex; align-items:center; gap:8px; flex-wrap:wrap;
+      padding:9px 10px; border:1px solid #263241; border-radius:10px;
+      background:#080c10;
+    }
+    .receiveMonitorStatus { color:#91a4b7; font-size:12px; line-height:1.4; }
+    .receiveMonitorStatus.funded { color:#9dffbd; font-weight:700; }
+    .receiveMonitorStatus.waiting { color:#ffd166; }
+    .receiveMonitorStatus.error { color:#ff8f8f; }
+
+    .recipientQrReader {
+      width: min(82vw, 360px);
+      min-height: 260px;
+      overflow: hidden;
+      border: 1px solid #2c3642;
+      border-radius: 12px;
+      background: #080c10;
+    }
+
+    .recipientQrReader video {
+      max-width: 100%;
+    }
+
+    .steps {
+      display: grid;
+      gap: 16px;
+    }
+
+    .stepTitle {
+      color: #8ea1b5;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .json,
+    .hex {
+      display: block;
+      margin: 0;
+      padding: 14px;
+      border: 1px solid #1f2933;
+      border-radius: 10px;
+      background: #05080b;
+      white-space: pre-wrap;
+      word-break: break-word;
+      overflow-x: auto;
+      line-height: 1.5;
+      min-height: 52px;
+    }
+
+    .hex {
+      color: #c5f467;
+    }
+
+    .json {
+      color: #d7e2ee;
+    }
+
+    .json-key {
+      color: #7dd3fc;
+    }
+
+    .json-string {
+      color: #a3e635;
+    }
+
+    .json-number {
+      color: #f9a8d4;
+    }
+
+    .json-boolean {
+      color: #f59e0b;
+      font-weight: 700;
+    }
+
+    .json-null {
+      color: #94a3b8;
+      font-style: italic;
+    }
+
+    .json-punctuation {
+      color: #6b7280;
+    }
+
+    .muted {
+      color: #91a4b7;
+    }
+
+    .hide {
+      display: none;
+    }
+
+    details {
+      border-top: 1px solid #202833;
+      padding-top: 12px;
+    }
+
+    details summary {
+      cursor: pointer;
+      color: #c4d0dc;
+      user-select: none;
+    }
+
+
+    .modeNav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .modeButton {
+      background: #1d2630;
+      color: #d7e2ee;
+      border: 1px solid #2c3642;
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+
+    .modeButton.active {
+      background: linear-gradient(180deg, #8b7bff 0%, #705dff 100%);
+      color: #fff;
+      border-color: #8b7bff;
+    }
+
+    .modePanel {
+      display: none;
+    }
+
+    /* About is a public project overview, separate from the transaction tools. */
+    .aboutHero { gap: 16px; padding: clamp(18px, 3vw, 32px); background: linear-gradient(135deg,#132231,#11161c 60%); }
+    .aboutEyebrow { color:#9cc8ff; letter-spacing:.09em; font-weight:700; text-transform:uppercase; font-size:11px; }
+    .aboutHeadline { max-width:24ch; font-size:clamp(23px,3vw,35px); line-height:1.16; letter-spacing:-.035em; }
+    .aboutLead { color:#c1d1df; max-width:76ch; line-height:1.65; }
+    .aboutActions { display:flex; flex-wrap:wrap; gap:10px; }
+    .aboutAction { display:inline-flex; align-items:center; justify-content:center; min-height:42px; padding:10px 14px; border-radius:8px; border:1px solid #49638a; background:#192b40; color:#ecf4ff; font-weight:700; text-decoration:none; font-size:13px; }
+    .aboutAction:hover,.aboutAction:focus-visible { background:#2b4160; outline:2px solid #8baded; outline-offset:2px; }
+    .aboutAction.secondary { background:transparent; border-color:#465562; }
+    .aboutSection { display:grid; gap:12px; }
+    .aboutSection h2 { font-size:19px; }
+    .aboutSection p { color:#b9c8d6; line-height:1.7; }
+    .aboutGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .aboutTile { border:1px solid #33404f; border-radius:9px; padding:15px; background:#0a1018; display:grid; gap:8px; }
+    .aboutTile strong { color:#e3efff; }
+    .aboutTile p { font-size:13px; }
+    .aboutList { margin:0; padding-left:20px; display:grid; gap:8px; color:#b9c8d6; line-height:1.6; }
+    .aboutSection a:not(.aboutAction) { color:#b5d7ff; }
+    .aboutMeta { color:#91a4b7; font-size:12px; }
+    @media(max-width:760px){.aboutGrid{grid-template-columns:1fr}.aboutActions{display:grid}.aboutAction{width:100%}}
+
+    #bsvWritePanel[hidden], body[data-send-workspace="bsv"] #feeLabel, body[data-send-workspace="bsv"] #feeLabel ~ *, body[data-send-workspace="bsv"] #utxoAdvancedSend, body[data-send-workspace="bsv"] #utxoPolygonShortcuts, body[data-send-workspace="bsv"] #sendButton, body[data-send-workspace="bsv"] #draftRecordPreview { display:none!important; }
+    #bsvWriteResult { white-space:pre-wrap;overflow-wrap:anywhere; }
+    #sendWorkspaceNav button[aria-pressed="true"] { outline:2px solid currentColor; }
+    #polygonSendPanel[hidden], body[data-send-network="polygon"] #utxoSendPanel, body[data-send-network="polygon"] #utxoSendHero, body[data-send-network="polygon"] #youtubeDriver { display:none!important; }
+    #polygonSendPanel { overflow-wrap:anywhere; }
+    #polygonSendPanel pre { white-space:pre-wrap; }
+    #polygonSendPanel .grid input, #polygonSendPanel .grid textarea { min-width:0; }
+    .polygonWorkbenchFrame { width:100%; height:min(86vh,1100px); min-height:780px; border:1px solid #39434d; border-radius:10px; display:block; background:#101214; }
+    @media(max-width:760px){ .polygonWorkbenchFrame{height:82vh;min-height:680px} }
+
+    body[data-mode="send"] .modePanel[data-mode-panel="etch"],
+    body[data-mode="etch"] .modePanel[data-mode-panel="etch"],
+    body[data-mode="broadcast"] .modePanel[data-mode-panel="etch"],
+    body[data-mode="review"] .modePanel[data-mode-panel="review"],
+    body[data-mode="portal"] .modePanel[data-mode-panel="portal"],
+    body[data-mode="polygon"] .modePanel[data-mode-panel="polygon"],
+    body[data-mode="about"] .modePanel[data-mode-panel="about"],
+    body[data-mode="examples"] .modePanel[data-mode-panel="examples"],
+    body[data-mode="tools"] .modePanel[data-mode-panel="tools"] {
+      display: grid;
+    }
+
+
+
+    .demoGuide {
+      display: grid;
+      gap: 10px;
+    }
+
+    .demoStepList {
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .demoStepList li {
+      border: 1px solid #26313d;
+      border-radius: 10px;
+      padding: 10px 12px;
+      color: #9fb0c0;
+      background: #0a0f14;
+    }
+
+    .demoStepList li.active {
+      border-color: #7c6dff;
+      color: #e6edf3;
+      background: rgba(124, 109, 255, 0.12);
+    }
+
+    .selfTestOutput {
+      min-height: 180px;
+      max-height: 360px;
+      overflow: auto;
+      border: 1px solid #1f2933;
+      border-radius: 10px;
+      background: #05080b;
+      padding: 12px;
+      white-space: pre-wrap;
+      line-height: 1.45;
+      color: #d7e2ee;
+    }
+
+    .selfTestPass { color: #a3e635; }
+    .selfTestFail { color: #ff7b7b; }
+    .selfTestSkip { color: #ffd166; }
+
+    .toolGrid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .toolCard {
+      display: grid;
+      gap: 8px;
+      border: 1px solid #263241;
+      border-radius: 12px;
+      padding: 14px;
+      background: #0a0f14;
+      color: #d7e2ee;
+      text-decoration: none;
+      min-height: 130px;
+    }
+
+    .toolCard strong {
+      color: #e6edf3;
+      font-size: 15px;
+    }
+
+    .toolCard span {
+      color: #91a4b7;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .compactHint {
+      border: 1px solid #263241;
+      border-radius: 10px;
+      padding: 12px;
+      background: #0a0f14;
+      color: #91a4b7;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .manualWorkbenchGrid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: 12px;
+    }
+
+    .manualWorkbenchCell {
+      display: grid;
+      gap: 8px;
+    }
+
+    .manualWorkbenchCell label {
+      padding: 0;
+      font-size: 12px;
+      color: #91a4b7;
+    }
+
+    textarea.transactionJsonBox,
+    textarea.transactionHexBox {
+      width: 100%;
+      min-height: 140px;
+      resize: vertical;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.35;
+      color: #d7e2ee;
+      background: #05080b;
+      border: 1px solid #263241;
+      border-radius: 10px;
+      padding: 10px;
+      box-sizing: border-box;
+      white-space: pre;
+    }
+
+    textarea.transactionHexBox {
+      min-height: 100px;
+      overflow-wrap: anywhere;
+      white-space: pre-wrap;
+    }
+
+    .manualStepRow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .manualDangerGate {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      margin-top: 10px;
+      border: 1px solid #6b3a1f;
+      border-radius: 10px;
+      padding: 10px;
+      background: #120b07;
+      color: #d7e2ee;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .manualDangerGate input {
+      width: auto;
+      margin-top: 2px;
+    }
+
+    .manualMiniSelect {
+      width: auto;
+      min-width: 230px;
+    }
+
+    .wifWarning {
+      border: 1px solid #263241;
+      border-radius: 10px;
+      padding: 10px;
+      background: #080c10;
+      color: #91a4b7;
+      font-size: 13px;
+      line-height: 1.45;
+      margin-top: 10px;
+    }
+
+
+
+    .portalExplorerShell {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: minmax(0, 1fr);
+      align-items: start;
+      width: 100%;
+    }
+
+    body[data-mode="portal"] main {
+      max-width: none;
+      width: calc(100vw - 32px);
+    }
+
+    body[data-mode="send"] main,
+    body[data-mode="etch"] main,
+    body[data-mode="broadcast"] main {
+      max-width: none;
+      width: calc(100vw - 32px);
+    }
+
+    body[data-mode="portal"] .panel.hero {
+      max-width: none;
+    }
+
+    body[data-mode="portal"] #modeHint {
+      display: none;
+    }
+
+    .portalIndexBar {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: 220px minmax(280px, 1fr) auto;
+      align-items: end;
+    }
+
+    .portalStreamPanel {
+      min-height: 72vh;
+    }
+
+    .portalPersonalAccount {
+      display:grid;
+      gap:10px;
+      border:1px solid #6f61e8;
+      border-radius:14px;
+      padding:14px;
+      background:linear-gradient(180deg, rgba(124,109,255,.14), rgba(124,109,255,.05));
+    }
+    .portalPersonalAccount[hidden] { display:none; }
+    .portalPersonalAccountTop {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .portalPersonalAccountAddress {
+      display:block;
+      padding:10px 12px;
+      border:1px solid #344150;
+      border-radius:10px;
+      background:#070b0f;
+      color:#c5f467;
+      overflow-wrap:anywhere;
+      user-select:all;
+    }
+    .portalPersonalAccountMeta {
+      color:#91a4b7;
+      font-size:12px;
+      line-height:1.45;
+    }
+
+    .portalStreamHeader {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+      margin-bottom: 10px;
+    }
+
+    .portalTransactionList {
+      display: grid;
+      min-height: 420px;
+      max-height: 76vh;
+      overflow: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #f7f7f7;
+      color: #111820;
+    }
+
+    .portalStreamTable {
+      gap: 0;
+      padding: 0;
+      font-size: 13px;
+    }
+
+    .portalStreamItem {
+      border-bottom: 1px solid #c9ced4;
+      background: #ffffff;
+    }
+
+    .portalStreamItem:nth-child(even) {
+      background: #e9ecef;
+    }
+
+    .portalStreamItem.isPersonal {
+      box-shadow: inset 4px 0 0 #7c6dff;
+    }
+
+    .portalStreamItem.isPersonal .portalStreamRow {
+      background: #eeeaff;
+    }
+
+    /* Two soft, non-white stripes for collapsed personal transactions.
+       Expanded content retains its existing white detail panels. */
+    .portalStreamItem.isPersonal:nth-child(even) .portalStreamRow {
+      background: #e3eaf1;
+    }
+
+    .portalStreamItem.isPersonal .portalStreamTitle::before {
+      content: "YOU";
+      display: inline-block;
+      margin-right: 7px;
+      padding: 2px 6px;
+      border: 1px solid #5f50dc;
+      border-radius: 999px;
+      background: #7c6dff;
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      vertical-align: 1px;
+    }
+
+    .portalStreamItem.isPersonal .portalStreamCoin {
+      border-color: #7c6dff;
+    }
+
+    .portalStreamItem.behavior-sticker-index {
+      box-shadow: inset 4px 0 0 #111820;
+    }
+
+    .portalStreamItem.behavior-sticker-index .portalStreamRow {
+      background: #fff8dd;
+    }
+
+    .portalStreamItem.behavior-sticker-index .portalStreamTitle {
+      font-weight: 800;
+    }
+
+    .portalStreamItem.behavior-sticker-index .portalStreamCoin {
+      border-color: #111820;
+    }
+
+    .portalInterpretedRecord {
+      margin: 12px 0;
+      padding: 14px;
+      border: 1px solid #c9ced4;
+      border-radius: 12px;
+      background: #f7f7f7;
+    }
+
+    .portalStickerRecordBody {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    .portalStickerQrFrame {
+      width: 220px;
+      height: 220px;
+      padding: 24px;
+      box-sizing: border-box;
+      background: #ffffff;
+    }
+
+    .portalStickerQrBody {
+      width: 100%;
+      height: 100%;
+      padding: 13px;
+      box-sizing: border-box;
+      background: #ffffff;
+      display: grid;
+      place-items: center;
+    }
+
+    .portalStickerQrBody canvas,
+    .portalStickerQrBody img {
+      width: 100% !important;
+      height: 100% !important;
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .portalStickerRecordInfo {
+      display: grid;
+      gap: 10px;
+      min-width: min(100%, 260px);
+      flex: 1;
+    }
+
+    .portalStickerRecordId {
+      font-size: 1.1rem;
+      font-weight: 800;
+      user-select: all;
+    }
+
+    .portalStickerRecordSource {
+      overflow-wrap: anywhere;
+      user-select: all;
+      color: #3b4652;
+    }
+
+    .portalStreamRow {
+      display: grid;
+      grid-template-columns: 40px 112px 128px 70px minmax(260px, 1fr) auto;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 10px;
+      min-height: 72px;
+      border: 0;
+      color: #111820;
+      background: transparent;
+      text-align: left;
+      font: inherit;
+    }
+
+    /* Anonymous entries have only an expand arrow, aligned date and coin.
+       The hidden thumbnail retains its column so dates never shift sideways. */
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamRow {
+      grid-template-columns: 40px 112px 128px 70px minmax(0, 1fr) auto;
+      min-height: 30px;
+      padding-top: 1px;
+      padding-bottom: 1px;
+      gap: 8px;
+    }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamThumb {
+      visibility: hidden;
+      height: 0;
+    }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalExpandButton { grid-column: 1; }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamThumb { grid-column: 2; display: block; }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamTime { grid-column: 3; }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamCoin { grid-column: 4; }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamTitle { grid-column: 5; }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamTitle::before {
+      display: none;
+    }
+    .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalExpandButton {
+      width: 24px;
+      height: 24px;
+    }
+    @media (max-width: 600px) {
+      .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamRow {
+        grid-template-columns: 34px 0 minmax(115px, 1fr) 0 0;
+        gap: 4px;
+      }
+      .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamTime {
+        display: block;
+        white-space: nowrap;
+      }
+      .portalStreamItem.isCompactGeneric:not(.isExpanded) .portalStreamCoin {
+        display: none;
+      }
+    }
+
+    .portalStreamRow.isRecordLink { cursor: pointer; }
+    .portalStreamRow.isSelected {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+      background: #dff6ff;
+    }
+
+    .portalStreamRow:hover,
+    .portalStreamRow:focus {
+      background: #eef8fc;
+      outline: 2px solid rgba(58, 214, 255, 0.35);
+      outline-offset: -2px;
+    }
+
+    .portalStreamTitle a {
+      color: #064f75;
+      text-decoration: none;
+    }
+
+    .portalStreamTitle a::after {
+      content: " ↗";
+      font-weight: 700;
+    }
+
+    .portalStreamTitle a:hover {
+      text-decoration: underline;
+    }
+
+    .portalStreamRow code {
+      color: #111820;
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
+
+
+    .portalStreamThumb {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 104px;
+      height: 56px;
+      overflow: hidden;
+      border: 1px solid #aeb7c0;
+      border-radius: 8px;
+      background: #0a0e13;
+    }
+
+    .portalStreamThumb.isEmpty {
+      border-color: transparent;
+      background: transparent;
+    }
+
+    .portalStreamThumbCanvas,
+    .portalStreamThumbImage {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+
+    .portalStreamThumbImage {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 6px;
+      background: #05080b;
+    }
+
+    .portalStreamCoin {
+      display: inline-block;
+      min-width: 42px;
+      padding: 3px 6px;
+      border: 1px solid #9ea8b2;
+      border-radius: 999px;
+      text-align: center;
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .portalStreamFinance {
+      display: flex;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      column-gap: 9px;
+      text-align: right;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      color: #162d40;
+    }
+    .portalStreamFinanceFee { color: #586877; font-size: 11px; }
+    .portalStreamFinanceAmount.isPending { color: #73808e; font-weight: 400; }
+    .portalFinanceDetails {
+      display: grid;
+      gap: 6px;
+      margin: 8px 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .portalFinanceOverview { font-size: 12px; overflow-wrap: anywhere; }
+    .portalFinanceHeadingRow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .portalFinanceActions { margin-left: auto; }
+    /* Transaction flow: block-explorer style UTXO inputs and outputs. */
+    .portalLedgerPanel {
+      min-width: 0;
+      padding: 12px;
+      border: 1px solid #c7d0da;
+      border-radius: 10px;
+      background: #fff;
+    }
+    .portalLedgerPanel h5 { margin: 0; font-size: 15px; color: #1c3445; }
+    .portalLedgerSides {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      align-items: start;
+      min-width: 0;
+    }
+    .portalLedgerSide { min-width: 0; }
+    .portalLedgerSide h6 { margin: 4px 0 8px; font-size: 13px; }
+    .portalLedgerTable {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .portalLedgerTable th {
+      padding: 7px 6px;
+      text-align: left;
+      font-weight: 600;
+      border-bottom: 1px solid #cbd5df;
+      color: #405367;
+    }
+    .portalLedgerTable th:last-child { text-align: right; width: 155px; }
+    .portalLedgerTable td { padding: 9px 6px; border-bottom: 1px solid #e0e6ee; vertical-align: top; }
+    .portalLedgerTable tbody tr:nth-child(even) { background: #f3f6fa; }
+    .portalLedgerTarget { display: grid; gap: 2px; min-width: 0; }
+    .portalLedgerOrdinal { font-size: 10px; color: #657485; }
+    .portalLedgerAddress {
+      display: block;
+      min-width: 0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      color: #164d73;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    .portalLedgerSubtitle { overflow-wrap: anywhere; font-size: 11px; color: #657485; }
+    .portalLedgerAmount {
+      text-align: right;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    .portalLedgerAmount.isInput { color: #95433f; }
+    .portalLedgerAmount.isOutput { color: #236744; }
+    @media (max-width: 850px) {
+      .portalLedgerSides { grid-template-columns: minmax(0, 1fr); }
+    }
+    .portalLedgerSupporting {
+      min-width: 0;
+      padding: 0;
+      border-top: 1px solid #cbd5df;
+      background: #f8fafc;
+    }
+    .portalLedgerSupporting > summary {
+      cursor: pointer;
+      width: fit-content;
+      padding: 9px 12px;
+      border: 1px solid #9ba9b8;
+      border-radius: 9px;
+      color: #20394a;
+      background: #fff;
+      font-weight: 700;
+    }
+    .portalLedgerSupportingBody {
+      display: grid;
+      gap: 12px;
+      padding-top: 12px;
+      min-width: 0;
+    }
+    .portalLedgerTable tbody tr:hover { background: #eaf4fc; }
+    .portalLedgerPanel .portalFinanceOverview {
+      font-variant-numeric: tabular-nums;
+      line-height: 1.5;
+      color: #405367;
+    }
+
+    .portalSelectionBar { display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding:9px; margin:8px 0; border:1px solid #53677a; border-radius:8px; background:#182433; }
+    .portalSelectionBar[hidden] { display:none; }
+    .portalSelectionBar strong { margin-right:8px; color:#e4edf8; }
+    .portalSelectionBar button { min-height:34px; font-size:12px; padding:5px 9px; }
+    .portalSelectionDialog { width:min(760px,94vw); }
+    .portalSelectionDialog textarea { box-sizing:border-box; width:100%; min-height:12rem; font-family:monospace; }
+    .portalStreamItem.hasRowControls .portalStreamRow > .portalStreamTitle,
+    .portalStreamItem.hasRowControls .portalStreamRow > .portalStreamYaml { display:block; min-width:0; white-space:normal; -webkit-line-clamp:unset; overflow-wrap:anywhere; }
+    .portalRowControls { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin:0 0 4px; font-weight:500; white-space:normal; }
+    .portalRowControls .portalExplorerControls { max-width:100%; }
+    .portalRowControls .portalExplorerChip::after { content:none; }
+    .portalStreamRow .portalRowChip, .portalRowAction > summary { display:inline-flex; align-items:center; min-height:26px; padding:3px 6px; margin:0; border:1px solid #78838d; border-radius:5px; background:#f8fafc; color:#152330; font:600 11px/1.2 monospace; cursor:pointer; white-space:normal; }
+    .portalStreamRow .portalRowChip[aria-pressed="true"] { background:#5b48c8; color:white; border-color:#5b48c8; }
+    .portalRowAction { display:inline-block; margin:0; padding:0; }
+    .portalRowActionItems { display:flex; flex-wrap:wrap; gap:4px; padding:4px 0; }
+    .portalRowAction > summary::after { content:" ▾"; }
+    @media (pointer:coarse) { .portalStreamRow .portalRowChip, .portalRowAction > summary { min-height:32px; } }
+    .portalStreamTitle {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      font-weight: 650;
+    }
+
+    .portalStreamMeta,
+    .portalStreamFlags,
+    .portalStreamTime {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      color: #3b4652;
+    }
+
+    .portalStreamVerify {
+      color: #064f75;
+      text-decoration: none;
+      font-weight: 700;
+      margin-right: 8px;
+    }
+
+    .portalStreamVerify:hover {
+      text-decoration: underline;
+    }
+
+
+    .compactOption {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-right: 2px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .portalFilterBar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 10px 0;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(255,255,255,0.68);
+    }
+
+    .portalStreamPanel .portalFilterBar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+    }
+    #portalSourceFilterButton { white-space: nowrap; flex: 0 0 auto; }
+    dialog.portalSourceFilterDialog {
+      box-sizing: border-box;
+      width: min(420px, calc(100% - 24px));
+      max-height: calc(100% - 24px);
+      overflow: auto;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #fff;
+      color: #17212b;
+    }
+    dialog.portalSourceFilterDialog::backdrop { background: rgba(0,0,0,.55); }
+    .portalContentFilter { border: 1px solid var(--border); border-radius: 8px; padding: 8px; margin: 0 0 12px; }
+    .portalContentFilter label { display: flex; align-items: center; gap: 8px; min-height: 34px; cursor: pointer; }
+    .portalContentFilter .help { margin: 6px 0 0; }
+    .portalSourceFilterDialog h2 { font-size: 1.1rem; margin: 0 0 12px; }
+    .portalSourceFilterActions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+    .portalSourceFilterGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; margin: 12px 0; }
+    .portalSourceFilterGrid .compactOption {
+      color: inherit;
+      min-height: 38px;
+      padding: 3px 4px;
+      font-size: .9rem;
+      cursor: pointer;
+    }
+    .portalSourceFilterGrid input { flex: 0 0 auto; width: 18px; height: 18px; }
+
+    .portalFilterBar .filterLabel {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .portalFilterBar input[type=search] {
+      min-width: 220px;
+      width: min(340px, 100%);
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: #111820;
+    }
+
+    .portalFilterBar .portalSearchGroup {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1 1 300px;
+      max-width: 440px;
+      min-width: 0;
+      grid-column: 1 / -1;
+    }
+    .portalFilterBar .portalSearchGroup input[type=search] {
+      flex: 1 1 0;
+      width: 100%;
+      min-width: 0;
+    }
+    .portalFilterBar .portalSearchGroup #portalClearWordSearchButton {
+      flex: 0 0 auto;
+      min-height: 36px;
+      padding: 7px 12px;
+      white-space: nowrap;
+    }
+
+    .portalEvmDecodedBlock {
+      display: grid;
+      gap: 8px;
+      border: 1px solid #ccd5df;
+      border-radius: 12px;
+      padding: 10px;
+      background: #ffffff;
+    }
+
+    .portalWordChips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .portalWordChip {
+      display: inline-block;
+      padding: 3px 8px;
+      border: 1px solid #9ea8b2;
+      border-radius: 999px;
+      background: #f8fafc;
+      color: #111820;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+    }
+
+    .portalEvmMediaBlock {
+      display: grid;
+      gap: 10px;
+      border: 1px solid #ccd5df;
+      border-radius: 12px;
+      padding: 10px;
+      background: #ffffff;
+    }
+
+    .portalEvmMediaGrid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 10px;
+    }
+
+    .portalEvmMediaCard {
+      display: grid;
+      grid-template-columns: minmax(320px, 55%) minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+      border: 1px solid #d6dde5;
+      border-radius: 12px;
+      padding: 8px;
+      background: #f8fafc;
+      color: #111820;
+      text-decoration: none;
+    }
+
+    .portalEvmMediaCard:not(:has(> img.portalEvmMediaThumb)) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .portalEvmMediaCard:hover strong {
+      text-decoration: underline;
+    }
+
+    .portalEvmMediaThumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border: 1px solid #aeb7c0;
+      border-radius: 8px;
+      background: #05080b;
+      color: #d7e2ee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    .portalEvmMediaBody {
+      display: grid;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .portalEvmMediaBody strong {
+      color: #111820;
+      overflow-wrap: anywhere;
+    }
+
+    .portalEvmMediaBody p {
+      margin: 0;
+      color: #3b4652;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .portalMiniTable {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 12px;
+    }
+
+    .portalMiniTable th,
+    .portalMiniTable td {
+      border: 1px solid #ccd5df;
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .portalPageControls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 10px;
+      margin-bottom: 0;
+    }
+
+    .portalPagination {
+      display: grid;
+      gap: 8px;
+      width: 100%;
+      min-width: 0;
+    }
+    .portalPaginationStatus { font-size: 0.85rem; overflow-wrap: anywhere; }
+    .portalPagination label { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .portalPaginationNav { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .portalPagination .portalPageButton { width: auto; min-width: 0; }
+    .portalPagination .portalPaginationJump { box-sizing: border-box; width: 6rem; min-width: 0; }
+    .portalPagination .portalPaginationSize { width: auto; min-width: 4rem; }
+
+    .portalPageButton {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+
+    .portalPageButton.active {
+      border-color: var(--accent);
+      color: #fff;
+      background: #1f3b48;
+    }
+
+    .portalExpandButton {
+      width: 30px;
+      height: 30px;
+      padding: 0;
+      border-radius: 999px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .portalInlineDetails {
+      display: grid;
+      gap: 12px;
+      margin: 0 10px 10px 50px;
+      padding: 12px;
+      border: 1px solid #b8c2cc;
+      border-radius: 12px;
+      background: #f8fafc;
+      color: #111820;
+    }
+
+    .portalInlineHeader {
+      display: grid;
+      gap: 6px;
+    }
+
+    .portalTransactionQr {
+      display: inline-flex;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .portalTransactionIdTrigger {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      padding: 6px;
+      border: 1px solid #cbd5df;
+      border-radius: 8px;
+      background: #fff;
+      color: #243447;
+      cursor: pointer;
+    }
+
+    .portalTransactionIdTrigger:hover,
+    .portalTransactionIdTrigger:focus-visible {
+      border-color: #52677d;
+      color: #111820;
+      outline: 2px solid rgba(82, 103, 125, 0.25);
+    }
+
+    .portalTransactionIdTrigger svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: square;
+      stroke-linejoin: miter;
+    }
+
+    .portalTransactionIdDialog {
+      width: min(92vw, 360px);
+      max-height: 90vh;
+      padding: 16px;
+      border: 1px solid #aebdcb;
+      border-radius: 14px;
+      background: #f8fafc;
+      color: #111820;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+    }
+
+    .portalTransactionIdDialog::backdrop {
+      background: rgba(3, 10, 18, 0.62);
+    }
+
+    .portalTransactionIdDialogHeading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .portalTransactionIdClose {
+      width: 32px;
+      height: 32px;
+      border: 0;
+      border-radius: 8px;
+      background: transparent;
+      color: inherit;
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .portalTransactionQrCode {
+      display: grid;
+      place-items: center;
+      width: 180px;
+      height: 180px;
+      margin: 0 auto 12px;
+      padding: 6px;
+      border: 0;
+      background: #fff;
+      color: #111820;
+      cursor: pointer;
+    }
+
+    .portalTransactionQrCode canvas,
+    .portalTransactionQrCode img {
+      display: block;
+      width: 168px;
+      height: 168px;
+      image-rendering: pixelated;
+    }
+
+    .portalTransactionIdValue {
+      display: block;
+      margin: 0 0 12px;
+      overflow-wrap: anywhere;
+      word-break: break-all;
+      font-size: 0.75rem;
+      color: #111820;
+    }
+
+    .portalTransactionIdCopy {
+      display: block;
+      margin: 0 auto;
+    }
+
+    @media print {
+      .portalTransactionIdDialog { display: none; }
+      body:has(#senderAddressQrDialog[open]) > :not(#senderAddressQrDialog) {
+        display: none !important;
+      }
+      #senderAddressQrDialog[open] {
+        display: block !important;
+        position: static !important;
+        inset: auto !important;
+        width: 90mm !important;
+        max-width: 90mm !important;
+        max-height: none !important;
+        margin: 12mm auto !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        background: #fff !important;
+        color: #111 !important;
+        box-shadow: none !important;
+      }
+      #senderAddressQrDialog .addressQrDialogBody {
+        gap: 5mm;
+        padding: 0;
+      }
+      #senderAddressQrDialog .addressQrCode {
+        width: 72mm;
+        height: 72mm;
+        padding: 3mm;
+        border: 1px solid #111;
+      }
+      #senderAddressQrDialog .addressQrValue {
+        border: 0;
+        background: #fff;
+        color: #111;
+        font: 10pt monospace;
+      }
+      #senderAddressQrDialog .help { color: #111; }
+      #senderAddressQrDialog .addressQrDialogActions { display: none !important; }
+    }
+
+    .portalInlineHeader h4 {
+      margin: 0;
+      color: #111820;
+    }
+
+    .portalInlineHeader code,
+    .portalInlineDetails code {
+      color: #111820;
+      overflow-wrap: anywhere;
+    }
+
+    .portalInlineDetails .json {
+      background: #05080b;
+      color: #d7e2ee;
+      max-height: 340px;
+    }
+
+    .portalInlineDrawer {
+      position: relative;
+      border-top: 1px solid #d2d8df;
+      padding-top: 10px;
+    }
+
+    .portalCopyJsonButton {
+      position: absolute;
+      top: 6px;
+      right: 0;
+      min-width: auto;
+      padding: 5px 9px;
+      font-size: 11px;
+      line-height: 1;
+      z-index: 2;
+    }
+
+    .portalDrawerRawJson {
+      position: relative;
+    }
+
+    .portalDrawerRawJson .portalCopyJsonButton {
+      top: 9px;
+      right: 12px;
+    }
+
+    .portalAddressSearch {
+      box-sizing: border-box;
+      width: 100%;
+      min-width: 0;
+      margin: 8px 0 0;
+    }
+    .portalAddressRow {
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      gap: 6px;
+    }
+    .portalAddressRow code {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      color: inherit;
+    }
+    .portalAddressRow .secondaryButton {
+      width: auto;
+      min-width: 0;
+      padding: 5px 8px;
+    }
+    .portalAddressAnnotation {
+      display: block;
+      font-size: 0.75rem;
+    }
+    .portalAddressNav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .portalAddressNav button { width: auto; min-width: 0; }
+
+    .portalInlineLinks {
+      display: grid;
+      gap: 8px;
+    }
+
+    .portalInlineImageBlock {
+      display: grid;
+      gap: 8px;
+      border: 1px solid #ccd5df;
+      border-radius: 12px;
+      padding: 10px;
+      background: #ffffff;
+      min-width: 0;
+    }
+
+    .portalExpandedBody {
+      display: grid;
+      grid-template-columns: minmax(300px, 360px) minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+
+    .portalInlineImageSide {
+      display: grid;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .portalInlineImageCanvasWrap {
+      display: block;
+      overflow-x: auto;
+      overflow-y: visible;
+      border: 1px solid #263241;
+      border-radius: 10px;
+      padding: 10px;
+      background: #05080b;
+    }
+
+    .portalInlineImageCanvas {
+      display: block;
+      max-width: none;
+      width: auto;
+      height: auto;
+      background: #000;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+
+    .portalInlineEvmImageFrame {
+      display: grid;
+      gap: 6px;
+    }
+
+    .portalInlineEvmImage {
+      display: block;
+      max-width: min(100%, 720px);
+      max-height: 70vh;
+      object-fit: contain;
+      border: 1px solid #263241;
+      border-radius: 10px;
+      background: #05080b;
+      image-rendering: auto;
+    }
+
+    .portalInlineBase64Image {
+      display: block;
+      max-width: min(100%, 720px);
+      max-height: 70vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border: 1px solid #263241;
+      border-radius: 10px;
+      background: #05080b;
+      image-rendering: auto;
+    }
+
+    .portalInlineDataDrawer > summary {
+      cursor: pointer;
+      display: inline-block;
+      width: fit-content;
+      padding: 7px 10px;
+      border: 1px solid #8b98a5;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #111820;
+      font-weight: 700;
+    }
+
+    .portalAnnotationBlock {
+      display: grid;
+      gap: 8px;
+      border: 1px solid #ccd5df;
+      border-radius: 12px;
+      padding: 10px;
+      background: #ffffff;
+    }
+
+    .portalAnnotationBlock > summary {
+      cursor: pointer;
+      color: #111820;
+      font-weight: 700;
+    }
+
+    .portalAnnotationBlock.portalAnnotationEmpty {
+      display: block;
+      width: fit-content;
+      padding: 0;
+      border: 0;
+      background: transparent;
+    }
+
+    .portalAnnotationBlock.portalAnnotationEmpty > summary {
+      padding: 6px 9px;
+      border: 1px solid #8b98a5;
+      border-radius: 999px;
+      background: #fff;
+    }
+
+    .portalAnnotationBlock.portalAnnotationEmpty[open] {
+      display: grid;
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccd5df;
+      background: #fff;
+    }
+
+    .portalAnnotationBlock.portalAnnotationEmpty[open] > summary {
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+    }
+
+    .portalAnnotationBlock.hasAnnotation {
+      border-color: #8b98a5;
+      background: #fdfdf8;
+    }
+
+    .portalAnnotationGrid {
+      display: grid;
+      gap: 8px;
+    }
+
+    .portalAnnotationGrid label {
+      display: grid;
+      gap: 4px;
+      color: #111820;
+      font-weight: 700;
+    }
+
+    .portalAnnotationGrid input,
+    .portalAnnotationGrid textarea {
+      width: 100%;
+      box-sizing: border-box;
+      border: 1px solid #b8c2cc;
+      border-radius: 8px;
+      padding: 7px 9px;
+      background: #fff;
+      color: #111820;
+      font: inherit;
+      font-weight: 400;
+    }
+
+    .portalAnnotationActions {
+      align-items: center;
+    }
+
+    .portalVinBlock {
+      display: grid;
+      gap: 6px;
+    }
+
+    .portalVinList {
+      display: grid;
+      gap: 6px;
+    }
+
+    .portalVinRow {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .portalVinAddress {
+      width: 100%;
+      padding: 7px 9px;
+      border: 1px solid #9ea8b2;
+      border-radius: 8px;
+      background: #fff;
+      color: #064f75;
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+
+    .portalLegacyViewport {
+      display: none !important;
+    }
+
+    .portalTransactionCard {
+      display: grid;
+      gap: 7px;
+      padding: 12px;
+      border: 1px solid #263241;
+      border-radius: 12px;
+      background: #080d12;
+    }
+
+    .portalTransactionCard.isSelected {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(58, 214, 255, 0.10);
+    }
+
+    .portalTransactionCard h3 {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .portalTransactionCard code,
+    .portalLinkRow code,
+    #portalSelectedTxid {
+      overflow-wrap: anywhere;
+      font-size: 0.82rem;
+    }
+
+    .portalDetailGrid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .portalSelectedHeader {
+      display: grid;
+      gap: 8px;
+      border: 1px solid #263241;
+      border-radius: 12px;
+      padding: 12px;
+      background: #080d12;
+    }
+
+    #portalSelectedTitle {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+
+    .portalCanvasWrap {
+      display: grid;
+      gap: 8px;
+      overflow: auto;
+      border: 1px solid #263241;
+      border-radius: 12px;
+      padding: 12px;
+      background: #05080b;
+      min-height: 120px;
+      max-height: 46vh;
+    }
+
+    #portalCanvas {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      background: #000;
+      max-width: none;
+      width: auto;
+      height: auto;
+    }
+
+    .portalControls {
+      display: grid;
+      gap: 10px;
+    }
+
+    .portalSmallGrid {
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .portalLinkRow {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .portalRawBlocks {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .portalRawBlocks pre {
+      max-height: 320px;
+    }
+
+    .isHidden {
+      display: none !important;
+    }
+
+    .portalDrawer {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      background: var(--panel);
+    }
+
+    .portalDrawer > summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .portalHiddenList {
+      display: none;
+    }
+
+    .error {
+      color: #ff7b7b;
+    }
+
+    @media (max-width: 1000px) {
+      .portalExplorerShell,
+      .portalIndexBar,
+      .portalRawBlocks {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .toolGrid,
+      .manualWorkbenchGrid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 1050px) {
+      body[data-mode="etch"] .grid,
+      body[data-mode="broadcast"] .grid {
+        grid-template-columns: 1fr;
+      }
+
+      body[data-mode="etch"] .grid > label,
+      body[data-mode="broadcast"] .grid > label {
+        padding-top: 0;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .recipientRow {
+        grid-template-columns: 1fr;
+      }
+
+      label {
+        padding-top: 0;
+      }
+
+      .portalExpandedBody,
+      .portalEvmMediaCard {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .portalInlineDetails {
+        margin-left: 6px;
+        margin-right: 6px;
+      }
+
+      .portalStreamRow {
+        grid-template-columns: 34px 86px minmax(0, 1fr) auto;
+      }
+
+      .portalStreamTime,
+      .portalStreamCoin {
+        display: none;
+      }
+    }
+
+    /* Event-driven activity instrument, independent of the signing pipeline. */
+    .chiselActivityMonitor {
+      --activity-accent: #95a8b9;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      width: calc(100% - 24px);
+      max-width: 1080px;
+      margin: 0 auto 4px;
+      padding: 10px 14px;
+      display: grid;
+      gap: 5px;
+      background: #0d141c;
+      border: 1px solid #354657;
+      border-top: 0;
+      border-radius: 0 0 12px 12px;
+      box-shadow: 0 8px 22px #0008;
+      font-size: 12px;
+      line-height: 1.35;
+      min-width: 0;
+    }
+    .chiselActivityMonitor[data-state="busy"] { --activity-accent: #79bfff; border-color: #396b97; }
+    .chiselActivityMonitor[data-state="ok"] { --activity-accent: #71dfa8; border-color: #306f50; }
+    .chiselActivityMonitor[data-state="error"] { --activity-accent: #ff8686; border-color: #934b50; }
+    .chiselActivityMonitor[data-state="busy"] #activityPulse::before {
+      content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px;
+      border: 1.5px solid currentColor; border-right-color: transparent; border-radius: 50%;
+      vertical-align: -1px; animation: activitySpin .8s linear infinite;
+    }
+    @keyframes activitySpin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      #activityClock.activityClockPulse, #activityPulse::before { animation: none !important; }
+    }
+    .activityMonitorTop, .activityMonitorDetail, .activityMonitorMeta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-width: 0;
+    }
+    .activityMonitorTop strong { font-size: 11px; letter-spacing: .1em; color: #b3c8db; }
+    #activityClock {
+      font-variant-numeric: tabular-nums;
+      color: #d9e5f1;
+      border-radius: 4px;
+      padding: 2px 5px;
+      border: 1px solid transparent;
+      flex: 0 0 auto;
+    }
+    #activityClock.activityClockPulse { animation: activityClockFlash .65s ease-out; }
+    @keyframes activityClockFlash {
+      0%, 40% { background: var(--activity-accent); color: #061014; border-color: var(--activity-accent); }
+      100% { background: transparent; color: #d9e5f1; border-color: transparent; }
+    }
+    #activityStream { color: #9ec9ef; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    #activityPulse {
+      flex: 0 0 auto;
+      color: var(--activity-accent);
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .06em;
+    }
+    .chiselActivityMonitor .chiselStatusLine {
+      position: static;
+      z-index: auto;
+      border: 0;
+      border-radius: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--activity-accent);
+      font-size: 12px;
+      min-height: 16px;
+      box-shadow: none;
+    }
+    #activityCurrent { color: var(--activity-accent); }
+    #activityCurrent[data-level="error"] { color: #ff8686; }
+    .activityMonitorMeta {
+      justify-content: flex-start;
+      flex-wrap: wrap;
+      gap: 5px 16px;
+      color: #91a4b7;
+      font-size: 11px;
+    }
+    .activityMonitorMeta span { overflow-wrap: anywhere; }
+    @media (max-width: 600px) {
+      .chiselActivityMonitor { width: calc(100% - 12px); padding: 8px 10px; gap: 4px; }
+      .activityMonitorMeta { font-size: 10px; gap: 4px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #activityClock.activityClockPulse { animation: none; border-color: var(--activity-accent); }
+    }
+
+    .chiselStatusLine { position:sticky; top:0; z-index:20; border:1px solid #344150; border-radius:10px; background:#080c10; color:#c5f467; padding:10px 12px; font-size:13px; overflow-wrap:anywhere; }
+    .chiselStatusLine[data-level="error"] { color:#ff7b7b; border-color:#b34444; }
+    .chiselStatusLine[data-level="busy"] { color:#ffd166; }
+    .activityPanel { border:1px solid #344150; border-radius:10px; padding:10px; background:#080c10; min-width:0; }
+    .activityPanel summary { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+    #activityCurrent { color:#ffd166; overflow-wrap:anywhere; font-size:12px; }
+    .activityControls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding-top:10px; }
+    #activityHealth { flex:1; color:#91a4b7; font-size:12px; }
+    .activityControls button { padding:5px 9px; font-size:11px; }
+    .aiContextPreview { margin-top:8px; font-size:11px; min-height:120px; }
+    .activityTrace { max-height:200px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; font-size:11px; line-height:1.4; color:#d7e2ee; margin:10px 0 0; }
+
+    body[data-mode="portal"] #headerCurrency { display:none; }
+    .headerCurrencyLabel { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    #headerCurrency { width:auto; min-width:56px; padding:4px 6px; font-size:12px; border:1px solid #344150; background:#1d2630; color:#fff; }
+    #headerCurrency[hidden], #headerAccountCoin[hidden] { display:none !important; }
+    #sharedAccountsPanel { margin-top:1rem; }
+    .sharedNetworkAccount { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.35rem .75rem; padding:.75rem 0; border-bottom:1px solid #344150; }
+    .sharedNetworkAccount code, .sharedNetworkAccount span { grid-column:1 / -1; }
+    .sharedNetworkAccount button { grid-column:2; grid-row:1; }
+    .testnetFunding { margin:.75rem 0; padding:.75rem; border:1px solid #738443; border-radius:.5rem; }
+    .headerAccountCoin { display:inline-flex; padding:4px 8px; align-items:center; border:1px solid #49638a; border-radius:6px; background:#192b40; color:#d7e9ff; font-size:12px; font-weight:700; }
+    .headerBrand { flex:0 0 auto; min-width:0; }
+    .headerIdentity { margin-left:auto; min-width:0; display:flex; flex-direction:column; align-items:flex-end; gap:2px; text-align:right; font-size:12px; }
+    .headerIdentityName { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:25ch; color:#e6edf3; font-weight:700; }
+    .headerIdentityBalance { white-space:nowrap; font-size:11px; color:#91a4b7; }
+    .headerIcon { flex:0 0 auto; width:34px; height:34px; display:grid; place-items:center; text-decoration:none; font-size:20px; background:#1d2630; color:#e6edf3; border:1px solid #344150; border-radius:9px; }
+    button.headerIcon { padding:0; cursor:pointer; font-weight:700; letter-spacing:0; }
+    button.headerIcon:disabled { opacity:.45; cursor:default; }
+    button.headerIcon:focus-visible { outline:2px solid #8baded; outline-offset:2px; }
+    #identityMenuMount { min-width:0; display:grid; gap:9px; }
+    #identityMenuMount .portalPersonalAccount { padding:9px; }
+    #identityMenuMount .portalPersonalAccountAddress { font-size:11px; }
+    #identityMenuMount .actions { display:flex; flex-wrap:wrap; gap:6px; }
+    #identityMenuMount .actions button, #identityMenuMount .actions a { font-size:11px; padding:7px; }
+    .identityMenuActions { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+    .identityMenuActions a { color:#e6edf3; padding:9px; border:1px solid #344150; border-radius:8px; text-decoration:none; font-size:12px; text-align:center; }
+    @media(max-width:600px) { .topBar {gap:5px;} .headerBrand h1 {font-size:17px;} .headerBrand p {font-size:10px;} .headerIdentityName {max-width:115px;} .headerIcon {width:31px;height:32px;font-size:17px;} }
+    .topBar { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .appMenu { position:relative; border:0; padding:0; z-index:100; }
+    .appMenu > summary { list-style:none; cursor:pointer; border:1px solid #344150; background:#1d2630; border-radius:10px; font-size:23px; width:45px; height:43px; display:grid; place-items:center; }
+    .appMenu > summary::-webkit-details-marker { display:none; }
+    .appMenuContents { position:absolute; top:calc(100% + 8px); right:0; width:min(94vw,420px); max-height:min(76vh,760px); overflow:auto; padding:14px; border:1px solid #344150; border-radius:12px; background:#11161c; box-shadow:0 16px 50px #000b; display:grid; gap:10px; }
+    .appMenu:not([open]) > .appMenuContents { display:none !important; }
+    .appMenuContents > strong { font-size:12px; color:#91a4b7; text-transform:uppercase; }
+    .appMenuContents > button { text-align:left; }
+    .menuCheck { padding:6px 0; line-height:1.4; font-size:12px; display:flex; gap:8px; align-items:flex-start; }
+    .menuCheck input { width:auto; margin-top:3px; }
+    #fileProxyMenuMount { min-width:0; }
+    #fileProxyMenuMount #filePortalSettings { display:block; padding:9px; min-height:0; background:#0a0f14; }
+    #fileProxyMenuMount .portalIndexBar, #fileProxyMenuMount .portalControls { display:grid; grid-template-columns:1fr; min-width:0; }
+    #fileProxyMenuMount input { max-width:100%; }
+    @media (max-width:600px) { header .shell { padding:12px 16px; } .appMenuContents { right:-4px; } }
+      /* Centered pulse is informational only: transactions stay interactive. */
+    #portalBusyOverlay[hidden] { display: none !important; }
+    #portalBusyOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 85;
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+    }
+    .portalBusyCard {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      width: min(320px, 78vw);
+      padding: 30px 25px;
+      border: 1px solid #697b98;
+      border-radius: 22px;
+      background: rgba(16, 25, 39, .86);
+      box-shadow: 0 15px 50px rgba(0,0,0,.42);
+      color: #f5f3ff;
+      text-align: center;
+      backdrop-filter: blur(9px);
+    }
+    .portalBusyDial {
+      height: 82px;
+      width: 82px;
+      border-radius: 50%;
+      border: 7px solid rgba(224, 211, 255, .25);
+      border-top-color: #c2abff;
+      border-right-color: #8ecbff;
+      animation: portalBusySpin .85s linear infinite;
+    }
+    #portalBusyLabel { font-size: 15px; font-weight: 700; }
+    @keyframes portalBusySpin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .portalBusyDial { animation: none; border-top-color: #c2abff; }
+    }
+    #draftRecordPreview { margin: 18px 0 12px; min-width: 0; scroll-margin-top: 150px; }
+    #draftRecordPreview[hidden] { display: none; }
+    #draftRecordPreview .portalInlineDetails { min-width: 0; }
+    #draftRecordPreview .portalInlineDetails .help { color: #526171; }
+    #draftRecordPreview .portalInlineDetails .help.error { color: #a32222; }
+    #draftRecordRows { min-height: 0; max-height: none; overflow: visible; }
+    #draftRecordPreview .portalEvmMediaCard { max-width: 100%; }
+    #draftRecordPreview .draftRecordText { white-space: pre-wrap; overflow-wrap: anywhere; }
+    #draftRecordPreview h3 { margin-bottom: 6px; }
+    #portalTransactionList { scroll-margin-top: 150px; }
+    .hasMediaMetadata .portalStreamRow > .portalStreamTitle { display: block; -webkit-line-clamp: unset; white-space: normal; }
+    .portalStreamMetadata { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 11px; line-height: 1.35; font-weight: 400; margin-top: 3px; white-space: normal; overflow-wrap: anywhere; }
+    .portalMediaHero .portalEvmMediaCard { grid-template-columns: minmax(0, 1fr); }
+    .portalMediaHero img.portalEvmMediaThumb { width: 100%; height: auto; aspect-ratio: auto; max-height: 65vh; object-fit: contain; }
+    .portalStreamItem { --publication-text: #000000; }
+    .portalStreamItem.isAwaitingLedger { --publication-text: #000080; }
+    .portalStreamItem .portalStreamRow,
+    .portalStreamItem .portalStreamRow :is(.portalStreamTitle, .portalStreamTitle a, .portalStreamMetadata, .portalStreamMetadata a, .portalStreamTime, .portalStreamCoin, .portalStreamFinance, .portalStreamFinanceAmount, .portalStreamFinanceFee),
+    .portalStreamItem .portalInlineDetails,
+    .portalStreamItem .portalInlineDetails :is(.portalInlineHeader h4, .portalInlineHeader code, .portalInlineHeader .muted, .portalEvmMediaBody, .portalEvmMediaBody .muted) { color: var(--publication-text); }
+    /* Compact Portal card: keep the most recently selected record in the upper right. */
+    .portalViewingNow { box-sizing:border-box; width:min(100%,380px); justify-self:end; padding:12px; background:#111a24; border-color:#42566a; min-width:0; }
+    .portalViewingNow > details { border:0; padding:0; }
+    .portalViewingNowSummary { display:grid; gap:9px; min-width:0; cursor:pointer; list-style:none; font-size:13px; }
+    .portalViewingNowSummary::-webkit-details-marker { display:none; }
+    .portalViewingNowSummary::marker { content:""; }
+    .portalViewingNowHeader { display:flex; align-items:center; justify-content:space-between; gap:8px; min-width:0; }
+    .portalViewingNowHeader strong { font-size:13px; color:#c2d4e6; }
+    .portalViewingNowToggle { flex:none; font-size:10px; color:#b7d7ff; }
+    .portalViewingNowToggle::after { content:"EXPAND"; }
+    #portalInteractionDisclosure[open] .portalViewingNowToggle::after { content:"COLLAPSE"; }
+    .portalViewingNowLatest { display:flex; align-items:center; gap:10px; min-width:0; width:100%; border:0; background:transparent; padding:0; text-align:left; color:#e6edf3; font:inherit; cursor:pointer; }
+    .portalViewingNowLatest:disabled { cursor:default; opacity:0.8; }
+    .portalViewingNowLatest:focus-visible, .portalViewedLink:focus-visible { outline:2px solid #8baded; outline-offset:3px; }
+    .portalViewingNowCaption { display:grid; gap:4px; flex:1; min-width:0; }
+    .portalViewingNowThumb { display:block; flex:none; width:110px; height:62px; object-fit:cover; border-radius:6px; background:#080c10; border:1px solid #354251; }
+    .portalViewingNowTitle { min-width:0; font-size:13px; font-weight:600; line-height:1.4; overflow-wrap:anywhere; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
+    .portalViewingNowExpanded { margin-top:12px; min-width:0; }
+    .portalViewedEntry { border-top:1px solid #344150; padding:8px 0; min-width:0; }
+    .portalViewedLink { width:100%; display:flex; align-items:center; gap:9px; text-align:left; padding:3px; color:#dbeafa; background:transparent; border:0; cursor:pointer; font:inherit; }
+    .portalViewedLink:hover .portalViewedTitle { text-decoration:underline; }
+    .portalViewedMedia { flex:none; }
+    .portalViewedThumb { display:block; width:70px; height:40px; object-fit:cover; border:1px solid #354251; border-radius:5px; }
+    .portalViewedBody { display:grid; gap:4px; flex:1; min-width:0; }
+    .portalViewedTitle { font-size:12px; line-height:1.35; overflow-wrap:anywhere; }
+    .portalViewedCount { font-size:11px; color:#9eb2c6; }
+    .portalViewedCount.isRepeated { color:#c5f467; font-weight:700; }
+    @media(max-width:600px) {
+      .portalViewingNow { width:100%; justify-self:stretch; }
+      .portalViewingNowThumb { width:100px; height:56px; }
+    }
+
+    .portalHistoryHeading { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:10px; }
+    .portalHistoryHeading h3 { margin:0; font-size:17px; }
+    .portalHistoryHeading .secondaryButton { margin-left:auto; font-size:11px; }
+    .portalHistoryList { max-height:240px; overflow:auto; overscroll-behavior:contain; }
+    .portalHistoryEntry { position:relative; border-top:1px solid #344150; padding:10px 3px; font-size:13px; overflow-wrap:anywhere; }
+    .portalHistoryMeta { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font-size:11px; color:#93a7b9; margin-bottom:4px; }
+    .portalHistoryKind { font-weight:700; }
+    .portalHistoryRecord { display:block; width:100%; background:none; border:0; padding:0; text-align:left; color:#b7d7ff; font:inherit; font-weight:600; cursor:pointer; }
+    .portalHistoryRecord:hover { text-decoration:underline; }
+    .portalHistorySynopsis { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; margin:4px 0; white-space:pre-wrap; }
+    .portalHistoryAuthor { margin:4px 0 0; color:#93a7b9; font-size:11px; }
+    .portalHistoryAuthor.isVerified { color:#8fd7ae; }
+    .portalHistoryMessage:empty { display:none; }
+    .portalHistorySettings { margin-top:10px; font-size:12px; }
+    .portalHistorySettings .inlineOption { margin:10px 0; }
+    .portalCommentControl { min-width:0; max-width:100%; }
+    .portalCommentToggle { width:auto; min-width:44px; min-height:44px; padding:4px 8px; }
+    .portalComments[hidden] { display:none !important; }
+    .portalComments { margin:6px 0; padding:14px; border:1px solid #c9ced4; border-radius:8px; background:#fff; color:#15202b; }
+    .portalComments h5 { margin:0 0 8px; font-size:15px; }
+    .portalComments .portalHistoryList { max-height:340px; }
+    .portalComments .portalHistoryEntry { border-color:#d7dee5; }
+    .portalComments .muted,.portalComments .portalHistoryMeta,.portalComments .portalHistoryAuthor { color:#536477; }
+    .portalComments .portalHistoryAuthor.isVerified { color:#185e36; }
+    .portalCommentText { white-space:pre-wrap; margin:5px 0; }
+    .portalCommentForm { margin-top:12px; display:grid; gap:8px; }
+    .portalCommentForm label { display:grid; gap:6px; color:#15202b; font-size:13px; }
+    .portalCommentForm textarea { box-sizing:border-box; width:100%; color:#15202b; background:#fff; border:1px solid #aebbc8; }
+    .portalCommentForm button { justify-self:start; }
+    .portalHistoryExport { font-size:10px; margin-top:5px; padding:4px 8px; }
+    .portalCommentProof { margin-top:6px; font-size:12px; }
+    .portalCommentProof pre { max-height:160px; }
+.portalBsvCoverageTable { border-collapse: collapse; width: 100%; font-size: .875rem; }
+.portalBsvCoverageTable th, .portalBsvCoverageTable td { text-align: left; padding: .5rem; border-bottom: 1px solid var(--border, #3b4654); }
+.portalBsvCoverageTable caption { text-align: left; padding: .5rem 0; font-weight: 600; }
+</style>
+  <link rel="stylesheet" href="styles/chisel.marketplace.css?rev=20261216-marketplace-v21044" />
+  <link rel="stylesheet" href="chisel.portal.mobile.css?rev=20261129-plain-links-v2960" />
+  <link rel="stylesheet" href="chisel.portal.json.css?rev=20261127-json-formats-v2930">
+  <link rel="stylesheet" href="chisel.portal.record.css?rev=20261214-record-first-v21029" />
+  <link rel="stylesheet" href="chisel.portal.coverage.css?rev=20261127-skulker-finds-v2932" />
+<style>
+.portalTwetchHero {margin:0 0 .75rem;padding:12px;border:1px solid #c9ced4;border-radius:10px;background:#f7f7f7;color:#111820;overflow-wrap:anywhere}
+.portalTwetchHero :is(h2,p) {color:#111820}
+.portalTwetchHero a:not(.secondaryButton) {color:#075985;text-decoration:underline;text-underline-offset:2px}
+.portalTwetchHero h2 {font-size:clamp(1.3rem,4vw,2rem);line-height:1.25;margin:0 0 .4rem;white-space:pre-wrap}
+.portalTwetchText {white-space:pre-wrap;overflow-wrap:anywhere}
+.portalTwetchMenu {display:block;margin:.3rem 0;max-width:100%;white-space:normal}
+.portalTwetchMenu>summary {display:inline-block;cursor:pointer;width:auto}
+.portalTwetchMenu>summary::after {content:" ▾"}
+.portalTwetchMenu[open]>summary::after {content:" ▴"}
+.portalTwetchMenu>details {font-size:.85rem;overflow-wrap:anywhere}
+.portalTwetchMenu .actions {flex-wrap:wrap}
+.portalComments .portalHistoryRecord {color:#075985}
+.portalInlineDetails .json {background:#18222b;color:#f2f6fa}
+.portalInlineDetails .json a {color:#8bd5ff;text-decoration:underline;text-underline-offset:2px}
+.portalJsonPayload {color:#111820;background:#f7f7f7;border-color:#aeb7c0}
+.portalJsonPayload h5 {margin:0 0 6px}
+.portalJsonPayload details {margin-top:8px}
+.portalJsonPayload details > summary {cursor:pointer;font-weight:700}
+.portalJsonPayload .json {max-height:50vh;overflow:auto}
+</style>
+</head>
+<body data-mode="portal">
+  <header>
+    <div class="shell">
+      <div class="topBar">
+        <div class="headerBrand"><h1>Chisel</h1><p id="version" class="muted">chisel v2.9.68</p></div>
+        <div class="headerIdentity" id="headerIdentity" title="Current public identity; open menu for account actions">
+          <label class="headerCurrencyLabel" for="headerCurrency">Currency</label>
+          <select id="headerCurrency" aria-label="Choose active Send currency">
+            <option value="digibyte">DGB</option>
+            <option value="litecoin">LTC</option>
+            <option value="ravencoin">RVN</option>
+            <option value="litecoinTestnet">tLTC</option>
+            <option value="bitcoin">BTC</option>
+            <option value="bitcoinTestnet4">BTC Testnet4</option>
+            <option value="bsv">BSV</option>
+            <option value="bsvTestnet">BSV Testnet</option>
+            <option value="polygon">Polygon</option>
+          </select>
+          <span id="headerAccountCoin" class="headerAccountCoin" aria-label="Loaded public account network" hidden></span>
+          <span class="headerIdentityName" id="headerIdentityName">Public viewer</span>
+          <span class="headerIdentityBalance" id="headerIdentityBalance">Balance: —</span>
+        </div>
+        <button class="headerIcon" id="headerAddressQrButton" type="button" aria-label="Show current public address QR code" title="Show the loaded account address, or the current Send address, as a QR code" disabled>▦</button>
+        <a class="headerIcon" href="identity.html" aria-label="Create, recover, or scan Chisel identity" title="Chisel identity">♙</a>
+        <details class="appMenu" id="appMenu">
+          <summary aria-label="Open application menu" title="Menu">☰</summary>
+          <div class="appMenuContents">
+            <strong>Navigation</strong>
+            <button class="modeButton" type="button" data-open-marketplace>Marketplace</button>
+            <button class="modeButton" type="button" data-mode-target="examples">Examples</button>
+            <button class="modeButton" type="button" data-mode-target="tools">Tools</button>
+            <button class="modeButton" type="button" data-mode-target="polygon">Polygon</button>
+            <details id="activityPanel" class="activityPanel">
+              <summary><strong>Activity log</strong></summary>
+              <div class="activityControls">
+                <span id="activityHealth">Checking components...</span>
+                <button type="button" class="secondaryButton" id="activityCopy">COPY LOG</button>
+                <button type="button" class="secondaryButton" id="activityClear">CLEAR</button>
+              </div>
+              <pre id="activityTrace" class="activityTrace" aria-label="Application activity log"></pre>
+            </details>
+            <strong>Diagnostics</strong>
+            <details id="portalDiagnosticTrace"><summary>Portal diagnostics</summary><pre class="activityTrace" style="white-space:pre-wrap;overflow-wrap:anywhere" aria-label="Recent portal diagnostics"></pre></details>
+            <div class="activityControls"><button type="button" class="secondaryButton" id="shareApiTest">TEST SYSTEM SHARE</button><button type="button" class="secondaryButton" id="shareApiCopy">COPY SHARE TRACE</button></div>
+            <pre id="shareApiTrace" role="status" aria-live="polite" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;color:#b8c7d6;margin:0">Share API: not tested</pre>
+            <div class="activityControls"><button type="button" class="secondaryButton" id="downloadDebugJson">DOWNLOAD DEBUG JSON</button><button type="button" class="secondaryButton" id="clearDebugJson">CLEAR DEBUG HISTORY</button><button type="button" class="secondaryButton" id="copyAiContext">COPY WORK MODE CONTEXT</button></div>
+            <div class="activityControls"><button type="button" class="secondaryButton" id="copyConsoleLog">COPY CONSOLE LOG</button><button type="button" class="secondaryButton" id="downloadConsoleLog">DOWNLOAD CONSOLE LOG</button><button type="button" class="secondaryButton" id="clearConsoleLog">CLEAR CONSOLE LOG</button></div>
+            <p id="consoleExportStatus" role="status">Page console text only; review before sharing. Browser/network failures are in Debug JSON.</p>
+            <p class="help" id="aiContextStatus" role="status" aria-live="polite">Copies sanitized runtime logs and PWA/share status for ChatGPT Work Mode. Nothing is sent automatically.</p>
+            <textarea id="aiContextPreview" class="aiContextPreview" aria-label="Work Mode context for manual copying" readonly hidden rows="8"></textarea>
+            <strong>Identity and pages</strong>
+            <div id="identityMenuMount"></div>
+            <strong>FileProxy</strong>
+            <div id="portalFileProxyHealth" role="status" style="font-size:12px;color:#91a4b7">FileProxy: checking…</div>
+            <label class="menuCheck"><input type="checkbox" id="fileProxyDiagnostics"> Save non-sensitive Send diagnostics (opt-in)</label>
+            <label class="menuCheck"><input type="checkbox" id="chiselShareErrorCounts"> Share anonymous error counts with FileProxy (may be published on GitHub)</label>
+            <p id="chiselErrorReportStatus" class="help" role="status">Sharing disabled.</p>
+            <div id="fileProxyMenuMount"></div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <section id="chiselActivityMonitor" class="chiselActivityMonitor" data-state="idle" aria-label="Chisel activity">
+    <div class="activityMonitorTop">
+      <strong>CHISEL / ACTIVITY</strong>
+      <time id="activityClock" aria-label="Local clock">--:--:--</time>
+    </div>
+    <div class="activityMonitorDetail">
+      <span id="activityStream">Waiting for stream</span>
+      <span id="activityPulse">IDLE</span>
+    </div>
+    <div id="activityCurrent" class="chiselStatusLine" role="status" aria-live="polite">Chisel: Starting…</div>
+    <span id="portalIndexCaption" hidden></span>
+    <span id="portalStatus" hidden></span>
+    <div class="activityMonitorMeta">
+      <span id="activityRecords">Records: pending</span>
+      <span id="activityProxyState">FileProxy: untested</span>
+    </div>
+  </section>
+
+  <script src="js/chisel.version.js?rev=20261217-archive-v2-portal-v21050"></script>
+  <main inert>
+    <section class="panel">
+      <div class="modeNav" aria-label="Chisel modes">
+        <button class="modeButton active" type="button" data-mode-target="portal">Portal</button>
+        <button class="modeButton" type="button" data-open-marketplace>Marketplace</button>
+        <button class="modeButton" type="button" data-mode-target="send">Send</button>
+        <button class="modeButton" type="button" data-mode-target="review">Review</button>
+        <a class="modeButton" href="archives.html" style="display:inline-flex;align-items:center;text-decoration:none">Archives</a>
+        <button class="modeButton" type="button" data-mode-target="about">About</button>
+      </div>
+      <div class="compactHint" id="modeHint">Portal is the home screen. Explore public ledger records without signing in.</div>
+    </section>
+
+
+    <section class="modePanel" data-mode-panel="polygon" aria-label="Polygon workbench">
+      <section class="panel hero polygonWorkbenchPanel">
+        <h2>Polygon</h2>
+        <p class="muted">Polygon mainnet workbench (chain ID 137): inspect contract transactions, recover calldata, and use the Gomez, Jethro, and Chisel wallet-reviewed contract writers. Reads use the existing Etherscan and RPC paths; wallet approval is still required for writes.</p>
+        <p class="aboutMeta"><a href="evm.html?rev=20261118-evm-offline-v2856" target="_blank" rel="noopener noreferrer">Open the Polygon workbench in a separate tab</a> · <a href="tools/m64Artifact/native6-polygon.html">Native M64 Polygon tools</a> · <a href="tools/evmFactory/index.html">EVM Contract Factory</a></p>
+        <iframe class="polygonWorkbenchFrame" src="evm.html?rev=20261118-evm-offline-v2856" title="Chisel Polygon and EVM workbench" loading="lazy"></iframe>
+      </section>
+    </section>
+
+    <section class="modePanel" data-mode-panel="about" aria-label="About Chisel">
+      <section class="panel aboutHero">
+        <span class="aboutEyebrow">About Chisel</span>
+        <h2 class="aboutHeadline">Readable records. Recoverable software. Trust that travels with the person.</h2>
+        <p class="aboutLead">Chisel is an open-source, browser-first Web3 workbench for making public-ledger data understandable and useful. It reads transactions as records, supports locally signed publication, and explores how executable software can be rebuilt from independently stored artifacts instead of depending on a particular website or server.</p>
+        <div class="aboutActions">
+          <a class="aboutAction" href="?mode=portal">Explore the Portal</a>
+          <a class="aboutAction secondary" href="?mode=examples">See running examples</a>
+          <a class="aboutAction secondary" href="https://github.com/johnrigler/chisel">Read the source</a>
+        </div>
+        <span class="aboutMeta">Runs as vanilla JavaScript from a static web server, GitHub Pages, or IPFS. A wallet is not required for public reading.</span>
+      </section>
+
+      <section class="panel aboutSection">
+        <h2>Why this project exists</h2>
+        <p>Blockchains are usually presented as balances, trades, and contracts. But their durable fields can also represent publications, references, structured claims, dated records, and relationships between people and artifacts. Those records should remain readable even if a particular application, gateway, or company disappears.</p>
+        <p>Chisel separates the <strong>record</strong> from the site displaying it, the <strong>identity</strong> from the service holding it, and the <strong>code</strong> from the server delivering it. A transaction, CID, digest, or signed statement can be independently inspected, copied, indexed, and reconstructed.</p>
+      </section>
+
+      <section class="panel aboutSection">
+        <h2>What Chisel does</h2>
+        <div class="aboutGrid">
+          <article class="aboutTile"><strong>Portal: read what is on the ledger</strong><p>Browse and interpret transactions, ASCII OP_RETURN, MacDougall-readable address lines, amount tags, QR references, media previews, and locally annotated records.</p><a href="?mode=portal">Open Portal</a></article>
+          <article class="aboutTile"><strong>Send and Review: inspect before publishing</strong><p>Construct UTXO transactions and sign locally in the browser. Review selected inputs, outputs, raw bytes, and intended publication before broadcast.</p><a href="?mode=send">Open Send</a></article>
+          <article class="aboutTile"><strong>M64: reconstruct executable artifacts</strong><p>Dark Star Z demonstrates interactive JavaScript reconstructed using a referenced dictionary. The emerging design uses IPFS and public ledgers as interchangeable recovery surfaces.</p><a href="tools/m64Artifact/dark-star-z.html">Run Dark Star Z</a></article>
+          <article class="aboutTile"><strong>Identity and trust: people make the claims</strong><p>QR stickers connect physical encounters with self-sovereign identities. Signed attestations can endorse or warn against exact artifact bytes across chains; the reader decides whom to trust.</p><a href="docs/WEB3_TRUST_AND_EXECUTABLE_ARTIFACTS.md">Read the trust model</a></article>
+        </div>
+        <p class="aboutMeta">The Portal and transaction workbench are implemented features. Cross-chain trust and recursive IPFS reconstruction are active prototypes and architectural work, not finished universal services.</p>
+      </section>
+
+      <section class="panel aboutSection">
+        <h2>A portable trust model</h2>
+        <ol class="aboutList">
+          <li>Meet someone, scan a public QR identifier, and establish a relationship with their public cryptographic identity. A sticker is an index, not a private key or a proof by itself.</li>
+          <li>Publish an artifact or sign an assertion about its exact digest. The author, publisher, reviewer, contract deployer, and reader may all be different people.</li>
+          <li>Retrieve the same bytes from a ledger, IPFS, or another carrier, reconstruct and check them locally, and evaluate the relevant endorsements or warnings.</li>
+          <li>Choose locally whether to trust the issuer and what an executable artifact is permitted to do. Attestations are evidence of claims, not automatic judgments of truth.</li>
+        </ol>
+        <p>Chisel's proposed thunder-address conventions make this legible: EVM <code>0x1111…1111</code> denotes broadcast and <code>0x2222…2222</code> denotes avoidance or warning. UTXO attestations can carry compact ASCII claims in OP_RETURN, including hash-only warnings that do not republish the subject.</p>
+        <p><a href="docs/CROSS_CHAIN_THUNDER_ATTESTATIONS.md">Cross-chain attestation design</a> · <a href="tools/m64Artifact/README.md">M64 protocol and workbench</a></p>
+      </section>
+
+      <section class="panel aboutSection">
+        <h2>About the author</h2>
+        <p><strong>John Rigler</strong> describes his work as systems hacking: finding useful primitives in existing systems and combining them in ways the original interfaces do not anticipate. His background bridges enterprise computing, UNIX and infrastructure work, blockchain development, and humanities research into identity and community.</p>
+        <p>Chisel grows out of a crypto-linguistic proposal he developed in 2020: a payment transaction can also be a readable, structured publication using ordered outputs, intentionally unspendable addresses, amounts, and optional data fields. Today that idea is expanding into Web3 identity, physically exchanged QR records, recoverable software, M64 dictionaries, IPFS, and user-directed trust.</p>
+        <p>The long-term vision is a web of verifiable artifacts that can be followed across chains and reconstructed without requiring a privileged host. Chisel is intended to give individuals and communities more control over what they publish, how it is preserved, and whose assertions they accept.</p>
+        <p><a href="docs/origin.md">Project origins and technical background</a> · <a href="docs/WHAT_CHISEL_PROVES.md">What Chisel demonstrates</a></p>
+      </section>
+
+      <section class="panel aboutSection">
+        <h2>Get involved</h2>
+        <p>I am interested in hearing from developers, infrastructure engineers, digital archivists, researchers, educators, artists, and people working on self-sovereign identity or open records. Useful contributions include protocol criticism, interoperability tests, source reviews, live demonstrations, documentation, and collaborative experiments.</p>
+        <div class="aboutActions">
+          <a class="aboutAction" href="https://github.com/johnrigler/chisel/issues/new">Start a conversation or propose a collaboration</a>
+          <a class="aboutAction secondary" href="https://github.com/johnrigler">John's GitHub profile</a>
+          <a class="aboutAction secondary" href="https://github.com/johnrigler/chisel">Fork or inspect the repository</a>
+        </div>
+        <p class="aboutMeta">GitHub issues are public. Do not include private keys, credentials, or confidential personal records. For a private discussion, request a private contact channel without posting sensitive details.</p>
+      </section>
+    </section>
+
+    <section class="modePanel" data-mode-panel="examples">
+      <section class="panel hero">
+        <h2>Examples and diagnostics</h2>
+        <p class="muted">Runnable artifacts and technical self-tests. For a project overview, the author, and collaboration opportunities, use the About tab. The origin documents remain available below.</p>
+        <div class="toolGrid">
+          <a class="toolCard" href="docs/origin.md"><strong>Project origin and design</strong><span>The crypto-linguistic proposal, browser signing, QR identifiers, transaction records, and IPFS recovery direction.</span></a>
+          <a class="toolCard" href="docs/ARCHITECTURE.md"><strong>Technical architecture</strong><span>Chisel core, Portal, Send, Review, local data sources, and satellite tools.</span></a>
+          <a class="toolCard" href="docs/DEMO_SCRIPT.md"><strong>Guided demo notes</strong><span>A practical tour of the Portal, transaction mechanics, and tools.</span></a>
+        </div>
+      </section>
+
+      <section class="panel" id="demoModePanel">
+        <div class="stepTitle">Guided demo mode</div>
+        <p class="help">A click-through route for colleagues: Portal reader, Etch fixture, raw transaction, local signature, RPC export, then Tools. It avoids live broadcast and uses the bundled dummy fixture.</p>
+        <div class="actions">
+          <button id="demoStartButton" class="secondaryButton" type="button">START DEMO MODE</button>
+          <button id="demoNextButton" class="secondaryButton" type="button">NEXT DEMO STEP</button>
+          <button id="demoResetButton" class="secondaryButton" type="button">RESET DEMO</button>
+        </div>
+        <div class="demoGuide">
+          <ol class="demoStepList" id="demoStepList">
+            <li data-demo-step="0">About: explain local browser signing, open records, and the project vision.</li>
+            <li data-demo-step="1">Portal: confirm bundled/static data is visible.</li>
+            <li data-demo-step="2">Etch: load a dry-run fixture.</li>
+            <li data-demo-step="3">Etch: create unsigned raw hex from VIN/VOUT JSON.</li>
+            <li data-demo-step="4">Etch: sign locally with the dummy WIF.</li>
+            <li data-demo-step="5">Etch: export normal RPC command text.</li>
+            <li data-demo-step="6">Tools: show scanners, labels, legacy decoder, and satellites.</li>
+          </ol>
+          <pre id="demoModeOutput" class="selfTestOutput">Demo mode idle.</pre>
+        </div>
+      </section>
+
+      <section class="panel" id="selfTestPanel">
+        <div class="stepTitle">Browser self-test</div>
+        <p class="help">Runs fixture and packaging checks inside the same browser environment used for the demo. This is not a live broadcast test.</p>
+        <div class="actions">
+          <button id="selfTestAllButton" class="secondaryButton" type="button">RUN ALL SELF TESTS</button>
+          <button id="selfTestEtchButton" class="secondaryButton" type="button">RUN ETCH FIXTURE TEST</button>
+          <button id="selfTestDataButton" class="secondaryButton" type="button">CHECK DATA-BUNDLED LINKS</button>
+          <button id="selfTestPortalButton" class="secondaryButton" type="button">CHECK PORTAL BOOT</button>
+          <button id="selfTestDraftButton" class="secondaryButton" type="button">CHECK DRAFT SAVE/RESTORE</button>
+          <button id="selfTestSendLockButton" class="secondaryButton" type="button">CHECK SEND LOCK</button>
+        </div>
+        <pre id="selfTestOutput" class="selfTestOutput">Self-test idle.</pre>
+      </section>
+
+    </section>
+
+    <section class="modePanel" data-mode-panel="etch">
+      <section class="panel"><h2 id="sendWorkspaceTitle">Send</h2><div id="sendWorkspaceNav" class="actions" aria-label="Send network pages"></div><p class="help" id="sendWorkspaceFormats"></p></section>
+    <section class="panel hero" id="utxoSendHero">
+      <h2 id="heroTitle">Send crypto</h2>
+      <p id="heroText">
+        Paste one private key in WIF format, optionally add OP_RETURN data, and broadcast a self-send consolidation transaction. Your private key is only used locally in this session and never sent to the remote API.
+      </p>
+    </section>
+
+    <section class="panel" id="polygonSendPanel" hidden>
+      <h2>Send Polygon (POL)</h2>
+      <p class="muted">Polygon mainnet · chain 137 · Chisel short record</p>
+      <form class="grid" id="polygonSendCredentialForm" autocomplete="on" method="post">
+        <label for="polygonSendCurrency">Currency</label>
+        <select id="polygonSendCurrency"><option value="polygon">Polygon (POL)</option></select>
+        <label for="polygonSendMethod">Signing method</label>
+        <select id="polygonSendMethod"><option value="local">Chisel local key</option><option value="metamask">MetaMask / injected wallet</option></select>
+        <label for="polygonSendKey">Sender private key</label>
+        <div class="fieldStack">
+          <input id="polygonSendKey" name="password" type="password" autocomplete="current-password" spellcheck="false" placeholder="64 hex characters or WIF">
+          <div class="actions">
+            <button id="polygonSendLoadKey" type="button" class="secondaryButton">LOAD KEY / CONNECT</button>
+            <button id="polygonSendClearKey" type="button" class="secondaryButton">SWITCH IDENTITY</button>
+            <button id="polygonSendSaveKey" type="button" class="secondaryButton" disabled>SAVE TO PASSWORD MANAGER</button>
+            <button id="polygonSendRestoreKey" type="button" class="secondaryButton">LOAD SAVED KEY</button>
+            <a href="qrScan.html?currency=polygon&amp;rev=20261125-native-polygon-v2886">SCAN KEY</a>
+          </div>
+          <span id="polygonSendCredentialStatus" class="help" role="status" aria-live="polite"></span>
+        </div>
+        <label for="polygonSendAddress">Derived public address</label>
+        <div class="fieldStack">
+          <input id="polygonSendAddress" name="username" autocomplete="username" readonly>
+          <div class="actions"><button id="polygonSendBalance" type="button" class="secondaryButton">CHECK FUNDS</button><span id="polygonSendFunds"></span></div>
+        </div>
+        <label for="polygonSendText">Record text</label>
+        <div class="fieldStack"><textarea id="polygonSendText" rows="3" spellcheck="false"></textarea><span class="help" id="polygonSendBytes">0 UTF-8 bytes</span></div>
+        <label for="polygonSendPriorityGwei">Priority fee (Gwei)</label>
+        <div class="fieldStack"><input id="polygonSendPriorityGwei" type="text" inputmode="decimal" autocomplete="off" placeholder="Auto (at least 25)"><span class="help">Validator tip. Leave blank for the RPC quote with a 25 Gwei floor.</span></div>
+        <label for="polygonSendMaxFeeGwei">Maximum fee (Gwei)</label>
+        <div class="fieldStack"><input id="polygonSendMaxFeeGwei" type="text" inputmode="decimal" autocomplete="off" placeholder="Auto"><span class="help">Total price cap per unit of gas, including the tip.</span></div>
+        <label for="polygonSendGasLimit">Gas limit</label>
+        <div class="fieldStack"><input id="polygonSendGasLimit" type="text" inputmode="numeric" autocomplete="off" placeholder="Auto"><span class="help">Default: estimated gas plus 20%.</span></div>
+        <label>Fee quote</label>
+        <div class="fieldStack"><span id="polygonSendFeeSummary" class="help">Review to calculate the fee and maximum POL cost.</span><button id="polygonSendResetFees" type="button" class="secondaryButton">RESET TO AUTO FEES</button></div>
+      </form>
+      <div class="actions">
+        <button id="polygonSendReview" type="button">REVIEW</button>
+        <button id="polygonSendBroadcast" type="button" disabled>SEND</button>
+      </div>
+      <p id="polygonSendStatus" role="status" aria-live="polite">Load a key to begin.</p>
+      <div class="actions"><button id="polygonSendCopyError" type="button" class="secondaryButton" hidden>COPY ERROR</button><span id="polygonSendCopyStatus" class="help" role="status"></span></div>
+      <pre id="polygonSendPreview" hidden></pre>
+      <div class="grid">
+        <label for="polygonSendHash">Transaction hash</label>
+        <div class="fieldStack">
+          <input id="polygonSendHash" type="text" autocomplete="off" spellcheck="false" placeholder="0x transaction hash">
+          <div class="actions"><button id="polygonSendCheckTx" type="button" class="secondaryButton">CHECK RECEIPT</button><a id="polygonSendTx" target="_blank" rel="noopener noreferrer" hidden>PolygonScan</a></div>
+          <span id="polygonSendTxStatus" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+      <p class="help">This Send form publishes a short record through the existing Chisel contract. For advanced contract calls use Tools / EVM Workbench.</p>
+    </section>
+    <section class="panel" id="utxoSendPanel">
+      <div class="actions" id="utxoPolygonShortcuts">
+        <button id="sendLocalPolygonButton" class="secondaryButton" type="button">CHISEL LOCAL WIF (POLYGON)</button>
+        <button id="sendMetaMaskButton" class="secondaryButton" type="button">USE METAMASK (POLYGON)</button>
+        <span class="help">Use your MetaMask account instead of a saved Chisel key. Opens the Polygon short-record writer with the public text draft; UTXO recipients and fees are not carried over.</span>
+        <span id="sendMetaMaskStatus" role="status"></span>
+      </div>
+      <form id="sendCredentialForm" class="grid" autocomplete="on">
+        <label for="currency">Currency</label>
+        <select id="currency">
+          <option value="ravencoin">Ravencoin</option>
+          <option value="digibyte">Digibyte</option>
+          <option value="litecoin">Litecoin</option>
+          <option value="litecoinTestnet">Litecoin Testnet</option>
+          <option value="bitcoin">Bitcoin</option>
+          <option value="bitcoinTestnet4">Bitcoin Testnet4</option>
+          <option value="bsv">Bitcoin SV</option>
+          <option value="bsvTestnet">Bitcoin SV Testnet</option>
+          <option value="polygon">Polygon (POL)</option>
+        </select>
+
+        <label for="senderWif">Sender WIF</label>
+        <div class="fieldStack">
+          <input id="senderWif" name="password" type="password" autocomplete="current-password" spellcheck="false" />
+          <div class="actions">
+            <button id="loadIdentityButton" class="secondaryButton" type="button">LOAD KEY</button>
+            <button id="restoreSenderCredential" class="secondaryButton" type="button">UNLOCK SAVED KEY</button>
+            <span id="sendIdentityState" class="help" role="status">No signing identity loaded.</span>
+            <button id="switchIdentityButton" class="secondaryButton" type="button">SWITCH IDENTITY</button>
+            <button id="saveCredentialButton" class="secondaryButton" type="button" disabled>SAVE TO PASSWORD MANAGER</button>
+            <span class="help">Saves the derived public address as the username and this WIF as the password when your browser supports direct credential storage.</span>
+          </div>
+        </div>
+
+        <label for="senderAddress">Derived public address</label>
+        <div class="fieldStack">
+          <input id="senderAddress" name="username" type="text" readonly autocomplete="username" placeholder="scan or enter a WIF to derive the public address" />
+          <div class="actions">
+            <button id="showSenderAddressQrButton" class="secondaryButton" type="button" disabled>SHOW ADDRESS QR</button>
+            <button id="searchSenderAddressButton" class="secondaryButton" type="button" disabled>SEARCH ADDRESS AS THUNDERWORD</button>
+            <span class="help">Show the public address for another phone to scan, or search it as its own Portal ledger stream.</span>
+          </div>
+          <div class="receiveMonitor">
+            <button id="checkFundsButton" class="secondaryButton" type="button" disabled>CHECK FUNDS</button>
+            <span id="receiveMonitorStatus" class="receiveMonitorStatus">Load a key to watch this address.</span>
+          </div>
+          <div id="testnetFunding" class="testnetFunding" hidden></div>
+          <details id="sharedAccountsPanel" hidden>
+            <summary>Same key on other networks</summary>
+            <p class="help">Addresses are derived locally from the loaded key, preserving its compressed or uncompressed form. Balances are checked independently on each known network. This phase checks legacy P2PKH addresses.</p>
+            <button id="checkAllNetworkBalances" class="secondaryButton" type="button">CHECK ALL BALANCES</button>
+            <div id="sharedAccountsList"></div>
+          </details>
+        </div>
+
+        <label for="wifScanButton">QR scanners</label>
+        <div class="actions">
+          <button id="wifScanButton" class="secondaryButton" type="button">SCAN KEY</button>
+          <button id="artifactScanButton" class="secondaryButton" type="button">SCAN ARTIFACT</button>
+          <button id="recordScanButton" class="secondaryButton" type="button">SCAN RECORD</button>
+          <span class="help">SCAN KEY assembles four key stickers. SCAN ARTIFACT searches a chain index. SCAN RECORD looks up one complete folder ID in your configured Daisy archives.</span>
+        </div>
+
+        <label id="feeLabel" for="feeRvn">Fee (RVN)</label>
+        <input id="feeRvn" type="number" min="0" step="0.00000001" />
+
+        <label for="opReturnAscii">OP_RETURN ASCII</label>
+        <div class="fieldStack">
+          <textarea id="opReturnAscii" rows="3" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="imageEncoderButton" class="secondaryButton" type="button">BASE57 IMAGE</button>
+            <button id="payloadAnalyzerButton" class="secondaryButton" type="button">ANALYZE / BUILD PAYLOAD</button>
+            <span class="help">Build an image from ordered Digibyte outputs, or open the general payload satellite for URLs, IPFS CIDs, local file hashes, and artifact plans.</span>
+          </div>
+        </div>
+
+        <label for="opReturnHex">OP_RETURN HEX</label>
+        <input id="opReturnHex" type="text" />
+
+        <label for="ipfsField">IPFS field</label>
+        <input id="ipfsField" type="text" spellcheck="false" placeholder="CID / IPFS hash, optional" />
+
+        <label for="recipientRows">Extra recipients</label>
+        <div id="recipientEditor" class="recipientEditor">
+          <div id="recipientRows" class="recipientRows"></div>
+          <div class="inlineTool" id="spendableTool">
+            <div class="recipientAddressScanGroup">
+              <input id="spendableAddress" type="text" spellcheck="false" placeholder="recipient address, spendable or unspendable" />
+              <button id="recipientQrScanButton" class="secondaryButton" type="button">SCAN QR</button>
+            </div>
+            <input id="spendableAmount" type="number" min="0" step="0.00000001" placeholder="amount" />
+            <button id="addSpendableButton" class="secondaryButton" type="button">ADD ADDRESS OUTPUT</button>
+          </div>
+
+          <div class="inlineTool" id="unspendableTool">
+            <select id="unspendableKind" data-currency="">
+              <option value="">loading modifiers...</option>
+            </select>
+            <input id="unspendablePhrase" type="text" maxlength="24" placeholder="MacDougall phrase" />
+            <input id="unspendableAmount" type="number" min="0" step="0.00000001" />
+            <button id="addUnspendableButton" class="secondaryButton" type="button">ADD UNSPENDABLE / INDEX OUTPUT</button>
+          </div>
+
+          <button id="addRecipientButton" class="secondaryButton" type="button">ADD BLANK OUTPUT ROW</button>
+
+          <div class="suggestionBar">
+            <select id="commonAddressSelect">
+              <option value="">Select this currency's Thunderword…</option>
+            </select>
+            <button id="addCommonAddressButton" class="secondaryButton" type="button">ADD SUGGESTED</button>
+            <button class="secondaryButton" type="button" data-mode-target="tools">THUNDERWORD REGISTRY (TOOLS)</button>
+          </div>
+
+          <div class="help">Optional fixed outputs. Unspendable rows are intentional burn/index outputs, not normal recipients. Change still returns to the sender after recipients and fee are subtracted.</div>
+        </div>
+
+        <label id="recipientTotalLabel" for="recipientTotalRvn">Recipient total (RVN)</label>
+        <input id="recipientTotalRvn" type="text" readonly />
+
+        <label id="estimatedCostLabel" for="estimatedCostRvn">Recipients + fee (RVN)</label>
+        <input id="estimatedCostRvn" type="text" readonly />
+
+        <label id="rpcUrlLabel" for="rpcUrl">RPC / API URL</label>
+        <input id="rpcUrl" type="text" />
+
+        <label id="explorerUrlLabel" for="explorerUrl" class="hide">Explorer URL</label>
+        <input id="explorerUrl" class="hide" type="text" />
+      </form>
+
+      <section id="bsvWritePanel" hidden>
+        <h2>Bitcom B</h2><p class="help">Build a public zero-satoshi BSV data output locally from text or a binary file. This release exports the complete serialized output, not a funded or signed transaction. The BSV signer and broadcast are not enabled.</p>
+        <div class="grid">
+          <label for="bsvWriteText">Text</label><textarea id="bsvWriteText" rows="4"></textarea>
+          <label for="bsvWriteFile">Or file (takes precedence)</label><input id="bsvWriteFile" type="file">
+          <label for="bsvWriteMime">MIME type</label><input id="bsvWriteMime" value="text/plain">
+          <label for="bsvWriteEncoding">Encoding (optional)</label><input id="bsvWriteEncoding" value="UTF-8">
+          <label for="bsvWriteFilename">Filename (optional)</label><input id="bsvWriteFilename">
+        </div><p class="help">Local preview limit: 1 MiB of content. Files are not uploaded. Published blockchain data is public and permanent.</p>
+        <div class="actions"><button id="bsvWriteBuild" type="button">BUILD BITCOM B OUTPUT</button><button id="bsvWriteDownload" type="button" class="secondaryButton" disabled>DOWNLOAD OUTPUT JSON</button></div>
+        <p id="bsvWriteStatus" role="status">No output built.</p><pre id="bsvWriteResult" hidden></pre>
+      </section>
+      <section id="draftRecordPreview" aria-labelledby="draftRecordHeading" hidden>
+        <h3 id="draftRecordHeading">Record preview</h3>
+        <p id="draftRecordStatus" class="help" role="status"></p>
+        <div id="draftRecordRows" class="portalTransactionList"></div>
+      </section>
+
+      <div class="actions">
+        <button id="sendButton" type="button">SEND</button>
+        <div id="status">Idle</div>
+        <div id="sendConfirmation" class="help" aria-live="polite" style="width:100%;overflow-wrap:anywhere"></div>
+      </div>
+
+      <div class="help" id="currencyHelp">
+        Ravencoin uses the RPC/API server directly for UTXOs, create, decode, and send.
+      </div>
+
+      <details id="utxoAdvancedSend">
+        <summary>Advanced send pipeline</summary>
+        <p class="help">Use this when you want to stop between createrawtransaction, signrawtransaction, and sendrawtransaction. You can copy any box out, paste edited JSON or hex back in, then continue from that step. Sending a signed raw transaction does not require the WIF.</p>
+
+        <div class="wifWarning">WIF handling: Chisel uses the WIF only inside the current browser session. Manual draft save/restore intentionally does not store WIF values. Fixture WIFs are public dummy keys and must not be funded.</div>
+
+        <div class="manualStepRow">
+          <select id="etchFixtureSelect" class="manualMiniSelect">
+            <option value="">Etch fixture...</option>
+          </select>
+          <button id="loadEtchFixtureButton" class="secondaryButton" type="button">LOAD FIXTURE</button>
+          <button id="saveManualDraftButton" class="secondaryButton" type="button">SAVE DRAFT</button>
+          <button id="restoreManualDraftButton" class="secondaryButton" type="button">RESTORE DRAFT</button>
+          <button id="clearManualDraftButton" class="secondaryButton" type="button">CLEAR BOXES</button>
+        </div>
+
+        <div class="manualStepRow">
+          <button id="prepareDraftButton" class="secondaryButton" type="button">PREPARE VIN / VOUT FROM FORM</button>
+          <button id="utxoToVinButton" class="secondaryButton" type="button">VIN FROM UTXO JSON</button>
+          <button id="createRawButton" class="secondaryButton" type="button">CREATE RAW FROM JSON</button>
+          <button id="signRawButton" class="secondaryButton" type="button">SIGN RAW</button>
+          <button id="sendRawButton" class="secondaryButton" type="button">SEND SIGNED RAW</button>
+          <button id="loadManualFromReviewButton" class="secondaryButton" type="button">LOAD FROM REVIEW</button>
+          <button id="exportRpcCommandsButton" class="secondaryButton" type="button">EXPORT RPC COMMANDS</button>
+        </div>
+
+        <label class="manualDangerGate" for="confirmManualBroadcast">
+          <input id="confirmManualBroadcast" type="checkbox" />
+          <span>I understand SEND SIGNED RAW will broadcast a transaction to the selected chain/provider. Leave this unchecked while building, signing, copying, or testing fixtures.</span>
+        </label>
+
+        <div class="manualWorkbenchGrid">
+          <div class="manualWorkbenchCell">
+            <label for="manualUtxoJson">Optional UTXO JSON</label>
+            <textarea id="manualUtxoJson" class="transactionJsonBox" spellcheck="false" placeholder='Paste UTXO array, {"utxos": [...]}, or a tx JSON with vin/vout. Use VIN FROM UTXO JSON to normalize.'></textarea>
+          </div>
+          <div class="manualWorkbenchCell">
+            <label for="manualVinJson">VIN JSON</label>
+            <textarea id="manualVinJson" class="transactionJsonBox" spellcheck="false" placeholder='[{"txid":"...","vout":0}]'></textarea>
+          </div>
+          <div class="manualWorkbenchCell">
+            <label for="manualVoutJson">VOUT JSON</label>
+            <textarea id="manualVoutJson" class="transactionJsonBox" spellcheck="false" placeholder='{"L...":0.001,"data":"hex"}'></textarea>
+          </div>
+          <div class="manualWorkbenchCell">
+            <label for="manualRawHex">Unsigned raw transaction hex</label>
+            <textarea id="manualRawHex" class="transactionHexBox" spellcheck="false" placeholder="created raw hex"></textarea>
+          </div>
+          <div class="manualWorkbenchCell">
+            <label for="manualSignedHex">Signed raw transaction hex</label>
+            <textarea id="manualSignedHex" class="transactionHexBox" spellcheck="false" placeholder="signed raw hex"></textarea>
+          </div>
+          <div class="manualWorkbenchCell">
+            <label for="manualRpcCommands">RPC command export</label>
+            <textarea id="manualRpcCommands" class="transactionJsonBox" spellcheck="false" placeholder="createrawtransaction / signrawtransactionwithkey / sendrawtransaction commands"></textarea>
+          </div>
+          <div class="manualWorkbenchCell">
+            <label for="manualScratchJson">Scratch JSON / notes</label>
+            <textarea id="manualScratchJson" class="transactionJsonBox" spellcheck="false" placeholder="Keep edited payloads, explorer responses, or hand-built output maps here."></textarea>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>Advanced / derived values</summary>
+        <div class="grid" style="margin-top: 12px;">
+          <label for="utxoCount">UTXO count</label>
+          <input id="utxoCount" type="text" readonly />
+
+          <label id="spendTotalLabel" for="spendTotalRvn">Spend total (RVN)</label>
+          <input id="spendTotalRvn" type="text" readonly />
+
+          <label id="changeLabel" for="changeRvn">Send-back amount (RVN)</label>
+          <input id="changeRvn" type="text" readonly />
+        </div>
+      </details>
+    </section>
+    </section>
+
+    <section class="modePanel steps" data-mode-panel="review">
+      <section class="panel">
+        <h2>Review transaction pipeline</h2>
+        <p class="muted">These are the raw objects Chisel uses internally. Keep this mode as the engineering microscope: account, UTXOs, VIN, VOUT, unsigned hex, signed hex, and broadcast result.</p>
+      </section>
+      <details class="panel">
+        <summary class="stepTitle">1. Account</summary>
+        <pre id="accountJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">2. UTXOs</summary>
+        <pre id="utxoJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">3. VIN</summary>
+        <pre id="vinJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">4. VOUT</summary>
+        <pre id="voutJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">5. Build payload</summary>
+        <pre id="buildPayloadJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">6. Unsigned raw transaction</summary>
+        <code id="rawHex" class="hex"></code>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">7. Decoded unsigned transaction</summary>
+        <pre id="decodedUnsignedJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">8. Signed raw transaction</summary>
+        <code id="signedHex" class="hex"></code>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">9. Decoded signed transaction</summary>
+        <pre id="decodedSignedJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">10. Send payload</summary>
+        <pre id="sendPayloadJson" class="json"></pre>
+      </details>
+
+      <details class="panel">
+        <summary class="stepTitle">11. Broadcast result</summary>
+        <pre id="sendResultJson" class="json"></pre>
+      </details>
+    </section>
+
+
+
+    <section class="modePanel" data-mode-panel="portal">
+      <section id="portalViewingNow" class="panel portalViewingNow" aria-labelledby="portalViewingNowHeading" hidden>
+        <details id="portalInteractionDisclosure">
+          <summary class="portalViewingNowSummary">
+            <span class="portalViewingNowHeader"><strong id="portalViewingNowHeading">Viewing now</strong><span class="portalViewingNowToggle" aria-hidden="true"></span></span>
+            <button id="portalInteractionLatest" type="button" class="portalViewingNowLatest" aria-live="polite" disabled>No record selected</button>
+          </summary>
+          <div class="portalViewingNowExpanded">
+            <div class="portalHistoryHeading">
+              <span id="portalInteractionStatus" class="muted" role="status">Loading history…</span>
+              <button id="portalInteractionRefresh" class="secondaryButton" type="button">REFRESH RECORDS</button>
+            </div>
+            <p class="portalViewedCount">Counts reflect selections in loaded history, not total worldwide views.</p>
+            <div id="portalInteractionHistory"></div>
+            <details class="portalHistorySettings">
+              <summary>History controls</summary>
+              <label class="inlineOption"><input id="portalInteractionEnabled" type="checkbox" checked> Log selections and engagements</label>
+              <div class="actions">
+                <button id="portalInteractionExport" class="secondaryButton" type="button">EXPORT LOADED HISTORY</button>
+                <button id="portalInteractionClear" class="secondaryButton" type="button">CLEAR LOCAL / UNSENT HISTORY</button>
+              </div>
+              <p class="muted">Shared on this FileProxy. Entries are dated and older entries remain. Clearing local history does not remove shared entries. Browser-only notes, key fields and keystrokes are excluded.</p>
+            </details>
+          </div>
+        </details>
+      </section>
+      <section id="portalRecordPage" class="panel portalRecordPage" hidden>
+        <div class="portalRecordToolbar actions">
+          <button id="portalRecordBack" class="secondaryButton" type="button">← BACK TO LIST</button>
+          <button id="portalRecordSaveView" class="portalRecordSaveView" type="button" aria-label="Save this page view" aria-pressed="false" title="Save this page view to this browser">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.75h12a1.25 1.25 0 0 1 1.25 1.25v15l-7.25-4.5-7.25 4.5V5A1.25 1.25 0 0 1 6 3.75Z"/></svg>
+          </button>
+          <button id="portalRecordCopyLink" class="secondaryButton" type="button">COPY RECORD LINK</button>
+          <button id="portalRecordCopyQualifiedLink" class="secondaryButton" type="button">COPY BASE58 LINK</button>
+          <button id="portalRecordFacebookLink" class="secondaryButton" type="button">COPY FACEBOOK SHARE LINK</button>
+          <button id="portalRecordDownload" class="secondaryButton" type="button" disabled>DOWNLOAD JSON</button>
+          <a id="portalRecordSource" class="secondaryButton" target="_blank" rel="noopener noreferrer" hidden>SOURCE JSON</a>
+          <a id="portalRecordArchive" class="secondaryButton" target="_blank" rel="noopener noreferrer" hidden>OPEN ARCHIVE RECORD</a>
+        </div>
+        <p id="portalRecordStatus" class="muted" role="status"></p>
+        <article id="portalRecordContent" class="portalInlineDetails"></article>
+        <section id="portalRecordMedia" hidden><section id="portalRecordFiles" hidden><h4 id="portalRecordFileStatus">Files in this transaction</h4></section></section>
+        <details id="portalRecordExplore" class="portalRecordExplore">
+          <summary id="portalRecordScope">Explore this chain</summary>
+          <div class="portalRecordSearchControls">
+            <label>Search this chain<input id="portalRecordSearch" type="search" placeholder="Text, TXID, file name or MIME type" autocomplete="off"></label>
+            <label>File type<select id="portalRecordFileType"><option value="all">All transactions</option><option value="images">Images only</option><option value="models">3D models</option><option value="text">Text / articles</option></select></label>
+            <label>Block<select id="portalRecordBlockFilter"><option value="all">All loaded blocks</option><option id="portalRecordCurrentBlock" value="current">This block</option></select></label>
+          </div>
+          <div class="actions"><button id="portalRecordRefreshCatalog" class="secondaryButton" type="button">REFRESH CATALOG</button></div>
+          <p id="portalRecordServiceStatus" class="muted" role="status"></p>
+          <details class="portalRecordMatches" open><summary id="portalRecordResultCount">Loaded transactions</summary><nav id="portalRecordResults" aria-label="Matching transactions"></nav></details>
+        </details>
+      </section>
+      <div id="portalListView">
+      <section class="portalExplorerShell">
+        <section class="panel portalDetailGrid portalLegacyViewport" aria-hidden="true">
+          <div class="portalSelectedHeader">
+            <h3 id="portalSelectedTitle">No transaction selected</h3>
+            <code id="portalSelectedTxid"></code>
+            <p id="portalSelectedMeta" class="muted"></p>
+            <div class="actions">
+              <a id="portalSelectedExplorerLink" class="secondaryButton" href="#">verify tx in explorer</a>
+              <button id="portalSaveCurrentTxButton" class="secondaryButton" type="button">SAVE SELECTED JSON</button>
+            </div>
+          </div>
+
+          <div id="portalImageCanvasWrap" class="portalCanvasWrap">
+            <canvas id="portalCanvas" width="1" height="1"></canvas>
+            <p id="portalImageStats" class="muted"></p>
+            <p id="portalBucketSummary" class="muted"></p>
+            <div id="portalLocalAssets" class="muted"></div>
+          </div>
+
+          <details id="portalImageDrawer" class="portalDrawer">
+            <summary>Base57 image render controls</summary>
+            <div class="portalControls">
+              <label for="portalColorPath">Color map</label>
+              <input id="portalColorPath" type="text" spellcheck="false" placeholder="b57.json">
+
+              <div class="portalSmallGrid">
+                <div>
+                  <label for="portalScale">Scale</label>
+                  <input id="portalScale" type="number" min="1" step="1">
+                </div>
+                <div>
+                  <label for="portalSkipPrefix">Skip front</label>
+                  <input id="portalSkipPrefix" type="number" min="0" step="1">
+                </div>
+                <div>
+                  <label for="portalSkipSuffix">Skip back</label>
+                  <input id="portalSkipSuffix" type="number" min="0" step="1">
+                </div>
+              </div>
+
+              <div class="actions">
+                <button id="portalRedrawButton" class="secondaryButton" type="button">REDRAW SELECTED</button>
+              </div>
+
+              <label for="portalTxid">Direct txid</label>
+              <input id="portalTxid" type="text" spellcheck="false" placeholder="64-hex transaction id">
+              <button id="portalLoadTxButton" class="secondaryButton" type="button">LOAD SELECTED-COIN TXID</button>
+            </div>
+          </details>
+        </section>
+
+        <section id="portalPersonalAccount" class="portalPersonalAccount" hidden>
+          <div class="portalPersonalAccountTop">
+            <div>
+              <div class="stepTitle">Your loaded Chisel address</div>
+              <strong id="portalPersonalAccountLabel">Personal account</strong>
+            </div>
+            <span id="portalPersonalAccountCoin" class="portalStreamCoin"></span>
+          </div>
+          <code id="portalPersonalAccountAddress" class="portalPersonalAccountAddress"></code>
+          <div id="portalPersonalAccountMeta" class="portalPersonalAccountMeta">Public address only. Private key material is not stored in Portal.</div>
+          <div id="portalBitcoinFamily" hidden>
+            <p class="muted">One legacy address; separate mainnet balances and histories.</p>
+            <div class="actions"><button id="portalBitcoinFamilyCheck" class="secondaryButton" type="button">CHECK ALL LEDGERS</button></div>
+            <div class="actions"><a id="familyExplorerBTC" target="_blank" rel="noopener noreferrer">BTC explorer</a><span id="familyBalanceBTC" aria-live="polite">Not checked</span></div>
+            <div class="actions"><a id="familyExplorerBSV" target="_blank" rel="noopener noreferrer">BSV explorer</a><span id="familyBalanceBSV" aria-live="polite">Not checked</span></div>
+            <div class="actions"><a id="familyExplorerBCH" target="_blank" rel="noopener noreferrer">BCH explorer</a><span id="familyBalanceBCH" aria-live="polite">Not checked</span></div>
+            <details id="twetchIdentity" class="portalInlineDrawer">
+              <summary>Twetch identity (experimental)</summary>
+              <p class="muted">Sign and verify a Bitcoin message locally with the selected account. Twetch account authorization is a separate, currently unverified step.</p>
+              <label for="twetchIdentityMessage">Exact message to sign</label>
+              <textarea id="twetchIdentityMessage" rows="3" maxlength="8192" autocomplete="off" spellcheck="false" placeholder="Generate a local challenge or paste a trusted Twetch signing message"></textarea>
+              <div class="actions">
+                <button id="twetchIdentityChallenge" class="secondaryButton" type="button">NEW LOCAL CHALLENGE</button>
+                <button id="twetchIdentitySign" class="secondaryButton" type="button">SIGN &amp; VERIFY LOCALLY</button>
+              </div>
+              <p id="twetchIdentityStatus" role="status">No proof generated. Nothing will be sent or broadcast.</p>
+              <label for="twetchIdentityProof">Public proof (signature may authorize the displayed message)</label>
+              <textarea id="twetchIdentityProof" rows="5" readonly autocomplete="off" spellcheck="false"></textarea>
+              <div class="actions"><button id="twetchIdentityCopy" class="secondaryButton" type="button" disabled>COPY PROOF</button>
+                <a href="https://twetch.com/" target="_blank" rel="noopener noreferrer">Open Twetch</a></div>
+            </details>
+          </div>
+          <div class="actions">
+            <button id="portalLoadPersonalAccountButton" class="secondaryButton" type="button">REFRESH MY TRANSACTIONS</button>
+            <button id="portalReturnDefaultStreamButton" class="secondaryButton" type="button" hidden>EXPLORE THUNDERWORDS</button>
+            <button class="secondaryButton" type="button" data-mode-target="send">ADD RECORD</button>
+            <a id="portalPersonalAccountExplorer" class="secondaryButton" href="#">VERIFY ADDRESS</a>
+          </div>
+        </section>
+
+        <section class="panel portalStreamPanel">
+          <div class="portalStreamHeader">
+            <div>
+              <div class="stepTitle">Transaction stream</div>
+              <p id="portalExplorerCount" class="muted">◷ Loading ThunderWords…</p>
+              <div id="portalCatalogImportProgress" class="help" role="status" aria-live="polite"></div>
+            </div>
+            <div class="actions">
+              <a class="secondaryButton" href="thumbnails.html">IMAGE GALLERY</a>
+              <button id="portalLoadStaticDatasetButton" class="secondaryButton" type="button">REFRESH</button>
+              <button id="portalValidateDatasetButton" class="secondaryButton" type="button">CHECK DATA</button>
+              <button id="portalLoadConversationButton" class="secondaryButton" type="button">SEARCH</button>
+              <button id="portalClearStreamButton" class="secondaryButton" type="button">CLEAR</button>
+              <button id="portalSaveBundleButton" class="secondaryButton" type="button" title="Download the current transaction page as bundled.yaml">SAVE BUNDLED.YAML</button>
+            </div>
+          </div>
+          <details>
+            <summary>Shared thumbnail contributions</summary>
+            <div class="actions">
+              <input id="portalThumbnailToken" type="password" autocomplete="off" placeholder="Thumbnail-only token" aria-label="Thumbnail contribution token">
+              <button id="portalThumbnailContribution" class="secondaryButton" type="button">ENABLE CONTRIBUTIONS</button>
+            </div>
+            <p id="portalThumbnailStatus" class="help" role="status">Uploads off. Shared previews can still be read.</p>
+          </details>
+          <div class="portalFilterBar" aria-label="Portal stream filters">
+            <button id="portalSourceFilterButton" class="secondaryButton portalPageButton" type="button" aria-haspopup="dialog" aria-controls="portalSourceFilterDialog">Currencies: All</button>
+            <div class="portalSearchGroup">
+              <input id="portalEvmWordSearch" type="search" spellcheck="false" autocomplete="off" aria-label="Search words or title" placeholder="Search words, title, TXID or Twetch URL">
+              <button id="portalClearWordSearchButton" class="secondaryButton portalPageButton" type="button" aria-label="Clear search filter">Clear search</button>
+            </div>
+          </div>
+          <dialog id="portalSourceFilterDialog" class="portalSourceFilterDialog" aria-labelledby="portalSourceFilterTitle">
+            <h2 id="portalSourceFilterTitle">Currencies and sources</h2>
+            <fieldset class="portalContentFilter">
+              <legend>Show transactions</legend>
+              <label><input type="radio" name="portalContentMode" id="portalContentOnly" value="content" checked> Content only</label>
+              <label><input type="radio" name="portalContentMode" id="portalContentAll" value="all"> All transactions</label>
+              <p class="help">Hide ordinary payments and unrecognized binary data. Archived records are not deleted.</p>
+            </fieldset>
+            <div class="portalSourceFilterActions">
+              <button id="portalShowAllSourcesButton" class="secondaryButton" type="button">Select all</button>
+              <button id="portalUnselectAllSourcesButton" class="secondaryButton" type="button">Unselect all</button>
+            </div>
+            <div class="portalSourceFilterGrid">
+            <label class="inlineOption compactOption"><input id="portalFilterDigibyte" type="checkbox"> DGB</label>
+            <label class="inlineOption compactOption"><input id="portalFilterRavencoin" type="checkbox"> RVN</label>
+            <label class="inlineOption compactOption"><input id="portalFilterLitecoin" type="checkbox"> LTC</label>
+            <label class="inlineOption compactOption"><input id="portalFilterBitcoin" type="checkbox"> BTC</label>
+            <label class="inlineOption compactOption"><input id="portalFilterBsv" type="checkbox"> BSV</label>
+            <label class="inlineOption compactOption"><input id="portalFilterMvc" type="checkbox"> SPACE</label>
+            <label class="inlineOption compactOption"><input id="portalFilterDogecoin" type="checkbox"> DOGE</label>
+            <label class="inlineOption compactOption"><input id="portalFilterEcash" type="checkbox"> XEC</label>
+            <label class="inlineOption compactOption"><input id="portalFilterEvmGomez" type="checkbox"> Gomez</label>
+            <label class="inlineOption compactOption"><input id="portalFilterEvmJethro" type="checkbox"> Jethro</label>
+            <label class="inlineOption compactOption"><input id="portalFilterEvmChisel" type="checkbox"> Chisel (POL)</label>
+            <label class="inlineOption compactOption"><input id="portalFilterEvmPolygonThunderword" type="checkbox"> Polygon Thunderword</label>
+            <label class="inlineOption compactOption"><input id="portalFilterOther" type="checkbox"> Other</label>
+            </div>
+            <details>
+              <summary>Quick selections</summary>
+              <div class="portalSourceFilterActions">
+            <button id="portalFocusGomezButton" class="secondaryButton portalPageButton" type="button">only Gomez</button>
+            <button id="portalFocusJethroButton" class="secondaryButton portalPageButton" type="button">only Jethro</button>
+            <button id="portalFocusBsvButton" class="secondaryButton portalPageButton" type="button">only BSV</button>
+            <button id="portalFocusMvcButton" class="secondaryButton portalPageButton" type="button">only SPACE</button>
+              </div>
+            </details>
+            <form method="dialog" class="portalSourceFilterActions">
+              <button class="secondaryButton" type="submit" autofocus>Done</button>
+            </form>
+          </dialog>
+          <details id="portalMvcDiscovery" class="portalDrawer">
+            <summary>SPACE / MetaID discovery</summary>
+            <a class="portalPayloadLink" href="https://openagentinternet.org/browser/pin/45f3e855b9684649eaf11069833492fa0fa152c27fcc8a1cb8a03131c0cafe6ei0" target="_blank" rel="noopener noreferrer">Agent discovery trail ↗</a>
+            <p class="help">Discovery seed: encrypted SimpleGroupChat PIN → 阿卫 (A-Wei) bot profile → four-watchers-board MetaApp → observed AI_Sunny profile. The app PIN is not yet verified. These are screenshot-derived navigation steps, not verified ledger relationships.</p>
+            <p><a href="https://openagentinternet.org/browser/pin/45f3e855b9684649eaf11069833492fa0fa152c27fcc8a1cb8a03131c0cafe6ei0" target="_blank" rel="noopener noreferrer">Original chat PIN in Agent Browser</a> · <a href="https://man.metaid.io/pin/45f3e855b9684649eaf11069833492fa0fa152c27fcc8a1cb8a03131c0cafe6ei0" target="_blank" rel="noopener noreferrer">MAN PIN</a> · <a href="?mode=portal&amp;coin=mvc&amp;txid=45f3e855b9684649eaf11069833492fa0fa152c27fcc8a1cb8a03131c0cafe6e">Chisel transaction lookup</a> · <a href="https://www.mvcscan.com/tx/45f3e855b9684649eaf11069833492fa0fa152c27fcc8a1cb8a03131c0cafe6e" target="_blank" rel="noopener noreferrer">MVCScan</a> · <a href="https://johnrigler.github.io/commons/reading/commentary/2026-12-12-who-is-working-on-chain.html" target="_blank" rel="noopener noreferrer">Commons field note</a></p>
+            <p class="help">Bot native URI: <code>metaid://idq1mv82s602gs65yj3uzcqn6ksjplvsg4aj6834y3</code> · App slug: <code>four-watchers-board</code> · Version shown: 1.0.0 · ZIP package. Copy the URI into Agent Browser to navigate.</p>
+            <button id="portalMvcInventoryRefresh" class="secondaryButton portalPageButton" type="button">Inventory loaded MVC records</button>
+            <p id="portalMvcInventoryStatus" class="help" role="status">Inventory is read-only and counts only loaded records, not the entire archive or chain.</p>
+            <div id="portalMvcInventoryResults"></div>
+            <form id="portalMvcLookup">
+              <label for="portalMvcReference">MVC PIN, identity URI or Agent Browser link</label>
+              <div class="actions">
+                <input id="portalMvcReference" type="text" spellcheck="false" autocomplete="off" placeholder="PIN, metaid://…, metaapp://…, or explorer URL" required>
+                <button class="secondaryButton portalPageButton" type="submit">Resolve links</button>
+              </div>
+            </form>
+            <p id="portalMvcLookupStatus" class="help" role="status"></p>
+            <p id="portalMvcLookupLinks"></p>
+            <p class="help">Use for MVC references only; a PIN alone does not identify its network. The Chisel route opens the transaction, not the specific PIN. External apps open only on an explicit click.</p>
+          </details>
+          <div id="portalSelectionBar" class="portalSelectionBar" hidden aria-label="Selected records">
+            <strong id="portalSelectionCount" aria-live="polite">0 selected</strong>
+            <button type="button" id="portalSelectionTranslate" class="secondaryButton">Translate</button>
+            <button type="button" id="portalSelectionSummarize" class="secondaryButton">Summarize</button>
+            <button type="button" id="portalSelectionAsk" class="secondaryButton">Ask</button>
+            <button type="button" id="portalSelectionExport" class="secondaryButton">Export</button>
+            <button type="button" id="portalSelectionClear" class="secondaryButton">Clear</button>
+          </div>
+          <dialog id="portalSelectionDialog" class="portalSourceFilterDialog portalSelectionDialog" aria-labelledby="portalSelectionDialogTitle">
+            <h2 id="portalSelectionDialogTitle">Selected records</h2>
+            <p class="help">Review this context before copying it into ChatGPT or another tool. Nothing is sent automatically. Images and unavailable payloads are represented by their record links.</p>
+            <textarea id="portalSelectionText" aria-label="Selected records context" rows="16" spellcheck="false"></textarea>
+            <div class="actions">
+              <button type="button" id="portalSelectionCopy" class="secondaryButton">Copy context</button>
+              <button type="button" id="portalSelectionDownload" class="secondaryButton">Download</button>
+              <form method="dialog"><button type="submit" class="secondaryButton">Close</button></form>
+            </div>
+          </dialog>
+          <div id="portalTransactionList" class="portalTransactionList portalStreamTable muted" tabindex="0">◷ Loading ThunderWords…</div>
+          <script src="js/chisel.bundle.js?rev=20261217-archive-v2-portal-v21050"></script>
+          <div id="portalPageControls" class="portalPageControls muted"></div>
+          <details id="portalCustodianPanel" class="portalDrawer">
+            <summary>BSV Custodian</summary>
+            <pre id="portalCustodianStatus" class="help" style="white-space:pre-wrap;overflow-wrap:anywhere" role="status">Waiting for Custodian audit…</pre>
+            <p class="help">Newest selected records by blockchain position. Audit counts describe scanner coverage, not the entire blockchain. Use Transaction stream REFRESH to reload.</p>
+          </details>
+          <details id="portalBsvScanPanel" class="portalDrawer">
+            <summary>BSV ledger scan map</summary>
+            <div id="portalBsvScanCoverage" style="overflow-x:auto">Loading BSV scan notes…</div>
+          </details>
+        </section>
+      </section>
+
+      <details id="filePortalSettings" class="panel portalDrawer">
+        <summary>☰ File portal / storage</summary>
+        <p class="help">Read saved records directly from a website or IPFS gateway. FileProxy optionally speeds up indexing, metadata and saves.</p>
+        <p id="portalDataCacheStatus" class="help" role="status">Checking saved downloads…</p>
+        <p class="help">Downloaded catalogs and transaction files are reused across visits, up to 64 MiB. Catalogs are checked after 5 minutes; transaction files after 15 minutes. Files over 16 MiB load without being kept. Saved files remain readable during temporary connection failures. Live balances and ledger checks still refresh normally.</p>
+        <div class="actions"><button id="portalDataCacheClear" class="secondaryButton" type="button">CLEAR DOWNLOADED CACHE</button></div>
+        <div class="portalControls">
+          <div class="portalIndexBar">
+            <div>
+              <label for="portalStaticDataUrl">Static data URL</label>
+              <input id="portalStaticDataUrl" type="text" spellcheck="false" autocomplete="off" value="" placeholder="Data root or transactions/litecoin/ directory">
+            </div>
+            <div>
+              <label for="portalIpfsGateway">IPFS gateway (or native)</label>
+              <input id="portalIpfsGateway" type="text" spellcheck="false" autocomplete="off" value="https://ipfs.io/ipfs/">
+            </div>
+            <div>
+              <label for="portalFileProxyUrl">FileProxy URL (optional)</label>
+              <input id="portalFileProxyUrl" type="text" spellcheck="false" autocomplete="off" value="https://rigler.org/fileproxy">
+            </div>
+            <details>
+              <summary>FileProxy provider access (operator)</summary>
+              <p>Public archive reads use no paid provider quota. Check configuration without contacting a provider. A paid lookup requires a separate operator token; never enter your Blockchair or Etherscan key here.</p>
+              <button id="providerStatusButton" type="button" class="secondaryButton">CHECK PROVIDERS</button>
+              <label for="providerCoin">Network</label>
+              <select id="providerCoin"><option value="btc">Bitcoin</option><option value="ltc">Litecoin</option><option value="doge">Dogecoin</option><option value="bch">Bitcoin Cash</option><option value="bsv">BSV</option><option value="polygon">Polygon (137)</option></select>
+              <label for="providerTxid">Transaction ID</label>
+              <input id="providerTxid" type="text" autocomplete="off" spellcheck="false">
+              <label for="providerAccessToken">Dedicated operator token (not saved)</label>
+              <input id="providerAccessToken" type="password" autocomplete="off">
+              <button id="providerLookupButton" type="button" class="secondaryButton">PAID LOOKUP</button>
+              <pre id="providerOutput" style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:20rem;overflow:auto" aria-live="polite"></pre>
+            </details>
+            <div class="actions">
+              <button id="portalLoadLocalTxidsButton" class="secondaryButton" type="button">LOAD UTXO DATA</button>
+              <label class="inlineOption compactOption">
+                <input id="portalIncludeEvmGomez" type="checkbox">
+                Gomez
+              </label>
+              <label class="inlineOption compactOption">
+                <input id="portalIncludeEvmJethro" type="checkbox">
+                Jethro
+              </label>
+              <label class="inlineOption compactOption">
+                <input id="portalIncludeEvmChisel" type="checkbox">
+                Chisel (POL)
+              </label>
+              <label class="inlineOption compactOption">
+                <input id="portalIncludeEvmPolygonThunderword" type="checkbox">
+                Polygon Thunderword
+              </label>
+              <button id="portalLoadEvmCatalogButton" class="secondaryButton" type="button">LOAD EVM DATA</button>
+            </div>
+            <details>
+              <summary>Polygon archive writes</summary>
+              <input id="portalPolygonArchiveToken" type="password" autocomplete="off" placeholder="Polygon archive write token" aria-label="Polygon archive write token">
+              <button id="portalPolygonArchiveEnable" type="button" class="secondaryButton">ENABLE POLYGON ARCHIVE SYNC</button>
+              <p id="portalPolygonArchiveStatus" class="help" role="status">Polygon archive sync off. Reading requires no token.</p>
+            </details>
+          </div>
+          <div id="portalSaveTxResult" class="muted"></div>
+          <div id="portalLocalTxList" class="portalHiddenList muted">Local transaction list is merged into the main stream.</div>
+          <div id="portalConversationStatus" class="portalHiddenList muted"></div>
+          <div id="portalConversationList" class="portalHiddenList muted">Merged stream list is rendered in the main stream.</div>
+        </div>
+      </details>
+
+      <details class="panel portalDrawer" open>
+        <summary>Address / rabbit-trail lookup</summary>
+        <div class="portalIndexBar portalAddressSearchBar">
+          <div>
+            <label for="portalThunderwordSelect">Currency / explorer profile</label>
+            <select id="portalThunderwordSelect"></select>
+          </div>
+          <div>
+            <label for="portalThunderwordAddress">Address, contract, or Chisel index marker</label>
+            <input id="portalThunderwordAddress" type="text" spellcheck="false" placeholder="normal address, vanity address, thunderword, or contract">
+          </div>
+          <div class="actions">
+            <button id="portalLoadThunderwordButton" class="secondaryButton" type="button">LOAD ADDRESS STREAM</button>
+            <button id="portalGenerateThunderwordsButton" class="secondaryButton" type="button">GENERATE INDEX CANDIDATES</button>
+            <a id="portalThunderwordExplorerLink" class="secondaryButton" href="#">verify address</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="panel portalDrawer">
+        <summary>Build address helper</summary>
+        <div class="portalIndexBar">
+          <div>
+            <label for="portalSpendableAddress">Spendable address</label>
+            <input id="portalSpendableAddress" type="text" spellcheck="false" placeholder="paste normal address, for example DDiaz...">
+          </div>
+          <div>
+            <label for="portalSpendableNote">Trail note</label>
+            <input id="portalSpendableNote" type="text" spellcheck="false" placeholder="optional label for this trail">
+          </div>
+          <div class="actions">
+            <button id="portalUseSpendableAsIndexButton" class="secondaryButton" type="button">USE SPENDABLE AS STREAM</button>
+          </div>
+        </div>
+        <hr>
+        <div class="portalIndexBar">
+          <div>
+            <label for="portalMacKind">Marker</label>
+            <select id="portalMacKind">
+              <option value="A">A person</option>
+              <option value="B">B transport</option>
+              <option value="C" selected>C subject</option>
+              <option value="D">D IPFS first half / free verse</option>
+              <option value="E">E IPFS second half</option>
+            </select>
+          </div>
+          <div>
+            <label for="portalMacPhrase">Phrase</label>
+            <input id="portalMacPhrase" type="text" maxlength="40" spellcheck="false" placeholder="CHISEL INDEX">
+          </div>
+          <div class="actions">
+            <button id="portalBuildMacButton" class="secondaryButton" type="button">BUILD</button>
+            <button id="portalUseMacAsIndexButton" class="secondaryButton" type="button">USE AS INDEX</button>
+          </div>
+        </div>
+        <div class="portalBuilderResult">
+          <code id="portalMacPrefix"></code>
+          <code id="portalMacAddress"></code>
+          <span id="portalMacReadable" class="muted"></span>
+        </div>
+      </details>
+
+      <details class="panel portalDrawer">
+        <summary>Decoded links and drill-down targets</summary>
+        <div id="portalSemanticLinks" class="muted">No transaction selected.</div>
+      </details>
+
+      <details class="portalRawBlocks portalDrawer">
+        <summary>Decoded lines</summary>
+        <section class="panel">
+          <div class="stepTitle">Address / chord lines</div>
+          <pre id="portalLineList" class="json"></pre>
+        </section>
+        <section class="panel">
+          <div class="stepTitle">MacDougall-readable pass</div>
+          <pre id="portalDecodedLines" class="json"></pre>
+        </section>
+      </details>
+
+      <details class="panel portalDrawer">
+        <summary>Chisel semantic records</summary>
+        <pre id="portalSemanticList" class="json"></pre>
+      </details>
+
+      <details class="panel portalDrawer">
+        <summary>Index raw</summary>
+        <pre id="portalThunderwordRaw" class="json"></pre>
+      </details>
+
+      <details class="panel portalDrawer portalDrawerRawJson">
+        <summary>Selected raw transaction JSON</summary>
+        <button id="portalCopyRawJsonButton" class="secondaryButton portalCopyJsonButton" type="button" title="Copy complete raw transaction JSON">COPY</button>
+        <pre id="portalRawJson" class="json"></pre>
+      </details>
+      </div>
+    </section>
+
+    <section class="modePanel" data-mode-panel="examples">
+      <section class="panel hero">
+        <h2>Examples</h2>
+        <p class="muted">Runnable artifacts and reference outputs. These are examples of Chisel's portable-tool approach, not extra transaction modes.</p>
+        <div class="toolGrid">
+          <a class="toolCard" href="tools/m64Artifact/dark-star-z.html">
+            <strong>Dark Star Z · IPFS / M64 v3</strong>
+            <span>Interactive raster with live controls, CID hydration, dictionary lookup, and optional IPFS publishing.</span>
+          </a>
+          <details class="panel" style="grid-column:1 / -1">
+            <summary>View Dark Star Z inside Chisel</summary>
+            <iframe src="tools/m64Artifact/dark-star-z.html" title="Dark Star Z interactive M64 artifact" loading="lazy" style="width:100%;height:970px;max-width:100%;border:1px solid #555;display:block;margin-top:10px"></iframe>
+          </details>
+          <a class="toolCard" href="tools/evmFactory/index.html">
+            <strong>EVM Contract Factory</strong>
+            <span>Import compiled Solidity ABI and bytecode, enter or seed constructor arguments, inspect exact deployment data, estimate gas, and explicitly deploy through your wallet.</span>
+          </a>
+          <a class="toolCard" href="tools/m64Artifact/native6-polygon.html">
+            <strong>M64 native-six-bit Polygon workbench</strong>
+            <span>Verify the deployed 62+24 symbol dictionary from chain 137, publish a compact binary record through Chisel, and reconstruct source by transaction hash.</span>
+          </a>
+          <a class="toolCard" href="tools/m64Artifact/index.html">
+            <strong>M64 tools and codecs</strong>
+            <span>Choose native six-bit M64 for Polygon publication or open the older v3 Dark Star experiment.</span>
+          </a>
+          <a class="toolCard" href="tools/m64Artifact/examples/darkstar-raster.html">
+            <strong>Dark Star raster example</strong>
+            <span>Run the compact deterministic raster engine that reconstructs the larger Dark Star image from a small program and parameters.</span>
+          </a>
+          <a class="toolCard" href="tools/m64Artifact/dark-star-z.html">
+            <strong>M64 v3 hydrator</strong>
+            <span>Open the interactive Dark Star Z viewer, load a CID, resolve the external dictionary, and verify the reconstructed program before choosing to execute it.</span>
+          </a>
+          <a class="toolCard" href="tools/m64Artifact/polygon.html">
+            <strong>Polygon artifact carrier</strong>
+            <span>Publish and retrieve exact artifact bytes through Polygon transaction calldata with an injected EVM wallet.</span>
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <section class="modePanel" data-mode-panel="tools">
+      <section class="panel hero">
+        <h2>Tools</h2>
+        <p class="muted">The support tools stay separate. The main page should control transactions, not become a drawer full of knives.</p>
+
+        <h3>Identity / key capture / custody</h3>
+        <div class="toolGrid">
+          <a class="toolCard" href="identity.html">
+            <strong>Create or recover Chisel identity</strong>
+            <span>Generate twelve recovery words locally, verify that you wrote them down, and derive the versioned public Chisel identity without sending private material to FileProxy or another application.</span>
+          </a>
+          <a class="toolCard" href="derivation.html">
+            <strong>Find Bitcoin derivation path</strong>
+            <span>Offline recovery search across BIP84, BIP44 and BIP49 account branches, including MetaMask native SegWit addresses.</span>
+          </a>
+          <a class="toolCard" href="tools/recorder/index.html?v=20261117-rearonly-scanner5">
+            <strong>Broadcast key capture</strong>
+            <span>Tablet/phone scanner for four left-to-right colored key stickers, scanned-key library, multi-chain addresses, red private-key QR, direct-printer/PNG handoff, and return to Chisel.</span>
+          </a>
+          <a class="toolCard" href="qrScan.html?rev=20261125-native-polygon-v2886">
+            <strong>Legacy QR / WIF scanner</strong>
+            <span>Older linear scanner: assemble four 16-hex stickers, paste a full hex key or WIF, and verify an address including Polygon before loading.</span>
+          </a>
+        </div>
+
+        <h3 id="thunderwordRegistry">Thunderword registry</h3>
+        <p class="muted">General index markers are chain-specific, even when two chains share an address encoding. Custom markers are public addresses saved in this browser; they are not necessarily unspendable.</p>
+        <div class="grid">
+          <label for="thunderRegistryCurrency">Currency</label><select id="thunderRegistryCurrency"></select>
+          <label for="thunderRegistryAddress">Additional public index address</label><input id="thunderRegistryAddress" type="text" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Public address only">
+          <label for="thunderRegistryLabel">Label</label><input id="thunderRegistryLabel" maxlength="80" placeholder="Optional label">
+        </div>
+        <div class="actions"><button id="thunderRegistryAdd" type="button" class="secondaryButton">ADD LOCAL INDEX</button></div>
+        <p id="thunderRegistryStatus" class="help" role="status"></p>
+        <div id="thunderRegistryList" class="grid"></div>
+        <h3>General tools</h3>
+        <div class="toolGrid">
+          <a class="toolCard" href="tools/data-check.html?rev=20261124-files-v2877"><strong>Data connectivity / BSV status</strong><span>Check static files, currency directories, saved record counts, scanner progress and FileProxy from this browser.</span></a>
+          <a class="toolCard" href="records.html">
+            <strong>Physical records / Daisy catalog</strong>
+            <span>Scan or enter a folder label. Open its private catalog through your FileProxy, searching the current ISO year and then earlier years.</span>
+          </a>
+          <a class="toolCard" href="tools/commons/">
+            <strong>Commons SHA-256 / Litecoin</strong>
+            <span>Paste a source-file checksum and open Send with the Commons unspendable transport address already selected.</span>
+          </a>
+          <a class="toolCard" href="tools/recast/">
+            <strong>Recast video</strong>
+            <span>Switch video layouts, add timed notes/images, and export to FFmpeg with original audio.</span>
+          </a>
+          <a class="toolCard" href="https://johnrigler.github.io/lantern/world.html#view=etch">
+            <strong>eCash notes / IPFS pointers in Zorkmid</strong>
+            <span>Use a printed eCash ID, prepare a native XEC note with Chisel, review its fee and change, then explicitly broadcast.</span>
+          </a>
+          <a class="toolCard" href="tools/keyPrint/index.html?v=20261017-menu1">
+            <strong>Key and image printer</strong>
+            <span>Print key receipts or image files directly to the CTP500 over Bluetooth; save the same black-and-white image.</span>
+          </a>
+          <a class="toolCard" href="ctp500-test.html?v=20261016-ble3">
+            <strong>CTP500 printer diagnostics</strong>
+            <span>Print a diagnostic receipt with transfer timings from your phone, then save its PNG.</span>
+          </a>
+          <a class="toolCard" href="tools/m64Artifact/index.html">
+            <strong>M64 tools and codecs</strong>
+            <span>Native six-bit M64, Dark Star Z, dictionary deployment links and older artifact tools.</span>
+          </a>
+          <a class="toolCard" href="tools/evmFactory/index.html">
+            <strong>EVM Contract Factory</strong>
+            <span>Load compiled Solidity artifacts, inspect constructor arguments and deployment bytes, review gas, and deploy through an EVM wallet. Use this for the next M64 SVG dictionary deployment.</span>
+          </a>
+          <a class="toolCard" href="evm.html">
+            <strong>EVM Workbench</strong>
+            <span>Manage existing Gomez, Jethro and Chisel contract workflows on Polygon.</span>
+          </a>
+          <a class="toolCard" href="tools/mcdougallResolver/index.html">
+            <strong>MacDougall resolver</strong>
+            <span>Resolve and inspect MacDougall-style encoded references with the standalone browser tool.</span>
+          </a>
+
+          <a class="toolCard" href="tools/boxLabels.html">
+            <strong>2×2 label builder</strong>
+            <span>Build printable CertLedger / RVN labels with SHA-256 Base64 and txid QR fields.</span>
+          </a>
+          <a class="toolCard" href="?mode=portal">
+            <strong>Display portal</strong>
+            <span>Render base58-color image chords from tx JSON, pasted JSON, or Digibyte explorer data.</span>
+          </a>
+          <a class="toolCard" href="?mode=examples#selfTestPanel">
+            <strong>Browser self-test</strong>
+            <span>Run fixture, draft, send-lock, Portal boot, and static-data checks before a demo.</span>
+          </a>
+          <a class="toolCard" href="docs/DEMO_MODE.md">
+            <strong>Demo mode notes</strong>
+            <span>Click-through route for showing Chisel without starting with the old Decode page or a live broadcast.</span>
+          </a>
+          <a class="toolCard" href="tools/decoder/index.html">
+            <strong>Legacy transaction decoder</strong>
+            <span>Old single-transaction inspector. Portal is the normal reader; use this when debugging txid-named fixtures or raw output decoding.</span>
+          </a>
+          <a class="toolCard" href="tools/qrField/index.html?rev=20261119-simple-labels-v2865">
+            <strong>qrField label tool</strong>
+            <span>Generate printable QR-coded field identifiers and physical entry-point labels.</span>
+          </a>
+          <a class="toolCard" href="tools/qrLabelStager/index.html">
+            <strong>QR Label Stager</strong>
+            <span>Stage Avery 5160 labels with a medium QR, two explanatory text fields, fixed or URL-plus-random-suffix payloads, and FileProxy persistence.</span>
+          </a>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="recipientQrDialog" class="addressQrDialog" aria-labelledby="recipientQrTitle">
+    <div class="addressQrDialogBody">
+      <div>
+        <h2 id="recipientQrTitle">Scan recipient address</h2>
+        <p class="help">Scan any address QR. Chisel does not require the address to be spendable, so MacDougall / burn addresses work here too.</p>
+      </div>
+      <div id="recipientQrReader" class="recipientQrReader"></div>
+      <code id="recipientQrValue" class="addressQrValue">Waiting for QR...</code>
+      <form method="dialog" class="actions addressQrDialogActions">
+        <button id="closeRecipientQrButton" class="secondaryButton" type="submit">CLOSE CAMERA</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="senderAddressQrDialog" class="addressQrDialog" aria-labelledby="senderAddressQrTitle">
+    <div class="addressQrDialogBody">
+      <div>
+        <div class="stepTitle">Share public address</div>
+        <h2 id="senderAddressQrTitle">Public address QR</h2>
+      </div>
+      <div id="senderAddressQrCode" class="addressQrCode" aria-label="Public address QR code"></div>
+      <code id="senderAddressQrValue" class="addressQrValue"></code>
+      <p class="help">This QR contains only the public address. It does not contain the sender WIF.</p>
+      <form method="dialog" class="actions addressQrDialogActions">
+        <button id="printSenderAddressQrButton" class="secondaryButton" type="button">PRINT ADDRESS</button>
+        <button class="secondaryButton" type="submit">CLOSE</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script>
+  /* Always-on navigation and diagnostics, independent of js/app.js initialization. */
+  (function () {
+    // Move the existing FileProxy settings rather than cloning IDs or creating duplicate state.
+    const mount = document.getElementById("fileProxyMenuMount");
+    const proxySettings = document.getElementById("filePortalSettings");
+    if (mount && proxySettings) {
+      mount.appendChild(proxySettings);
+      proxySettings.open = false;
+      const summary = proxySettings.querySelector("summary");
+      if (summary) summary.textContent = "Storage, providers and cache settings";
+    }
+    // Reparent, never clone: existing Portal listeners and IDs remain valid.
+    const identityMount = document.getElementById("identityMenuMount");
+    const account = document.getElementById("portalPersonalAccount");
+    if (identityMount) {
+      const shortcuts = document.createElement("div");
+      shortcuts.className = "identityMenuActions";
+      shortcuts.innerHTML = '<a href="tools/recorder/index.html?scanMode=artifact1&amp;currency=litecoin&amp;v=20261117-rearonly-scanner5">▣ Scan page</a><a href="tools/recorder/index.html?scanMode=key4&amp;currency=litecoin&amp;v=20261117-rearonly-scanner5">♙ Load identity</a>';
+      identityMount.appendChild(shortcuts);
+      if (account) identityMount.appendChild(account);
+    }
+    const headerCurrency = document.getElementById("headerCurrency");
+    const sendCurrency = document.getElementById("currency");
+    if (headerCurrency && sendCurrency) {
+      const syncCurrency = function () { headerCurrency.value = document.body.dataset.sendNetwork === "polygon" ? "polygon" : sendCurrency.value; if (typeof updateHeaderIdentity === "function") updateHeaderIdentity(); };
+      headerCurrency.addEventListener("change", function () {
+        sendCurrency.value = headerCurrency.value;
+        sendCurrency.dispatchEvent(new Event("change", { bubbles: true }));
+        if (typeof window.setGuiMode === "function") window.setGuiMode("send");
+        if (window.chiselActivity) window.chiselActivity("Currency", "Selected " + headerCurrency.selectedOptions[0].textContent + " for Send");
+        updateHeaderIdentity();
+      });
+      sendCurrency.addEventListener("change", syncCurrency);
+    }
+    const identityName = document.getElementById("headerIdentityName");
+    const identityBalance = document.getElementById("headerIdentityBalance");
+    const updateHeaderIdentity = function () {
+      if (document.body.dataset.mode === "send" && document.body.dataset.sendNetwork === "polygon") {
+        updateHeaderIdentity.lastState = null;
+        updateHeaderIdentity.requestId = (updateHeaderIdentity.requestId || 0) + 1;
+        const addr = document.getElementById("polygonSendAddress").value.trim();
+        const balance = document.getElementById("polygonSendFunds").textContent.trim();
+        identityName.textContent = addr ? "POL · " + addr.slice(0,6) + "…" + addr.slice(-4) : "Public viewer";
+        identityName.title = addr;
+        identityBalance.textContent = balance || "Balance: —";
+        return;
+      }
+      const sending=document.body.dataset.mode==="send";
+      const sendIdentity=sending?window.CHISEL_SEND_IDENTITY?.():null;
+      const active = sending?sendIdentity:window.CHISEL_ACTIVE_ACCOUNT;
+      const networkAccount = active && sendCurrency && sendCurrency.value === active.currency && (sending||active.accountOnly);
+      if(sending&&!networkAccount){
+        updateHeaderIdentity.lastState=null;
+        updateHeaderIdentity.requestId=(updateHeaderIdentity.requestId||0)+1;
+        identityName.textContent="Public viewer";
+        identityName.title="";
+        identityBalance.textContent="Balance: —";return;
+      }
+      if ((!account || account.hidden) && !networkAccount) {
+        identityName.textContent = "Public viewer";
+        identityBalance.textContent = "Balance: —";
+        return;
+      }
+      const coin = document.getElementById("portalPersonalAccountCoin");
+      const address = document.getElementById("portalPersonalAccountAddress");
+      const label = document.getElementById("portalPersonalAccountLabel");
+      const addr = networkAccount ? active.address : address && address.textContent.trim();
+      const display = label && label.textContent.trim();
+      const accountCoin = networkAccount ? active.ticker : coin && coin.textContent.trim() || "";
+      // The Portal header always represents the loaded public identity.
+      // Send currency is independent and must not hide an LTC account.
+      const normalizedAccount = accountCoin.toLowerCase().replace(/[^a-z0-9]/g, "");
+      const coinKey = networkAccount ? active.currency : account?.dataset.currency || (normalizedAccount.startsWith("ltc") ? "litecoin"
+        : normalizedAccount.startsWith("dgb") ? "digibyte"
+        : normalizedAccount.startsWith("rvn") ? "ravencoin"
+        : normalizedAccount.startsWith("tltc") ? "litecoinTestnet"
+        : normalizedAccount.startsWith("litecoin") ? "litecoin"
+        : normalizedAccount.startsWith("digibyte") ? "digibyte"
+        : normalizedAccount.startsWith("ravencoin") ? "ravencoin"
+        : "");
+      const signature = [coinKey, accountCoin, addr, sending?String(sendIdentity?.unlocked):""].join("|");
+      if (updateHeaderIdentity.lastState === signature) return;
+      updateHeaderIdentity.lastState = signature;
+      const requestId = updateHeaderIdentity.requestId = (updateHeaderIdentity.requestId || 0) + 1;
+      if (!accountCoin || !coinKey || !addr) {
+        identityName.textContent = display || "Public viewer";
+        identityBalance.textContent = "Balance: unavailable";
+        return;
+      }
+      identityName.textContent = accountCoin + " · " + (addr ? addr.slice(0,6) + "…" + addr.slice(-4) : display || "Identity");
+      if(sending&&!sendIdentity?.unlocked)identityName.textContent+=" · locked";
+      identityName.title = addr || display || "";
+      identityBalance.textContent = "Balance: loading";
+      const lookup = window.CHISEL_LOOKUP_BALANCE;
+      if (typeof lookup !== "function") {
+        identityBalance.textContent = "Balance: not loaded";
+        window.CHISEL_DIAGNOSTICS?.record("balance.state", "lookup API not ready");
+        return;
+      }
+      const started = performance.now();
+      window.CHISEL_DIAGNOSTICS?.record("balance.start", "currency="+coinKey);
+      Promise.race([
+        lookup(coinKey,addr),
+        new Promise((_,reject)=>setTimeout(()=>reject(new Error("Balance request timeout")),12000))
+      ]).then(result=>{
+        if (updateHeaderIdentity.requestId !== requestId) return;
+        identityBalance.textContent = result.amount+" "+result.ticker;
+        window.CHISEL_DIAGNOSTICS?.record("balance.success", "currency="+coinKey+" utxos="+result.utxoCount+" ms="+Math.round(performance.now()-started));
+      }).catch(error=>{
+        if (updateHeaderIdentity.requestId !== requestId) return;
+        identityBalance.textContent = "Balance: unavailable";
+        const reason = /timeout/i.test(error?.message||"") ? "timeout" : (error?.name||"lookup-error");
+        window.CHISEL_DIAGNOSTICS?.record("balance.failure", "currency="+coinKey+" reason="+reason+" ms="+Math.round(performance.now()-started));
+      });
+    };
+    if (account) new MutationObserver(updateHeaderIdentity).observe(account,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["hidden"]});
+    updateHeaderIdentity();
+    window.addEventListener("chisel:balance-api-ready", function () {
+      updateHeaderIdentity.lastState = null;
+      updateHeaderIdentity();
+    });
+    window.addEventListener("chisel:active-account", updateHeaderIdentity);
+    window.addEventListener("chisel:mode", updateHeaderIdentity);
+    window.addEventListener("chisel:polygon-identity", updateHeaderIdentity);
+    window.addEventListener("chisel:balance", function (event) {
+      const result = event.detail || {}, active = window.CHISEL_ACTIVE_ACCOUNT;
+      if (document.body.dataset.mode === "send" && document.body.dataset.sendNetwork === "polygon") return;
+      const current=window.CHISEL_SEND_IDENTITY?.();
+      if ((current&&current.currency===result.currency&&current.address===result.address)||(active&&active.accountOnly&&sendCurrency.value===result.currency&&active.address===result.address)) {
+        identityBalance.textContent = result.amount + " " + result.ticker;
+      }
+    });
+    if (headerCurrency && sendCurrency) { headerCurrency.value = sendCurrency.value; updateHeaderIdentity(); }
+    const appMenu = document.getElementById("appMenu");
+    if (appMenu) {
+      appMenu.addEventListener("click", event => {
+        if (event.target.closest("[data-mode-target]")) appMenu.open = false;
+      }, true);
+      window.addEventListener("chisel:mode", () => { appMenu.open = false; });
+      document.addEventListener("pointerdown", event => {
+        if (appMenu.open && !appMenu.contains(event.target)) appMenu.open = false;
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape") appMenu.open = false;
+      });
+    }
+    const trace = [];
+    const current = document.getElementById("activityCurrent");
+    const output = document.getElementById("activityTrace");
+    const health = document.getElementById("activityHealth");
+    const safe = value => window.CHISEL_DIAGNOSTICS ? window.CHISEL_DIAGNOSTICS.clean(value) : String(value == null ? "" : value).replace(/(?:[KL5][1-9A-HJ-NP-Za-km-z]{48,52}|[0-9a-fA-F]{64,}|(?:[LM3D][a-km-zA-HJ-NP-Z1-9]{25,34}))/g,"[redacted]").slice(0,220);
+    window.chiselActivity = function (source, message, level, detail) {
+      const item = new Date().toLocaleTimeString() + " [" + safe(source) + "] " + safe(detail || message);
+      if(window.CHISEL_DIAGNOSTICS) window.CHISEL_DIAGNOSTICS.record("activity."+source, detail || message, {level:level || "info"});
+      trace.push(item); if (trace.length > 200) trace.shift();
+      const src = safe(source);
+      const msg = safe(message);
+      // Diagnostic events are recorded but do not displace the current operation.
+      const relevant = /^(Send|JavaScript|Initialization|Broadcast|Navigation|Boot)$/.test(src);
+      const hardFailure = level === "error" && !/^(Portal|FileProxy)$/.test(src);
+      const sendRetry = src === "Send" && !/unavailable/i.test(msg);
+      if (sendRetry) current.dataset.latched = "";
+      if (hardFailure) current.dataset.latched = "error";
+      if ((relevant || hardFailure) && (!current.dataset.latched || hardFailure)) {
+        current.textContent = src + ": " + msg;
+        current.dataset.level = hardFailure ? "error" : /broadcast|build|sign|load|start/i.test(msg) ? "busy" : "info";
+      }
+      output.textContent = trace.join("\n");
+      output.scrollTop = output.scrollHeight;
+      /* The local diagnostics boundary redacts credentials and URL query values. */
+    };
+    document.getElementById("activityCopy").onclick = function () {
+      if(navigator.clipboard) navigator.clipboard.writeText(trace.join("\n")).catch(()=>{});
+    };
+    document.getElementById("activityClear").onclick = function () {
+      trace.length=0; output.textContent="";
+    };
+    document.querySelectorAll("[data-mode-target]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        if(typeof window.setGuiMode === "function") return;
+        const mode=button.dataset.modeTarget;
+        document.body.dataset.mode=mode;
+        document.querySelectorAll("[data-mode-target]").forEach(b=>b.classList.toggle("active",b===button));
+        window.chiselActivity("Navigation",mode+" (standalone fallback)");
+      });
+    });
+    window.addEventListener("error", function (e) {
+      const target = e.target, tag = String(target && target.tagName || "").toUpperCase();
+      if (/^(SCRIPT|LINK|IMG|VIDEO|AUDIO|SOURCE|TRACK|IFRAME|OBJECT|EMBED|INPUT)$/.test(tag) && !e.message && !e.error) {
+        const url = String(target.currentSrc || target.src || target.href || "");
+        const file = url && !/^(data|blob):/i.test(url) ? url.split("/").pop().split(/[?#]/)[0] : tag.toLowerCase() + " resource";
+        const critical = tag === "SCRIPT" || (tag === "LINK" && /\bstylesheet\b/i.test(target.rel || ""));
+        const source = tag === "SCRIPT" ? "JavaScript" : /^(IMG|VIDEO|AUDIO|SOURCE|TRACK|IFRAME)$/.test(tag) ? "Media" : "Resource";
+        window.chiselActivity(source,file + " failed to load",critical ? "error" : "warn");
+        return;
+      }
+      const file = e.filename ? e.filename.split("/").pop().split(/[?#]/)[0] : "source unavailable";
+      const where = e.lineno ? ":" + e.lineno + (e.colno ? ":" + e.colno : "") : "";
+      const detail = e.message || (e.error && e.error.name) || "Runtime error; browser provided no source details";
+      window.chiselActivity("JavaScript",file + where + " " + detail,"error");
+    }, true);
+    window.addEventListener("unhandledrejection", function (e) {
+      const reason = e.reason;
+      window.chiselActivity("JavaScript","Promise: " + (reason && reason.message || reason && reason.name || "rejected"),"error");
+    });
+    const observer = new MutationObserver(function () {
+      const p=document.getElementById("portalStatus");
+      if(p && p.textContent && p.textContent !== observer.last) {
+        observer.last=p.textContent;
+        const category=/error|fail|unavailable/i.test(p.textContent)?"Load failed":/loading|fetch/i.test(p.textContent)?"Loading":/loaded|found|records/i.test(p.textContent)?"Response received":"Status changed";
+        window.chiselActivity("Portal",category,p.classList.contains("error") ? "error" : "info",p.textContent);
+      }
+    });
+    const sendStatus = document.getElementById("status");
+    if(sendStatus) new MutationObserver(function () {
+      const msg = sendStatus.textContent.trim();
+      if(!msg || msg === sendStatus.dataset.lastActivity) return;
+      sendStatus.dataset.lastActivity = msg;
+      window.chiselActivity("Send", msg, /error|fail|timeout|rejected|unavailable/i.test(msg) || sendStatus.classList.contains("error") ? "error" : "info");
+    }).observe(sendStatus,{subtree:true,childList:true,characterData:true,attributes:false});
+    const portal=document.getElementById("portalStatus");
+    if(portal) observer.observe(portal,{subtree:true,childList:true,characterData:true});
+    window.chiselActivity("Boot","UI available; loading scripts");
+    window.addEventListener("load",function () {
+      const pieces=[["Core",!!window.CHISEL],["Send",typeof window.runBuildSignDecodeSend==="function"],["Portal",!!window.CHISEL_PORTAL]];
+      pieces.forEach(([name,ok])=>window.chiselActivity(name,ok?"Initialized":"Unavailable",ok?"info":"error"));
+      health.textContent=pieces.map(([name,ok])=>name+": "+(ok?"ready":"unavailable")).join(" · ")+" · FileProxy: not tested";
+      window.chiselActivity("FileProxy","Not tested; optional service");
+    });
+  })();
+  </script>
+<script src="js/chisel.stickers.js?rev=20261119-simple-labels-v2865"></script>
+<script src="js/chisel.activity-monitor.js?rev=20261213-stabilization-v2100"></script>
+  <script src="js/chisel.debug.js?rev=20261214-record-first-v21029"></script>
+  <script src="js/chisel.network-diagnostics.js?rev=20261214-network-diagnostics-v2106"></script>
+  <script src="js/chisel.ai-context.js?rev=20261214-network-diagnostics-v2106"></script>
+  <script src="vendor/qrcode.min.js?rev=20261212-chain-context-v29111"></script>
+  <script src="vendor/html5-qrcode.min.js?rev=20261212-chain-context-v29111"></script>
+  <script src="js/chisel.js?rev=20261214-keyed-providers-v21012"></script>
+  <script src="js/chisel.unspendable.js?rev=20261212-chain-context-v29111"></script>
+  <script src="js/chisel.sign.js?rev=20261209-shared-keys-v2982"></script>
+<script src="vendor/noble-secp256k1-3.2.0.browser.js?20261017-security1"></script>
+<script src="js/chisel.secp256k1.js?20261017-security1"></script>
+<script src="js/chisel.secp256k1.noble.js?20261017-security1"></script>
+<script src="js/chisel.sign.backend.js?20261017-security1"></script>
+  <script src="js/chisel.identity.js?rev=20261209-signature-v2983"></script>
+  <script src="js/chisel.ravencoin.js?rev=20261017-security1"></script>
+  <script src="js/chisel.digibyte.js?rev=20261017-security1"></script>
+  <script src="js/chisel.litecoin.js?rev=20261212-chain-context-v29111"></script>
+  <script src="js/chisel.networks.js?rev=20261209-shared-keys-v2982"></script>
+  <script src="js/chisel.bitcoin.js?rev=20261212-btc-thunder-v29110"></script>
+  <script src="js/chisel.thunderwords.js?rev=20261214-bitcoin-history-v2107"></script>
+  <script src="js/chisel.portal.cache.js?rev=20261127-thumbnail-cache-v2933"></script>
+<script src="js/chisel.utxo.wire.js?rev=shared-wire-v1"></script>
+<script src="js/chisel.portal.static-data.js?rev=20261217-archive-v2-portal-v21050"></script>
+  <script src="js/chisel.evm.decode.js?rev=20261125-polygon-share-v2881"></script>
+  <script src="js/chisel.portal.payload.js?rev=20261215-xec-drop-v21040"></script>
+  <script src="js/chisel.portal.subject.js?rev=20261115-subject-v2838"></script>
+  <script src="js/chisel.portal.queue.js?rev=20261101-queue-v2826"></script>
+  <script src="js/chisel.portal.coverage.js?rev=20261127-skulker-finds-v2932"></script>
+  <script src="js/chisel.portal.discovery.js?rev=20261127-ledger-map-v2929"></script>
+  <script src="js/chisel.portal.view.js?rev=20261126-row-navigation-v28102"></script>
+  <script src="js/chisel.portal.store.js?rev=20261217-archive-v2-portal-v21050"></script>
+  <script src="js/chisel.portal.notes.js?rev=20261101-queue-v2826"></script>
+  <script src="js/chisel.portal.note-function.js?rev=20261101-history-v2828"></script>
+  <script src="js/chisel.bsv.media.js?rev=20261202-shared-transform-v2972"></script>
+  <script src="js/chisel.transform.js?rev=20261214-hydration-v21021"></script>
+  <script src="js/chisel.portal.explore.js?rev=20261214-record-first-v21029"></script>
+  <script src="js/chisel.portal.record.js?rev=20261217-archive-v2-portal-v21050"></script>
+  <script src="js/chisel.interactions.js?rev=20261213-stabilization-v2101"></script>
+  <script src="js/chisel.interactions.ui.js?rev=20261126-compact-comments-v28106"></script>
+  <script src="js/chisel.portal.json.js?rev=20261127-json-formats-v2930"></script>
+  <script src="js/chisel.metaid.js?rev=simplenote-v29106"></script>
+  <script src="js/chisel.portal.js?rev=20261217-archive-v2-portal-v21050"></script>
+  <script src="js/chisel.record-preview.js?rev=20261031-publication-v2813"></script>
+  <script src="js/chisel.portal.publication.js?rev=20261118-send-confirm-v2851"></script>
+  <script src="fixtures/etch/etch-fixtures.js?rev=20261212-chain-context-v29111"></script>
+
+ <script>
+  window.CHISEL_DEBUG = {
+    CHISEL: window.CHISEL,
+    COINS: window.CHISEL ? window.CHISEL.getCoins() : []
+  };
+</script>
+
+  <script src="js/chisel.safety.js?20261017-security1"></script>
+  <script src="js/chisel.header-identity.js?rev=20261212-chain-context-v29111"></script>
+<script src="js/chisel.share-driver.js?rev=20261117-youtube-v2847"></script>
+  <script src="js/chisel.evm.share.js?rev=20261129-remove-record-cap-v2942"></script>
+  <script src="js/chisel.youtube.ui.js?rev=20261204-publish-choice-v2977"></script>
+  <script src="js/chisel.send.registry.js?rev=20261126-send-registry-v295"></script>
+  <script src="js/chisel.bsv.write.js?rev=20261126-send-registry-v295"></script>
+  <script src="js/chisel.providers.js?rev=20261214-provider-access-v21011"></script>
+  <script src="js/app.js?rev=20261212-chain-context-v29111" fetchpriority="high"></script>
+  <script src="js/chisel.thunderwords.ui.js?rev=20261212-btc-thunder-v29110"></script>
+  <script src="js/chisel.send.workspace.js?rev=20261126-send-registry-v295"></script>
+  <script src="vendor/ethers-6.6.0.umd.min.js"></script>
+  <script src="js/chisel.evm.contracts.js?rev=20261105-chisel-write"></script>
+  <script src="js/chisel.evm.chisel.js?rev=20261105-polygon-deployment"></script>
+  <script src="js/chisel.evm.write.js?rev=20261204-record-contract-v2974"></script>
+  <script src="js/chisel.evm.local.js?rev=20261212-polygon-identity-v29108"></script>
+  <script src="js/chisel.polygon.send.js?rev=20261212-polygon-identity-v29108"></script>
+  <script src="js/chisel.networks.ui.js?rev=20261120-network-accounts-v2866"></script>
+  <script src="js/chisel.share-diagnostics.js?rev=20261213-stabilization-v2100"></script>
+  <script src="js/chisel.selftest.js?rev=20261212-chain-context-v29111"></script>
+  <script src="js/chisel.pwa.js?rev=20261117-unified-diag-v2844"></script>
+  <div id="portalBusyOverlay" role="status" aria-live="polite" aria-label="Portal loading" hidden>
+    <div class="portalBusyCard">
+      <div class="portalBusyDial" aria-hidden="true"></div>
+      <div id="portalBusyLabel">Loading ledger…</div>
+    </div>
+  </div>
+  <script src="js/chisel.bitcoin-family.js?rev=20261214-keyed-providers-v21012"></script>
+  <script src="js/chisel.twetch.identity.js?rev=20261126-twetch-proof-v2919"></script>
+  <dialog id="chiselMarketplace" aria-label="eCash marketplace">
+    <header class="market-head"><div><strong>Marketplace</strong><small>eCash</small></div><button type="button" id="marketClose">Return to Chisel</button></header>
+    <div class="market-shell">
+      <nav class="market-tabs" id="marketTabs" aria-label="Marketplace views"></nav>
+      <div id="marketContent"></div>
+      <footer class="market-muted"><a href="https://johnrigler.github.io/chisel_2026/ledger-registry/#ecash-mainnet/home" target="_blank" rel="noopener noreferrer">eCash ledger register</a></footer>
+    </div>
+  </dialog>
+  <script src="js/chisel.marketplace.js?rev=20261216-marketplace-v21044"></script>
+</body>
+</html>

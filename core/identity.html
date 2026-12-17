@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-chisel-release-title="Identity">Chisel Identity</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0b0d10;
+  color: #e6edf3;
+  font: 16px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+main { max-width: 780px; margin: 0 auto; padding: 20px; display: grid; gap: 16px; }
+.panel { border: 1px solid #2c3642; border-radius: 12px; background: #11161c; padding: 16px; display: grid; gap: 12px; }
+h1,h2,p { margin: 0; }
+.muted { color: #91a4b7; }
+.warning { color: #ffd166; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+button, textarea, input, select {
+  font: inherit;
+  color: inherit;
+  background: #171d24;
+  border: 1px solid #3b4653;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+button { cursor: pointer; font-weight: 700; }
+button.primary { background: #705dff; border-color: #8b7bff; }
+button:disabled { opacity: .5; cursor: default; }
+.navButton { color: inherit; background: #171d24; border: 1px solid #3b4653; border-radius: 8px; padding: 10px 12px; font-weight: 700; text-decoration: none; }
+textarea { width: 100%; min-height: 96px; resize: vertical; }
+.words {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.words li { padding: 9px; border: 1px solid #2c3642; border-radius: 8px; background: #080c10; }
+.words b { color: #91a4b7; margin-right: 6px; }
+code { overflow-wrap: anywhere; color: #c5f467; }
+.challenge { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.challenge label { display: grid; gap: 5px; }
+.hidden { display: none !important; }
+@media (max-width:600px) {
+  .words { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .challenge { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="panel">
+    <h1>Chisel identity</h1>
+    <p class="muted">Create an identity you can use with Lantern and other Chisel tools. You do not need to put any money in it. Your recovery words are the part you must keep private.</p>
+  </section>
+
+  <nav class="panel" id="identityEntryLinks" aria-label="Identity options">
+    <div class="actions">
+      <a class="navButton" href="tools/recorder/index.html?scanMode=key4&amp;currency=litecoin&amp;v=20261117-rearonly-scanner5">SCAN FOUR KEYS</a>
+      <a class="navButton" href="tools/recorder/index.html?scanMode=artifact1&amp;currency=litecoin&amp;v=20261117-rearonly-scanner5">SCAN ARTIFACT</a>
+      <a class="navButton" href="derivation.html">FIND DERIVATION PATH</a>
+      <a class="navButton" href="index.html">BACK TO CHISEL</a>
+    </div>
+  </nav>
+
+  <section class="panel">
+    <h2>Create or recover</h2>
+    <div class="actions">
+      <button id="generate" class="primary" type="button">GENERATE 12 WORDS</button>
+      <button id="recover" type="button">RECOVER FROM WORDS</button>
+    </div>
+
+    <div id="generated" class="hidden">
+      <p class="warning">Write these 12 recovery words down in order and keep them private. Anyone with these words can recover this identity.</p>
+      <ol id="words" class="words"></ol>
+      <div id="challenge" class="challenge hidden"></div>
+      <div class="actions">
+        <button id="verify" type="button">I WROTE THEM DOWN</button>
+      </div>
+    </div>
+
+    <div id="recovery" class="hidden">
+      <label for="phrase">BIP-39 recovery words (12, 15, 18, 21 or 24)</label>
+      <textarea id="phrase" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Enter recovery words in order"></textarea>
+      <label for="passphrase">Optional BIP39 passphrase</label>
+      <input id="passphrase" type="password" autocomplete="off" spellcheck="false">
+      <div class="actions">
+        <button id="recoverUse" type="button">USE THIS IDENTITY</button>
+      </div>
+    </div>
+    <details>
+      <summary>Import WIF or 32-byte private key</summary>
+      <p class="muted">Switching currency converts the same key. A WIF cannot recover the mnemonic or other derived keys.</p>
+      <input id="importWif" aria-label="WIF or private key" type="password" autocomplete="off" spellcheck="false">
+      <button id="importWifUse" type="button">LOAD KEY</button>
+    </details>
+    <p class="muted">Independent reference: <a href="https://iancoleman.io/bip39/" target="_blank" rel="noopener noreferrer">Ian Coleman BIP39</a> · <a href="https://github.com/iancoleman/bip39/releases/latest" target="_blank" rel="noopener noreferrer">offline tool</a>. Verify real secrets offline. These links never transfer keys.</p>
+  </section>
+
+  <section id="result" class="panel hidden">
+    <h2>Your identity</h2>
+    <label for="addressNetwork">Address format</label>
+    <select id="addressNetwork">
+      <option value="litecoin">Litecoin (LTC)</option>
+      <option value="bitcoin">Bitcoin / BSV / BCH (legacy format)</option>
+      <option value="mvc">MVC / SPACE (Bitcoin-compatible path)</option>
+      <option value="digibyte">DigiByte (DGB)</option>
+      <option value="dogecoin">Dogecoin (DOGE)</option>
+      <option value="ravencoin">Ravencoin (RVN)</option>
+      <option value="polygon">Polygon / EVM</option>
+    </select>
+    <div id="derivationControls">
+      <label for="derivationMode">Mnemonic derivation</label>
+      <select id="derivationMode">
+        <option value="bip44">BIP44 (currency-specific)</option>
+        <option value="legacy">Existing Chisel identity (fixed Bitcoin path)</option>
+      </select>
+      <label for="addressIndex">Address index</label>
+      <input id="addressIndex" type="number" min="0" max="2147483647" step="1" value="0">
+    </div>
+    <p class="muted" id="keyModeHelp"></p>
+    <p class="muted">Derivation: <code id="derivedPath"></code></p>
+    <code id="publicAddress" aria-live="polite"></code>
+    <p id="addressError" class="warning hidden" role="alert"></p>
+    <details>
+      <summary>Private key export (keep secret)</summary>
+      <label for="convertedWif">WIF (hex key for Polygon)</label>
+      <input id="convertedWif" type="password" readonly autocomplete="off" spellcheck="false">
+      <label><input id="showConvertedWif" type="checkbox"> Show private key</label>
+    </details>
+    <details>
+      <summary>Technical details</summary>
+      <p class="muted">Chisel also keeps a machine-readable identifier for applications such as Lantern.</p>
+      <code id="identity"></code>
+      <p class="muted">UTXO addresses use legacy P2PKH; the identity identifier uses a compressed secp256k1 public key.</p>
+    </details>
+    <div id="signRequest" class="panel hidden">
+      <h2>Signature request</h2>
+      <p id="signRequestText" class="muted"></p>
+      <code id="signRequestDigest"></code>
+    </div>
+    <div class="actions">
+      <button id="continue" class="primary" type="button">OPEN CHISEL WITH THIS IDENTITY</button>
+    </div>
+  </section>
+</main>
+
+<script src="js/chisel.version.js?rev=20261217-archive-v2-portal-v21050"></script>
+<script src="vendor/ethers-6.6.0.umd.min.js"></script>
+<script src="js/chisel.js?rev=20261017-security1"></script>
+<script src="js/chisel.sign.js?rev=20261209-shared-keys-v2982"></script>
+<script src="vendor/noble-secp256k1-3.2.0.browser.js?20261017-security1"></script>
+<script src="js/chisel.secp256k1.js?20261017-security1"></script>
+<script src="js/chisel.secp256k1.noble.js?20261017-security1"></script>
+<script src="js/chisel.sign.backend.js?20261017-security1"></script>
+<script src="js/chisel.identity.js?rev=20261209-signature-v2983"></script>
+<script src="js/chisel.wallet.js?rev=20261212-pathfinder-v29109"></script>
+<script>
+(() => {
+  "use strict";
+
+  const wallet = CHISEL_WALLET;
+  const generate = document.getElementById("generate");
+  const recover = document.getElementById("recover");
+  const generated = document.getElementById("generated");
+  const recovery = document.getElementById("recovery");
+  const words = document.getElementById("words");
+  const challenge = document.getElementById("challenge");
+  const verify = document.getElementById("verify");
+  const phrase = document.getElementById("phrase");
+  const recoverUse = document.getElementById("recoverUse");
+  const result = document.getElementById("result");
+  const identityOut = document.getElementById("identity");
+  const addressNetwork = document.getElementById("addressNetwork");
+  const publicAddressOut = document.getElementById("publicAddress");
+  const addressError = document.getElementById("addressError");
+  const continueButton = document.getElementById("continue");
+  const signRequest = document.getElementById("signRequest");
+  const signRequestText = document.getElementById("signRequestText");
+  const signRequestDigest = document.getElementById("signRequestDigest");
+  const requestParams = new URLSearchParams(location.search);
+  const requestedDigest = String(requestParams.get("signDigest") || "").trim().toLowerCase();
+  const requestedType = String(requestParams.get("signType") || "").trim();
+  const requestedApp = String(requestParams.get("app") || "").trim();
+  const requestedNonce = String(requestParams.get("request") || "").trim();
+  const hasSignRequest = /^[0-9a-f]{64}$/.test(requestedDigest) && requestedType.length > 0;
+  if (hasSignRequest || requestParams.get("return")) document.getElementById("identityEntryLinks").classList.add("hidden");
+
+  const derivationMode = document.getElementById("derivationMode");
+  const addressIndex = document.getElementById("addressIndex");
+  const passphrase = document.getElementById("passphrase");
+  const importWif = document.getElementById("importWif");
+  const convertedWif = document.getElementById("convertedWif");
+  const showConvertedWif = document.getElementById("showConvertedWif");
+  const derivationControls = document.getElementById("derivationControls");
+  const keyModeHelp = document.getElementById("keyModeHelp");
+  const derivedPath = document.getElementById("derivedPath");
+  derivationMode.value = (hasSignRequest || requestParams.get("return")) ? "legacy" : "bip44";
+  let currentSource = "";
+  let currentPassphrase = "";
+  let currentCompression = true;
+  let importedPrivateKey = "";
+  let currentPhrase = "";
+  let currentPrivateKey = "";
+  let currentIdentity = "";
+  let currentPublicKey = "";
+  let challengeIndexes = [];
+  let challengeStage = false;
+
+  function normalizePhrase(value) {
+    return String(value || "").trim().toLowerCase().replace(/\s+/g, " ");
+  }
+
+  const addressFromPublicKey = wallet.addressFromPublicKey;
+
+  function renderPublicAddress() {
+    publicAddressOut.textContent = "";
+    convertedWif.value = "";
+    addressError.textContent = "";
+    addressError.classList.add("hidden");
+    if (!currentPublicKey) return;
+    try {
+      publicAddressOut.textContent = addressFromPublicKey(currentPublicKey,addressNetwork.value);
+      if (currentPrivateKey) {
+        const d=wallet.fromPrivateKey(currentPrivateKey,currentCompression,addressNetwork.value);
+        convertedWif.value=d.wif || d.privateKey;
+      }
+    } catch(error) {
+      addressError.textContent="Could not display the selected address format: "+(error.message||String(error));
+      addressError.classList.remove("hidden");
+    }
+  }
+  function derive(value,network="bitcoin",options={}) {
+    return wallet.derive(value,network,options);
+  }
+  function deriveSelected(value,secret=currentPassphrase) {
+    return derive(value,addressNetwork.value,{index:derivationMode.value==="legacy"?0:addressIndex.value,
+      legacy:derivationMode.value==="legacy",passphrase:secret});
+  }
+  function refreshSelection() {
+    if (!currentSource) {renderPublicAddress();return;}
+    try {
+      const d=currentSource==="mnemonic"?deriveSelected(currentPhrase):
+        wallet.fromPrivateKey(importedPrivateKey,currentCompression,addressNetwork.value);
+      showIdentity(d,false);
+    } catch(error) {
+      currentPrivateKey="";currentPublicKey="";currentIdentity="";
+      publicAddressOut.textContent="";convertedWif.value="";identityOut.textContent="";
+      derivedPath.textContent="";continueButton.disabled=true;
+      addressError.textContent=error.message||String(error);addressError.classList.remove("hidden");
+    }
+  }
+  addressNetwork.addEventListener("input",refreshSelection);
+  addressNetwork.addEventListener("change",refreshSelection);
+  derivationMode.addEventListener("change",refreshSelection);
+  addressIndex.addEventListener("input",refreshSelection);
+  showConvertedWif.addEventListener("change",()=>{
+    convertedWif.type=showConvertedWif.checked?"text":"password";
+  });
+  document.getElementById("importWifUse").addEventListener("click",()=>{
+    try {
+      const d=wallet.importKey(importWif.value,addressNetwork.value);
+      importedPrivateKey=d.privateKey;currentPhrase="";currentPassphrase="";
+      phrase.value="";passphrase.value="";importWif.value="";currentSource="wif";
+      showIdentity(d);
+    } catch(error) {alert("Could not import this key. Check its format and checksum.");}
+  });
+
+  function showIdentity(derived,scroll=true) {
+    if(derived.phrase) currentPhrase=derived.phrase;
+    currentCompression=derived.compressed!==false;
+    if(currentSource==="wif") derivationControls.classList.add("hidden");
+    else derivationControls.classList.remove("hidden");
+    addressIndex.disabled=derivationMode.value==="legacy";
+    derivedPath.textContent=derived.path||"Imported single key (no derivation path)";
+    keyModeHelp.textContent=currentSource==="wif"?"Changing currencies preserves the same private key and compression.":
+      derivationMode.value==="legacy"?"Fixed-path recovery: changing currency changes only the representation.":
+      "BIP44 recovery: changing currency or index derives a new key from the words.";
+    continueButton.disabled=false;
+    currentPrivateKey = derived.privateKey;
+    currentIdentity = derived.identity;
+    currentPublicKey = derived.publicKey;
+    renderPublicAddress();
+    identityOut.textContent = CHISEL.shortIdentity(currentIdentity);
+    identityOut.title = currentIdentity;
+    if (hasSignRequest) {
+      signRequestText.textContent = (requestedApp || "An application") + " is asking this identity to sign a " + requestedType + " artifact.";
+      signRequestDigest.textContent = requestedDigest.slice(0, 12) + "…" + requestedDigest.slice(-12);
+      signRequestDigest.title = requestedDigest;
+      signRequest.classList.remove("hidden");
+      continueButton.textContent = "SIGN & RETURN";
+    } else {
+      signRequest.classList.add("hidden");
+      continueButton.textContent = requestParams.get("return") ? "RETURN WITH THIS IDENTITY" : addressNetwork.value === "polygon" ? "OPEN POLYGON SEND WITH THIS IDENTITY" : "OPEN CHISEL WITH THIS IDENTITY";
+    }
+    result.classList.remove("hidden");
+    if(scroll) result.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function renderWords(value) {
+    words.textContent = "";
+    value.split(" ").forEach((word, index) => {
+      const li = document.createElement("li");
+      const n = document.createElement("b");
+      n.textContent = (index + 1) + ".";
+      li.appendChild(n);
+      li.appendChild(document.createTextNode(word));
+      words.appendChild(li);
+    });
+  }
+
+  function makeChallenge(value) {
+    const list = value.split(" ");
+    const first = crypto.getRandomValues(new Uint32Array(1))[0] % 12;
+    let second = crypto.getRandomValues(new Uint32Array(1))[0] % 12;
+    if (second === first) second = (second + 5) % 12;
+    challengeIndexes = [first, second].sort((a,b) => a-b);
+    challenge.textContent = "";
+    challengeIndexes.forEach(index => {
+      const label = document.createElement("label");
+      label.textContent = "Word " + (index + 1);
+      const input = document.createElement("input");
+      input.type = "text";
+      input.autocomplete = "off";
+      input.autocapitalize = "none";
+      input.spellcheck = false;
+      input.dataset.index = String(index);
+      label.appendChild(input);
+      challenge.appendChild(label);
+    });
+  }
+
+  function returnUrl(extra) {
+    const target = requestParams.get("return");
+    if (!target) return "";
+    try {
+      const url = new URL(target, location.href);
+      url.searchParams.set("identity", currentIdentity);
+      Object.entries(extra || {}).forEach(([key, value]) => {
+        if (value !== undefined && value !== null && value !== "") {
+          url.searchParams.set(key, String(value));
+        }
+      });
+      return url.toString();
+    } catch (error) {
+      return "";
+    }
+  }
+
+  generate.addEventListener("click", () => {
+    const random = ethers.Wallet.createRandom();
+    const value = random.mnemonic && random.mnemonic.phrase;
+    if (!value) {
+      alert("Mnemonic generation is unavailable in this browser.");
+      return;
+    }
+    currentPhrase = normalizePhrase(value);
+    renderWords(currentPhrase);
+    makeChallenge(currentPhrase);
+    challengeStage = false;
+    challenge.classList.add("hidden");
+    words.classList.remove("hidden");
+    verify.textContent = "I WROTE THEM DOWN";
+    generated.classList.remove("hidden");
+    recovery.classList.add("hidden");
+    result.classList.add("hidden");
+  });
+
+  recover.addEventListener("click", () => {
+    recovery.classList.remove("hidden");
+    generated.classList.add("hidden");
+    result.classList.add("hidden");
+    phrase.focus();
+  });
+
+  verify.addEventListener("click", () => {
+    if (!challengeStage) {
+      challengeStage = true;
+      words.classList.add("hidden");
+      challenge.classList.remove("hidden");
+      verify.textContent = "VERIFY WORDS";
+      const firstInput = challenge.querySelector("input");
+      if (firstInput) firstInput.focus();
+      return;
+    }
+
+    const list = currentPhrase.split(" ");
+    const inputs = Array.from(challenge.querySelectorAll("input"));
+    const ok = inputs.every(input => normalizePhrase(input.value) === list[Number(input.dataset.index)]);
+    if (!ok) {
+      alert("Those words do not match. Check what you wrote down and try again.");
+      return;
+    }
+    try {
+      const d=deriveSelected(currentPhrase,"");
+      currentSource="mnemonic";currentPassphrase="";importedPrivateKey="";
+      showIdentity(d);
+    } catch (error) {
+      alert(error.message || String(error));
+    }
+  });
+
+  recoverUse.addEventListener("click", () => {
+    try {
+      const d=deriveSelected(phrase.value,passphrase.value);
+      currentPassphrase=passphrase.value;currentSource="mnemonic";importedPrivateKey="";
+      phrase.value="";passphrase.value="";showIdentity(d);
+    } catch (error) {
+      alert(error.message || String(error));
+    }
+  });
+
+  continueButton.addEventListener("click", async () => {
+    if (!currentPrivateKey) return;
+
+    if (hasSignRequest) {
+      continueButton.disabled = true;
+      try {
+        const proof = await CHISEL.signDigest({
+          privateKeyHex: currentPrivateKey,
+          digest: requestedDigest
+        });
+        const target = returnUrl({
+          signature: proof.signature,
+          digest: proof.digest,
+          algorithm: proof.algorithm,
+          request: requestedNonce
+        });
+        if (!target) throw new Error("Signature request has no valid return URL.");
+        location.href = target;
+      } catch (error) {
+        alert(error.message || String(error));
+        continueButton.disabled = false;
+      }
+      return;
+    }
+
+    if (requestParams.get("return")) {
+      const target = returnUrl();
+      if (!target) {
+        alert("Identity request has no valid return URL.");
+        return;
+      }
+      location.href = target;
+      return;
+    }
+    openChiselWithIdentity();
+  });
+
+  function openChiselWithIdentity() {
+    if (!currentPrivateKey) return;
+    const currency = addressNetwork.value;
+    if (currency === "polygon") {
+      try {
+        // Same one-time, same-tab handoff as the Polygon QR scanner.
+        sessionStorage.setItem("chisel.pendingPolygonQrKey", JSON.stringify({
+          privateKeyHex: currentPrivateKey, createdAt: Date.now(), source: "identity"
+        }));
+      } catch (_) {
+        alert("Could not transfer the identity in this browser session.");
+        return;
+      }
+      location.href = "index.html?mode=send&coin=polygon&chain=137&qrKey=1&rev=20261212-polygon-identity-v29108";
+      return;
+    }
+    if (!["litecoin", "bitcoin", "digibyte", "ravencoin"].includes(currency)) {
+      alert("This format is available for address preview. Opening Portal with this network is not supported here yet.");
+      return;
+    }
+    try {
+      sessionStorage.setItem("chisel.pendingQrScan", JSON.stringify({
+        privateKeyHex: currentPrivateKey,
+        compressed: currentCompression,
+        currency: currency,
+        source: currentSource==="wif"?"imported-wif":derivationMode.value==="legacy"?"chisel-identity-v1":"bip44"
+      }));
+    } catch (error) {
+      alert("Could not transfer the identity in this browser session.");
+      return;
+    }
+    location.href = "index.html?mode=portal&coin=" + encodeURIComponent(currency);
+  }
+})();
+</script>
+</body>
+</html>

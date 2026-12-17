@@ -10,6 +10,16 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+if (ROOT / "archive-layout.json").exists() or (ROOT / "archive-layout.json").is_symlink():
+    from archive_core import verify
+    cfg = json.loads((ROOT / "archive.json").read_text())
+    core = Path(sys.argv[1]).resolve()
+    if core != (ROOT / "core").resolve():
+        raise SystemExit("Use the archive's committed core directory.")
+    verify(core, cfg["core"])
+    env = dict(__import__("os").environ, PYTHONDONTWRITEBYTECODE="1")
+    raise SystemExit(subprocess.call([sys.executable, str(core / "tools/archive_browse.py"), str(ROOT),
+        sys.argv[2], "johnrigler/chisel_2019", "--portable"], env=env))
 cfg = json.loads((ROOT / "archive.json").read_text())
 core = Path(sys.argv[1]).resolve()
 out = Path(sys.argv[2]).resolve()

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CTP500 diagnostic receipt</title>
+<style>
+body { font:16px system-ui,sans-serif; max-width:600px; margin:1.5rem auto; padding:0 1rem; }
+button,select { font:inherit; padding:.6rem .75rem; margin:.3rem .2rem .3rem 0; max-width:100%; }
+canvas { display:block; width:384px; max-width:100%; height:auto; border:1px solid #999; margin:1rem 0; image-rendering:pixelated; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; background:#eee; padding:1rem; }
+small { color:#555; } label { display:block; margin-top:.6rem; }
+#progress { min-height:1.5em; }
+</style>
+</head>
+<body>
+<h1>CTP500 diagnostic receipt</h1>
+<p><a href="tools/ctp500-folded-letter/?v=20261020-receipt3">Open sample receipts and folded letters</a></p>
+<p>Android Chrome 138+ and Chromebook: pair the printer in system Bluetooth settings, then choose <strong>Bluetooth Serial</strong>. Close other printer connections first. BLE currently has an unresolved paper-feed issue; use the linked receipt tool for a feed-only test.</p>
+<div>
+<button id="choose">1. Connect Bluetooth Serial (Android / Chromebook)</button>
+<button id="choose-ble">Connect BLE (experimental)</button>
+<button id="print" disabled>2. Print diagnostic receipt</button>
+<button id="disconnect" disabled>Disconnect BLE</button>
+<button id="save" disabled>Save receipt PNG</button>
+</div>
+<label for="transfer">BLE transfer</label>
+<select id="transfer">
+<option value="fast">Faster: paced writes without responses</option>
+<option value="acknowledged">Acknowledged: previous working method</option>
+<option value="compatibility">Original pacing and raster paper feed</option>
+</select>
+<p id="progress" role="status" aria-live="polite">Initializing…</p>
+<small>Keep this page visible while printing. The test records timing while sending, then prints the measurements underneath. Save PNG captures the receipt shown here. Printed timings cover the main image; the diagnostic footer is measured separately on screen.</small>
+<canvas id="paper" width="384" height="128" aria-label="Diagnostic receipt preview"></canvas>
+<pre id="status">Initializing…</pre>
+<small>20261016-ble3 · Static browser files; no printing server. Completion means the browser submitted the bytes; check the physical receipt for missing pixels.</small>
+<script type="module" src="./js/ctp500-test.js?v=20261016-ble3"></script>
+</body>
+</html>
