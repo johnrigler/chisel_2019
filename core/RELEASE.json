@@ -33,7 +33,7 @@
     "js/blockchair-doge.js": "2a7ac4724e4d28cf19ab9789c4ff10e3b1e942879ea6bb02f783b6254b8fbd5b",
     "js/chisel.activity-monitor.js": "34eb6510c5f2f0556ebf00bd549a64fbb4c066b57eb43b848d5a71fb43a1c3f5",
     "js/chisel.ai-context.js": "32fbcbc586c0f1c88b41c2bc88cf68a4cca1df14f7365675506b82df7bf3af7a",
-    "js/chisel.archive.v2.js": "002840121cb181255f88e7c84bb5116427fc3e567fc7168c514af84ec89c6162",
+    "js/chisel.archive.v2.js": "103f88f8a94958a50041b2d905c96e4b1b09740cabbeb818252cda5c024d74a9",
     "js/chisel.archives.js": "f591ff85a36d4fe64dfe3842fea8dacfa342ea07a08067821ebbd00af1633de3",
     "js/chisel.bitcoin-family.js": "10f7d3d717dbb3c862bfb2bab6edbd80ac9c907b5a0340fbe37aa6c46f69cf02",
     "js/chisel.bitcoin.js": "90673b325f0833b282a5f296ab5d257db88f72b855d1844618c6c1bb3429bb0e",
@@ -121,7 +121,7 @@
     "tests/version-release.test.mjs": "0a52a566f1d4ac57b6c7c94303dcefde18d89bb4098eb7b6e5b099a0fdb0dd40",
     "thumbnails.html": "ef4142e990474bbcf7f1129530836a9e4b90e5e7a2ff4d491e5278856aa74089",
     "tools/archive_browse.py": "db2be7fb72c9a5f87d7cf5919359b073d1799f324f05a88573c3fbb2b5058cda",
-    "tools/archive_v2_pages.py": "1631a55f91ae24e77a8667110cc09fff6e847ddb5457adf35a926c6162f4b2d2",
+    "tools/archive_v2_pages.py": "3623b8d2e8bab76ffd14f1a795e2802bdbeb28ff2a0b55c49832b01577b1c9a2",
     "tools/test_archive_browse.py": "2b56c48e3f8aad452721ff85856619710670c18158382a61601c7b653a181439",
     "tools/test_archive_v2_pages.py": "c24b07d9191d4eaf84c826c41350990d1f41d75022ef28953a05dcf6c41fc0a2",
     "vendor/BITCOIN-ABC-LICENSE.txt": "3299786914d097c7f1231aaa298eb6ccbfabb60798d48c6472a9629916e4e7a2",
@@ -133,7 +133,10 @@
     "vendor/html5-qrcode.min.js": "660b12437b1d747e3e68b8be0685c08cb728140110ad213f167b14b66f8b1d8e",
     "vendor/noble-secp256k1-3.2.0.browser.js": "1a07a1b5143e83b8f2c9612ecd8504ca11af440fe93f0fba9137a40265bd7740",
     "vendor/noble-secp256k1-3.2.0.js": "ba5aadb469e9208f2da1c9878ab6bb93d2c894f84e6c7ebf9dbf9462741b9fb7",
-    "vendor/qrcode.min.js": "c541ef06327885a8415bca8df6071e14189b4855336def4f36db54bde8484f36"
+    "vendor/qrcode.min.js": "c541ef06327885a8415bca8df6071e14189b4855336def4f36db54bde8484f36",
+    "tools/content_guard.py": "1fcdb3e96b5ca435ffef828ad8310f4639edbd517615562e7be9c5b8e3c60fca",
+    "js/chisel.content-guard.js": "5da1b1895979282c15642b8cd6a326f59ce550f1a26e222d36ca20597b6bc20c"
   },
-  "version": "2.10.50"
+  "version": "2.10.50",
+  "localOverlay": "Archive withdrawal preflight and portable publication exclusion."
 }

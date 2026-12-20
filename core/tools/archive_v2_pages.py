@@ -67,6 +67,7 @@ def inventory(entries):
 
 def build(checkout, output, repo, revision, portable=False):
     from archive_browse import render, STYLE, MAX_BYTES
+    from content_guard import restricted
     if not re.fullmatch(r"johnrigler/chisel_20(?:19|2[0-7])", repo) or not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("Expected canonical annual repo and pinned revision")
     def git(*args):
@@ -76,7 +77,9 @@ def build(checkout, output, repo, revision, portable=False):
     for raw in git("ls-tree", "-r", "-z", revision).split(b"\0"):
         if raw:
             meta, path = raw.split(b"\t", 1)
-            entries.append((meta.split()[0].decode(), path.decode()))
+            name = path.decode()
+            if not restricted(name):
+                entries.append((meta.split()[0].decode(), name))
     entries_map = {path: mode for mode, path in entries}
     if entries_map.get(MARKER) != "100644":
         raise ValueError("Archive marker must be a regular file")
@@ -112,14 +115,14 @@ def build(checkout, output, repo, revision, portable=False):
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(src, dest)
     assets = Path(__file__).resolve().parents[1] / "js"
-    for name in ("chisel.archive.v2.js", "chisel.utxo.wire.js", "chisel.bsv.media.js",
+    for name in ("chisel.content-guard.js","chisel.archive.v2.js", "chisel.utxo.wire.js", "chisel.bsv.media.js",
                  "chisel.portal.payload.js", "chisel.transform.js"):
         write(name, (assets / name).read_text(encoding="utf-8"))
     write("archive.css", STYLE + "\n")
     source = {"rawBase": "./" if portable else f"https://raw.githubusercontent.com/{repo}/{revision}/",
               "revision": revision}
     scripts = '<script type="application/json" id="archive-source">'+json.dumps(source)+'</script>'
-    for name in ("chisel.utxo.wire.js","chisel.bsv.media.js","chisel.portal.payload.js",
+    for name in ("chisel.content-guard.js","chisel.utxo.wire.js","chisel.bsv.media.js","chisel.portal.payload.js",
                  "chisel.transform.js","chisel.archive.v2.js"):
         scripts += '<script defer src="'+name+'"></script>'
     write("index.html", render(repo.split("/")[1],

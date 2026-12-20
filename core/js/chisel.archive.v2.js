@@ -41,6 +41,7 @@ function links(list,to){
   out.append(ul);
 }
 async function response(url, signal) {
+  await root.CHISEL_CONTENT_GUARD.requireAvailable(url);
   const r=await fetch(url,{signal,credentials:'omit'});
   if(!r.ok||!r.body)throw Error('Archive file unavailable (HTTP '+r.status+')');
   return r.body.getReader();
@@ -64,6 +65,8 @@ async function show(){
   if(network)link(nav,network,'#'+network);
   if(height!==undefined)link(nav,'Block '+height,'#'+network+'/'+height);
   try{
+    await root.CHISEL_CONTENT_GUARD.requireAvailable(txid);
+    if(ctl.signal.aborted)return;
     const base='data/index/archive-v2/';
     if(!network||height===undefined){
       const index=await json(base+'networks.json',ctl.signal);if(ctl.signal.aborted)return;
