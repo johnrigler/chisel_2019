@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 
 from archive_layout import NETWORKS, active_path_base
+from core.tools.content_guard import restricted
 
 TXID=re.compile(r"[0-9a-f]{64}")
 DECIMAL=re.compile(r"0|[1-9][0-9]*")
@@ -48,7 +49,7 @@ def row_identity(row):
 def index_custody(tracked,root):
     groups=defaultdict(list)
     for name in tracked:
-        if not name or name.split("/")[0] not in NETWORKS.values():
+        if not name or restricted(name) or name.split("/")[0] not in NETWORKS.values():
             continue
         p=root/name
         if p.is_symlink() or not p.is_file() or any(par.is_symlink() for par in p.parents):
@@ -65,6 +66,7 @@ def index_custody(tracked,root):
 
 def annotate_rows(doc,groups,year):
     rows=doc if isinstance(doc,list) else doc["transactions"]
+    rows[:] = [row for row in rows if not restricted(row.get("txid"), (row.get("summary") or {}).get("txid"), row.get("rawPath"))]
     for row in rows:
         key=row_identity(row)
         copies=groups.get(key)

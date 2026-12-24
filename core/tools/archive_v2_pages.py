@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+from content_guard import restricted
 
 MARKER = "archive-layout.json"
 SCHEMA = {"schema": "chisel-archive-layout-v2", "pathBase": "root"}
@@ -49,6 +50,8 @@ def inventory(entries):
     networks = defaultdict(lambda: defaultdict(dict))
     accepted = []
     for mode, name in entries:
+        if restricted(name):
+            continue
         if name == "data/transactions" or name.startswith(("data/transactions/", "ecash/")):
             raise ValueError("Multiple custody layouts in V2 tree")
         parsed = coordinates(name)
@@ -67,7 +70,6 @@ def inventory(entries):
 
 def build(checkout, output, repo, revision, portable=False):
     from archive_browse import render, STYLE, MAX_BYTES
-    from content_guard import restricted
     if not re.fullmatch(r"johnrigler/chisel_20(?:19|2[0-7])", repo) or not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("Expected canonical annual repo and pinned revision")
     def git(*args):

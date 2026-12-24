@@ -121,7 +121,7 @@
     "tests/version-release.test.mjs": "0a52a566f1d4ac57b6c7c94303dcefde18d89bb4098eb7b6e5b099a0fdb0dd40",
     "thumbnails.html": "ef4142e990474bbcf7f1129530836a9e4b90e5e7a2ff4d491e5278856aa74089",
     "tools/archive_browse.py": "db2be7fb72c9a5f87d7cf5919359b073d1799f324f05a88573c3fbb2b5058cda",
-    "tools/archive_v2_pages.py": "3623b8d2e8bab76ffd14f1a795e2802bdbeb28ff2a0b55c49832b01577b1c9a2",
+    "tools/archive_v2_pages.py": "2fbc4b484626f1cb05152c4a40931b68aa43a1b5b282913e7390693ed05e7bea",
     "tools/test_archive_browse.py": "2b56c48e3f8aad452721ff85856619710670c18158382a61601c7b653a181439",
     "tools/test_archive_v2_pages.py": "c24b07d9191d4eaf84c826c41350990d1f41d75022ef28953a05dcf6c41fc0a2",
     "vendor/BITCOIN-ABC-LICENSE.txt": "3299786914d097c7f1231aaa298eb6ccbfabb60798d48c6472a9629916e4e7a2",
@@ -134,9 +134,9 @@
     "vendor/noble-secp256k1-3.2.0.browser.js": "1a07a1b5143e83b8f2c9612ecd8504ca11af440fe93f0fba9137a40265bd7740",
     "vendor/noble-secp256k1-3.2.0.js": "ba5aadb469e9208f2da1c9878ab6bb93d2c894f84e6c7ebf9dbf9462741b9fb7",
     "vendor/qrcode.min.js": "c541ef06327885a8415bca8df6071e14189b4855336def4f36db54bde8484f36",
-    "tools/content_guard.py": "1fcdb3e96b5ca435ffef828ad8310f4639edbd517615562e7be9c5b8e3c60fca",
-    "js/chisel.content-guard.js": "5da1b1895979282c15642b8cd6a326f59ce550f1a26e222d36ca20597b6bc20c"
+    "tools/content_guard.py": "f6b37aebe40860792e668c71bb56ad666929ea268dcc0e7ef9b7ad21e64b0b76",
+    "js/chisel.content-guard.js": "a8af0e03e73fe63c7d0b4debd2cd7dfc17b29416ab433e67a7abd7dfced9a0fe"
   },
   "version": "2.10.50",
-  "localOverlay": "Archive withdrawal preflight and portable publication exclusion."
+  "localOverlay": "Pinned Chisel Content Guard v2 snapshot; pre-retrieval and archive inventory exclusion."
 }
